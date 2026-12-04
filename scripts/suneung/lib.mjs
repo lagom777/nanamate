@@ -146,7 +146,80 @@ function foldSections(html) {
 ${secs.map((x) => { const m = x.match(/^<h2[^>]*>[\s\S]*?<\/h2>/); return m ? `<details class="sec"><summary>${m[0]}</summary>${x.slice(m[0].length)}</details>` : x; }).join("")}`;
 }
 
+/* 움직이는 그림 끼우기: ids = 모션 노트 안 장면 번호들 */
+const moEmbed = (ids, title) => `<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=${ids.join(",")}" loading="lazy" allowfullscreen title="${title} — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>`;
+
+/* ⚡ 요약 보기 / 📖 전체 보기(spec.views): 한 페이지에 두 보기를 두고 위 단추로 바꾼다(shared/views.js, 고른 것은 이 기기에 기억).
+ * 요약 = 짧게 보기·외우기·요약 맵·한 줄 정리·함정·이 장 모션 전체. 전체 = 도입·절 목차·펼친 본문(절마다 그 자리의 움직이는 그림)·함정·예제.
+ * 본문의 <div data-motion="장면 제목"></div> 자리에 그 장면 재생기를 끼운다(제목이 모션 노트에 없으면 생성 실패). 자리를 못 받은 장면은 전체 보기 맨 앞에 모은다. */
+function chapterViews(spec, c, i) {
+  const st = c.part ? partStats(spec.sub, c.part) : null;
+  const prev = spec.chapters[i - 1], next = spec.chapters[i + 1];
+  const s = spec.quick && spec.quick[c.file];
+  const mo = c.motion || [];
+  const byTitle = new Map(mo.map(([n, t]) => [t, n]));
+  const used = new Set();
+  let k = 0;
+  const toc = [];
+  let body = String(c.body).replace(/<h2>([\s\S]*?)<\/h2>/g, (m, t) => { k++; toc.push([k, t.replace(/<[^>]+>/g, "")]); return `<h2 id="sec-${k}">${t}</h2>`; });
+  body = body.replace(/<div data-motion="([^"]+)"><\/div>/g, (m, t) => {
+    if (!byTitle.has(t)) throw new Error(`${spec.folder}/${c.file}: 모션 장면 제목 없음 “${t}” — 있는 것: ${mo.map((x) => x[1]).join(" / ")}`);
+    const n = byTitle.get(t); used.add(n);
+    return `<figure class="vw-mo"><figcaption><b>🎬 ${t}</b><a href="../motion.html#s${n}">모션 노트에서 크게 →</a></figcaption>${moEmbed([n], t)}</figure>`;
+  });
+  const rest = mo.filter(([n]) => !used.has(n));
+  const stat = st
+    ? `<div class="stat-row"><div class="stat"><b>${st.avg}</b><span>회당 문항 수</span></div><div class="stat"><b>${st.avgPts}점</b><span>회당 배점</span></div><div class="stat"><b>${st.range}</b><span>회차별 범위</span></div></div>`
+    : "";
+  const practice = spec.practice === false ? "" : c.part
+    ? `<h2>이 파트 문제 풀어보기</h2>
+<p>${spec.label} 시험지에서 이 파트로 분류된 <strong>${st.pool}문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
+<p><a class="cta" href="../practice.html#part:${c.part}">📝 ${c.title} 모아 풀기 →</a></p>`
+    : `<h2>실전으로 풀어보기</h2><p><a class="cta" href="../practice.html">📝 수능 풀어보기 →</a></p>`;
+  const nav = `<div class="pager">${prev ? `<a href="${prev.file}">← ${prev.title}</a>` : `<a href="../index.html">← 표지</a>`}${next ? `<a href="${next.file}">${next.title} →</a>` : spec.practice === false ? "" : `<a href="../practice.html">수능 풀어보기 →</a>`}</div>`;
+  const traps = c.traps ? `<h2>자주 나오는 함정</h2><div class="trap-list">${c.traps}</div>` : "";
+  const extra = [c.headExtra, s && s.player ? playerHead(s.player) : "",
+    `<script>try{document.documentElement.classList.add(localStorage.getItem('nm:view')==='sum'?'vw-sum':'vw-full')}catch(e){document.documentElement.classList.add('vw-full')}</script>`,
+    `<link rel="stylesheet" href="../../shared/views.css">\n<script defer src="../../shared/views.js"></script>`].filter(Boolean).join("\n");
+  const sum = `<div class="vw-s">
+${s ? `${shortCard(s)}${s.mem ? `\n${memCard(s.mem)}` : ""}` : ""}
+${spec.maps && spec.maps[i] ? `<details class="mg-wrap" open><summary>📌 이 파트 한눈에 요약 맵</summary>${mapOf(spec, i)}</details>` : ""}
+<h2>한 줄 정리</h2>
+<div class="vw-easy">${c.easy}</div>
+<h3>풀이 순서 · 한 걸음 더</h3>
+<div class="vw-hard">${c.hard}</div>
+${traps}
+${mo.length ? `<h2>모션으로 한 번에</h2><p>이 파트의 움직이는 그림 ${mo.length}개를 이어서 봅니다. 절마다 자세한 설명과 함께 보려면 위의 <b>📖 전체 보기</b>로 바꾸세요.</p>\n${moEmbed(mo.map(([n]) => n), c.title)}` : ""}
+<p class="vw-next"><button type="button" class="cta" data-vw-go="full">📖 전체 보기로 자세히 공부하기 →</button></p>
+</div>`;
+  const full = `<div class="vw-f">
+${stat}
+${c.lead}
+<nav class="vw-toc" aria-label="이 파트 차례"><b>이 파트 차례</b><ol>${toc.map(([n, t]) => `<li><a href="#sec-${n}">${t}</a></li>`).join("")}</ol>${mo.length ? `<span class="vw-toc-n">🎬 움직이는 그림 ${mo.length}개가 본문 곳곳에 있습니다</span>` : ""}</nav>
+${rest.length ? `<h2>모션으로 보기</h2>\n${moEmbed(rest.map(([n]) => n), c.title)}` : ""}
+<div class="vw-body">
+${body}
+</div>
+${traps}
+${c.examples ? `<h2 id="examples">대표 예제</h2><p>눌러서 풀이를 펼치세요.</p>${c.examples}` : ""}
+</div>`;
+  return `${head(`${c.title} — ${spec.label}`, 1, spec, { terms: true, extra })}
+<body><div class="layout">
+${aside(spec, c.file, 1)}
+<main>
+<header class="paper-header"><h1>${c.title}</h1><p class="authors">Part ${i + 1} · ${c.unit}</p><p class="affiliation">${c.sub}</p></header>
+<div class="vw-bar" role="tablist" aria-label="보기 방식"><button type="button" role="tab" data-vw-go="sum">⚡ 요약 보기</button><button type="button" role="tab" data-vw-go="full">📖 전체 보기</button><span class="vw-hint">요약은 핵심만 · 전체는 절마다 설명과 움직이는 그림</span></div>
+${sum}
+${full}
+${games(spec, c, i)}
+${practice}
+${nav}
+</main></div>
+</body></html>`;
+}
+
 export function chapterPage(spec, c, i) {
+  if (spec.views) return chapterViews(spec, c, i);
   const st = c.part ? partStats(spec.sub, c.part) : null;
   const prev = spec.chapters[i - 1], next = spec.chapters[i + 1];
   const stat = st

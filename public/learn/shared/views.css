@@ -1,0 +1,21 @@
+/* 수능 장 노트 ⚡ 요약 보기 / 📖 전체 보기 (lib.mjs chapterViews · views.js) */
+.vw-sum .vw-f, .vw-full .vw-s { display: none; }
+.vw-bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0 22px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-elevated, #fff); box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+.vw-bar button { padding: 9px 16px !important; border-radius: 10px !important; border: 1px solid var(--border, rgba(0,0,0,.14)) !important; background: transparent !important; color: var(--text, #111) !important; font: 700 15px/1 inherit; font-family: inherit; cursor: pointer; }
+.vw-bar button:hover { background: rgba(0,0,0,.05) !important; }
+.vw-bar button[aria-selected="true"] { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
+.vw-next .cta { background: var(--accent) !important; color: #fff !important; border-radius: 10px !important; padding: 12px 20px !important; }
+.vw-hint { margin-left: auto; font-size: 13px; color: var(--text-dim, #64748b); }
+.vw-toc { margin: 14px 0 22px; padding: 14px 18px; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 12px; background: var(--bg-elevated, #fff); }
+.vw-toc b { display: block; margin-bottom: 6px; }
+.vw-toc ol { margin: 0; padding-left: 22px; columns: 2 260px; column-gap: 28px; }
+.vw-toc li { margin: 3px 0; break-inside: avoid; }
+.vw-toc-n { display: block; margin-top: 8px; font-size: 13px; color: var(--text-dim, #64748b); }
+.vw-body h2 { scroll-margin-top: 80px; }
+.vw-mo { margin: 18px 0 22px; padding: 0; }
+.vw-mo figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; align-items: baseline; margin-bottom: 2px; font-size: 14px; }
+.vw-mo figcaption a { font-size: 13px; }
+.vw-easy, .vw-hard { padding: 2px 0; }
+.vw-next { margin: 22px 0 6px; text-align: center; }
+.vw-next .cta { border: 0; cursor: pointer; font-family: inherit; }
+@media (max-width: 640px) { .vw-hint { display: none; } .vw-bar button { flex: 1; } }

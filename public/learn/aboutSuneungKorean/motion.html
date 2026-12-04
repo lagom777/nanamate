@@ -1086,7 +1086,11 @@ UNITS.forEach((u,k)=>{const col=document.createElement('div');col.className='col
 $('sum').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;go(+b.dataset.i);
   document.querySelector('.player').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});});
 
+// 장 노트에 여러 개 끼웠을 때: 화면에 보이는 재생기만 그린다(안 보이면 시간도 멈춤)
+let onScreen=true;
+if(isEmbed&&window.IntersectionObserver)new IntersectionObserver(es=>{onScreen=es[es.length-1].isIntersecting;}).observe(document.documentElement);
 function frame(now){
+  if(!onScreen){last=null;requestAnimationFrame(frame);return;}
   const dt=last==null?0:Math.min(.05,(now-last)/1000);last=now;
   if(playing&&!scrubbing){t+=dt*speed;if(t>=S[idx].dur){if(loop)t=0;else go(idx+1);}}
   ctx.setTransform(cv.width/W,0,0,cv.height/H,0,0);ctx.clearRect(0,0,W,H);

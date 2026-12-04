@@ -16,7 +16,7 @@ export const spec = {
   h1: "수능 통합과학,<br><em>단원별</em>로<br>끝까지",
   authors: "25문항 · 40분 · 50점 · 모든 수험생 공통 · 평가원 예시문항 " + N * 25 + "문항 풀어보기",
   affiliation: "통합과학1 5파트 · 통합과학2 5파트 · 모션 노트 · 수능 풀어보기(채점·해설)",
-  motion: true, motionBlurb: "핵심 개념을 움직이는 그림으로 — 스펙트럼·판의 경계·낙하 운동·세포막·산화 환원·열수지·발전", kind: "items", qn: 25, minutes: 40,
+  views: true, motion: true, motionBlurb: "핵심 개념을 움직이는 그림으로 — 스펙트럼·판의 경계·낙하 운동·세포막·산화 환원·열수지·발전", kind: "items", qn: 25, minutes: 40,
   practiceBlurb: `평가원 예시문항 ${N}회 ${N * 25}문항 · 단원별 모아 풀기 · 채점·해설`,
   chapters,
   intro: `<h2>이 노트가 다루는 것</h2>

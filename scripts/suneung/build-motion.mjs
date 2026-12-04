@@ -29,14 +29,16 @@ export const MOTION = {
     footer: "수능 영어 범위 기준 · 그림 속 영어 문장은 개념 설명용으로 새로 만든 것",
     units: [u("Ⅰ", "듣기", "#4FD1E8"), u("Ⅱ", "대의·세부", "#F4B544"), u("Ⅲ", "어법·어휘", "#7BE07F"), u("Ⅳ", "빈칸·간접 쓰기", "#FF7A8A"), u("Ⅴ", "장문", "#B69CFF")],
   },
-  // 통합과학·통합사회: 장면이 많아 파일을 나눴다(scenes 가 배열 — 적힌 순서로 잇는다. 첫 파일에 도구와 인트로)
+  // 통합과학·통합사회: 장면이 많아 파일을 나눴다(scenes 가 배열 — 적힌 순서로 잇는다. 첫 파일에 도구와 인트로).
+  // sort: 장면 묶음(/* ───────── 머리 주석부터 다음 머리까지)을 file:'NN-…' 장 순서로 다시 놓는다 — 나중에 보탠 조각의 장면도 제 장 자리로 간다.
+  //   각 파일의 첫 머리 주석 앞(도구·상수)은 맨 앞에 파일 순서대로 둔다. draw() 는 다 읽은 뒤에 불리므로 묶음 안 상수의 순서는 상관없다(장면 객체를 만들 때 바로 쓰는 상수만 조심).
   intsci: {
-    folder: "aboutSuneungIntScience", name: "통합과학", scenes: ["intsci-scenes.js", "intsci-scenes-1.js", "intsci-scenes-2.js"], intro: "#4FD1E8",
+    folder: "aboutSuneungIntScience", name: "통합과학", scenes: ["intsci-scenes.js", "intsci-scenes-1.js", "intsci-scenes-2.js", "intsci-scenes-3.js", "intsci-scenes-4.js"], sort: true, intro: "#4FD1E8",
     footer: "2022 개정 교육과정 통합과학1·2 범위 기준 · 그림 속 수치는 개념 설명용 예시값",
     units: [u("Ⅰ", "과학의 기초", "#F4B544"), u("Ⅱ", "물질과 규칙성", "#B69CFF"), u("Ⅲ", "시스템과 상호작용", "#4FD1E8"), u("Ⅳ", "변화와 다양성", "#7BE07F"), u("Ⅴ", "환경과 에너지", "#FF9A4D"), u("Ⅵ", "과학과 미래 사회", "#FF7A8A")],
   },
   intsoc: {
-    folder: "aboutSuneungIntSocial", name: "통합사회", scenes: ["intsoc-scenes.js", "intsoc-scenes-1.js", "intsoc-scenes-2.js"], intro: "#F4B544",
+    folder: "aboutSuneungIntSocial", name: "통합사회", scenes: ["intsoc-scenes.js", "intsoc-scenes-1.js", "intsoc-scenes-2.js", "intsoc-scenes-3.js", "intsoc-scenes-4.js"], sort: true, intro: "#F4B544",
     footer: "2022 개정 교육과정 통합사회1·2 범위 기준 · 그림 속 사례·수치는 개념 설명용 예시",
     units: [u("Ⅰ", "관점과 행복", "#F4B544"), u("Ⅱ", "환경·문화·공간", "#7BE07F"), u("Ⅲ", "인권과 정의", "#FF7A8A"), u("Ⅳ", "시장과 세계", "#4FD1E8"), u("Ⅴ", "미래와 지속가능한 삶", "#B69CFF")],
   },
@@ -47,7 +49,17 @@ const PHYSICS = path.join(LEARN, "aboutSuneungPhysics1/motion.html");
 const sceneFiles = (key) => [].concat(MOTION[key].scenes).map((f) => path.join(HERE, f));
 const scenesSrc = (key, files) => {
   if (key === "physics1") return fs.readFileSync(PHYSICS, "utf8");
-  return (files || sceneFiles(key)).filter((f) => fs.existsSync(f)).map((f) => fs.readFileSync(f, "utf8")).join("\n");
+  const srcs = (files || sceneFiles(key)).filter((f) => fs.existsSync(f)).map((f) => fs.readFileSync(f, "utf8"));
+  if (!MOTION[key].sort) return srcs.join("\n");
+  const pre = [], blocks = [];
+  for (const src of srcs) {
+    const parts = src.split(/(?=^\/\* ───────── )/m);
+    if (!/^\/\* ───────── /.test(parts[0])) pre.push(parts.shift());
+    for (const b of parts) blocks.push({ b, f: (b.match(/file:'([^']*)'/) || [])[1] || "" });
+  }
+  blocks.forEach((x, i) => (x.i = i));
+  blocks.sort((a, b) => (a.f < b.f ? -1 : a.f > b.f ? 1 : a.i - b.i));
+  return pre.join("\n") + "\n" + blocks.map((x) => x.b).join("");
 };
 
 /* 장면 목록(합본 안 번호 i, title, file)을 소스에서 읽는다. 인트로가 0번이다. */

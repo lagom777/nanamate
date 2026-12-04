@@ -15,6 +15,9 @@
 <script defer src="../../shared/sections.js"></script>
 <link rel="stylesheet" href="../../shared/study-style.css">
 <script defer src="../../shared/study-style.js"></script>
+<script>try{document.documentElement.classList.add(localStorage.getItem('nm:view')==='sum'?'vw-sum':'vw-full')}catch(e){document.documentElement.classList.add('vw-full')}</script>
+<link rel="stylesheet" href="../../shared/views.css">
+<script defer src="../../shared/views.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -37,8 +40,8 @@
 </ol></aside>
 <main>
 <header class="paper-header"><h1>화학 변화</h1><p class="authors">Part 7 · 변화와 다양성</p><p class="affiliation">산화와 환원(산소·전자) · 산과 염기 · 중화 반응 · 물질 변화와 에너지 출입</p></header>
-
-<div class="nms-stepband"><b>① 틀 잡기</b><span>30초 — ‘짧게 보기’만 먼저. 더 필요할 때 아래를 펼치기</span></div>
+<div class="vw-bar" role="tablist" aria-label="보기 방식"><button type="button" role="tab" data-vw-go="sum">⚡ 요약 보기</button><button type="button" role="tab" data-vw-go="full">📖 전체 보기</button><span class="vw-hint">요약은 핵심만 · 전체는 절마다 설명과 움직이는 그림</span></div>
+<div class="vw-s">
 <section class="nmq" aria-label="짧게 보기">
 <div class="nmq-h"><b>⚡ 짧게 보기</b><span>30초</span></div>
 <p class="nmq-one">산화는 산소를 얻거나 전자를 잃는 것, 환원은 그 반대. 둘은 항상 함께 일어난다.</p>
@@ -64,34 +67,62 @@
 </div></div>
 </section>
 
-
-
-
-<div class="stat-row"><div class="stat"><b>3.0</b><span>회당 문항 수</span></div><div class="stat"><b>6.5점</b><span>회당 배점</span></div><div class="stat"><b>3</b><span>회차별 범위</span></div><div class="stat"><b>3</b><span>최근 1회 누적</span></div></div>
-<p class="stat-note">수능 2028~2028학년도 + 6·9월 모의평가 1회(25문항) 기준. 문항 본문 키워드로 분류한 값이라 ±1문항 오차가 있을 수 있습니다.</p>
+<h2>한 줄 정리</h2>
+<div class="vw-easy"><h3>한 줄</h3><p>산화·환원은 산소나 전자를 주고받는 반응이고, 중화는 H<sup>+</sup>과 OH<sup>−</sup>이 하나씩 만나 물이 되는 반응입니다. 두 반응 모두 ‘누가 주고 누가 받는가’를 세면 풀립니다.</p><ul><li>산화·환원은 공 주고받기입니다. 공(전자)을 던진 쪽이 산화, 받은 쪽이 환원입니다. 던진 공의 수와 받은 공의 수는 항상 같습니다.</li><li>중화는 짝짓기입니다. H<sup>+</sup>과 OH<sup>−</sup>이 한 쌍씩 물이 되고, 짝을 못 찾고 남은 쪽이 용액의 성질을 정합니다.</li><li>열을 내보내면 주위가 따뜻해지고(손난로), 열을 받아들이면 주위가 차가워집니다(냉찜질 팩).</li></ul></div>
+<h3>풀이 순서 · 한 걸음 더</h3>
+<div class="vw-hard"><p>풀이 순서는 (1) 반응식에서 산소 또는 전하의 변화를 표시해 산화·환원을 가르기 (2) 이온 모형이면 수가 변하지 않은 음이온을 먼저 찾고, 전하의 합이 0이라는 조건으로 양이온의 전하와 반응 개수비를 정하기 (3) 중화 반응이면 H<sup>+</sup>과 OH<sup>−</sup>의 수를 용액별로 적어 적은 쪽을 물의 수, 남는 쪽을 액성으로 읽기 (4) 온도는 주위 기준으로, 최고 온도는 생성된 물의 수로 비교하기입니다.</p><p>‘모든 이온 수의 비율’이 그림으로 주어지면 반응 뒤에 실제로 남는 이온의 종류부터 적습니다. 중성이면 H<sup>+</sup>과 OH<sup>−</sup>이 모두 없으므로 염을 이루는 이온만 남습니다. 남은 이온의 비율이 같다는 조건에서 각 용액의 같은 부피에 든 이온 수의 관계를 거꾸로 찾을 수 있습니다. 산이 한 종류이고 염기가 두 종류이면 OH<sup>−</sup>을 먼저 합쳐서 한 종류처럼 다룹니다.</p></div>
+<h2>자주 나오는 함정</h2><div class="trap-list"><ul>
+<li><strong>한 반응에서 산화만 일어난다</strong>는 착각. 산소나 전자를 내놓는 쪽이 있으면 받는 쪽이 있습니다. 산화와 환원은 항상 함께 일어납니다.</li>
+<li><strong>전자를 얻으면 산화</strong>라고 답하는 실수. 산소는 얻으면 산화, 전자는 잃으면 산화입니다.</li>
+<li><strong>광합성에서 이산화 탄소가 산화된다</strong>는 착각. 이산화 탄소는 환원되어 포도당이 됩니다. 산화되는 것은 세포 호흡의 포도당입니다.</li>
+<li><strong>금속과 금속 이온이 반응해도 양이온 수는 늘 그대로</strong>라는 착각. 전하가 다르면 수가 바뀝니다. Ag<sup>+</sup> 2개가 Cu<sup>2+</sup> 1개로 바뀝니다. 변하지 않는 것은 음이온의 수와 전하의 합입니다.</li>
+<li><strong>페놀프탈레인이 무색이면 산성</strong>이라고 단정하는 실수. 중성에서도 무색입니다.</li>
+<li><strong>산과 염기를 섞으면 언제나 중성</strong>이라는 착각. H<sup>+</sup>과 OH<sup>−</sup>의 수가 같을 때만 중성입니다. 남는 쪽의 성질을 띱니다.</li>
+<li><strong>염기를 더 넣을수록 온도가 계속 오른다</strong>는 착각. 완전히 중화된 뒤에는 반응할 H<sup>+</sup>이 없어 열이 더 나오지 않습니다.</li>
+<li><strong>열을 흡수하는 반응이 일어나면 주위가 뜨거워진다</strong>는 착각. 주위는 열을 빼앗겨 온도가 내려갑니다.</li>
+<li><strong>철의 제련에서 일산화 탄소가 환원된다</strong>는 착각. 일산화 탄소는 산소를 얻어 이산화 탄소가 되므로 산화됩니다. 환원되는 것은 산화 철(Ⅲ)입니다.</li>
+<li><strong>완전히 중화된 용액에는 이온이 없다</strong>는 착각. H<sup>+</sup>과 OH<sup>−</sup>만 없고, 염을 이루는 이온(Na<sup>+</sup>, Cl<sup>−</sup> 등)은 남아 있어 전류가 흐릅니다.</li>
+<li><strong>물이 얼 때는 열을 흡수한다</strong>는 착각. 응고는 열을 방출하는 변화입니다.</li>
+</ul></div>
+<h2>모션으로 한 번에</h2><p>이 파트의 움직이는 그림 6개를 이어서 봅니다. 절마다 자세한 설명과 함께 보려면 위의 <b>📖 전체 보기</b>로 바꾸세요.</p>
+<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=37,38,39,40,41,42" loading="lazy" allowfullscreen title="화학 변화 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
+<p class="vw-next"><button type="button" class="cta" data-vw-go="full">📖 전체 보기로 자세히 공부하기 →</button></p>
+</div>
+<div class="vw-f">
+<div class="stat-row"><div class="stat"><b>3.0</b><span>회당 문항 수</span></div><div class="stat"><b>6.5점</b><span>회당 배점</span></div><div class="stat"><b>3</b><span>회차별 범위</span></div></div>
 <p>화학 변화는 광합성, 연료의 연소, 철의 제련처럼 지구와 인류의 역사를 바꾼 반응을 산화·환원이라는 하나의 틀로 묶어 보는 단원입니다. 문항은 반응식이나 이온 모형을 주고 무엇이 산화되고 환원되는지, 산과 염기를 섞은 용액이 어떤 액성인지, 온도가 왜 오르내리는지를 묻습니다. 계산은 이온의 개수를 세는 수준입니다. 대신 광합성·세포 호흡 같은 생명 현상이나 생활 속 사례와 엮여 나옵니다.</p>
-<h2>모션으로 보기</h2>
-<p>이 파트의 개념을 움직이는 그림으로 먼저 봅니다. 그림을 누르면 멈추고, 아래 막대로 원하는 시간으로 이동하거나 <b>½×</b>(느리게)·<b>🔁</b>(반복)·<b>⛶</b>(전체화면)로 볼 수 있습니다.</p>
-<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=23,24,25,26" loading="lazy" allowfullscreen title="화학 변화 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
-<p><a class="cta sm" href="../motion.html#s23">🎬 산화와 환원 — 산소의 이동</a> <a class="cta sm" href="../motion.html#s24">🎬 산화와 환원 — 전자의 이동과 이온 수</a> <a class="cta sm" href="../motion.html#s25">🎬 중화 반응 — 이온 수의 변화</a> <a class="cta sm" href="../motion.html#s26">🎬 발열과 흡열 — 에너지의 출입</a></p>
-<div class="sec-bar"><span>본문 7절 · 제목을 누르면 펼쳐집니다</span><button type="button" class="sec-all" data-sec-all aria-pressed="false">모두 펼치기</button></div>
-<details class="sec"><summary><h2>1. 산화와 환원: 산소의 이동</h2></summary>
+<nav class="vw-toc" aria-label="이 파트 차례"><b>이 파트 차례</b><ol><li><a href="#sec-1">1. 산화와 환원: 산소의 이동</a></li><li><a href="#sec-2">2. 산화와 환원: 전자의 이동</a></li><li><a href="#sec-3">3. 산과 염기</a></li><li><a href="#sec-4">4. 중화 반응</a></li><li><a href="#sec-5">5. 물질 변화와 에너지 출입</a></li><li><a href="#sec-6">6. 수능 자료를 읽는 법</a></li><li><a href="#sec-7">근거</a></li></ol><span class="vw-toc-n">🎬 움직이는 그림 6개가 본문 곳곳에 있습니다</span></nav>
+
+<div class="vw-body">
+<h2 id="sec-1">1. 산화와 환원: 산소의 이동</h2>
 <p>가장 먼저 배우는 정의는 산소를 기준으로 합니다.</p>
 <div class="formula">산화: 물질이 산소를 얻는 반응<br>환원: 물질이 산소를 잃는 반응</div>
 <p>자연과 인류의 역사에 큰 변화를 가져온 세 가지 반응이 모두 이 틀에 들어갑니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>변화</th><th>반응</th><th>산화·환원</th><th>가져온 변화</th></tr></thead><tbody><tr><td data-l="변화">광합성</td><td data-l="반응">6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub></td><td data-l="산화·환원">이산화 탄소가 환원되어 포도당이 됩니다.</td><td data-l="가져온 변화">대기에 산소가 늘고, 생물이 양분을 얻게 되었습니다.</td></tr><tr><td data-l="변화">화석 연료의 연소</td><td data-l="반응">CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O</td><td data-l="산화·환원">메테인이 산소와 결합하여 산화됩니다.</td><td data-l="가져온 변화">열과 빛을 얻어 산업이 발달했습니다.</td></tr><tr><td data-l="변화">철의 제련</td><td data-l="반응">Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub></td><td data-l="산화·환원">산화 철(Ⅲ)이 산소를 잃고 환원되어 철이 됩니다.</td><td data-l="가져온 변화">철로 도구와 기계를 만들게 되었습니다.</td></tr></tbody></table></div>
 <p>세 반응의 공통점은 <strong>산소가 한 물질에서 다른 물질로 옮겨 간다</strong>는 것입니다. 광합성에서는 이산화 탄소가 환원되어 포도당이 되고, 물은 산화되어 산소가 됩니다. 세포 호흡은 이와 반대 방향입니다. 포도당이 산소와 반응하여 이산화 탄소와 물이 되므로, 포도당이 산화됩니다.</p>
+<p>세 반응이 왜 역사를 바꾸었는지도 사슬로 봅니다. 광합성: 초기 지구의 대기에는 산소가 거의 없었습니다 → 광합성을 하는 생물이 나타나 물을 산화시키며 산소를 내놓았습니다 → 대기와 바다에 산소가 쌓였습니다 → 산소로 호흡하는 생물이 번성하고, 성층권에 오존층이 생겨 생물이 육지로 올라올 수 있게 되었습니다. 연소: 화석 연료를 산화시켜 많은 열을 얻습니다 → 증기 기관과 발전이 가능해졌습니다 → 산업 혁명이 일어났습니다. 제련: 산화물인 광석에서 산소를 떼어 냅니다 → 순수한 금속을 얻습니다 → 단단한 철 도구로 농업과 생산이 늘었습니다.</p>
 <p>철의 제련은 용광로에서 일어납니다. 철광석의 주성분은 철이 산소와 결합한 산화 철(Ⅲ)입니다. 함께 넣은 코크스(탄소)가 산소와 반응하여 일산화 탄소가 되고, 이 일산화 탄소가 산화 철(Ⅲ)에서 산소를 떼어 냅니다. 산화 철(Ⅲ)은 산소를 잃어 환원되고, 일산화 탄소는 산소를 얻어 이산화 탄소로 산화됩니다.</p>
+<div class="formula">1단계: 2C + O<sub>2</sub> → 2CO &nbsp;(탄소가 산화)<br>2단계: Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub> &nbsp;(산화 철(Ⅲ)이 환원, 일산화 탄소가 산화)</div>
+<p>2단계에서 산소 원자를 세어 검산합니다. 왼쪽은 Fe<sub>2</sub>O<sub>3</sub>의 3개와 CO 3개의 3개를 합쳐 6개, 오른쪽은 CO<sub>2</sub> 3개에 6개입니다. Fe<sub>2</sub>O<sub>3</sub>이 잃은 산소 3개를 CO 3개가 하나씩 받아 갔습니다.</p>
 <div class="info-card"><h4>산화와 환원은 항상 함께 일어납니다.</h4><p>산소를 잃는 물질이 있으면 그 산소를 얻는 물질이 반드시 있습니다. 한 반응에서 산화만 일어나거나 환원만 일어나는 경우는 없습니다. 그래서 ‘산화·환원 반응’이라고 묶어 부릅니다.</p></div>
 <p>실험으로는 검은색 산화 구리(Ⅱ) 가루와 탄소 가루를 섞어 가열하는 반응을 봅니다.</p>
 <div class="formula">2CuO + C → 2Cu + CO<sub>2</sub></div>
+<p>이 실험에서는 가열을 멈추기 전에 유리관을 석회수에서 먼저 빼냅니다. 시험관이 식으면서 석회수가 거꾸로 빨려 들어가 뜨거운 시험관이 깨지는 것을 막으려는 것입니다.</p>
 <p>산화 구리(Ⅱ)는 산소를 잃고 환원되어 붉은색 구리가 됩니다. 탄소는 산소를 얻어 이산화 탄소로 산화됩니다. 이때 나오는 기체를 석회수에 통과시키면 석회수가 뿌옇게 흐려집니다. 이산화 탄소가 생겼다는 증거입니다. 검은색이 붉은색으로 변하는 것과 석회수가 흐려지는 것, 두 관찰이 각각 환원과 산화를 보여 줍니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 산화와 환원 — 산소의 이동</b><a href="../motion.html#s37">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=37" loading="lazy" allowfullscreen title="산화와 환원 — 산소의 이동 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<h3>생활 속의 산화·환원</h3>
+<div class="tbl-wrap"><table><thead><tr><th>현상</th><th>무엇이 산화되는가</th><th>왜 그렇게 되는가</th></tr></thead><tbody><tr><td data-l="현상">철이 녹슮</td><td data-l="무엇이 산화되는가">철</td><td data-l="왜 그렇게 되는가">공기 중의 산소, 물과 만나 철이 산소와 결합합니다</td></tr><tr><td data-l="현상">손난로가 따뜻해짐</td><td data-l="무엇이 산화되는가">철 가루</td><td data-l="왜 그렇게 되는가">봉지를 뜯으면 산소가 들어가 철 가루가 빠르게 산화되며 열을 냅니다</td></tr><tr><td data-l="현상">깎은 사과가 갈색으로 변함</td><td data-l="무엇이 산화되는가">사과 속 물질</td><td data-l="왜 그렇게 되는가">잘린 면이 공기 중의 산소와 만납니다. 레몬즙을 바르면 늦출 수 있습니다</td></tr><tr><td data-l="현상">나무·도시가스가 탐</td><td data-l="무엇이 산화되는가">연료(나무, 메테인)</td><td data-l="왜 그렇게 되는가">연료가 산소와 빠르게 결합하며 열과 빛을 냅니다</td></tr><tr><td data-l="현상">세포 호흡</td><td data-l="무엇이 산화되는가">포도당</td><td data-l="왜 그렇게 되는가">몸속에서 포도당이 산소와 반응해 에너지를 냅니다</td></tr><tr><td data-l="현상">광합성</td><td data-l="무엇이 산화되는가">물(이산화 탄소는 환원)</td><td data-l="왜 그렇게 되는가">빛에너지로 이산화 탄소를 포도당으로 바꾸고 산소를 내놓습니다</td></tr></tbody></table></div>
+<p>녹이 스는 것을 막는 방법도 같은 원리입니다. 철이 산화되려면 산소와 물이 필요합니다 → 페인트를 칠하거나 기름을 바르면 철이 산소·물과 닿지 못합니다 → 산화가 늦어집니다. 원인이 된 조건을 끊는 것이 대책입니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 광합성·연소·제련 반응식을 나란히 주고 ‘ㄱ. (가)에서 이산화 탄소는 환원된다’, ‘ㄴ. (나)에서 메테인은 산소를 얻는다’, ‘ㄷ. (다)에서 일산화 탄소는 환원된다’처럼 묻습니다. ㄷ은 틀립니다. 일산화 탄소는 산소를 얻어 이산화 탄소가 되므로 산화됩니다. 화살표 양쪽에서 같은 물질을 찾아 산소 수가 늘었는지 줄었는지 봅니다.</p>
 
-</details><details class="sec"><summary><h2>2. 산화와 환원: 전자의 이동</h2></summary>
+<h2 id="sec-2">2. 산화와 환원: 전자의 이동</h2>
 <p>산소가 나오지 않는 반응에도 산화·환원이 있습니다. 이때는 전자를 기준으로 삼습니다.</p>
 <div class="formula">산화: 물질이 전자를 잃는 반응<br>환원: 물질이 전자를 얻는 반응</div>
 <p>두 정의는 서로 어긋나지 않습니다. 마그네슘이 타서 산화 마그네슘이 되는 반응 2Mg + O<sub>2</sub> → 2MgO를 봅시다. 산화 마그네슘은 Mg<sup>2+</sup>과 O<sup>2−</sup>으로 이루어진 물질입니다. 마그네슘 원자는 전자 2개를 잃어 Mg<sup>2+</sup>이 되었고, 산소 원자는 전자 2개를 얻어 O<sup>2−</sup>이 되었습니다. 산소를 얻은 마그네슘이 곧 전자를 잃은 쪽입니다.</p>
+<p>두 정의가 늘 맞아떨어지는 까닭은 산소의 성질에 있습니다. 산소 원자는 전자 2개를 얻어 안정한 배치가 되려는 경향이 큽니다 → 다른 원소와 결합하면 그 원소의 전자를 끌어옵니다 → 그래서 산소를 얻은 물질은 전자를 잃은 물질이 됩니다. 산소 정의는 전자 정의의 특별한 경우입니다.</p>
+<p>마그네슘 리본에 불을 붙여 이산화 탄소가 든 집기병에 넣으면 계속 탑니다. 2Mg + CO<sub>2</sub> → 2MgO + C입니다. 마그네슘은 산소를 얻어 산화되고, 이산화 탄소는 산소를 잃어 검은 탄소 알갱이로 환원됩니다. 이산화 탄소가 산소를 내줄 수 있다는 것, 그리고 ‘불을 끄는 기체’도 반응하는 물질에 따라 산소의 공급원이 될 수 있다는 것을 보여 주는 실험입니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th></th><th>산화</th><th>환원</th></tr></thead><tbody><tr><td data-l="">산소</td><td data-l="산화">얻음</td><td data-l="환원">잃음</td></tr><tr><td data-l="">전자</td><td data-l="산화">잃음</td><td data-l="환원">얻음</td></tr></tbody></table></div>
+<p>잃은 쪽과 얻은 쪽을 짝으로 세면 검산이 됩니다. 2Mg + O<sub>2</sub> → 2MgO에서 마그네슘 원자 2개가 잃은 전자는 2 × 2 = 4개이고, 산소 원자 2개가 얻은 전자도 2 × 2 = 4개입니다.</p>
 <div class="warning-box"><strong>함정:</strong> 산소는 ‘얻으면’ 산화인데 전자는 ‘잃으면’ 산화입니다. 방향이 반대라서 가장 많이 틀립니다. 산소 원자가 전자를 끌어가기 때문에 산소와 결합한 쪽이 전자를 잃는다고 이어서 기억하세요.</div>
 <p>전자의 이동은 금속을 다른 금속 이온이 든 수용액에 넣는 실험에서 잘 보입니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>실험</th><th>반응</th><th>관찰</th><th>산화되는 것</th><th>환원되는 것</th></tr></thead><tbody><tr><td data-l="실험">황산 구리(Ⅱ) 수용액에 아연판</td><td data-l="반응">Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu</td><td data-l="관찰">아연판 표면에 붉은 구리가 붙고, 용액의 푸른색이 옅어집니다.</td><td data-l="산화되는 것">Zn</td><td data-l="환원되는 것">Cu<sup>2+</sup></td></tr><tr><td data-l="실험">질산 은 수용액에 구리선</td><td data-l="반응">Cu + 2Ag<sup>+</sup> → Cu<sup>2+</sup> + 2Ag</td><td data-l="관찰">구리선 표면에 은이 붙고, 용액이 점점 푸른색을 띱니다.</td><td data-l="산화되는 것">Cu</td><td data-l="환원되는 것">Ag<sup>+</sup></td></tr><tr><td data-l="실험">묽은 염산에 마그네슘 조각</td><td data-l="반응">Mg + 2H<sup>+</sup> → Mg<sup>2+</sup> + H<sub>2</sub></td><td data-l="관찰">수소 기체가 발생합니다.</td><td data-l="산화되는 것">Mg</td><td data-l="환원되는 것">H<sup>+</sup></td></tr></tbody></table></div>
@@ -103,48 +134,87 @@
 <li><strong>양이온의 수는 전하에 따라 달라집니다.</strong> 전하가 같은 이온끼리 바뀌면 수가 그대로이고, 전하가 다르면 수가 바뀝니다.</li>
 </ol>
 <p>질산 은 수용액에 Ag<sup>+</sup>이 6개 있었다면 모두 반응했을 때 Cu<sup>2+</sup>은 3개 생깁니다. 양이온의 수는 6개에서 3개로 줄지만, 전하의 합은 (+1) × 6 = (+2) × 3 = +6으로 같습니다. 음이온 6개의 전하 −6과 합하면 반응 전에도 후에도 0입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 산화와 환원 — 전자의 이동과 이온 수</b><a href="../motion.html#s38">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=38" loading="lazy" allowfullscreen title="산화와 환원 — 전자의 이동과 이온 수 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>왜 아연은 구리 이온과 반응하고, 구리는 아연 이온과 반응하지 않을까요? 금속마다 전자를 잃는 경향이 다르기 때문입니다. 아연은 구리보다 전자를 잃기 쉽습니다 → 아연판을 Cu<sup>2+</sup> 수용액에 넣으면 아연이 전자를 내주고 Cu<sup>2+</sup>이 받습니다 → 반응이 일어납니다. 거꾸로 구리판을 Zn<sup>2+</sup> 수용액에 넣으면 → 구리가 아연보다 전자를 잃기 어려우므로 → 아무 변화가 없습니다. 같은 까닭으로 구리는 은보다 전자를 잃기 쉬워 Ag<sup>+</sup> 수용액에서 반응합니다.</p>
+<div class="formula">전자를 잃기 쉬운 순서(일부): 아연 Zn &gt; 구리 Cu &gt; 은 Ag<br>더 잃기 쉬운 금속 + 덜 잃기 쉬운 금속의 이온 → 반응이 일어남</div>
+<p><strong>자료로 보면</strong> 금속판의 질량 변화도 이온 수로 설명합니다. 구리선을 질산 은 수용액에 넣으면 구리 원자 1개가 녹아 나갈 때 은 원자 2개가 붙습니다. 은 원자 1개가 구리 원자 1개보다 무거우므로 금속 쪽의 질량이 늘어납니다. 질량 변화는 ‘나간 원자 수 × 그 질량’과 ‘붙은 원자 수 × 그 질량’을 비교해 판단합니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 수용액 속 양이온 수의 변화를 그래프로 주고 ‘ㄱ. 넣은 금속은 산화된다’, ‘ㄴ. 반응 후 수용액 속 전체 양이온 수는 줄어든다’, ‘ㄷ. 음이온의 수는 변하지 않는다’처럼 묻습니다. 이온의 전하를 먼저 확정하면 양이온 수가 늘지, 줄지, 그대로인지가 정해집니다.</p>
 <p>생활 주변의 변화도 같은 눈으로 볼 수 있습니다. 철이 공기 중의 산소, 물과 반응하여 녹스는 것, 손난로 속 철 가루가 산화되면서 열을 내는 것, 깎아 둔 사과가 갈색으로 변하는 것이 모두 산화·환원 반응입니다. 나트륨과 염소가 만나 염화 나트륨이 될 때에도 나트륨은 전자를 잃어 산화되고 염소는 전자를 얻어 환원됩니다.</p>
 
-</details><details class="sec"><summary><h2>3. 산과 염기</h2></summary>
+<h2 id="sec-3">3. 산과 염기</h2>
 <p><strong>산</strong>은 물에 녹아 수소 이온(H<sup>+</sup>)을 내놓는 물질이고, <strong>염기</strong>는 물에 녹아 수산화 이온(OH<sup>−</sup>)을 내놓는 물질입니다. 이 과목에서는 이 정의(아레니우스의 정의)만 씁니다.</p>
 <div class="formula">산: HCl → H<sup>+</sup> + Cl<sup>−</sup> &nbsp;/&nbsp; H<sub>2</sub>SO<sub>4</sub> → 2H<sup>+</sup> + SO<sub>4</sub><sup>2−</sup> &nbsp;/&nbsp; CH<sub>3</sub>COOH → H<sup>+</sup> + CH<sub>3</sub>COO<sup>−</sup><br>염기: NaOH → Na<sup>+</sup> + OH<sup>−</sup> &nbsp;/&nbsp; KOH → K<sup>+</sup> + OH<sup>−</sup> &nbsp;/&nbsp; Ca(OH)<sub>2</sub> → Ca<sup>2+</sup> + 2OH<sup>−</sup></div>
 <p>산마다 음이온은 다르지만 H<sup>+</sup>은 공통입니다. 그래서 산은 종류가 달라도 공통된 성질, 곧 <strong>산성</strong>을 보입니다. 염기도 양이온은 다르지만 OH<sup>−</sup>이 공통이라 <strong>염기성</strong>을 보입니다. 공통 성질의 원인이 공통 이온이라는 것이 이 절의 논리입니다.</p>
+<div class="formula">금속과의 반응: Mg + 2HCl → MgCl<sub>2</sub> + H<sub>2</sub> &nbsp;(수소 기체)<br>탄산 칼슘과의 반응: CaCO<sub>3</sub> + 2HCl → CaCl<sub>2</sub> + H<sub>2</sub>O + CO<sub>2</sub> &nbsp;(이산화 탄소 기체)</div>
+<p>첫째 반응은 앞 절의 산화·환원이기도 합니다. 마그네슘은 전자를 잃어 Mg<sup>2+</sup>으로 산화되고, H<sup>+</sup>은 전자를 얻어 수소 기체로 환원됩니다. 산이 금속과 반응하는 까닭은 결국 H<sup>+</sup>이 전자를 받기 때문입니다. 염산 대신 묽은 황산이나 아세트산 수용액을 써도 같은 기체가 나오는 것이 ‘공통 이온 H<sup>+</sup>’의 증거입니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th></th><th>산성 (H<sup>+</sup> 때문)</th><th>염기성 (OH<sup>−</sup> 때문)</th></tr></thead><tbody><tr><td data-l="">맛과 촉감</td><td data-l="산성 (H+ 때문)">신맛이 납니다.</td><td data-l="염기성 (OH− 때문)">쓴맛이 나고, 단백질을 녹여 만지면 미끈거립니다.</td></tr><tr><td data-l="">눈에 띄는 반응</td><td data-l="산성 (H+ 때문)">마그네슘·아연 같은 금속과 반응하여 수소 기체를 냅니다. 달걀 껍데기나 대리석(탄산 칼슘)과 반응하여 이산화 탄소를 냅니다.</td><td data-l="염기성 (OH− 때문)">페놀프탈레인 용액을 붉게 변화시킵니다.</td></tr><tr><td data-l="">수용액의 전기 전도성</td><td data-l="산성 (H+ 때문)">있음 (이온이 있음)</td><td data-l="염기성 (OH− 때문)">있음 (이온이 있음)</td></tr><tr><td data-l="">생활 속 물질</td><td data-l="산성 (H+ 때문)">식초, 레몬즙, 탄산음료, 위액</td><td data-l="염기성 (OH− 때문)">비누, 하수구 세정제, 제산제, 암모니아수</td></tr></tbody></table></div>
+<p>산과 염기의 수용액에 전류가 흐르는 까닭도 이온에 있습니다. 산이나 염기가 물에 녹습니다 → 양이온과 음이온으로 나뉩니다 → 전압을 걸면 이온이 양쪽 극으로 움직입니다 → 전류가 흐릅니다. 묽은 염산에 전압을 걸면 H<sup>+</sup>은 (−)극 쪽으로 움직입니다. 산성을 띠게 하는 입자가 양전하를 띤 H<sup>+</sup>이라는 증거가 됩니다.</p>
+<p>이 이동은 실험으로 볼 수 있습니다. 질산 칼륨 수용액을 적신 거름종이 가운데에 묽은 염산을 적신 실을 놓고, 양쪽에 푸른색 리트머스 종이를 둔 뒤 전압을 겁니다 → 붉은색으로 변한 부분이 (−)극 쪽으로 넓어집니다 → 산성을 띠게 하는 입자가 양이온(H<sup>+</sup>)이기 때문입니다. 수산화 나트륨 수용액을 적신 실과 붉은색 리트머스 종이로 하면 푸른색 부분이 (+)극 쪽으로 넓어집니다. 염기성을 띠게 하는 입자가 음이온(OH<sup>−</sup>)이기 때문입니다.</p>
 <p>암모니아(NH<sub>3</sub>)는 자신에게 OH가 없지만, 물에 녹으면 물과 반응하여 OH<sup>−</sup>을 만들기 때문에 수용액이 염기성을 띱니다.</p>
 <p><strong>지시약</strong>은 용액의 액성에 따라 색이 달라지는 물질입니다. 네 가지의 색을 정확히 외워야 합니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>지시약</th><th>산성</th><th>중성</th><th>염기성</th></tr></thead><tbody><tr><td data-l="지시약">리트머스 종이</td><td data-l="산성">푸른색 → 붉은색</td><td data-l="중성">변화 없음</td><td data-l="염기성">붉은색 → 푸른색</td></tr><tr><td data-l="지시약">페놀프탈레인 용액</td><td data-l="산성">무색</td><td data-l="중성">무색</td><td data-l="염기성">붉은색</td></tr><tr><td data-l="지시약">BTB 용액</td><td data-l="산성">노란색</td><td data-l="중성">초록색</td><td data-l="염기성">파란색</td></tr><tr><td data-l="지시약">메틸 오렌지 용액</td><td data-l="산성">붉은색</td><td data-l="중성">노란색</td><td data-l="염기성">노란색</td></tr></tbody></table></div>
 <p>페놀프탈레인은 염기성에서만 색이 나타납니다. 무색이라고 해서 산성이라고 단정할 수 없습니다. 중성일 수도 있습니다. 메틸 오렌지는 반대로 산성에서만 붉은색입니다. 세 가지 액성을 한 번에 가르는 것은 BTB 용액입니다.</p>
+<p>지시약은 생활 속 재료로도 만듭니다. 자주색 양배추를 우린 즙은 산성에서 붉은 계열, 염기성에서 푸른색·초록색 계열로 바뀝니다. 지시약이 쓸모 있는 까닭은 이렇습니다. 용액 속 H<sup>+</sup>과 OH<sup>−</sup>은 눈에 보이지 않습니다 → 지시약은 이 이온의 많고 적음에 따라 구조가 바뀌어 색이 달라집니다 → 보이지 않는 액성을 눈에 보이는 색으로 바꿔 줍니다. 센서가 신호를 전기 신호로 바꾸듯, 지시약은 액성을 색으로 바꾸는 셈입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 산과 염기 — 공통 이온과 지시약</b><a href="../motion.html#s41">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=41" loading="lazy" allowfullscreen title="산과 염기 — 공통 이온과 지시약 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>용액이 얼마나 산성인지 염기성인지는 pH라는 수로도 나타냅니다. 25℃에서 pH 7이 중성이고, 7보다 작으면 산성, 크면 염기성입니다. pH가 작을수록 H<sup>+</sup>이 많은 강한 산성입니다. 이 장의 문항은 pH 값을 계산하지 않고, ‘중성보다 작은가 큰가’로 액성을 가리는 데에만 씁니다.</p>
+<p><strong>자료로 보면</strong> 여러 용액에 지시약을 떨어뜨린 결과표가 자주 나옵니다. 지시약 하나로는 액성이 하나로 정해지지 않을 수 있습니다. 페놀프탈레인이 무색이면 ‘산성 또는 중성’, 메틸 오렌지가 노란색이면 ‘중성 또는 염기성’입니다. 두 지시약의 결과를 겹쳐야 하나로 정해집니다. 페놀프탈레인 무색이고 메틸 오렌지 노란색이면 중성입니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 물질 A~C의 수용액 성질을 표로 주고 ‘ㄱ. A 수용액은 마그네슘과 반응하여 기체를 낸다’, ‘ㄴ. B 수용액에 BTB 용액을 넣으면 파란색이 된다’, ‘ㄷ. A와 B의 공통된 성질은 H<sup>+</sup> 때문이다’처럼 묻습니다. 성질 하나를 근거로 산인지 염기인지 정하고, 그 공통 이온으로 나머지 보기를 판단합니다.</p>
 <div class="warning-box"><strong>함정:</strong> 수소(H)가 들어 있다고 모두 산이 아니고, OH가 들어 있다고 모두 염기가 아닙니다. 메테인(CH<sub>4</sub>)은 물에서 H<sup>+</sup>을 내놓지 않습니다. 에탄올(C<sub>2</sub>H<sub>5</sub>OH)은 물에 녹아도 OH<sup>−</sup>을 내놓지 않습니다. 기준은 ‘물에 녹아 그 이온을 내놓는가’입니다.</div>
 
-</details><details class="sec"><summary><h2>4. 중화 반응</h2></summary>
+<h2 id="sec-4">4. 중화 반응</h2>
 <p>산과 염기를 섞으면 산의 H<sup>+</sup>과 염기의 OH<sup>−</sup>이 만나 물이 됩니다. 이것이 <strong>중화 반응</strong>입니다.</p>
 <div class="formula">H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O &nbsp;(1 : 1로 반응)</div>
 <p>묽은 염산과 수산화 나트륨 수용액을 섞으면 HCl + NaOH → H<sub>2</sub>O + NaCl입니다. 실제로 반응하는 것은 H<sup>+</sup>과 OH<sup>−</sup>뿐이고, Na<sup>+</sup>과 Cl<sup>−</sup>은 반응에 참여하지 않고 용액에 그대로 남습니다. 산의 음이온과 염기의 양이온이 만나 이루는 물질을 <strong>염</strong>이라고 합니다. 염화 나트륨은 염의 한 종류입니다.</p>
+<div class="tbl-wrap"><table><thead><tr><th>산 + 염기</th><th>알짜 반응</th><th>생기는 염</th></tr></thead><tbody><tr><td data-l="산 + 염기">HCl + NaOH</td><td data-l="알짜 반응">H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O</td><td data-l="생기는 염">염화 나트륨 NaCl</td></tr><tr><td data-l="산 + 염기">HCl + KOH</td><td data-l="알짜 반응">H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O</td><td data-l="생기는 염">염화 칼륨 KCl</td></tr><tr><td data-l="산 + 염기">H<sub>2</sub>SO<sub>4</sub> + 2NaOH</td><td data-l="알짜 반응">2H<sup>+</sup> + 2OH<sup>−</sup> → 2H<sub>2</sub>O</td><td data-l="생기는 염">황산 나트륨 Na<sub>2</sub>SO<sub>4</sub></td></tr></tbody></table></div>
+<p>산과 염기의 종류가 달라도 실제로 반응하는 것은 늘 H<sup>+</sup>과 OH<sup>−</sup>입니다. 이렇게 실제로 반응하는 이온만 적은 식을 알짜 이온 반응식이라고 합니다. 다만 황산처럼 한 분자가 H<sup>+</sup>을 2개 내놓는 산은 개수를 셀 때 2배로 셉니다. 황산 분자 100개가 녹으면 H<sup>+</sup>은 200개입니다.</p>
 <p>섞은 용액의 액성은 H<sup>+</sup>과 OH<sup>−</sup>의 개수를 비교하면 정해집니다. 1 : 1로 반응하므로 적은 쪽이 모두 쓰이고, 많은 쪽이 남습니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>개수 비교</th><th>남는 이온</th><th>용액의 액성</th><th>생성된 물 분자 수</th></tr></thead><tbody><tr><td data-l="개수 비교">H<sup>+</sup> &gt; OH<sup>−</sup></td><td data-l="남는 이온">H<sup>+</sup></td><td data-l="용액의 액성">산성</td><td data-l="생성된 물 분자 수">OH<sup>−</sup>의 수와 같음</td></tr><tr><td data-l="개수 비교">H<sup>+</sup> = OH<sup>−</sup></td><td data-l="남는 이온">없음</td><td data-l="용액의 액성">중성</td><td data-l="생성된 물 분자 수">H<sup>+</sup>의 수(= OH<sup>−</sup>의 수)와 같음</td></tr><tr><td data-l="개수 비교">H<sup>+</sup> &lt; OH<sup>−</sup></td><td data-l="남는 이온">OH<sup>−</sup></td><td data-l="용액의 액성">염기성</td><td data-l="생성된 물 분자 수">H<sup>+</sup>의 수와 같음</td></tr></tbody></table></div>
 <p>H<sup>+</sup> 300개가 든 묽은 염산과 OH<sup>−</sup> 200개가 든 수산화 나트륨 수용액을 섞어 봅시다. 물 분자가 200개 생기고 H<sup>+</sup>이 100개 남으므로 산성입니다. 섞은 용액에는 H<sup>+</sup> 100개, Cl<sup>−</sup> 300개, Na<sup>+</sup> 200개가 있습니다. 양전하의 합 100 + 200 = 300과 음전하의 합 300이 같아 검산이 됩니다.</p>
 <p>묽은 염산에 수산화 나트륨 수용액을 조금씩 넣을 때 이온의 수는 다음과 같이 변합니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>이온</th><th>완전히 중화될 때까지</th><th>그 뒤</th></tr></thead><tbody><tr><td data-l="이온">H<sup>+</sup></td><td data-l="완전히 중화될 때까지">줄어들어 0이 됨</td><td data-l="그 뒤">0</td></tr><tr><td data-l="이온">Cl<sup>−</sup></td><td data-l="완전히 중화될 때까지">일정</td><td data-l="그 뒤">일정</td></tr><tr><td data-l="이온">Na<sup>+</sup></td><td data-l="완전히 중화될 때까지">늘어남</td><td data-l="그 뒤">계속 늘어남</td></tr><tr><td data-l="이온">OH<sup>−</sup></td><td data-l="완전히 중화될 때까지">0 (들어오는 대로 반응)</td><td data-l="그 뒤">늘어남</td></tr><tr><td data-l="이온">전체 이온 수</td><td data-l="완전히 중화될 때까지">일정 (H<sup>+</sup> 1개가 사라질 때 Na<sup>+</sup> 1개가 들어옴)</td><td data-l="그 뒤">늘어남</td></tr></tbody></table></div>
+<p>전체 이온 수가 중화점까지 일정한 까닭을 한 칸씩 셉니다. 수산화 나트륨 수용액을 조금 넣으면 Na<sup>+</sup> 1개와 OH<sup>−</sup> 1개가 들어옵니다 → OH<sup>−</sup>은 H<sup>+</sup> 1개와 만나 물이 되어 둘 다 이온으로 세지 않습니다 → 결과적으로 H<sup>+</sup> 1개가 Na<sup>+</sup> 1개로 바뀐 셈입니다 → 이온 수는 그대로입니다. 중화점을 지나면 짝지을 H<sup>+</sup>이 없으므로 Na<sup>+</sup>과 OH<sup>−</sup>이 그대로 쌓여 이온 수가 늘어납니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 중화 반응 — 이온 수의 변화</b><a href="../motion.html#s39">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=39" loading="lazy" allowfullscreen title="중화 반응 — 이온 수의 변화 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>이온 수 그래프는 모양으로 이온을 가립니다. 처음부터 끝까지 수평인 선은 Cl<sup>−</sup>, 처음부터 끝까지 올라가는 선은 Na<sup>+</sup>, 내려가다 0이 되는 선은 H<sup>+</sup>, 0이다가 중화점 뒤에 올라가는 선은 OH<sup>−</sup>입니다. 그래프의 꺾이는 점이 중화점입니다.</p>
+<div class="warning-box"><strong>함정:</strong> 수용액의 전기 전도성은 이온 수에 따라 달라집니다. 중화점까지 이온 수는 일정하지만, 중화점에서 이온이 ‘없어지는’ 것은 아닙니다. Na<sup>+</sup>과 Cl<sup>−</sup>이 남아 있으므로 완전히 중화된 용액에도 전류가 흐릅니다.</div>
 <h3>중화 반응에서 관찰하는 것: 온도와 지시약</h3>
 <p>중화 반응이 일어나면 열이 나와 용액의 온도가 올라갑니다. 생성되는 물 분자가 많을수록 나오는 열이 많습니다. 그래서 산과 염기를 부피의 합이 같도록 비율만 바꾸어 섞으면, <strong>남는 것 없이 완전히 중화되는 비율에서 온도가 가장 높습니다</strong>. 그 비율을 지나 한쪽을 더 넣어도 반응할 짝이 없으므로 온도는 더 오르지 않습니다.</p>
+<p>왜 물 분자 수가 온도를 정하는지 사슬로 적습니다. H<sup>+</sup> 1개와 OH<sup>−</sup> 1개가 만나 물 1개가 될 때마다 일정한 양의 열이 나옵니다 → 생성된 물 분자가 많을수록 나온 열이 많습니다 → 전체 부피가 같으면 데워야 할 용액의 양이 같습니다 → 따라서 물이 많이 생긴 혼합 용액일수록 온도가 더 많이 오릅니다. 전체 부피가 다르면 같은 열이라도 온도 변화가 달라지므로, 비교할 때는 전체 부피를 같게 맞춥니다.</p>
+<p>가상의 실험으로 확인합니다. 20℃의 묽은 염산 10 mL에는 H<sup>+</sup>이 2N개, 20℃의 수산화 나트륨 수용액 10 mL에는 OH<sup>−</sup>이 N개 들어 있습니다. 전체 부피가 30 mL가 되도록 비율을 바꿔 섞고 최고 온도를 쟀습니다. 물 분자 N개가 생길 때마다 온도가 3℃ 오른다고 합시다(예시 값).</p>
+<div class="tbl-wrap"><table><thead><tr><th>염산 : 수산화 나트륨 수용액 (mL)</th><th>H<sup>+</sup> 수</th><th>OH<sup>−</sup> 수</th><th>생성된 물</th><th>남는 이온 · 액성</th><th>최고 온도</th></tr></thead><tbody><tr><td data-l="염산 : 수산화 나트륨 수용액 (mL)">5 : 25</td><td data-l="H+ 수">1N</td><td data-l="OH− 수">2.5N</td><td data-l="생성된 물">1N</td><td data-l="남는 이온 · 액성">OH<sup>−</sup> · 염기성</td><td data-l="최고 온도">23℃</td></tr><tr><td data-l="염산 : 수산화 나트륨 수용액 (mL)">10 : 20</td><td data-l="H+ 수">2N</td><td data-l="OH− 수">2N</td><td data-l="생성된 물">2N</td><td data-l="남는 이온 · 액성">없음 · 중성</td><td data-l="최고 온도"><strong>26℃</strong></td></tr><tr><td data-l="염산 : 수산화 나트륨 수용액 (mL)">15 : 15</td><td data-l="H+ 수">3N</td><td data-l="OH− 수">1.5N</td><td data-l="생성된 물">1.5N</td><td data-l="남는 이온 · 액성">H<sup>+</sup> · 산성</td><td data-l="최고 온도">24.5℃</td></tr><tr><td data-l="염산 : 수산화 나트륨 수용액 (mL)">20 : 10</td><td data-l="H+ 수">4N</td><td data-l="OH− 수">1N</td><td data-l="생성된 물">1N</td><td data-l="남는 이온 · 액성">H<sup>+</sup> · 산성</td><td data-l="최고 온도">23℃</td></tr><tr><td data-l="염산 : 수산화 나트륨 수용액 (mL)">25 : 5</td><td data-l="H+ 수">5N</td><td data-l="OH− 수">0.5N</td><td data-l="생성된 물">0.5N</td><td data-l="남는 이온 · 액성">H<sup>+</sup> · 산성</td><td data-l="최고 온도">21.5℃</td></tr></tbody></table></div>
+<p>최고 온도가 가장 높은 것은 같은 부피를 섞은 15 : 15가 아니라 남는 것 없이 중화된 10 : 20입니다. 염산이 수산화 나트륨 수용액보다 같은 부피에 든 이온이 2배 많으므로, 염산을 절반만 넣어야 H<sup>+</sup>과 OH<sup>−</sup>의 수가 같아집니다. 가로축을 염산의 부피로 그리면 최고 온도 그래프는 10 mL에서 꼭짓점을 가진 산 모양이 됩니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 중화 반응의 온도 — 완전히 중화될 때 가장 높다</b><a href="../motion.html#s42">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=42" loading="lazy" allowfullscreen title="중화 반응의 온도 — 완전히 중화될 때 가장 높다 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>한 용액에 다른 용액을 조금씩 넣으며 온도를 재는 실험은 그래프 모양이 다릅니다. 중화점까지는 넣을 때마다 물이 생겨 온도가 오릅니다 → 중화점에서 가장 높습니다 → 그 뒤로는 반응 없이 처음 온도의 용액만 더해지므로 → 온도가 조금씩 내려갑니다. 최고 온도의 위치가 곧 중화점입니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 혼합 비율과 최고 온도의 표를 주고 ‘ㄱ. 최고 온도가 가장 높은 용액은 중성이다’, ‘ㄴ. 같은 부피에 든 이온 수는 염산이 수산화 나트륨 수용액보다 많다’, ‘ㄷ. 15 : 15 용액에 BTB 용액을 넣으면 노란색이다’처럼 묻습니다. 최고 온도가 가장 높은 비율에서 거꾸로 두 용액의 이온 수 비를 찾는 것이 출발점입니다. 위 표에서는 셋 다 맞습니다.</p>
 <p>지시약으로는 색의 변화를 봅니다. BTB 용액을 떨어뜨린 묽은 염산에 수산화 나트륨 수용액을 넣어 가면 노란색 → 초록색 → 파란색으로 변합니다. 초록색이 되는 때가 완전히 중화된 때입니다. 페놀프탈레인 용액을 넣었다면 무색이다가 염기성이 되는 순간 붉은색이 나타납니다.</p>
 <h3>생활 속의 중화 반응</h3>
 <div class="tbl-wrap"><table><thead><tr><th>상황</th><th>문제가 되는 물질</th><th>쓰는 물질</th></tr></thead><tbody><tr><td data-l="상황">위산이 많이 나와 속이 쓰릴 때</td><td data-l="문제가 되는 물질">위액 속의 산</td><td data-l="쓰는 물질">제산제(염기성)</td></tr><tr><td data-l="상황">생선 비린내를 없앨 때</td><td data-l="문제가 되는 물질">비린내를 내는 염기성 물질</td><td data-l="쓰는 물질">레몬즙(산성)</td></tr><tr><td data-l="상황">토양이 산성으로 변했을 때</td><td data-l="문제가 되는 물질">토양 속의 산성 물질</td><td data-l="쓰는 물질">석회 가루(염기성)</td></tr><tr><td data-l="상황">개미에 물려 따가울 때</td><td data-l="문제가 되는 물질">개미가 내놓는 산성 물질</td><td data-l="쓰는 물질">암모니아수가 든 약(염기성)</td></tr><tr><td data-l="상황">식사 뒤 입속에 산이 생겼을 때</td><td data-l="문제가 되는 물질">세균이 만든 산</td><td data-l="쓰는 물질">치약(염기성)</td></tr></tbody></table></div>
 <p>모두 같은 원리입니다. 문제가 되는 물질이 산성이면 염기성 물질을, 염기성이면 산성 물질을 써서 성질을 약하게 만듭니다.</p>
+<p>제산제를 사슬로 따라가 봅니다. 위액에는 산이 있어 H<sup>+</sup>이 많습니다 → 너무 많이 나오면 속이 쓰립니다 → 염기성인 제산제를 먹으면 OH<sup>−</sup> 등이 H<sup>+</sup>과 반응해 H<sup>+</sup>의 수가 줄어듭니다 → 산성이 약해져 쓰림이 줄어듭니다. 산성화된 토양에 석회 가루를 뿌리는 것도 같은 사슬입니다. 다만 너무 많이 넣으면 이번에는 반대쪽 성질이 강해지므로 양을 맞춥니다.</p>
+<div class="warning-box"><strong>함정:</strong> 생활 속 중화 사례에서 ‘무엇이 산이고 무엇이 염기인가’를 뒤집어 묻습니다. 생선 비린내를 내는 물질은 염기성이라 산성인 레몬즙을 뿌립니다. 개미가 내놓는 물질은 산성이라 염기성인 암모니아수를 바릅니다.</div>
 
-</details><details class="sec"><summary><h2>5. 물질 변화와 에너지 출입</h2></summary>
+<h2 id="sec-5">5. 물질 변화와 에너지 출입</h2>
 <p>물질이 변할 때에는 에너지가 드나듭니다. 화학 변화뿐 아니라 상태 변화도 마찬가지입니다. 에너지를 내보내는지 받아들이는지에 따라 둘로 나눕니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th></th><th>에너지</th><th>주위의 온도</th><th>화학 변화의 예</th><th>상태 변화의 예</th></tr></thead><tbody><tr><td data-l="">열을 방출하는 변화(발열)</td><td data-l="에너지">주위로 내보냄</td><td data-l="주위의 온도">올라감</td><td data-l="화학 변화의 예">연료의 연소, 중화 반응, 철 가루의 산화(손난로), 산화 칼슘과 물의 반응, 세포 호흡</td><td data-l="상태 변화의 예">수증기가 물이 될 때, 물이 얼 때</td></tr><tr><td data-l="">열을 흡수하는 변화(흡열)</td><td data-l="에너지">주위에서 받아들임</td><td data-l="주위의 온도">내려감</td><td data-l="화학 변화의 예">광합성, 질산 암모늄이 물에 녹을 때(냉찜질 팩), 수산화 바륨과 염화 암모늄의 반응, 탄산수소 나트륨의 열분해</td><td data-l="상태 변화의 예">얼음이 녹을 때, 물이 증발할 때, 드라이아이스가 승화할 때</td></tr></tbody></table></div>
 <p>이유는 에너지의 높낮이로 설명합니다. 반응하는 물질이 가진 에너지가 생성되는 물질이 가진 에너지보다 크면, 그 차이만큼이 주위로 나옵니다. 발열 반응입니다. 반대로 생성되는 물질의 에너지가 더 크면, 모자라는 만큼을 주위에서 받아들여야 합니다. 흡열 반응입니다.</p>
+<p>사슬로 적으면 이렇습니다. 발열 반응: 반응물의 에너지 &gt; 생성물의 에너지 → 남는 에너지가 열로 나옵니다 → 주위(용액·공기·손)가 그 열을 받습니다 → 주위의 온도가 오릅니다. 흡열 반응: 반응물의 에너지 &lt; 생성물의 에너지 → 모자라는 에너지를 주위에서 가져옵니다 → 주위가 열을 잃습니다 → 주위의 온도가 내려갑니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 발열과 흡열 — 에너지의 출입</b><a href="../motion.html#s40">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=40" loading="lazy" allowfullscreen title="발열과 흡열 — 에너지의 출입 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>열의 출입은 간단한 장치로 잽니다. 단열이 잘 되는 스타이로폼 컵에 물을 넣고 처음 온도를 잰 뒤, 물질을 넣고 저으면서 온도가 가장 많이 변한 값을 기록합니다. 컵을 단열하는 까닭은 바깥 공기와 열을 주고받지 않게 해서, 온도 변화가 반응 때문이라고 말할 수 있게 하려는 것입니다. 같은 양의 물에서 비교해야 온도 변화로 열의 많고 적음을 견줄 수 있습니다.</p>
+<p><strong>자료로 보면</strong> 시간-온도 그래프가 처음 온도보다 위로 솟았다가 내려오면 발열, 아래로 꺼졌다가 올라오면 흡열입니다. 끝에 처음 온도로 되돌아가는 것은 반응이 끝난 뒤 용액이 주위 공기와 열을 주고받기 때문이지, 반응의 방향이 바뀌어서가 아닙니다. 판단은 처음 온도에서 어느 쪽으로 움직였는지로 합니다.</p>
 <div class="warning-box"><strong>함정:</strong> 온도계가 재는 것은 <strong>주위</strong>의 온도입니다. 반응이 열을 흡수하면 주위는 열을 빼앗겨 온도가 내려갑니다. ‘흡수하니까 뜨거워진다’고 읽으면 반대로 답하게 됩니다.</div>
 <p>광합성과 세포 호흡은 여기에서도 짝을 이룹니다. 광합성은 빛에너지를 흡수하여 포도당을 만드는 반응이고, 세포 호흡은 포도당을 산화시켜 에너지를 내놓는 반응입니다. 산화·환원의 방향도 반대이고 에너지의 출입도 반대입니다.</p>
+<div class="tbl-wrap"><table><thead><tr><th></th><th>광합성</th><th>세포 호흡</th></tr></thead><tbody><tr><td data-l="">반응</td><td data-l="광합성">이산화 탄소 + 물 → 포도당 + 산소</td><td data-l="세포 호흡">포도당 + 산소 → 이산화 탄소 + 물</td></tr><tr><td data-l="">산화·환원</td><td data-l="광합성">이산화 탄소가 환원됨</td><td data-l="세포 호흡">포도당이 산화됨</td></tr><tr><td data-l="">에너지</td><td data-l="광합성">빛에너지를 흡수(흡열)</td><td data-l="세포 호흡">에너지를 방출(발열)</td></tr><tr><td data-l="">에너지의 행방</td><td data-l="광합성">포도당 속 화학 에너지로 저장</td><td data-l="세포 호흡">생명 활동에 쓰고 일부는 열로 나감</td></tr></tbody></table></div>
+<p>사슬로 이으면 생태계의 에너지 흐름이 됩니다. 식물이 빛에너지를 흡수해 포도당에 저장합니다 → 생물이 포도당을 산화시켜 그 에너지를 꺼내 씁니다 → 쓰인 에너지는 결국 열로 흩어집니다. 탄소와 산소는 두 반응을 오가며 돌지만, 에너지는 한 방향으로 흐릅니다.</p>
+<p>상태 변화의 열 출입도 이유가 있습니다. 액체가 기체가 되려면 분자 사이에 서로 끌어당기던 힘을 끊어야 합니다 → 끊는 데 에너지가 듭니다 → 그래서 증발·융해·승화는 주위에서 열을 흡수합니다. 반대로 기체가 액체가 되거나 액체가 고체가 되면 분자 사이의 끌림이 다시 생기면서 → 그만큼의 에너지가 남아 → 주위로 열을 내놓습니다.</p>
 <p>에너지 출입은 생활에서 이렇게 씁니다.</p>
 <ul>
 <li><strong>열을 얻을 때</strong>: 연료를 태워 난방과 조리를 합니다. 손난로는 철 가루가 산화될 때 나오는 열을 씁니다. 불 없이 데우는 발열 도시락은 산화 칼슘과 물이 반응할 때 나오는 열을 씁니다.</li>
 <li><strong>열을 빼앗을 때</strong>: 냉찜질 팩은 질산 암모늄이 물에 녹으면서 주위의 열을 흡수하는 것을 씁니다. 더운 날 땀이 증발하면서 몸의 열을 가져가 체온이 유지됩니다.</li>
+<li><strong>상태 변화를 쓸 때</strong>: 여름에 마당에 물을 뿌리면 물이 증발하며 열을 흡수해 시원해집니다. 겨울에 과일 창고에 물을 담은 그릇을 두면 물이 얼면서 열을 내놓아 창고 안이 너무 차가워지지 않습니다.</li>
 </ul>
+<p><strong>수능은 이렇게 묻는다</strong> 생활 속 사례 몇 개를 주고 ‘ㄱ. (가)와 (나)는 모두 열을 방출하는 변화이다’, ‘ㄴ. (다)가 일어날 때 주위의 온도는 내려간다’, ‘ㄷ. 광합성은 (다)와 열의 출입 방향이 같다’처럼 묻습니다. 사례마다 ‘주위의 온도가 오르는가, 내리는가’를 먼저 적고, 화학 변화인지 상태 변화인지는 그다음에 따집니다.</p>
+<div class="warning-box"><strong>함정:</strong> 물이 얼 때는 차가워지는 느낌 때문에 흡열로 고르기 쉽습니다. 물이 얼면 열을 내놓습니다(발열). 얼리려고 냉동실이 물에서 열을 빼앗는 것이지, 어는 변화 자체가 열을 흡수하는 것이 아닙니다.</div>
 
-</details><details class="sec"><summary><h2>6. 수능 자료를 읽는 법</h2></summary>
+<h2 id="sec-6">6. 수능 자료를 읽는 법</h2>
 <p>이 단원은 다른 분야와 엮기 쉽습니다. 광합성과 세포 호흡이 나오면 산화·환원과 에너지 출입에 더해 생명 시스템의 물질대사까지 묻습니다. 화석 연료의 연소가 나오면 생성된 이산화 탄소가 온실 효과와 이어집니다. 중화 반응 실험은 온도를 재는 탐구와 묶여 표나 그래프로 나옵니다. 열의 출입을 묻는 자료에서 화학 반응과 상태 변화, 몸속 반응이 선택지에 함께 놓이기도 합니다.</p>
 <p>자료의 종류에 따라 읽는 순서를 정해 둡니다.</p>
 <ol>
@@ -153,12 +223,21 @@
 <li><strong>중화 반응 표</strong>: 용액마다 H<sup>+</sup>과 OH<sup>−</sup>의 수를 따로 적습니다. 적은 쪽이 생성된 물의 수이고, 남는 쪽이 액성입니다. 산이나 염기가 두 종류 이상이면 H<sup>+</sup>끼리, OH<sup>−</sup>끼리 먼저 더합니다.</li>
 <li><strong>온도</strong>: 전체 부피가 같은 혼합 용액끼리는 생성된 물이 가장 많은 것이 최고 온도가 가장 높습니다.</li>
 <li><strong>열의 출입</strong>: 주위의 온도가 올랐는지 내렸는지부터 확인하고, 올랐으면 방출, 내렸으면 흡수로 정합니다.</li>
+<li><strong>금속과 금속 이온</strong>: 반응이 일어났다는 표시(금속 석출, 색 변화, 기체 발생)가 있는지부터 봅니다. 반응했다면 넣은 금속이 산화, 용액 속 이온이 환원입니다. 반응이 없었다면 넣은 금속이 그 이온의 금속보다 전자를 잃기 어렵다는 뜻입니다.</li>
 </ol>
+<h3>자료 하나로 보기 셋 풀어 보기</h3>
+<p>가상의 자료입니다. (가) 철광석과 코크스를 용광로에 넣어 철을 얻는다. (나) 손난로 봉지를 뜯어 흔들면 따뜻해진다. (다) 냉찜질 팩을 누르면 차가워진다. 이 자료에 붙는 보기를 하나씩 판단해 봅니다.</p>
+<ol>
+<li>‘(가)에서 산화 철(Ⅲ)은 환원된다’ → 산소를 잃고 철이 됩니다. 맞습니다.</li>
+<li>‘(나)는 산화 반응을 이용한다’ → 철 가루가 산소와 결합합니다. 맞습니다. 주위가 따뜻해지므로 발열 반응이기도 합니다.</li>
+<li>‘(다)에서 일어나는 변화는 주위로 열을 방출한다’ → 주위가 차가워졌으므로 열을 흡수했습니다. 틀립니다.</li>
+</ol>
+<p>세 보기가 각각 산화·환원, 반응의 종류, 열의 출입을 묻습니다. 자료 하나에 이 장의 개념이 모두 들어올 수 있으므로, 보기를 읽을 때마다 ‘무엇을 묻는가’를 먼저 붙입니다.</p>
 <div class="study-tip"><strong>TIP:</strong> 보기에 ‘산소를 얻어 산화된다’처럼 이유가 붙어 있으면 결론과 이유를 따로 확인하세요. 금속이 금속 이온과 반응할 때 금속은 산화되지만, 산소를 얻어서가 아니라 전자를 잃어서입니다. 결론이 맞아도 이유가 틀리면 틀린 보기입니다.</div>
 
-</details><details class="sec"><summary><h2>근거</h2></summary>
-<p>「2022 개정 과학과 교육과정」(교육부 고시 제2022-33호 [별책 9]) 「통합과학2」 ‘변화와 다양성’ 성취기준 [10통과2-01-03]~[10통과2-01-05]와 그 해설을 기준으로 썼습니다. 해설에 따라 산화·환원은 산소와 전자의 이동으로만 설명하고 산화수는 쓰지 않았습니다. 산과 염기는 아레니우스의 정의만 다루었고, 중화 반응에서 관찰하는 변화는 온도와 지시약의 색으로 한정했습니다. 열의 출입에서 열화학 반응식과 엔탈피는 다루지 않았습니다. 이온의 개수를 세는 방식과 문항 형식은 한국교육과정평가원이 공개한 수능 통합과학 예시문항을 참고했고, 예제와 수치는 모두 새로 만들었습니다.</p></details>
-
+<h2 id="sec-7">근거</h2>
+<p>「2022 개정 과학과 교육과정」(교육부 고시 제2022-33호 [별책 9]) 「통합과학2」 ‘변화와 다양성’ 성취기준 [10통과2-01-03]~[10통과2-01-05]와 그 해설을 기준으로 썼습니다. 해설에 따라 산화·환원은 산소와 전자의 이동으로만 설명하고 산화수는 쓰지 않았습니다. 산과 염기는 아레니우스의 정의만 다루었고, 중화 반응에서 관찰하는 변화는 온도와 지시약의 색으로 한정했습니다. 열의 출입에서 열화학 반응식과 엔탈피는 다루지 않았습니다. 이온의 개수를 세는 방식과 문항 형식은 한국교육과정평가원이 공개한 수능 통합과학 예시문항을 참고했고, 예제와 수치는 모두 새로 만들었습니다.</p>
+</div>
 <h2>자주 나오는 함정</h2><div class="trap-list"><ul>
 <li><strong>한 반응에서 산화만 일어난다</strong>는 착각. 산소나 전자를 내놓는 쪽이 있으면 받는 쪽이 있습니다. 산화와 환원은 항상 함께 일어납니다.</li>
 <li><strong>전자를 얻으면 산화</strong>라고 답하는 실수. 산소는 얻으면 산화, 전자는 잃으면 산화입니다.</li>
@@ -168,20 +247,11 @@
 <li><strong>산과 염기를 섞으면 언제나 중성</strong>이라는 착각. H<sup>+</sup>과 OH<sup>−</sup>의 수가 같을 때만 중성입니다. 남는 쪽의 성질을 띱니다.</li>
 <li><strong>염기를 더 넣을수록 온도가 계속 오른다</strong>는 착각. 완전히 중화된 뒤에는 반응할 H<sup>+</sup>이 없어 열이 더 나오지 않습니다.</li>
 <li><strong>열을 흡수하는 반응이 일어나면 주위가 뜨거워진다</strong>는 착각. 주위는 열을 빼앗겨 온도가 내려갑니다.</li>
+<li><strong>철의 제련에서 일산화 탄소가 환원된다</strong>는 착각. 일산화 탄소는 산소를 얻어 이산화 탄소가 되므로 산화됩니다. 환원되는 것은 산화 철(Ⅲ)입니다.</li>
+<li><strong>완전히 중화된 용액에는 이온이 없다</strong>는 착각. H<sup>+</sup>과 OH<sup>−</sup>만 없고, 염을 이루는 이온(Na<sup>+</sup>, Cl<sup>−</sup> 등)은 남아 있어 전류가 흐릅니다.</li>
+<li><strong>물이 얼 때는 열을 흡수한다</strong>는 착각. 응고는 열을 방출하는 변화입니다.</li>
 </ul></div>
-<h2>대표 예제</h2><p>눌러서 풀이를 펼치세요.</p><details class="example"><summary>검은색 산화 구리(Ⅱ) 가루와 탄소 가루를 섞어 시험관에 넣고 가열하면서, 나오는 기체를 석회수에 통과시켰습니다. 반응식은 2CuO + C → 2Cu + CO<sub>2</sub>입니다. 산화되는 물질과 환원되는 물질, 그리고 관찰되는 변화 두 가지를 쓰시오.</summary><div class="example-sol"><p>산화 구리(Ⅱ)는 산소를 잃어 구리가 됩니다. <strong>환원되는 물질은 CuO</strong>입니다.</p><p>탄소는 산소를 얻어 이산화 탄소가 됩니다. <strong>산화되는 물질은 C</strong>입니다.</p><p>관찰: 시험관 속 검은색 가루가 <strong>붉은색</strong>으로 변합니다(구리 생성). 석회수가 <strong>뿌옇게 흐려집니다</strong>(이산화 탄소 생성).</p><p>산소 원자 수를 세면 왼쪽 2개(CuO 2개), 오른쪽 2개(CO<sub>2</sub> 1개)로 같습니다. 산소가 구리에서 탄소로 옮겨 갔습니다.</p></div></details><details class="example"><summary>금속 A의 염화물 수용액에 A<sup>2+</sup> 6개와 Cl<sup>−</sup> 12개가 들어 있습니다. 여기에 금속 B를 넣어 A<sup>2+</sup>을 모두 반응시켰더니, 용액 속 양이온은 B의 이온 4개뿐이었습니다(A, B는 임의의 원소 기호). B 이온의 전하, 산화된 것과 환원된 것, 반응 전후 전체 이온 수를 구하시오.</summary><div class="example-sol"><p>Cl<sup>−</sup>은 반응에 참여하지 않으므로 반응 후에도 12개입니다. 음전하의 합은 −12입니다.</p><p>B의 이온 4개의 전하 합이 +12여야 하므로 B 이온의 전하는 12 ÷ 4 = <strong>+3</strong>입니다.</p><p>B는 전자를 잃고 B<sup>3+</sup>이 되었으므로 <strong>B가 산화</strong>되었습니다. A<sup>2+</sup>은 전자를 얻어 금속 A가 되었으므로 <strong>A<sup>2+</sup>이 환원</strong>되었습니다.</p><p>전자 수를 검산합니다. B 4개가 잃은 전자는 3 × 4 = 12개, A<sup>2+</sup> 6개가 얻은 전자는 2 × 6 = 12개로 같습니다.</p><p>전체 이온 수는 반응 전 6 + 12 = <strong>18개</strong>, 반응 후 4 + 12 = <strong>16개</strong>입니다.</p></div></details><details class="example"><summary>같은 온도의 묽은 염산과 수산화 나트륨 수용액이 있습니다. 묽은 염산 10 mL에는 H<sup>+</sup>이 100개, 수산화 나트륨 수용액 10 mL에는 OH<sup>−</sup>이 200개 들어 있습니다. 두 용액을 (염산, 수산화 나트륨 수용액) = (20 mL, 40 mL), (30 mL, 30 mL), (40 mL, 20 mL), (50 mL, 10 mL)로 섞었습니다. 최고 온도가 가장 높은 것과 각 혼합 용액에 BTB 용액을 넣었을 때의 색을 구하시오.</summary><div class="example-sol"><p>용액마다 H<sup>+</sup>과 OH<sup>−</sup>의 수를 적습니다.</p><p>(20, 40): H<sup>+</sup> 200, OH<sup>−</sup> 800 → 물 200개, OH<sup>−</sup> 남음 → 염기성, <strong>파란색</strong></p><p>(30, 30): H<sup>+</sup> 300, OH<sup>−</sup> 600 → 물 300개, OH<sup>−</sup> 남음 → 염기성, <strong>파란색</strong></p><p>(40, 20): H<sup>+</sup> 400, OH<sup>−</sup> 400 → 물 400개, 남는 것 없음 → 중성, <strong>초록색</strong></p><p>(50, 10): H<sup>+</sup> 500, OH<sup>−</sup> 200 → 물 200개, H<sup>+</sup> 남음 → 산성, <strong>노란색</strong></p><p>네 용액의 전체 부피는 모두 60 mL로 같습니다. 생성된 물이 가장 많은 <strong>(40 mL, 20 mL)</strong>의 최고 온도가 가장 높습니다. 같은 부피를 섞은 (30, 30)이 아니라는 점이 함정입니다.</p></div></details><details class="example"><summary>20℃의 물 100 g에 질산 암모늄 10 g을 녹였더니 용액의 온도가 13℃가 되었습니다. 또 산화 칼슘에 물을 부었더니 온도가 크게 올라갔습니다. 두 변화의 열 출입을 말하고, 각각과 열의 이동 방향이 같은 것을 ‘세포 호흡, 광합성’ 가운데 하나씩 고르시오.</summary><div class="example-sol"><p>질산 암모늄이 녹을 때 주위(물)의 온도가 내려갔습니다. 주위에서 <strong>열을 흡수</strong>하는 변화입니다. 냉찜질 팩에 쓰입니다.</p><p>산화 칼슘과 물이 반응할 때 주위의 온도가 올라갔습니다. 주위로 <strong>열을 방출</strong>하는 반응입니다. 불 없이 음식을 데우는 데 쓰입니다.</p><p>빛에너지를 흡수하는 <strong>광합성</strong>은 질산 암모늄의 용해와, 에너지를 내놓는 <strong>세포 호흡</strong>은 산화 칼슘의 반응과 방향이 같습니다.</p></div></details>
-<h2>난이도별 한 줄 정리</h2>
-<div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">쉬움</button>
-  <button class="difficulty-tab" data-target="hard">고급</button>
-</div>
-<div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">쉬움</span>
-<h3>한 줄</h3><p>산화·환원은 산소나 전자를 주고받는 반응이고, 중화는 H<sup>+</sup>과 OH<sup>−</sup>이 하나씩 만나 물이 되는 반응입니다. 두 반응 모두 ‘누가 주고 누가 받는가’를 세면 풀립니다.</p><ul><li>산화·환원은 공 주고받기입니다. 공(전자)을 던진 쪽이 산화, 받은 쪽이 환원입니다. 던진 공의 수와 받은 공의 수는 항상 같습니다.</li><li>중화는 짝짓기입니다. H<sup>+</sup>과 OH<sup>−</sup>이 한 쌍씩 물이 되고, 짝을 못 찾고 남은 쪽이 용액의 성질을 정합니다.</li><li>열을 내보내면 주위가 따뜻해지고(손난로), 열을 받아들이면 주위가 차가워집니다(냉찜질 팩).</li></ul>
-</div>
-<div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">고급</span>
-<p>풀이 순서는 (1) 반응식에서 산소 또는 전하의 변화를 표시해 산화·환원을 가르기 (2) 이온 모형이면 수가 변하지 않은 음이온을 먼저 찾고, 전하의 합이 0이라는 조건으로 양이온의 전하와 반응 개수비를 정하기 (3) 중화 반응이면 H<sup>+</sup>과 OH<sup>−</sup>의 수를 용액별로 적어 적은 쪽을 물의 수, 남는 쪽을 액성으로 읽기 (4) 온도는 주위 기준으로, 최고 온도는 생성된 물의 수로 비교하기입니다.</p><p>‘모든 이온 수의 비율’이 그림으로 주어지면 반응 뒤에 실제로 남는 이온의 종류부터 적습니다. 중성이면 H<sup>+</sup>과 OH<sup>−</sup>이 모두 없으므로 염을 이루는 이온만 남습니다. 남은 이온의 비율이 같다는 조건에서 각 용액의 같은 부피에 든 이온 수의 관계를 거꾸로 찾을 수 있습니다. 산이 한 종류이고 염기가 두 종류이면 OH<sup>−</sup>을 먼저 합쳐서 한 종류처럼 다룹니다.</p>
+<h2 id="examples">대표 예제</h2><p>눌러서 풀이를 펼치세요.</p><details class="example"><summary>검은색 산화 구리(Ⅱ) 가루와 탄소 가루를 섞어 시험관에 넣고 가열하면서, 나오는 기체를 석회수에 통과시켰습니다. 반응식은 2CuO + C → 2Cu + CO<sub>2</sub>입니다. 산화되는 물질과 환원되는 물질, 그리고 관찰되는 변화 두 가지를 쓰시오.</summary><div class="example-sol"><p>산화 구리(Ⅱ)는 산소를 잃어 구리가 됩니다. <strong>환원되는 물질은 CuO</strong>입니다.</p><p>탄소는 산소를 얻어 이산화 탄소가 됩니다. <strong>산화되는 물질은 C</strong>입니다.</p><p>관찰: 시험관 속 검은색 가루가 <strong>붉은색</strong>으로 변합니다(구리 생성). 석회수가 <strong>뿌옇게 흐려집니다</strong>(이산화 탄소 생성).</p><p>산소 원자 수를 세면 왼쪽 2개(CuO 2개), 오른쪽 2개(CO<sub>2</sub> 1개)로 같습니다. 산소가 구리에서 탄소로 옮겨 갔습니다.</p></div></details><details class="example"><summary>금속 A의 염화물 수용액에 A<sup>2+</sup> 6개와 Cl<sup>−</sup> 12개가 들어 있습니다. 여기에 금속 B를 넣어 A<sup>2+</sup>을 모두 반응시켰더니, 용액 속 양이온은 B의 이온 4개뿐이었습니다(A, B는 임의의 원소 기호). B 이온의 전하, 산화된 것과 환원된 것, 반응 전후 전체 이온 수를 구하시오.</summary><div class="example-sol"><p>Cl<sup>−</sup>은 반응에 참여하지 않으므로 반응 후에도 12개입니다. 음전하의 합은 −12입니다.</p><p>B의 이온 4개의 전하 합이 +12여야 하므로 B 이온의 전하는 12 ÷ 4 = <strong>+3</strong>입니다.</p><p>B는 전자를 잃고 B<sup>3+</sup>이 되었으므로 <strong>B가 산화</strong>되었습니다. A<sup>2+</sup>은 전자를 얻어 금속 A가 되었으므로 <strong>A<sup>2+</sup>이 환원</strong>되었습니다.</p><p>전자 수를 검산합니다. B 4개가 잃은 전자는 3 × 4 = 12개, A<sup>2+</sup> 6개가 얻은 전자는 2 × 6 = 12개로 같습니다.</p><p>전체 이온 수는 반응 전 6 + 12 = <strong>18개</strong>, 반응 후 4 + 12 = <strong>16개</strong>입니다.</p></div></details><details class="example"><summary>같은 온도의 묽은 염산과 수산화 나트륨 수용액이 있습니다. 묽은 염산 10 mL에는 H<sup>+</sup>이 100개, 수산화 나트륨 수용액 10 mL에는 OH<sup>−</sup>이 200개 들어 있습니다. 두 용액을 (염산, 수산화 나트륨 수용액) = (20 mL, 40 mL), (30 mL, 30 mL), (40 mL, 20 mL), (50 mL, 10 mL)로 섞었습니다. 최고 온도가 가장 높은 것과 각 혼합 용액에 BTB 용액을 넣었을 때의 색을 구하시오.</summary><div class="example-sol"><p>용액마다 H<sup>+</sup>과 OH<sup>−</sup>의 수를 적습니다.</p><p>(20, 40): H<sup>+</sup> 200, OH<sup>−</sup> 800 → 물 200개, OH<sup>−</sup> 남음 → 염기성, <strong>파란색</strong></p><p>(30, 30): H<sup>+</sup> 300, OH<sup>−</sup> 600 → 물 300개, OH<sup>−</sup> 남음 → 염기성, <strong>파란색</strong></p><p>(40, 20): H<sup>+</sup> 400, OH<sup>−</sup> 400 → 물 400개, 남는 것 없음 → 중성, <strong>초록색</strong></p><p>(50, 10): H<sup>+</sup> 500, OH<sup>−</sup> 200 → 물 200개, H<sup>+</sup> 남음 → 산성, <strong>노란색</strong></p><p>네 용액의 전체 부피는 모두 60 mL로 같습니다. 생성된 물이 가장 많은 <strong>(40 mL, 20 mL)</strong>의 최고 온도가 가장 높습니다. 같은 부피를 섞은 (30, 30)이 아니라는 점이 함정입니다.</p></div></details><details class="example"><summary>20℃의 물 100 g에 질산 암모늄 10 g을 녹였더니 용액의 온도가 13℃가 되었습니다. 또 산화 칼슘에 물을 부었더니 온도가 크게 올라갔습니다. 두 변화의 열 출입을 말하고, 각각과 열의 이동 방향이 같은 것을 ‘세포 호흡, 광합성’ 가운데 하나씩 고르시오.</summary><div class="example-sol"><p>질산 암모늄이 녹을 때 주위(물)의 온도가 내려갔습니다. 주위에서 <strong>열을 흡수</strong>하는 변화입니다. 냉찜질 팩에 쓰입니다.</p><p>산화 칼슘과 물이 반응할 때 주위의 온도가 올라갔습니다. 주위로 <strong>열을 방출</strong>하는 반응입니다. 불 없이 음식을 데우는 데 쓰입니다.</p><p>빛에너지를 흡수하는 <strong>광합성</strong>은 질산 암모늄의 용해와, 에너지를 내놓는 <strong>세포 호흡</strong>은 산화 칼슘의 반응과 방향이 같습니다.</p></div></details><details class="example"><summary>20℃의 묽은 염산 10 mL에는 H<sup>+</sup>이 3N개, 20℃의 수산화 칼륨 수용액 10 mL에는 OH<sup>−</sup>이 N개 들어 있습니다. 전체 부피가 40 mL가 되도록 (염산, 수산화 칼륨 수용액) = (5, 35), (10, 30), (20, 20)으로 섞었습니다. 각 혼합 용액의 액성과 생성된 물 분자 수를 구하고, 최고 온도가 가장 높은 것을 고르시오.</summary><div class="example-sol"><p>10 mL당 H<sup>+</sup> 3N, OH<sup>−</sup> N이므로 1 mL당 H<sup>+</sup> 0.3N, OH<sup>−</sup> 0.1N입니다.</p><p>(5, 35): H<sup>+</sup> 1.5N, OH<sup>−</sup> 3.5N → 물 <strong>1.5N</strong>, OH<sup>−</sup> 남음 → <strong>염기성</strong></p><p>(10, 30): H<sup>+</sup> 3N, OH<sup>−</sup> 3N → 물 <strong>3N</strong>, 남는 것 없음 → <strong>중성</strong></p><p>(20, 20): H<sup>+</sup> 6N, OH<sup>−</sup> 2N → 물 <strong>2N</strong>, H<sup>+</sup> 남음 → <strong>산성</strong></p><p>전체 부피가 40 mL로 같으므로 물이 가장 많이 생긴 <strong>(10, 30)</strong>의 최고 온도가 가장 높습니다. 염산이 같은 부피에 3배 많은 이온을 가지므로 염산 : 수산화 칼륨 수용액 = 1 : 3으로 섞을 때 완전히 중화됩니다.</p></div></details><details class="example"><summary>아연판을 황산 구리(Ⅱ) 수용액에, 구리판을 황산 아연 수용액에 각각 넣었습니다. 한쪽에서만 반응이 일어났습니다. (1) 반응이 일어난 쪽과 그 반응식을 쓰시오. (2) 그 반응에서 산화되는 것과 환원되는 것을 쓰시오. (3) 반응이 진행될 때 수용액의 색, 수용액 속 양이온 수, 황산 이온 수는 각각 어떻게 됩니까?</summary><div class="example-sol"><p>(1) 아연이 구리보다 전자를 잃기 쉬우므로 <strong>아연판을 황산 구리(Ⅱ) 수용액에 넣은 쪽</strong>에서 반응합니다. Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu입니다. 구리판과 Zn<sup>2+</sup>은 반응하지 않습니다.</p><p>(2) 아연은 전자 2개를 잃어 <strong>산화</strong>되고, Cu<sup>2+</sup>은 전자 2개를 얻어 구리로 <strong>환원</strong>됩니다.</p><p>(3) 푸른색을 내는 Cu<sup>2+</sup>이 줄어 <strong>푸른색이 옅어집니다</strong>. Cu<sup>2+</sup> 1개가 사라질 때 Zn<sup>2+</sup> 1개가 생기므로 전하가 같아 <strong>양이온 수는 그대로</strong>입니다. 황산 이온은 반응에 참여하지 않으므로 <strong>그대로</strong>입니다.</p></div></details>
 </div>
 <h2>직접 해보기</h2>
 <p>화학 변화의 용어와 뜻을 짝지으세요.</p>
@@ -191,10 +261,9 @@
 <p>이 파트 핵심만 고르세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0f766e","questions":[{"q":"Fe₂O₃ + 3CO → 2Fe + 3CO₂에서 환원되는 물질은?","choices":["CO","CO₂","Fe₂O₃","Fe"],"answer":2},{"q":"Zn + Cu²⁺ → Zn²⁺ + Cu에 대한 설명으로 옳은 것은?","choices":["구리 이온은 전자를 잃는다","아연은 전자를 잃어 산화된다","용액 속 양이온 수가 늘어난다","아연은 산소를 얻어 산화된다"],"answer":1},{"q":"H⁺ 300개가 든 산 수용액과 OH⁻ 200개가 든 염기 수용액을 섞은 결과는?","choices":["산성이고 물 200개 생성","중성이고 물 300개 생성","염기성이고 물 200개 생성","산성이고 물 300개 생성"],"answer":0},{"q":"페놀프탈레인 용액을 붉게 변화시키는 것은?","choices":["묽은 염산","식초","설탕물","수산화 나트륨 수용액"],"answer":3},{"q":"주위에서 열을 흡수하는 변화는?","choices":["메테인의 연소","산과 염기의 중화 반응","질산 암모늄이 물에 녹는 변화","손난로 속 철 가루의 산화"],"answer":2}]};</script>
-<h2>이 파트 기출 풀어보기</h2>
-<p>수능 통합과학 전 시험지에서 이 파트로 분류된 <strong>3문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
+<h2>이 파트 문제 풀어보기</h2>
+<p>수능 통합과학 시험지에서 이 파트로 분류된 <strong>3문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
 <p><a class="cta" href="../practice.html#part:j2">📝 화학 변화 모아 풀기 →</a></p>
-
 <div class="pager"><a href="06-earth-history-diversity.html">← 지질 시대와 생물 다양성</a><a href="08-ecosystem-environment.html">생태계와 환경 →</a></div>
 </main></div>
 </body></html>
