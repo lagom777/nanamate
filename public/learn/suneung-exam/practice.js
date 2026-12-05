@@ -266,7 +266,8 @@
       id: e.key + '/' + n, ex: e.key, title: etitle(e), n: n, ans: s.a[n - 1], pts: s.p[n - 1], tag: s.t && !oos(s, n) ? s.t[n - 1] : null,
       tp: s.u && topicName[s.u[n - 1]] ? s.u[n - 1] : null, oos: oos(s, n), csat: isCsat(e), prev: doneOf(e.key + '/' + n), pp: pickedOf(e.key + '/' + n),
       num: !!(s.n && s.n.indexOf(n) >= 0),
-      img: imgFixed(e.key, n, imgSub(n, e.key)) ? new URL(cfg.base + 'fix/' + e.key + '/' + imgSub(n, e.key) + '/q' + pad(n) + '.webp', location.href).href
+      img: e.kind === 'hak' ? new URL('/api/ebs/hak/' + e.key + '/' + SUB + '/q' + pad(n) + '.webp', location.href).href
+        : imgFixed(e.key, n, imgSub(n, e.key)) ? new URL(cfg.base + 'fix/' + e.key + '/' + imgSub(n, e.key) + '/q' + pad(n) + '.webp', location.href).href
         : (cfg.imgBase || cfg.base) + e.key + '/' + imgSub(n, e.key) + '/q' + pad(n) + '.webp'
     };
   }
@@ -315,9 +316,13 @@
     /* 예시문항(kind 'ex' — 2028학년도 수능 체제 안내용으로 평가원이 낸 문제지)은 모의평가와 따로 묶는다 */
     var gX = el('optgroup', { label: '수능 예시문항 (' + QN + '문항 · ' + (EXAM_SECONDS / 60) + '분)' });
     Array.prototype.slice.call(gM.children).forEach(function (o) { var e = examOf(o.value.slice(5)); if (e && e.kind === 'ex') gX.appendChild(o); });
+    /* 교육청 학력평가(kind 'hak' — 고1·고2 통합사회·통합과학, 주인 계정에만 내려옴)도 따로 묶는다 */
+    var gH = el('optgroup', { label: '학력평가 고1·고2 (' + QN + '문항 · ' + (EXAM_SECONDS / 60) + '분)' });
+    Array.prototype.slice.call(gM.children).forEach(function (o) { var e = examOf(o.value.slice(5)); if (e && e.kind === 'hak') gH.appendChild(o); });
     if (gC.children.length) setSel.appendChild(gC);
     if (gX.children.length) setSel.appendChild(gX);
     if (gM.children.length) setSel.appendChild(gM);
+    if (gH.children.length) setSel.appendChild(gH);
     if (HAS_PARTS && !PAPER) {
       var hasTopics = cfg.parts.some(function (p) { return p.topics && p.topics.length; });
       var g2 = el('optgroup', { label: (hasTopics ? '파트·유형별' : '파트별') + ' 모아 풀기' });
@@ -519,7 +524,7 @@
         if (have[id]) return;
         var p = String(id).split('/');
         var q = parseInt(p[1], 10);
-        if (!/^[0-9]{4}-(csat|jun|sep|ex)$/.test(p[0]) || !q) return;
+        if (!/^[0-9]{4}-(csat|jun|sep|ex|g[12]m(0[1-9]|1[0-2]))$/.test(p[0]) || !q) return;
         extra.push({ exam: p[0], sub: SUB, q: q, picked: 0, ok: 0, ts: ts });
       });
       var mark = function () { store('sn:' + SUB + ':migrated', 1); };
@@ -643,8 +648,8 @@
     var go = function (id) { toggleSetPanel(false); setBtn.focus(); if (id === S.set) return; setSel.value = id; startSet(id); window.scrollTo({ top: 0, behavior: 'instant' }); };
     var head = function (t) { setPanel.appendChild(el('p', { class: 'pr-set-h', text: t })); };
     setPanel.appendChild(el('p', { class: 'pr-set-key' }, ['막대: ', el('span', { class: 'pr-acc-key ok', text: '맞음' }), ' ', el('span', { class: 'pr-acc-key no', text: '틀림' }), ' ', el('span', { class: 'pr-acc-key', text: '안 풂' }), ' · 퍼센트는 푼 문제 중 맞은 비율']));
-    [['csat', '수능'], ['ex', '수능 예시문항'], ['mock', '모의평가 6월·9월']].forEach(function (g) {
-      var rows = examOpts.filter(function (o) { return (isCsat(o.e) ? 'csat' : o.e.kind === 'ex' ? 'ex' : 'mock') === g[0]; });
+    [['csat', '수능'], ['ex', '수능 예시문항'], ['mock', '모의평가 6월·9월'], ['hak', '학력평가 고1·고2']].forEach(function (g) {
+      var rows = examOpts.filter(function (o) { return (isCsat(o.e) ? 'csat' : o.e.kind === 'ex' || o.e.kind === 'hak' ? o.e.kind : 'mock') === g[0]; });
       if (!rows.length) return;
       head(g[1] + ' (' + QN + '문항 · ' + (EXAM_SECONDS / 60) + '분)');
       rows.forEach(function (o) {
@@ -1999,7 +2004,7 @@
     var turn = r.turns[r.turns.length - 1];
     r.status = 'run'; r.err = ''; turn.a = '';
     aiPaintAll(r.id);
-    return loadSdk().then(function (Anthropic) {
+    return inlineOwnerImgs(r.msgs).then(loadSdk).then(function (Anthropic) {
       var client = keyMode() === 'acct'
         ? new Anthropic({ apiKey: 'account', baseURL: location.origin + '/api/claude', dangerouslyAllowBrowser: true })
         : new Anthropic({ apiKey: store(AI_KEY), dangerouslyAllowBrowser: true });
@@ -2546,6 +2551,19 @@
     return out;
   }
   function imgBlock(url) { return { type: 'image', source: { type: 'url', url: url } }; }
+  /* 학력평가 문항 그림(/api/ebs/…)은 로그인한 주인에게만 열려 AI 서버가 주소로 받지 못한다 — 보내기 전에 그림 바이트를 넣는다(한 번 바꾸면 이어지는 질문에도 그대로) */
+  function inlineOwnerImgs(msgs) {
+    var own = location.origin + '/api/ebs/', jobs = [];
+    (msgs || []).forEach(function (m) {
+      (Array.isArray(m.content) ? m.content : []).forEach(function (b) {
+        if (!b || b.type !== 'image' || !b.source || b.source.type !== 'url' || String(b.source.url).indexOf(own) !== 0) return;
+        jobs.push(fetch(b.source.url, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('그림을 불러오지 못했습니다(' + r.status + ').'); return r.blob(); }).then(function (bl) {
+          return new Promise(function (ok, no) { var fr = new FileReader(); fr.onload = function () { ok(String(fr.result).split(',')[1]); }; fr.onerror = no; fr.readAsDataURL(bl); });
+        }).then(function (data) { b.source = { type: 'base64', media_type: 'image/webp', data: data }; }));
+      });
+    });
+    return Promise.all(jobs);
+  }
   function itemLine(it, i) { return lineOf(it, S.ans[i], S.ms && S.ms[i]); }
   function lineOf(it, a, ms) {
     var t = ms != null && ms < 600000 ? ' · 풀이 시간 약 ' + Math.round(ms / 1000) + '초' : '';
@@ -4076,11 +4094,20 @@
 
   /* ───────── boot ───────── */
   var examsP = fetch(cfg.base + 'exams.json').then(function (r) { return r.json(); });
+  /* 교육청 학력평가(통합사회·통합과학)는 주인 계정에게만 내려온다 — 아니면 404·401·403 이라 조용히 빠진다 */
+  var hakP = (SUB === 'intsoc' || SUB === 'intsci') && /^https?:$/.test(location.protocol)
+    ? fetch('/api/ebs/hak/exams.json', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : null;
   var meP = window.SnAuth ? SnAuth.me() : Promise.resolve({ id: null });
   var cutsP = ABS_CUT[SUB] ? null : fetch(cfg.base + 'cuts.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   var hotP = PAPER ? null : fetch(cfg.base + 'hot/' + SUB + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
-  Promise.all([examsP, meP, cutsP, hotP]).then(function (pair) {
+  Promise.all([examsP, meP, cutsP, hotP, hakP]).then(function (pair) {
     EXAMS = pair[0].exams;
+    var hak = pair[4];
+    if (hak && Array.isArray(hak.exams)) {
+      EXAMS = EXAMS.concat(hak.exams.filter(function (e) { return e && e.kind === 'hak' && e[SUB]; }));
+      if (hak.hot && hak.hot[SUB]) { pair[3] = pair[3] || {}; Object.keys(hak.hot[SUB]).forEach(function (k) { pair[3][k] = hak.hot[SUB][k]; }); }
+      SRC_NAME.mock = '모의·학력평가'; SRC_NAME.all = '수능+모의·학력평가';
+    }
     meUser = pair[1] && pair[1].id ? pair[1] : { id: null };
     CUTS = pair[2] && pair[2].cuts;
     EST = pair[2] && pair[2].est;

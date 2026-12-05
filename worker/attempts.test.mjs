@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseAttempts } from './attempts.js';
+import { parseAttempts, validExam } from './attempts.js';
 
 const row = { exam: '2025-csat', sub: 'math', q: 3, picked: 2, ok: 0, ts: 1_700_000_000_000 };
 
@@ -67,4 +67,9 @@ test('ms와 mode는 선택이고, 범위 밖이면 거부', () => {
   assert.equal(parseAttempts({ attempts: [{ ...row, ms: '42' }] }).ok, false);
   assert.equal(parseAttempts({ attempts: [{ ...row, mode: 'rush' }] }).ok, false);
   assert.equal(parseAttempts({ attempts: [{ ...row, mode: '' }] }).ok, false);
+});
+
+test('학력평가 회차 키(고1·고2 월)도 받는다', () => {
+  for (const k of ['2026-g2m03', '2025-g1m10']) assert.equal(validExam(k), true, k);
+  for (const k of ['2026-g3m03', '2026-g2m13', '2026-g2m3']) assert.equal(validExam(k), false, k);
 });

@@ -109,3 +109,10 @@ python3 ebsi_cuts.py 사회 <회차 …> > soc_cuts.json   # EBSi 역대 등급�
 - 수학 노트는 대수·미적분Ⅰ 6파트(옛 미적분 `content/math-3.mjs` 는 `math.mjs` 가 걸러 낸다), 모션 노트 11장면.
 - 물리학Ⅰ·화학Ⅰ·생명과학Ⅰ·지구과학Ⅰ·과탐Ⅱ·사회탐구 폴더는 첫 화면·과목 이동 줄(`NAV_SUBS`)·검색·오답 목록에서 내렸다. 폴더와 `exams.json` 자료는 남아 있어 주소로는 열린다(`nav.test.mjs` 의 `ARCHIVED`).
 
+
+## 교육청 학력평가 고1·고2 — 통합사회·통합과학 (2026-12-05, `hak/`)
+2028 체제 통합 과목은 평가원 실제 시험이 2027년 6월 모의평가부터라, 같은 과목인 고1·고2 학평(2025 고1 6·9·10월, 2026 고1·고2 3·6·9·10월, 11회 × 2과목)을 넣었다. 2025 고1 3월은 ‘사회·과학’ 20문항(중학 범위)이라 뺐다.
+- **주인 전용**: 문제지·해설에 ‘무단 전재 및 재배포 금지’가 있어 공개 R2·exams.json 에 넣지 않는다. 회차 목록+정답·배점·파트+①~⑤ 자리는 비공개 R2 `nanamate-ebs/hak/exams.json`(`{exams, hot:{intsoc,intsci}}`), 그림은 `hak/<회차>/<과목>/qNN.webp` — 워커 `/api/ebs/` 가 주인에게만 준다(`worker/ebs.js` HAK). `practice.js` 가 통합 과목에서 이것을 받아 EXAMS 에 붙이고(남에게는 401이라 조용히 빠짐), AI 로 보낼 때는 그림을 base64 로 넣는다(`inlineOwnerImgs`).
+- 회차 키 `YYYY-g{1,2}mMM`(kind `hak`, 제목 ‘2026년 3월 고2 학력평가(서울)’) — `worker/attempts.js` EXAM 에 넣었다.
+- 받기: EBSi 기출(`previousPaperListAjax.ajax`, targetCd D100/D200)의 문제지 `…_mun_*.pdf`·해설 `…_hsj_*.pdf` 를 `wdown.ebsi.co.kr/W61001/01exam/…` 에서(`list.tsv`). 정답은 해설 1쪽 표, 배점은 문항 글의 첫 `[N점]`(합 50 확인) — `ap.py`.
+- 자르기 `crop_s.py`(crop.py + 단 나눔 `CROP_SPLIT`: 2025 고1 9월 0.48·10월 0.488, ‘※/＊ 확인 사항’ 상자 제외) → `hot.py` → `sets.py`(묶음 [a～b] 공통 자료를 두 문항 위에 붙이고 hot 자리를 내림, hot 다음에 한 번만). 파트 `t` 는 출제의도로 나눴다(DNA·단백질 구조는 i2 생명체 구성 물질).
