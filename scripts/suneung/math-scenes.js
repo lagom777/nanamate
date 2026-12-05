@@ -54,19 +54,23 @@ const nf=(v,k=1)=>(Math.abs(v-Math.round(v))<.005?String(Math.round(v)):v.toFixe
 
 /* ───────── 0. 인트로 ───────── */
 S.push({u:-1,ch:'시작',title:'수능 수학, 움직이며 정리하기',
-  sub:'두 과목, 열한 개 개념. 식의 문자 하나가 바뀌면 그래프의 무엇이 따라 바뀌는지 움직여서 보여 줍니다.',
-  fx:[{w:1,f:'Ⅰ 대수',n:'지수·로그 · 삼각함수 · 수열'},{w:1,f:'Ⅱ 미적분Ⅰ',n:'함수의 극한과 연속 · 미분 · 적분'}],
+  sub:'세 과목, 서른다섯 개 개념. 식의 문자 하나가 바뀌면 그래프와 경우의 수에서 무엇이 따라 바뀌는지 움직여서 보여 줍니다.',
+  fx:[{w:1,f:'Ⅰ 대수',n:'지수·로그 · 삼각함수 · 수열'},{w:1,f:'Ⅱ 미적분Ⅰ',n:'함수의 극한과 연속 · 미분 · 적분'},{w:1,f:'Ⅲ 확률과 통계',n:'경우의 수 · 확률 · 통계'}],
   pts:['장면마다 <em>무엇을 바꾸면 무엇이 따라오는지</em>를 보세요. 밑 a, 계수, h, n 하나가 움직이면 그래프가 이유를 보여 줍니다.','재생 중에는 약 15초마다 다음 개념으로 넘어갑니다. 아래 막대를 눌러 원하는 개념으로 바로 이동할 수 있어요.','외우는 말(얼싸안코, 끊기면 연속 ✕ · 꺾이면 미분 ✕ …)은 각 장면 설명에 함께 적었습니다.','페이지 아래 <em>한눈에 정리</em>에 과목별 핵심 식이 모여 있습니다.'],
   dur:14,still:4,
   draw(c,t){
-    label(c,'2 SUBJECTS · 11 CONCEPTS',480,52,C.dim,{size:15});
-    const cx=[300,660],cy=230,R=110,nn=[5,6];
-    UNITS.forEach((u,i)=>{const k=ease(seg(t,.1+i*.25,1+i*.25)),x0=cx[i];
+    label(c,'3 SUBJECTS · 35 CONCEPTS',480,52,C.dim,{size:15});
+    const cx=[190,480,770],cy=220,R=96,nn=[13,13,9];
+    UNITS.forEach((u,i)=>{const k=ease(seg(t,.1+i*.2,.9+i*.2)),x0=cx[i];
       c.save();c.globalAlpha=k;dot(c,x0,cy,R,'rgba(255,255,255,.025)',{stroke:u.c+'66',lw:1.5});
       c.beginPath();c.arc(x0,cy,R-2,0,TAU);c.clip();
       if(i===0){ // 사인 곡선이 흘러간다
         poly(c,[[x0-R,cy],[x0+R,cy]],C.line,1.5);const pts=[];for(let x=-R;x<=R;x+=3)pts.push([x0+x,cy-42*Math.sin(x/26-t*2)]);
         poly(c,pts,u.c,3);dot(c,x0,cy-42*Math.sin(-t*2),7,u.c,{glow:14});
+      }else if(i===2){ // 정규분포 곡선 아래 넓이가 차오른다
+        const X=q=>x0+q*30,Y=v=>cy+48-v*230,g=q=>Math.exp(-q*q/2)/Math.sqrt(TAU),z=-2.6+5.2*((t*.25)%1),pts=[],ar=[[X(-3),Y(0)]];
+        for(let q=-3;q<=3;q+=.05){pts.push([X(q),Y(g(q))]);if(q<=z)ar.push([X(q),Y(g(q))]);}
+        ar.push([X(Math.min(z,3)),Y(0)]);poly(c,ar,null,0,{fill:u.c+'44'});poly(c,pts,u.c,3);poly(c,[[X(-3),Y(0)],[X(3),Y(0)]],C.line,1.5);
       }else{ // 삼차 곡선 위를 미끄러지는 접선
         const f=q=>q*q*q-1.6*q,df=q=>3*q*q-1.6,X=q=>x0+q*62,Y=v=>cy-v*42,pts=[];for(let q=-1.7;q<=1.7;q+=.03)pts.push([X(q),Y(f(q))]);
         poly(c,pts,C.muted,2.5);const q0=1.25*Math.sin(t*.9),m=df(q0);
@@ -74,7 +78,7 @@ S.push({u:-1,ch:'시작',title:'수능 수학, 움직이며 정리하기',
       }
       c.restore();c.save();c.globalAlpha=k;
       T(c,u.k,x0,cy+R+40,{font:DISP,size:34,color:u.c,align:'center',w:400});
-      T(c,u.name,x0,cy+R+78,{size:20,align:'center',w:600});
+      T(c,u.name,x0,cy+R+78,{size:20,align:'center',w:260});
       label(c,'개념 '+nn[i]+'개',x0,cy+R+106,C.dim,{size:15});c.restore();});
   }});
 

@@ -27,7 +27,7 @@ for (const c of chapters) if (ml[c.file]) c.motion = ml[c.file];
 const N = examsOf("korean").length;
 
 export const spec = {
-  sub: "korean", styles, quick, folder: "aboutSuneungKorean", label: "수능 국어", short: "국어", color: "#b45309",
+  sub: "korean", views: true, styles, quick, folder: "aboutSuneungKorean", label: "수능 국어", short: "국어", color: "#b45309",
   glow: "rgba(180,83,9,0.12)", border: "rgba(180,83,9,0.16)",
   asideSub: "수능 국어 — 독서·문학·화법·작문·언어 + 기출",
   h1: "수능 국어,<br><em>독서·문학·화법·언어</em><br>파트별로",

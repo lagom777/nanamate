@@ -19,7 +19,7 @@ UNITS.forEach((u, k) => {
 });
 
 export const spec = {
-  sub: "hist", styles, quick, folder: "aboutSuneungHistory", label: "수능 한국사", short: "한국사", color: "#be123c",
+  sub: "hist", views: true, styles, quick, folder: "aboutSuneungHistory", label: "수능 한국사", short: "한국사", color: "#be123c",
   glow: "rgba(190,18,60,0.12)", border: "rgba(190,18,60,0.16)",
   asideSub: "수능 한국사 — 시대별 9파트 + 암기법 + 전략",
   h1: "수능 한국사,<br><em>시대별</em>로<br>흐름 잡기",

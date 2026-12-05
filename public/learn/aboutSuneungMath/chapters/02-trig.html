@@ -15,6 +15,9 @@
 <script defer src="../../shared/sections.js"></script>
 <link rel="stylesheet" href="../../shared/study-style.css">
 <script defer src="../../shared/study-style.js"></script>
+<script>try{document.documentElement.classList.add(localStorage.getItem('nm:view')==='sum'?'vw-sum':'vw-full')}catch(e){document.documentElement.classList.add('vw-full')}</script>
+<link rel="stylesheet" href="../../shared/views.css">
+<script defer src="../../shared/views.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -41,8 +44,8 @@
 </ol></aside>
 <main>
 <header class="paper-header"><h1>삼각함수</h1><p class="authors">Part 2 · 수학Ⅰ</p><p class="affiliation">호도법·삼각함수의 그래프와 성질·삼각방정식·사인법칙과 코사인법칙</p></header>
-
-<div class="nms-stepband"><b>① 틀 잡기</b><span>30초 — ‘짧게 보기’만 먼저. 더 필요할 때 아래를 펼치기</span></div>
+<div class="vw-bar" role="tablist" aria-label="보기 방식"><button type="button" role="tab" data-vw-go="sum">⚡ 요약 보기</button><button type="button" role="tab" data-vw-go="full">📖 전체 보기</button><span class="vw-hint">요약은 핵심만 · 전체는 절마다 설명과 움직이는 그림</span></div>
+<div class="vw-s">
 <section class="nmq" aria-label="짧게 보기">
 <div class="nmq-h"><b>⚡ 짧게 보기</b><span>30초</span></div>
 <p class="nmq-one">삼각함수는 반지름 1인 원 위 점의 좌표. 가로가 cos θ, 세로가 sin θ.</p>
@@ -93,7 +96,8 @@
 <p class="nms-first">문제부터 부딪치고 싶다면 <a href="#examples">대표 예제</a>를 먼저 풀고, 막힌 고리만 사슬에서 찾아 채우세요.</p></div></div>
 </div>
 </section></details>
-<details class="mg-wrap"><summary>📌 이 파트 한눈에 요약 맵</summary><div class="mg">
+<p><a class="cta sm" href="../summary.html#p2">📌 이 파트 한눈에 요약 →</a></p>
+<details class="mg-wrap" open><summary>📌 이 파트 한눈에 요약 맵</summary><div class="mg">
 <div class="mg-top"><span class="mg-chip">📌 한눈에 요약</span><span class="mg-tag">호도법은 라디안, 한 주기만 정확히 그리면 나머지가 따라온다</span><span class="mg-stat">회당 평균 3.0문항 · 10.7점</span></div>
 <div class="mg-grid"><section class="mg-card c1"><h3><i>📐</i>호도법·부채꼴</h3><div class="mg-f">θ(라디안) = θ(도) × π/180<br>호의 길이 l = rθ<br>넓이 S = ½r²θ = ½rl</div><p class="mg-note warn"><span>⚠</span>l = rθ, S = ½r²θ 의 θ는 라디안. 60°를 60으로 넣지 말고 π/180을 먼저 곱합니다.</p></section>
 <section class="mg-card c2"><h3><i>🧭</i>정의·부호·관계</h3><div class="mg-f">cos θ = x, sin θ = y, tan θ = y/x<br>sin²θ + cos²θ = 1    1 + tan²θ = 1/cos²θ</div><div class="mg-tbl"><table><thead><tr><th>사분면</th><th>sin</th><th>cos</th><th>tan</th></tr></thead><tbody><tr><th scope="row">제1</th><td data-l="sin">+</td><td data-l="cos">+</td><td data-l="tan">+</td></tr><tr><th scope="row">제2</th><td data-l="sin">+</td><td data-l="cos">−</td><td data-l="tan">−</td></tr><tr><th scope="row">제3</th><td data-l="sin">−</td><td data-l="cos">−</td><td data-l="tan">+</td></tr><tr><th scope="row">제4</th><td data-l="sin">−</td><td data-l="cos">+</td><td data-l="tan">−</td></tr></tbody></table></div><div class="mg-tbl"><table><thead><tr><th>각</th><th>sin</th><th>cos</th><th>tan</th></tr></thead><tbody><tr><th scope="row">π − θ</th><td data-l="sin">sin θ</td><td data-l="cos">−cos θ</td><td data-l="tan">−tan θ</td></tr><tr><th scope="row">π + θ</th><td data-l="sin">−sin θ</td><td data-l="cos">−cos θ</td><td data-l="tan">tan θ</td></tr><tr><th scope="row">2π − θ</th><td data-l="sin">−sin θ</td><td data-l="cos">cos θ</td><td data-l="tan">−tan θ</td></tr><tr><th scope="row">π/2 − θ</th><td data-l="sin">cos θ</td><td data-l="cos">sin θ</td><td data-l="tan">1/tan θ</td></tr></tbody></table></div></section>
@@ -103,50 +107,88 @@
 <div class="mg-traps"><h3>⚠ 이 파트 함정 — 이렇게 속입니다</h3><ul><li><s>호도법 공식에 도 단위를 그대로</s><b>→</b><em>θ는 라디안</em></li><li><s>sin과 tan의 주기를 모두 2π</s><b>→</b><em>tan의 주기는 π</em></li><li><s>y = −2cos x + 3의 최댓값 = 1</s><b>→</b><em>진폭 |−2| = 2 → 최댓값 5</em></li><li><s>제2사분면에서 cos 양수</s><b>→</b><em>제2사분면은 sin만 양수</em></li><li><s>코사인법칙 부호를 반대로</s><b>→</b><em>둔각이면 cos가 음수</em></li><li><s>예각 해만 답으로</s><b>→</b><em>180°에서 뺀 각도 합을 통과하면 답</em></li><li><s>둔각의 sin을 음수로 넣어 넓이가 음수</s><b>→</b><em>넓이 공식의 sin은 양수</em></li><li><s>sin x = 2에 해가 있다고 봄</s><b>→</b><em>사인·코사인의 범위는 −1 이상 1 이하</em></li></ul></div>
 <p class="mg-ask"><b>수능은 이렇게 묻는다</b>그래프에서 주기·진폭·최대 읽기 → 삼각방정식의 근의 개수(주기 칸 안에서 수평선과의 교점 × 칸 수) → 사인·코사인 법칙으로 변·각·넓이</p>
 </div></details>
-<p><a class="cta sm" href="../summary.html#p2">📌 이 파트 한눈에 요약 →</a></p>
-<div class="nms-stepband"><b>② 이해하기</b><span>본문은 절 제목만 보입니다 — 지금 필요한 절만 펼쳐 ‘왜’를 두 번 물으며 읽기</span></div>
-<div class="stat-row"><div class="stat"><b>3.0</b><span>회당 문항 수</span></div><div class="stat"><b>10.7점</b><span>회당 배점</span></div><div class="stat"><b>3</b><span>회차별 범위</span></div><div class="stat"><b>57</b><span>최근 19회 누적</span></div></div>
-<p class="stat-note">수능 2022~2028학년도 + 6·9월 모의평가 19회(570문항) 기준. 문항 본문 키워드로 분류한 값이라 ±1문항 오차가 있을 수 있습니다.</p>
+<h2>한 줄 정리</h2>
+<div class="vw-easy"><h3>한 줄</h3><p>단위원에서 가로좌표가 코사인, 세로좌표가 사인입니다. 사인은 한 바퀴(2π)마다, 탄젠트는 반 바퀴(π)마다 같은 모양이 반복됩니다. 삼각형은 마주 보는 쌍이 보이면 사인, 끼인각이 보이면 코사인입니다.</p><ul><li>부채꼴 공식의 각은 라디안입니다.</li><li>최댓값은 진폭의 절댓값에 위아래 이동을 더한 값입니다.</li><li>넓이 (1/2)ab sin C에서 sin은 둔각이어도 양수입니다.</li></ul></div>
+<h3>풀이 순서 · 한 걸음 더</h3>
+<div class="vw-hard"><p>그래프 문항은 주기를 구한 뒤 한 주기 칸에 수평선이 몇 번 닿는지 세고, 구간에 칸이 몇 개인지 곱합니다. 치환 t = bx를 했으면 t의 범위를 먼저 늘려 적습니다. 방정식의 일반해는 sin, cos, tan의 주기 공식을 섞지 않고 함수마다 따로 씁니다.</p><p>도형 문항은 (1) 그림에 변·각 표시 (2) 끼인각이면 코사인, 마주 보는 쌍이면 사인 (3) 끼인각이 아닌 경우에는 예각·둔각 두 후보를 각의 합으로 검사 (4) 넓이와 R을 서로 다른 식으로 한 번 더 계산해 검산하는 순서입니다.</p></div>
+<h2>자주 나오는 함정</h2><div class="trap-list"><ul>
+<li><strong>호도법 공식에 도 단위 각을 그대로 넣는</strong> 경우. l = rθ의 θ는 라디안입니다.</li>
+<li><strong>sin과 tan의 주기를 둘 다 2π</strong>로 두는 경우. tan의 주기는 π입니다.</li>
+<li><strong>y = −2 cos x + 3의 최댓값을 −2 + 3 = 1</strong>로 쓰는 경우. 진폭은 |−2| = 2이고 최댓값은 5입니다.</li>
+<li><strong>제2사분면에서 cos를 양수</strong>로 두는 경우. 제2사분면은 sin만 양수입니다.</li>
+<li><strong>코사인법칙의 부호를 반대로</strong> 쓰는 경우. 둔각이면 cos가 음수이고, 마주 보는 변의 제곱은 다른 두 변의 제곱의 합보다 큽니다.</li>
+<li><strong>끼인각이 아닌 두 변과 한 각에서 예각 해만</strong> 답으로 쓰는 경우. 180°에서 그 각을 뺀 값도 각의 합을 통과하면 답입니다.</li>
+<li><strong>둔각의 sin을 음수</strong>로 넣어 넓이가 음수가 되는 경우. 넓이 공식의 sin은 양수입니다.</li>
+<li><strong>sin x = 2처럼 |k| &gt; 1인 방정식에 해가 있다</strong>고 보는 경우. 사인·코사인의 범위는 −1 이상 1 이하입니다.</li>
+<li><strong>sin θ + cos θ를 제곱하고 2 sin θ cos θ를 빠뜨리는</strong> 경우. (s + c)<sup>2</sup> = 1 + 2sc입니다.</li>
+<li><strong>원에 내접하는 사각형에서 마주 보는 각의 cos를 같게</strong> 두는 경우. 두 각의 합이 180°라 cos C = −cos A입니다.</li>
+<li><strong>y = 3 sin(x/2)의 주기를 π나 2π/3로</strong> 쓰는 경우. 주기는 x의 계수로만 정해 2π ÷ (1/2) = 4π입니다.</li>
+</ul></div>
+<h2>모션으로 한 번에</h2><p>이 파트의 움직이는 그림 5개를 이어서 봅니다. 절마다 자세한 설명과 함께 보려면 위의 <b>📖 전체 보기</b>로 바꾸세요.</p>
+<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=5,6,7,8,9" loading="lazy" allowfullscreen title="삼각함수 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
+<p class="vw-next"><button type="button" class="cta" data-vw-go="full">📖 전체 보기로 자세히 공부하기 →</button></p>
+</div>
+<div class="vw-f">
+<div class="stat-row"><div class="stat"><b>3.0</b><span>회당 문항 수</span></div><div class="stat"><b>10.7점</b><span>회당 배점</span></div><div class="stat"><b>3</b><span>회차별 범위</span></div></div>
 <p>삼각함수는 호의 길이와 넓이, 그래프의 주기와 최댓값, 방정식의 해의 개수, 삼각형에서 법칙을 고르는 문제가 중심입니다. 각은 라디안으로 맞추고, 사분면의 부호를 정한 뒤 기준각의 값을 붙입니다. 도형에서는 주어진 것이 변인지 각인지, 그 각이 끼인각인지에 따라 사인법칙과 코사인법칙이 갈립니다.</p>
-<h2>모션으로 보기</h2>
-<p>이 파트의 개념을 움직이는 그림으로 먼저 봅니다. 그림을 누르면 멈추고, 아래 막대로 원하는 시간으로 이동하거나 <b>½×</b>(느리게)·<b>🔁</b>(반복)·<b>⛶</b>(전체화면)로 볼 수 있습니다.</p>
-<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=2,3,4" loading="lazy" allowfullscreen title="삼각함수 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
-<p><a class="cta sm" href="../motion.html#s2">🎬 단위원에서 사인 곡선으로</a> <a class="cta sm" href="../motion.html#s3">🎬 y = a sin bx + d 읽기</a> <a class="cta sm" href="../motion.html#s4">🎬 사인법칙 vs 코사인법칙</a></p>
-<div class="sec-bar"><span>본문 6절 · 제목을 누르면 펼쳐집니다</span><button type="button" class="sec-all" data-sec-all aria-pressed="false">모두 펼치기</button></div>
-<details class="sec"><summary><h2>1. 일반각과 호도법, 부채꼴</h2></summary>
+<nav class="vw-toc" aria-label="이 파트 차례"><b>이 파트 차례</b><ol><li><a href="#sec-1">1. 일반각과 호도법, 부채꼴</a></li><li><a href="#sec-2">2. 삼각함수의 정의, 부호, 관계</a></li><li><a href="#sec-3">3. 그래프, 주기, 진폭, 평행이동과 최대·최소</a></li><li><a href="#sec-4">4. 삼각방정식과 부등식</a></li><li><a href="#sec-5">5. 사인법칙, 코사인법칙, 넓이와 외접원</a></li><li><a href="#sec-6">6. 법칙을 고르는 법, 그래프의 교점 개수</a></li></ol><span class="vw-toc-n">🎬 움직이는 그림 5개가 본문 곳곳에 있습니다</span></nav>
+
+<div class="vw-body">
+<h2 id="sec-1">1. 일반각과 호도법, 부채꼴</h2>
 <p>반직선이 한 점(꼭짓점)을 중심으로 회전한 양을 각이라고 합니다. 시작 위치를 시초선이라 하고, 보통 좌표평면에서는 원점과 양의 x축 방향을 시초선으로 둡니다. 회전한 뒤의 반직선을 동경이라고 합니다. 시계 반대 방향을 양의 각, 시계 방향을 음의 각으로 둡니다.</p>
 <p>동경의 위치만 보면 360°를 더하거나 빼도 같은 자리입니다. 라디안으로는 2π만큼입니다. 그래서 θ와 θ + 2nπ (n은 정수)는 같은 동경을 나타냅니다. 420°는 420 − 360 = 60°와 같고, sin 420° = sin 60° = √3 / 2입니다. −150°에 360°를 더하면 210°이므로 −150°와 210°는 같은 동경입니다.</p>
 <p>각의 크기를 호의 길이로 재는 방법이 호도법입니다. 반지름 r인 원에서 호의 길이가 r이면 그 중심각을 1라디안이라고 합니다. 반원의 호는 πr이므로 180° = π 라디안입니다.</p>
 <div class="formula">θ(라디안) = θ(도) × π / 180<br>θ(도) = θ(라디안) × 180 / π</div>
 <p>자주 쓰는 대응은 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 180° = π, 360° = 2π입니다. 210° = 210π/180 = 7π/6입니다.</p>
+<p><strong>왜 라디안을 쓰는가</strong> 같은 중심각이면 호의 길이는 반지름에 비례합니다 → 호 ÷ 반지름은 원의 크기와 상관없이 각마다 하나로 정해집니다 → 그 비를 각의 크기로 삼은 것이 라디안입니다. 그래서 라디안은 단위 없는 수이고, 그래프의 x축에 실수처럼 놓을 수 있습니다. 삼각함수의 그래프를 y = sin x로 그릴 수 있는 것도 이 덕분입니다.</p>
 <p>반지름 r, 중심각 θ(라디안)인 부채꼴에서 호의 길이와 넓이는 다음과 같습니다.</p>
 <div class="formula">호의 길이 l = rθ<br>넓이 S = (1/2)r<sup>2</sup>θ = (1/2)rl</div>
+<p><strong>왜 그런가</strong> 라디안의 정의가 ‘호 ÷ 반지름’이므로 호 = 반지름 × 각, 곧 l = rθ입니다. 넓이는 원 전체 πr<sup>2</sup> 가운데 중심각이 차지하는 비율 θ/(2π)만큼입니다 → πr<sup>2</sup> × θ/(2π) = (1/2)r<sup>2</sup>θ입니다. 도 단위 공식에 있던 π/180이 사라진 것은 각을 이미 길이의 비로 쟀기 때문입니다.</p>
 <p>반지름 6, 중심각 60° = π/3이면 l = 6 · π/3 = 2π, S = (1/2) · 36 · π/3 = 6π입니다. (1/2) · r · l = (1/2) · 6 · 2π = 6π로 같습니다. 도 단위로 검산하면 전체 원에서 60/360 = 1/6이므로 호의 길이는 2πr · (1/6) = 2π, 넓이는 πr<sup>2</sup> · (1/6) = 6π입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 1라디안 — 반지름만큼의 호</b><a href="../motion.html#s8">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=8" loading="lazy" allowfullscreen title="1라디안 — 반지름만큼의 호 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
 <div class="warning-box"><strong>함정:</strong> l = rθ, S = (1/2)r<sup>2</sup>θ에 넣는 θ는 라디안입니다. 60을 그대로 넣어 6 × 60 = 360이라고 하면 안 됩니다. 도가 주어지면 π/180을 먼저 곱하세요.</div>
 <div class="study-tip"><strong>TIP:</strong> 넓이 공식 두 개가 같다는 것은 S = (1/2)rl에서 바로 보입니다. 호와 반지름을 알았으면 각을 다시 구하지 않아도 넓이가 나옵니다.</div>
+<p><strong>수능은 이렇게 묻는다</strong> 둘레가 정해진 부채꼴의 넓이 최댓값처럼 이차함수와 섞어 묻습니다. 둘레가 20이면 2r + l = 20 → l = 20 − 2r → S = (1/2)rl = r(10 − r) = −(r − 5)<sup>2</sup> + 25입니다. r = 5일 때 넓이가 최대 25이고, 이때 l = 10, 중심각은 θ = l/r = 2라디안입니다. 둘레에 반지름 두 개가 들어간다는 점을 빼먹지 마세요.</p>
 
-</details><details class="sec"><summary><h2>2. 삼각함수의 정의, 부호, 관계</h2></summary>
+<h2 id="sec-2">2. 삼각함수의 정의, 부호, 관계</h2>
 <p>원점을 중심으로 반지름이 1인 원을 단위원이라고 합니다. 일반각 θ의 동경이 단위원과 만나는 점을 (x, y)라고 하면</p>
 <div class="formula">cos θ = x, &nbsp; sin θ = y, &nbsp; tan θ = y/x (x ≠ 0)</div>
+<p>단위원이 아니어도 됩니다. 동경 위의 점 P(x, y)와 원점 사이의 거리를 r이라 하면 sin θ = y/r, cos θ = x/r, tan θ = y/x입니다. 반지름이 r인 원은 단위원을 r배로 늘린 것이라 비는 그대로이기 때문입니다. P(−3, 4)이면 r = 5이고 sin θ = 4/5, cos θ = −3/5, tan θ = −4/3입니다.</p>
+<p><strong>왜 −1과 1 사이인가</strong> sin θ, cos θ는 단위원 위 점의 좌표입니다 → 단위원 위의 점은 x, y 모두 −1 이상 1 이하입니다 → 그래서 −1 ≤ sin θ ≤ 1, −1 ≤ cos θ ≤ 1입니다. tan θ는 원점과 그 점을 잇는 직선의 기울기 y/x라 범위에 제한이 없습니다.</p>
 <p>tan θ는 만나는 점의 x좌표가 0일 때, 곧 θ = π/2 + nπ일 때 정의되지 않습니다. 단위원 위의 점이므로 항상 다음이 성립합니다.</p>
 <div class="formula">sin<sup>2</sup>θ + cos<sup>2</sup>θ = 1<br>tan θ = sin θ / cos θ (cos θ ≠ 0)<br>1 + tan<sup>2</sup>θ = 1 / cos<sup>2</sup>θ</div>
 <p>마지막 식은 sin<sup>2</sup>θ + cos<sup>2</sup>θ = 1의 양변을 cos<sup>2</sup>θ로 나눈 것입니다. sin θ = 3/5이고 θ가 제2사분면이면 cos θ는 음수입니다. cos<sup>2</sup>θ = 1 − 9/25 = 16/25이므로 cos θ = −4/5, tan θ = (3/5)/(−4/5) = −3/4입니다. 9/25 + 16/25 = 1로 맞습니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>사분면</th><th>sin</th><th>cos</th><th>tan</th></tr></thead><tbody><tr><td data-l="사분면">제1사분면</td><td data-l="sin">+</td><td data-l="cos">+</td><td data-l="tan">+</td></tr><tr><td data-l="사분면">제2사분면</td><td data-l="sin">+</td><td data-l="cos">−</td><td data-l="tan">−</td></tr><tr><td data-l="사분면">제3사분면</td><td data-l="sin">−</td><td data-l="cos">−</td><td data-l="tan">+</td></tr><tr><td data-l="사분면">제4사분면</td><td data-l="sin">−</td><td data-l="cos">+</td><td data-l="tan">−</td></tr></tbody></table></div>
 <p>부호는 y, x, y/x의 부호입니다. 제3사분면은 sin과 cos가 모두 음수라 그 비인 tan만 양수입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 단위원에서 사인 곡선으로</b><a href="../motion.html#s5">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=5" loading="lazy" allowfullscreen title="단위원에서 사인 곡선으로 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p><strong>예로 보면</strong> 크기와 부호를 두 단계로 나눕니다. θ가 제3사분면의 각이고 tan θ = 2이면, 먼저 밑변 1, 높이 2, 빗변 √5인 직각삼각형으로 크기 2/√5를 얻습니다. 제3사분면에서 sin은 음수이므로 sin θ = −2/√5 = −2√5/5, cos θ = −1/√5 = −√5/5입니다. 두 값의 비가 2로 맞고, 제곱의 합도 4/5 + 1/5 = 1입니다.</p>
+<h3>sin θ + cos θ가 주어질 때</h3>
+<p>제곱하면 sin<sup>2</sup>θ + cos<sup>2</sup>θ = 1이 끼어들어 곱이 나옵니다. sin θ + cos θ = 1/2이면 1 + 2 sin θ cos θ = 1/4이므로 sin θ cos θ = −3/8입니다. 곱이 음수이므로 sin θ와 cos θ의 부호가 다릅니다 → θ는 제2사분면이나 제4사분면의 각입니다.</p>
+<p>세제곱의 합도 같은 재료로 만듭니다. sin<sup>3</sup>θ + cos<sup>3</sup>θ = (s + c)<sup>3</sup> − 3sc(s + c) = 1/8 − 3 × (−3/8) × (1/2) = 1/8 + 9/16 = 11/16입니다. 여기서 s = sin θ, c = cos θ입니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 사분면과 삼각함수 값 하나를 주고 다른 값을 묻거나, sin θ + cos θ, sin θ cos θ 가운데 하나를 주고 다른 식의 값을 묻습니다. 크기는 직각삼각형이나 제곱 관계로, 부호는 사분면으로 정하는 두 단계를 섞지 않습니다.</p>
+<div class="warning-box"><strong>함정:</strong> 제곱해서 구한 값은 부호 정보를 잃습니다. cos<sup>2</sup>θ = 16/25에서 cos θ = ±4/5 가운데 무엇인지는 사분면이 정합니다. 또 sin<sup>2</sup>θ는 (sin θ)<sup>2</sup>이지 sin(θ<sup>2</sup>)이 아닙니다.</div>
 <p>값을 구하는 순서는 세 단계입니다. 각을 0 이상 2π 미만으로 만들고, 사분면으로 부호를 정한 뒤, 동경과 x축이 이루는 예각(기준각)의 삼각비를 붙입니다. 210° = 7π/6은 제3사분면이고 기준각은 30°입니다. sin 210° = −1/2, cos 210° = −√3 / 2, tan 210° = (−1/2)/(−√3 / 2) = 1/√3 = √3 / 3입니다. −150°도 같은 동경이므로 값이 같습니다. sin이 홀함수라는 점만으로도 sin(−150°) = −sin 150° = −1/2입니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>θ</th><th>0</th><th>π/6</th><th>π/4</th><th>π/3</th><th>π/2</th></tr></thead><tbody><tr><td data-l="θ">도</td><td data-l="0">0°</td><td data-l="π/6">30°</td><td data-l="π/4">45°</td><td data-l="π/3">60°</td><td data-l="π/2">90°</td></tr><tr><td data-l="θ">sin</td><td data-l="0">0</td><td data-l="π/6">1/2</td><td data-l="π/4">√2/2</td><td data-l="π/3">√3/2</td><td data-l="π/2">1</td></tr><tr><td data-l="θ">cos</td><td data-l="0">1</td><td data-l="π/6">√3/2</td><td data-l="π/4">√2/2</td><td data-l="π/3">1/2</td><td data-l="π/2">0</td></tr><tr><td data-l="θ">tan</td><td data-l="0">0</td><td data-l="π/6">1/√3</td><td data-l="π/4">1</td><td data-l="π/3">√3</td><td data-l="π/2">정의 안 됨</td></tr></tbody></table></div>
 <p>단위원에서 각을 π만큼 돌리면 점 (x, y)는 (−x, −y)가 되고, π − θ는 기준각이 같아 sin의 부호는 유지되고 cos의 부호는 바뀝니다. 이 관계는 덧셈정리를 펼치지 않아도 점에서 읽힙니다. 각의 합을 sin, cos의 곱으로 전개하는 공식은 이 과목에서 쓰지 않습니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>각</th><th>sin</th><th>cos</th><th>tan</th></tr></thead><tbody><tr><td data-l="각">π − θ</td><td data-l="sin">sin θ</td><td data-l="cos">−cos θ</td><td data-l="tan">−tan θ</td></tr><tr><td data-l="각">π + θ</td><td data-l="sin">−sin θ</td><td data-l="cos">−cos θ</td><td data-l="tan">tan θ</td></tr><tr><td data-l="각">2π − θ</td><td data-l="sin">−sin θ</td><td data-l="cos">cos θ</td><td data-l="tan">−tan θ</td></tr><tr><td data-l="각">π/2 − θ</td><td data-l="sin">cos θ</td><td data-l="cos">sin θ</td><td data-l="tan">1/tan θ</td></tr></tbody></table></div>
+<p><strong>왜 그런가</strong> 표는 모두 단위원 위 점의 대칭으로 나옵니다. π − θ의 점은 θ의 점을 y축에 대하여 대칭이동한 것입니다 → x좌표만 부호가 바뀝니다 → cos만 −가 붙습니다. π/2 − θ의 점은 θ의 점을 직선 y = x에 대하여 대칭이동한 것입니다 → x와 y가 맞바뀝니다 → sin과 cos가 서로 바뀝니다.</p>
 <p>표의 마지막 줄에서 tan(π/2 − θ) = 1/tan θ는 tan θ가 0이 아닐 때입니다. θ = 0이면 π/2 − θ = π/2가 되어 탄젠트 자체가 정의되지 않습니다. sin은 원점 대칭(sin(−θ) = −sin θ), cos는 y축 대칭(cos(−θ) = cos θ), tan는 정의되는 곳에서 원점 대칭입니다. y = cos x의 그래프는 y = sin x를 왼쪽으로 π/2만큼 평행이동한 모양입니다. 단위원에서 각을 π/2만큼 더하면 점 (x, y)가 (−y, x)로 가므로 sin(θ + π/2) = cos θ입니다.</p>
 
-</details><details class="sec"><summary><h2>3. 그래프, 주기, 진폭, 평행이동과 최대·최소</h2></summary>
+<h2 id="sec-3">3. 그래프, 주기, 진폭, 평행이동과 최대·최소</h2>
 <p>y = sin x는 원점을 지나고, x = π/2에서 1, x = 3π/2에서 −1이 됩니다. x절편은 nπ입니다. y = cos x는 (0, 1)을 지나고 x절편은 π/2 + nπ입니다. y = tan x는 원점을 지나며 x = π/2 + nπ를 점근선으로 하고, 각 구간에서 증가합니다.</p>
 <div class="formula">sin, cos의 기본 주기: 2π<br>tan의 기본 주기: π</div>
 <p>y = a sin(bx + c) + d (b ≠ 0)를 읽을 때는 괄호를 b로 묶어 b(x − p) 꼴로 만듭니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>읽는 것</th><th>sin, cos</th><th>tan</th></tr></thead><tbody><tr><td data-l="읽는 것">진폭</td><td data-l="sin, cos">|a|</td><td data-l="tan">쓰지 않음(위로·아래로 한없이 감)</td></tr><tr><td data-l="읽는 것">주기</td><td data-l="sin, cos">2π / |b|</td><td data-l="tan">π / |b|</td></tr><tr><td data-l="읽는 것">최댓값</td><td data-l="sin, cos">|a| + d</td><td data-l="tan">없음</td></tr><tr><td data-l="읽는 것">최솟값</td><td data-l="sin, cos">−|a| + d</td><td data-l="tan">없음</td></tr><tr><td data-l="읽는 것">평행이동</td><td data-l="sin, cos">x축 방향 p, y축 방향 d</td><td data-l="tan">점근선도 같이 이동</td></tr></tbody></table></div>
+<p><strong>왜 주기가 2π/|b|인가</strong> sin은 괄호 안이 2π만큼 변할 때 한 번 반복합니다 → y = sin bx는 bx가 2π 변해야 합니다 → x는 2π/|b|만 변하면 됩니다 → 그래서 |b|가 클수록 주기가 짧습니다. 진폭이 |a|인 것은 sin 값 −1 ~ 1이 a배로 늘어나기 때문입니다. d는 그 결과에 통째로 더해져 그래프를 위아래로 옮깁니다.</p>
 <p>y = −2 cos x + 3이면 진폭은 2, 주기는 2π입니다. cos x = −1일 때 y = −2 · (−1) + 3 = 5가 최댓값이고, cos x = 1일 때 y = 1이 최솟값입니다. 최댓값이 되는 한 점은 x = π입니다. a가 음수여도 진폭은 |a|이고, 최댓값은 |a| + d입니다.</p>
 <p>y = 2 sin(2x − π/3) + 1은 2x − π/3 = 2(x − π/6)이므로 오른쪽으로 π/6만큼 이동합니다. 진폭 2, 주기 2π/2 = π, 위로 1입니다. 최댓값은 3, 최솟값은 −1입니다.</p>
 <p>y = sin(x − π/3) + 1은 오른쪽 π/3, 위 1만큼의 이동입니다. 점 (π/3, 1)을 지나고 최댓값 2, 최솟값 0, 주기 2π입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 y = a sin bx + d 읽기</b><a href="../motion.html#s6">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=6" loading="lazy" allowfullscreen title="y = a sin bx + d 읽기 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<div class="warning-box"><strong>함정:</strong> 주기는 x에 곱해진 계수로만 정합니다. y = 3 sin(x/2)의 주기는 2π ÷ (1/2) = 4π입니다. 앞의 3은 진폭이라 주기와 상관없습니다.</div>
+<h3>그래프에서 a, b, d를 거꾸로 찾기</h3>
+<p>최댓값 M과 최솟값 m이 보이면 진폭은 |a| = (M − m)/2, 가운데 줄은 d = (M + m)/2입니다. 이웃한 두 산 사이의 거리가 주기이고, 주기 = 2π/|b|에서 |b|를 구합니다. 최댓값 5, 최솟값 1, 이웃한 산 사이 거리가 π인 사인 곡선이면 |a| = 2, d = 3, |b| = 2입니다. a, b의 부호는 그래프가 원점 근처에서 올라가는지 내려가는지로 정합니다.</p>
+<p>절댓값이 붙으면 x축 아래를 위로 접습니다. y = |sin x|는 골짜기가 산으로 바뀌어 주기가 π가 됩니다. 반면 y = sin |x|는 y축 오른쪽 그래프를 왼쪽에 대칭시킨 것이라 주기함수가 아닙니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 계수가 문자인 함수의 최댓값·최솟값·주기를 조건으로 주고 a, b, d를 구하게 하거나, 그래프 위의 점들로 만든 도형의 넓이를 묻습니다. 산 꼭대기와 x축과 만나는 점은 주기의 1/4 간격으로 놓이므로, 그 간격으로 점을 찍으면 좌표가 빨리 나옵니다.</p>
 <h3>그래프에서 읽는 순서</h3>
 <ol>
 <li>축의 눈금이 도인지 라디안인지 확인합니다. 수능 그래프의 눈금은 π/2, π처럼 라디안입니다.</li>
@@ -157,8 +199,10 @@
 </ol>
 <div class="info-card"><h4>한 주기만 정확히 그리면 나머지가 따라옵니다.</h4><p>sin은 0에서 시작해 1, 0, −1, 0으로 한 주기를 마칩니다. cos는 1에서 시작해 0, −1, 0, 1입니다. 평행이동한 뒤에는 이 다섯 점을 이동량만큼 옮겨 찍으면 개형이 정해집니다.</p></div>
 
-</details><details class="sec"><summary><h2>4. 삼각방정식과 부등식</h2></summary>
+<h2 id="sec-4">4. 삼각방정식과 부등식</h2>
 <p>sin x = k는 |k| &gt; 1이면 해가 없고, |k| = 1이면 한 주기에 한 번, |k| &lt; 1이면 한 주기에 두 번 만납니다. cos도 같습니다. tan x = k는 점근선 사이의 각 구간마다 정확히 한 번 만납니다. k가 어떤 실수여도 됩니다.</p>
+<p><strong>왜 개수가 그렇게 되는가</strong> sin x = k의 해는 곡선 y = sin x와 수평선 y = k의 교점의 x좌표입니다 → 한 주기의 곡선은 −1과 1 사이를 한 번 올라갔다 한 번 내려옵니다 → |k| &lt; 1인 수평선은 오르막과 내리막에서 한 번씩, 모두 두 번 만납니다 → 꼭대기 높이(|k| = 1)에서는 한 점에서만 닿고, 그보다 높으면 만나지 않습니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 sin x = k의 해 — 수평선과 만나는 점 세기</b><a href="../motion.html#s9">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=9" loading="lazy" allowfullscreen title="sin x = k의 해 — 수평선과 만나는 점 세기 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
 <div class="formula">sin x = sin α ⇒ x = nπ + (−1)<sup>n</sup> α<br>cos x = cos α ⇒ x = 2nπ ± α<br>tan x = tan α ⇒ x = nπ + α</div>
 <p>0 ≤ x &lt; 2π에서 sin x = √3 / 2이면 x = π/3, 2π/3입니다. (참고 — 일반해는 현행 교육과정 밖이라 수능은 범위가 주어진 해만 묻습니다.) 일반해는 x = nπ + (−1)<sup>n</sup>(π/3)입니다. n = 0이면 π/3, n = 1이면 π − π/3 = 2π/3, n = 2이면 2π + π/3으로 이어집니다.</p>
 <p>cos x = −1/2이면 0 ≤ x &lt; 2π에서 x = 2π/3, 4π/3이고, 일반해는 x = 2nπ ± 2π/3입니다. tan x = 1이면 x = π/4, 5π/4이고, 일반해는 x = nπ + π/4입니다. 5π/4 = π + π/4이므로 주기를 π로 더하면 됩니다. 3π/4는 tan가 −1인 각이라 넣으면 안 됩니다.</p>
@@ -166,25 +210,41 @@
 <p>부등식은 그 구간의 그래프에 수평선 y = k를 그어, 곡선이 직선 위에 있는 구간을 읽습니다. 등호가 있으면 교점을 포함하고, 없으면 뺍니다.</p>
 <p>0 ≤ x &lt; 2π에서 sin x ≥ 1/2인 구간은 π/6 ≤ x ≤ 5π/6입니다. cos x &lt; −1/2이면, cos x = −1/2인 점이 2π/3과 4π/3이므로 2π/3 &lt; x &lt; 4π/3입니다. x = π에서 cos x = −1로 참이고, x = 2π/3에서는 등호라서 부등호가 순수하게 작다면 포함하지 않습니다.</p>
 <div class="warning-box"><strong>함정:</strong> 일반해를 쓸 때 sin의 주기를 2π로만 더하면, π − α 쪽 해가 빠집니다. sin은 nπ + (−1)<sup>n</sup> α, tan은 주기가 π입니다. 또 해의 범위를 구할 때 t = 2x처럼 치환했다면 t의 범위가 두 배가 됩니다.</div>
+<h3>sin x에 대한 이차방정식</h3>
+<p>sin<sup>2</sup>x + cos<sup>2</sup>x = 1로 한 종류의 함수만 남기고, 그 함수를 t로 둡니다. 2cos<sup>2</sup>x + 3 sin x − 3 = 0이면 cos<sup>2</sup>x = 1 − sin<sup>2</sup>x를 넣어 −2sin<sup>2</sup>x + 3 sin x − 1 = 0, 곧 2t<sup>2</sup> − 3t + 1 = 0 (t = sin x)입니다.</p>
+<p>(2t − 1)(t − 1) = 0에서 t = 1/2 또는 t = 1입니다. t = sin x는 −1 이상 1 이하여야 하는데 둘 다 그 안에 있습니다. 0 ≤ x &lt; 2π에서 sin x = 1/2은 π/6, 5π/6, sin x = 1은 π/2이므로 해는 3개입니다. x = π/2를 넣으면 0 + 3 − 3 = 0으로 맞습니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 해의 값보다 해의 개수나 해의 합을 묻는 일이 많습니다. 0 &lt; k &lt; 1이면 0 ≤ x &lt; 2π에서 sin x = k의 두 해는 α와 π − α입니다. 둘은 x = π/2에 대하여 대칭이라 합이 항상 π입니다. 해를 하나하나 구하지 않고 대칭으로 합을 냅니다.</p>
+<div class="warning-box"><strong>함정:</strong> t = sin x로 치환한 뒤 t의 범위(−1 ≤ t ≤ 1)를 확인하지 않으면 해가 없는 t까지 세게 됩니다. 예를 들어 t = 2가 나오면 버립니다.</div>
 
-</details><details class="sec"><summary><h2>5. 사인법칙, 코사인법칙, 넓이와 외접원</h2></summary>
+<h2 id="sec-5">5. 사인법칙, 코사인법칙, 넓이와 외접원</h2>
 <p>삼각형 ABC에서 각 A, B, C의 마주 보는 변을 a, b, c라고 하고, 외접원의 반지름을 R이라고 합니다.</p>
 <div class="formula">a / sin A = b / sin B = c / sin C = 2R<br>a<sup>2</sup> = b<sup>2</sup> + c<sup>2</sup> − 2bc cos A<br>cos A = (b<sup>2</sup> + c<sup>2</sup> − a<sup>2</sup>) / (2bc)<br>S = (1/2)bc sin A</div>
 <p>넓이에서 두 변은 그 끼인각을 사이에 둔 변입니다. 각 C를 쓸 때는 S = (1/2)ab sin C입니다. sin은 둔각에서도 양수이므로, 각이 둔각이어도 넓이 공식의 sin 값 자체는 양수로 넣습니다.</p>
+<p><strong>왜 사인법칙인가</strong> 외접원에서 B를 지나는 지름 BA′을 긋습니다. 같은 호 BC에 대한 원주각이므로 ∠A′ = ∠A입니다(A가 둔각이면 ∠A′ = 180° − A이고 sin 값은 같습니다). 지름에 대한 원주각은 90°라서 삼각형 A′BC는 ∠C가 직각인 직각삼각형입니다 → BC = BA′ × sin A′ → a = 2R sin A입니다. 세 각 모두 같은 원을 쓰므로 세 비가 모두 2R로 같습니다.</p>
+<p><strong>왜 코사인법칙인가</strong> A를 원점, AB를 x축 위에 두면 B(c, 0), C(b cos A, b sin A)입니다. 두 점 사이의 거리를 구하면 a<sup>2</sup> = (b cos A − c)<sup>2</sup> + (b sin A)<sup>2</sup> = b<sup>2</sup>(cos<sup>2</sup>A + sin<sup>2</sup>A) − 2bc cos A + c<sup>2</sup> = b<sup>2</sup> + c<sup>2</sup> − 2bc cos A입니다. A = 90°이면 cos A = 0이라 피타고라스 정리가 됩니다. 코사인법칙은 피타고라스 정리에 각의 보정 −2bc cos A를 붙인 식입니다.</p>
 <p>A = 30°, B = 60°, C = 90°, a = 3이면 a / sin A = 3 / (1/2) = 6 = 2R이므로 R = 3입니다. b = 6 sin 60° = 6 · √3 / 2 = 3√3, c = 6 sin 90° = 6입니다. 3<sup>2</sup> + (3√3)<sup>2</sup> = 9 + 27 = 36 = 6<sup>2</sup>이라 피타고라스 정리와도 맞습니다. 직각삼각형의 외심은 빗변의 중점이므로 R은 빗변의 절반인 3입니다. 넓이 S = (1/2) · 3 · 3√3 · sin 90° = 9√3 / 2입니다.</p>
 <p>코사인법칙에서 cos A의 부호가 각의 종류를 정합니다. a<sup>2</sup>이 b<sup>2</sup> + c<sup>2</sup>보다 작으면 예각, 같으면 직각, 크면 둔각입니다. a = 4, b = 3, c = 2이면 가장 긴 변은 a입니다.</p>
 <div class="formula">cos A = (9 + 4 − 16) / (2 · 3 · 2) = −3/12 = −1/4</div>
 <p>cos A &lt; 0이므로 각 A는 둔각입니다. sin A = √(1 − (−1/4)<sup>2</sup>) = √(15/16) = √15 / 4입니다. 둔각의 사인은 양수입니다. 넓이 S = (1/2) · 3 · 2 · √15 / 4 = 3√15 / 4입니다. R = a / (2 sin A) = 4 / (2 · √15 / 4) = 8/√15 = 8√15 / 15입니다. 검산으로 S = abc / (4R)을 쓰면, a = 2R sin A를 S = (1/2)bc sin A에 넣은 식입니다. 4 · 3 · 2 / (4 · 8/√15) = 24 · √15 / 32 = 3√15 / 4로 넓이와 같습니다.</p>
 <div class="info-card"><h4>abc / (4R)은 외운 식보다 유도가 안전합니다.</h4><p>사인법칙에서 sin A = a / (2R)입니다. 이것을 S = (1/2)bc sin A에 넣으면 S = abc / (4R)이 됩니다. 두 식으로 같은 넓이가 나오면 계산이 맞은 것입니다.</p></div>
+<p><strong>수능은 이렇게 묻는다</strong> 원에 내접하는 삼각형·사각형 그림에서 외접원의 반지름, 선분의 길이, 넓이를 차례로 구하게 합니다. 한 단계에서 구한 값을 다음 단계의 법칙에 넣으므로, 단계마다 ‘지금 주어진 것이 변인지 각인지, 끼인각인지’를 다시 확인합니다.</p>
+<div class="warning-box"><strong>함정:</strong> 사인법칙의 비는 지름 2R이지 반지름 R이 아닙니다. a / sin A = 3 / (1/2) = 6이면 R = 3입니다.</div>
 
-</details><details class="sec"><summary><h2>6. 법칙을 고르는 법, 그래프의 교점 개수</h2></summary>
+<h2 id="sec-6">6. 법칙을 고르는 법, 그래프의 교점 개수</h2>
 <p>삼각형 문제는 주어진 자료가 무엇인지로 법칙이 결정됩니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>주어진 것</th><th>고르는 법칙</th><th>주의</th></tr></thead><tbody><tr><td data-l="주어진 것">두 각과 한 변</td><td data-l="고르는 법칙">사인법칙</td><td data-l="주의">나머지 각은 180°에서 뺍니다</td></tr><tr><td data-l="주어진 것">두 변과 끼인각</td><td data-l="고르는 법칙">코사인법칙으로 마주 보는 변, 넓이는 (1/2)bc sin A</td><td data-l="주의">끼인각의 sin으로 넓이</td></tr><tr><td data-l="주어진 것">세 변</td><td data-l="고르는 법칙">코사인법칙으로 각</td><td data-l="주의">가장 긴 변의 대각이 둔각인지 cos의 부호로 판단</td></tr><tr><td data-l="주어진 것">두 변과 끼인각이 아닌 각</td><td data-l="고르는 법칙">사인법칙</td><td data-l="주의">마주 보는 각이 예각·둔각 두 가지일 수 있음</td></tr></tbody></table></div>
+<figure class="vw-mo"><figcaption><b>🎬 사인법칙 vs 코사인법칙</b><a href="../motion.html#s7">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=7" loading="lazy" allowfullscreen title="사인법칙 vs 코사인법칙 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
 <p>마지막 경우는 한 각 A와 그 마주 보는 변 a, 그리고 다른 변 b가 주어진 상황입니다. sin B = b sin A / a를 구한 뒤 B와 180° − B를 둘 다 검사합니다. 각의 합이 180°를 넘으면 그 후보는 버립니다.</p>
 <p>A = 30°, a = √2, b = 2이면 sin B = 2 · sin 30° / √2 = 2 · (1/2) / √2 = 1/√2입니다. 따라서 B = 45° 또는 B = 135°입니다. B = 45°이면 C = 105°, B = 135°이면 C = 15°로 둘 다 삼각형이 됩니다. 각 A가 예각이고, 변 a가 b sin A = 1보다 크면서 b = 2보다 작기 때문입니다. 해가 하나뿐이라고 단정하면 하나가 빠집니다.</p>
+<h3>원에 내접하는 사각형</h3>
+<p>원에 내접하는 사각형은 마주 보는 두 각의 합이 180°입니다. 그래서 cos C = −cos A, sin C = sin A입니다. 대각선 BD를 두 삼각형의 공통 변으로 놓고 코사인법칙을 두 번 쓰면 각이 나옵니다.</p>
+<p>AB = 1, AD = 2, CB = 2, CD = 3이라 해 봅니다(예시). 삼각형 ABD에서 BD<sup>2</sup> = 1 + 4 − 4 cos A입니다. 삼각형 CBD에서 BD<sup>2</sup> = 4 + 9 − 12 cos C = 13 + 12 cos A입니다. 5 − 4 cos A = 13 + 12 cos A에서 cos A = −1/2이므로 A = 120°, C = 60°입니다.</p>
+<p>BD<sup>2</sup> = 5 + 2 = 7, BD = √7입니다. 삼각형 CBD로 검산하면 13 − 12 × (1/2) = 7로 같습니다. 사각형의 외접원은 삼각형 ABD의 외접원과 같으므로 2R = √7 / sin 120° = 2√7/√3, R = √21/3입니다.</p>
+<div class="warning-box"><strong>함정:</strong> 원에 내접하는 사각형에서 마주 보는 각의 cos를 같다고 두면 안 됩니다. 합이 180°이므로 sin은 같고 cos는 부호만 반대입니다.</div>
 <p>그래프의 교점 개수는 한 주기 안의 횟수에, 주어진 구간에 주기가 몇 번 들어가는지를 곱합니다. 0 ≤ x &lt; 2π에서 y = cos x와 y = 1/2의 교점은 x = π/3, 5π/3로 2개입니다. 같은 구간에서 y = sin 2x와 y = 1/2의 교점은 앞 절에서 센 4개입니다. |sin 2x| = 1/2처럼 절댓값이 붙으면 sin 2x = 1/2과 sin 2x = −1/2를 따로 세어 8개가 됩니다. t = 2x의 범위가 0 이상 4π 미만이고, 그 안에 각 방정식의 해가 4개씩이기 때문입니다.</p>
-<div class="study-tip"><strong>TIP:</strong> 도형 문항은 그림에 주어진 각과 변을 표시한 뒤, 끼인각이 있으면 코사인, 마주 보는 각과 변의 쌍이 있으면 사인으로 시작합니다. 그래프 문항은 주기를 먼저 구하고, 그 주기 칸 안에 수평선이 곡선을 몇 번 지나는지 센 다음 칸 수를 곱합니다.</div></details>
-<div class="nms-stepband"><b>③ 확인하기</b><span>조건이 바뀐 문제로 확인 — 막히면 가장 쉬운 문제부터</span></div>
+<p>tan는 점근선으로 나뉜 조각마다 셉니다. 0 ≤ x &lt; 2π에서 y = tan x와 y = 1의 교점은 π/4, 5π/4의 2개입니다. 점근선 x = π/2, 3π/2가 구간을 세 조각으로 나누지만, 마지막 조각 (3π/2, 2π)에서는 tan x가 음수라 1과 만나지 않습니다. 첫 조각과 마지막 조각을 합쳐야 한 주기가 됩니다.</p>
+<div class="study-tip"><strong>TIP:</strong> 도형 문항은 그림에 주어진 각과 변을 표시한 뒤, 끼인각이 있으면 코사인, 마주 보는 각과 변의 쌍이 있으면 사인으로 시작합니다. 그래프 문항은 주기를 먼저 구하고, 그 주기 칸 안에 수평선이 곡선을 몇 번 지나는지 센 다음 칸 수를 곱합니다.</div>
+</div>
 <h2>자주 나오는 함정</h2><div class="trap-list"><ul>
 <li><strong>호도법 공식에 도 단위 각을 그대로 넣는</strong> 경우. l = rθ의 θ는 라디안입니다.</li>
 <li><strong>sin과 tan의 주기를 둘 다 2π</strong>로 두는 경우. tan의 주기는 π입니다.</li>
@@ -194,20 +254,11 @@
 <li><strong>끼인각이 아닌 두 변과 한 각에서 예각 해만</strong> 답으로 쓰는 경우. 180°에서 그 각을 뺀 값도 각의 합을 통과하면 답입니다.</li>
 <li><strong>둔각의 sin을 음수</strong>로 넣어 넓이가 음수가 되는 경우. 넓이 공식의 sin은 양수입니다.</li>
 <li><strong>sin x = 2처럼 |k| &gt; 1인 방정식에 해가 있다</strong>고 보는 경우. 사인·코사인의 범위는 −1 이상 1 이하입니다.</li>
+<li><strong>sin θ + cos θ를 제곱하고 2 sin θ cos θ를 빠뜨리는</strong> 경우. (s + c)<sup>2</sup> = 1 + 2sc입니다.</li>
+<li><strong>원에 내접하는 사각형에서 마주 보는 각의 cos를 같게</strong> 두는 경우. 두 각의 합이 180°라 cos C = −cos A입니다.</li>
+<li><strong>y = 3 sin(x/2)의 주기를 π나 2π/3로</strong> 쓰는 경우. 주기는 x의 계수로만 정해 2π ÷ (1/2) = 4π입니다.</li>
 </ul></div>
-<h2 id="examples">대표 예제</h2><p>눌러서 풀이를 펼치세요.</p><details class="example"><summary>반지름이 10이고 중심각이 2라디안인 부채꼴의 호의 길이와 넓이를 구하시오.</summary><div class="example-sol"><p>각이 이미 라디안이므로 공식에 바로 넣습니다.</p><p>l = rθ = 10 × 2 = <strong>20</strong>.</p><p>S = (1/2)r<sup>2</sup>θ = (1/2) × 100 × 2 = <strong>100</strong>.</p><p>검산: (1/2)rl = (1/2) × 10 × 20 = 100. 도를 360으로 나누는 식은 쓰지 않습니다.</p></div></details><details class="example"><summary>sin θ = 3/5이고 θ가 제2사분면의 각일 때 cos θ와 tan θ를 구하시오.</summary><div class="example-sol"><p>sin<sup>2</sup>θ + cos<sup>2</sup>θ = 1에서 cos<sup>2</sup>θ = 1 − 9/25 = 16/25입니다.</p><p>제2사분면이므로 cos θ &lt; 0. 따라서 cos θ = <strong>−4/5</strong>.</p><p>tan θ = sin θ / cos θ = (3/5) / (−4/5) = <strong>−3/4</strong>.</p><p>9/25 + 16/25 = 1로 맞습니다.</p></div></details><details class="example"><summary>0 ≤ x &lt; 2π에서 방정식 sin 2x = 1/2의 해를 모두 구하고 개수를 말하시오.</summary><div class="example-sol"><p>t = 2x로 두면 0 ≤ t &lt; 4π이고 sin t = 1/2입니다.</p><p>t = π/6, 5π/6, 13π/6, 17π/6.</p><p>x = t/2이므로 x = <strong>π/12, 5π/12, 13π/12, 17π/12</strong>의 4개입니다.</p><p>양의 정수 b = 2이고 |k| &lt; 1이므로 해의 개수 2b = 4와 일치합니다.</p></div></details><details class="example"><summary>두 변의 길이가 5, 7이고 그 끼인각이 60°일 때, 끼인각의 마주 보는 변의 길이, 삼각형의 넓이, 외접원의 반지름을 구하시오.</summary><div class="example-sol"><p>a<sup>2</sup> = 5<sup>2</sup> + 7<sup>2</sup> − 2 · 5 · 7 · cos 60° = 25 + 49 − 70 · (1/2) = 74 − 35 = 39.</p><p>마주 보는 변은 <strong>√39</strong>입니다.</p><p>S = (1/2) · 5 · 7 · sin 60° = (35/2) · (√3 / 2) = <strong>35√3 / 4</strong>.</p><p>2R = a / sin A이므로 R = √39 / (2 · √3 / 2) = √39 / √3 = <strong>√13</strong>.</p><p>검산: abc / (4R) = 5 · 7 · √39 / (4√13) = 35√3 / 4. 넓이와 같습니다.</p></div></details>
-<h2>난이도별 한 줄 정리</h2>
-<div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">쉬움</button>
-  <button class="difficulty-tab" data-target="hard">고급</button>
-</div>
-<div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">쉬움</span>
-<h3>한 줄</h3><p>단위원에서 가로좌표가 코사인, 세로좌표가 사인입니다. 사인은 한 바퀴(2π)마다, 탄젠트는 반 바퀴(π)마다 같은 모양이 반복됩니다. 삼각형은 마주 보는 쌍이 보이면 사인, 끼인각이 보이면 코사인입니다.</p><ul><li>부채꼴 공식의 각은 라디안입니다.</li><li>최댓값은 진폭의 절댓값에 위아래 이동을 더한 값입니다.</li><li>넓이 (1/2)ab sin C에서 sin은 둔각이어도 양수입니다.</li></ul>
-</div>
-<div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">고급</span>
-<p>그래프 문항은 주기를 구한 뒤 한 주기 칸에 수평선이 몇 번 닿는지 세고, 구간에 칸이 몇 개인지 곱합니다. 치환 t = bx를 했으면 t의 범위를 먼저 늘려 적습니다. 방정식의 일반해는 sin, cos, tan의 주기 공식을 섞지 않고 함수마다 따로 씁니다.</p><p>도형 문항은 (1) 그림에 변·각 표시 (2) 끼인각이면 코사인, 마주 보는 쌍이면 사인 (3) 끼인각이 아닌 경우에는 예각·둔각 두 후보를 각의 합으로 검사 (4) 넓이와 R을 서로 다른 식으로 한 번 더 계산해 검산하는 순서입니다.</p>
+<h2 id="examples">대표 예제</h2><p>눌러서 풀이를 펼치세요.</p><details class="example"><summary>반지름이 10이고 중심각이 2라디안인 부채꼴의 호의 길이와 넓이를 구하시오.</summary><div class="example-sol"><p>각이 이미 라디안이므로 공식에 바로 넣습니다.</p><p>l = rθ = 10 × 2 = <strong>20</strong>.</p><p>S = (1/2)r<sup>2</sup>θ = (1/2) × 100 × 2 = <strong>100</strong>.</p><p>검산: (1/2)rl = (1/2) × 10 × 20 = 100. 도를 360으로 나누는 식은 쓰지 않습니다.</p></div></details><details class="example"><summary>sin θ = 3/5이고 θ가 제2사분면의 각일 때 cos θ와 tan θ를 구하시오.</summary><div class="example-sol"><p>sin<sup>2</sup>θ + cos<sup>2</sup>θ = 1에서 cos<sup>2</sup>θ = 1 − 9/25 = 16/25입니다.</p><p>제2사분면이므로 cos θ &lt; 0. 따라서 cos θ = <strong>−4/5</strong>.</p><p>tan θ = sin θ / cos θ = (3/5) / (−4/5) = <strong>−3/4</strong>.</p><p>9/25 + 16/25 = 1로 맞습니다.</p></div></details><details class="example"><summary>0 ≤ x &lt; 2π에서 방정식 sin 2x = 1/2의 해를 모두 구하고 개수를 말하시오.</summary><div class="example-sol"><p>t = 2x로 두면 0 ≤ t &lt; 4π이고 sin t = 1/2입니다.</p><p>t = π/6, 5π/6, 13π/6, 17π/6.</p><p>x = t/2이므로 x = <strong>π/12, 5π/12, 13π/12, 17π/12</strong>의 4개입니다.</p><p>양의 정수 b = 2이고 |k| &lt; 1이므로 해의 개수 2b = 4와 일치합니다.</p></div></details><details class="example"><summary>두 변의 길이가 5, 7이고 그 끼인각이 60°일 때, 끼인각의 마주 보는 변의 길이, 삼각형의 넓이, 외접원의 반지름을 구하시오.</summary><div class="example-sol"><p>a<sup>2</sup> = 5<sup>2</sup> + 7<sup>2</sup> − 2 · 5 · 7 · cos 60° = 25 + 49 − 70 · (1/2) = 74 − 35 = 39.</p><p>마주 보는 변은 <strong>√39</strong>입니다.</p><p>S = (1/2) · 5 · 7 · sin 60° = (35/2) · (√3 / 2) = <strong>35√3 / 4</strong>.</p><p>2R = a / sin A이므로 R = √39 / (2 · √3 / 2) = √39 / √3 = <strong>√13</strong>.</p><p>검산: abc / (4R) = 5 · 7 · √39 / (4√13) = 35√3 / 4. 넓이와 같습니다.</p></div></details><details class="example"><summary>0 ≤ x &lt; 2π에서 방정식 2sin<sup>2</sup>x − sin x − 1 = 0의 해를 모두 구하고, 해의 합을 구하시오.</summary><div class="example-sol"><p>t = sin x로 두면 2t<sup>2</sup> − t − 1 = 0, (2t + 1)(t − 1) = 0입니다. t = 1 또는 t = −1/2이고 둘 다 −1 이상 1 이하입니다.</p><p>sin x = 1이면 x = π/2입니다. sin x = −1/2이면 제3·4사분면에서 x = 7π/6, 11π/6입니다.</p><p>해는 <strong>π/2, 7π/6, 11π/6</strong>의 3개이고, 합은 3π/6 + 7π/6 + 11π/6 = 21π/6 = <strong>7π/2</strong>입니다.</p><p>검산: x = 7π/6이면 2 × 1/4 − (−1/2) − 1 = 0입니다.</p></div></details><details class="example"><summary>삼각형 ABC에서 a = 7, b = 5, c = 3일 때 각 A의 크기, 넓이, 외접원의 반지름을 구하시오.</summary><div class="example-sol"><p>세 변이 주어졌으므로 코사인법칙으로 각을 구합니다. cos A = (25 + 9 − 49) / (2 · 5 · 3) = −15/30 = −1/2이므로 <strong>A = 120°</strong>입니다. 가장 긴 변의 대각이 둔각입니다.</p><p>넓이 S = (1/2) · 5 · 3 · sin 120° = (15/2) · (√3/2) = <strong>15√3/4</strong>입니다.</p><p>2R = a / sin A = 7 / (√3/2) = 14/√3이므로 R = 7/√3 = <strong>7√3/3</strong>입니다.</p><p>검산: abc / (4R) = 105 / (4 · 7/√3) = 105√3/28 = 15√3/4로 넓이와 같습니다.</p></div></details>
 </div>
 <h2>직접 해보기</h2>
 <p>삼각함수의 개념과 공식을 짝지으세요.</p>
@@ -217,8 +268,8 @@
 <p>이 파트 핵심만 고르세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7c3aed","questions":[{"q":"60°를 라디안으로 바꾸면?","choices":["π/6","π/3","π/4","π/2"],"answer":1},{"q":"반지름 2, 중심각 π/3인 부채꼴의 호의 길이는?","choices":["2π/3","π/3","π","4π/3"],"answer":0},{"q":"0 이상 2π 미만에서 cos x = 0인 해는 몇 개인가?","choices":["1개","3개","4개","2개"],"answer":3},{"q":"삼각형에서 a/sin A와 같은 값은?","choices":["R","R/2","2R","πR"],"answer":2},{"q":"두 변의 길이가 모두 2이고 끼인각이 60°일 때, 마주 보는 변의 제곱은?","choices":["2","4","6","8"],"answer":1}]};</script>
-<h2>이 파트 기출 풀어보기</h2>
-<p>수능 수학 전 시험지에서 이 파트로 분류된 <strong>57문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
+<h2>이 파트 문제 풀어보기</h2>
+<p>수능 수학 시험지에서 이 파트로 분류된 <strong>57문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
 <p><a class="cta" href="../practice.html#part:a2">📝 삼각함수 모아 풀기 →</a></p>
 <div class="nms-stepband"><b>④ 마무리</b><span>공부 끝 5분 — 말로 설명하고, 오답 한 줄을 남기고, 끝내기 체크</span></div>
 <section class="nms nms-end" data-nms>

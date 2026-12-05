@@ -17,6 +17,7 @@ export const partFile = (u) => UNITS[u].file;
 const EXTRA_CSS = `
 .pl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-4px 0 0}
 .pll{font-family:var(--fm);font-size:12px;color:var(--dim);margin-right:2px}
+.embed .pl{display:none}
 .pl a{font-family:var(--fm);font-size:12px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;color:var(--muted);text-decoration:none;transition:all .25s}
 .pl a:hover{border-color:var(--c,var(--acc));color:var(--c,var(--acc))}
 .pl a[aria-current="page"]{background:var(--c,var(--acc));border-color:var(--c,var(--acc));color:var(--bg)}

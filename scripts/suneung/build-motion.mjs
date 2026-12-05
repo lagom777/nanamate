@@ -15,17 +15,17 @@ export const MOTION = {
     units: [u("Ⅰ", "생명과학의 이해", "#7BE07F"), u("Ⅱ", "사람의 물질대사", "#F4B544"), u("Ⅲ", "항상성과 몸의 조절", "#4FD1E8"), u("Ⅳ", "유전", "#FF7A8A"), u("Ⅴ", "생태계와 상호 작용", "#B69CFF")],
   },
   korean: {
-    folder: "aboutSuneungKorean", name: "국어", scenes: "korean-scenes.js", intro: "#F4B544",
+    folder: "aboutSuneungKorean", name: "국어", scenes: ["korean-scenes.js", "korean-scenes-2.js", "korean-scenes-3.js"], sort: true, intro: "#F4B544",
     footer: "수능 국어 범위 기준 · 그림 속 예시는 개념 설명용으로 새로 만든 것",
     units: [u("Ⅰ", "현대시", "#F4B544"), u("Ⅱ", "현대 소설", "#FF7A8A"), u("Ⅲ", "고전 시가", "#7BE07F"), u("Ⅳ", "고전 산문·극·수필", "#B69CFF"), u("Ⅴ", "독서·문법", "#4FD1E8")],
   },
   math: {
-    folder: "aboutSuneungMath", name: "수학", scenes: "math-scenes.js", intro: "#B69CFF",
-    footer: "대수·미적분Ⅰ 범위 기준 · 그림 속 수치는 개념 설명용 예시값",
-    units: [u("Ⅰ", "대수", "#F4B544"), u("Ⅱ", "미적분Ⅰ", "#4FD1E8")],
+    folder: "aboutSuneungMath", name: "수학", scenes: ["math-scenes.js", "math-scenes-2.js", "math-scenes-3.js", "math-scenes-4.js"], sort: true, intro: "#B69CFF",
+    footer: "대수·미적분Ⅰ·확률과 통계 범위 기준 · 그림 속 수치는 개념 설명용 예시값",
+    units: [u("Ⅰ", "대수", "#F4B544"), u("Ⅱ", "미적분Ⅰ", "#4FD1E8"), u("Ⅲ", "확률과 통계", "#7BE07F")],
   },
   english: {
-    folder: "aboutSuneungEnglish", name: "영어", scenes: "english-scenes.js", intro: "#4FD1E8",
+    folder: "aboutSuneungEnglish", name: "영어", scenes: ["english-scenes.js", "english-scenes-2.js", "english-scenes-3.js"], sort: true, intro: "#4FD1E8",
     footer: "수능 영어 범위 기준 · 그림 속 영어 문장은 개념 설명용으로 새로 만든 것",
     units: [u("Ⅰ", "듣기", "#4FD1E8"), u("Ⅱ", "대의·세부", "#F4B544"), u("Ⅲ", "어법·어휘", "#7BE07F"), u("Ⅳ", "빈칸·간접 쓰기", "#FF7A8A"), u("Ⅴ", "장문", "#B69CFF")],
   },
@@ -55,10 +55,11 @@ const scenesSrc = (key, files) => {
   for (const src of srcs) {
     const parts = src.split(/(?=^\/\* ───────── )/m);
     if (!/^\/\* ───────── /.test(parts[0])) pre.push(parts.shift());
-    for (const b of parts) blocks.push({ b, f: (b.match(/file:'([^']*)'/) || [])[1] || "" });
+    for (const b of parts) blocks.push({ b, f: (b.match(/file:'([^']*)'/) || [])[1] || "", u: +((b.match(/S\.push\(\{u:(-?\d+)/) || [])[1] ?? -1) });
   }
   blocks.forEach((x, i) => (x.i = i));
-  blocks.sort((a, b) => (a.f < b.f ? -1 : a.f > b.f ? 1 : a.i - b.i));
+  // 단원(u) → 장 파일 → 원래 순서. 국어처럼 장 번호와 단원 순서가 다른 과목도 단원 묶음이 흐트러지지 않는다
+  blocks.sort((a, b) => a.u - b.u || (a.f < b.f ? -1 : a.f > b.f ? 1 : a.i - b.i));
   return pre.join("\n") + "\n" + blocks.map((x) => x.b).join("");
 };
 

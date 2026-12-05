@@ -181,15 +181,18 @@ function chapterViews(spec, c, i) {
   const extra = [c.headExtra, s && s.player ? playerHead(s.player) : "",
     `<script>try{document.documentElement.classList.add(localStorage.getItem('nm:view')==='sum'?'vw-sum':'vw-full')}catch(e){document.documentElement.classList.add('vw-full')}</script>`,
     `<link rel="stylesheet" href="../../shared/views.css">\n<script defer src="../../shared/views.js"></script>`].filter(Boolean).join("\n");
+  const lc = logicCard(spec, c);
   const sum = `<div class="vw-s">
 ${s ? `${shortCard(s)}${s.mem ? `\n${memCard(s.mem)}` : ""}` : ""}
+${lc ? (s ? `<details class="nmq-more"><summary>🧭 논리형 틀 자세히<span>하나만 고른다면 · 왜 사슬 · 함정</span></summary>\n${lc}</details>` : lc) : ""}
+${spec.summary ? `<p><a class="cta sm" href="../summary.html#p${i + 1}">📌 이 파트 한눈에 요약 →</a></p>` : ""}
 ${spec.maps && spec.maps[i] ? `<details class="mg-wrap" open><summary>📌 이 파트 한눈에 요약 맵</summary>${mapOf(spec, i)}</details>` : ""}
 <h2>한 줄 정리</h2>
 <div class="vw-easy">${c.easy}</div>
 <h3>풀이 순서 · 한 걸음 더</h3>
 <div class="vw-hard">${c.hard}</div>
 ${traps}
-${mo.length ? `<h2>모션으로 한 번에</h2><p>이 파트의 움직이는 그림 ${mo.length}개를 이어서 봅니다. 절마다 자세한 설명과 함께 보려면 위의 <b>📖 전체 보기</b>로 바꾸세요.</p>\n${moEmbed(mo.map(([n]) => n), c.title)}` : ""}
+${mo.length ? `<h2>모션으로 한 번에</h2><p>이 파트의 움직이는 그림 ${mo.length}개를 이어서 봅니다. 절마다 자세한 설명과 함께 보려면 위의 <b>📖 전체 보기</b>로 바꾸세요.</p>\n${moEmbed(mo.map(([n]) => n), c.title)}${c.motionPage || c.mapLink ? `\n<p>${c.motionPage ? `<a class="cta" href="../motion/${c.motionPage}">▶ 이 파트 모션 전체 재생</a>` : ""}${c.mapLink ? ` <a class="cta sm" href="../${c.mapLink}">🗺️ 영토 변화 지도</a>` : ""}</p>` : ""}` : ""}
 <p class="vw-next"><button type="button" class="cta" data-vw-go="full">📖 전체 보기로 자세히 공부하기 →</button></p>
 </div>`;
   const full = `<div class="vw-f">
@@ -213,6 +216,7 @@ ${sum}
 ${full}
 ${games(spec, c, i)}
 ${practice}
+${styleEnd(spec, c)}
 ${nav}
 </main></div>
 </body></html>`;
@@ -451,14 +455,19 @@ export const playerHead = (name, up = "../") => `<link rel="stylesheet" href="${
 <script defer src="${up}../shared/players/${name}.js"></script>
 <script defer src="${up}../shared/player.js"></script>`;
 
+function logicCard(spec, c) {
+  const d = spec.styles && spec.styles.chapters[c.file];
+  return d ? `<section class="nms" data-nms>
+<div class="nms-top"><b>🧭 논리형으로 이 파트 공부하기</b><span class="nms-top-r"><button type="button" class="nms-timer-btn" data-timer>⏱ 50분 집중</button><a href="../study-style.html">논리형 공부법 전체 →</a></span></div>
+${logicBlock(d.logic, { ex: c.examples ? "#examples" : null, full: true, explain: false })}
+</section>` : "";
+}
+
 export function styleCard(spec, c) {
   const d = spec.styles && spec.styles.chapters[c.file];
   const s = spec.quick && spec.quick[c.file];
   if (!d && !s) return "";
-  const card = d ? `<section class="nms" data-nms>
-<div class="nms-top"><b>🧭 논리형으로 이 파트 공부하기</b><span class="nms-top-r"><button type="button" class="nms-timer-btn" data-timer>⏱ 50분 집중</button><a href="../study-style.html">논리형 공부법 전체 →</a></span></div>
-${logicBlock(d.logic, { ex: c.examples ? "#examples" : null, full: true, explain: false })}
-</section>` : "";
+  const card = logicCard(spec, c);
   if (!s) return `${stepBand("①", "틀 잡기", "5분 — ‘하나만 고른다면’과 왜 사슬, 요약 맵으로 큰 그림부터")}\n${card}`;
   return `${stepBand("①", "틀 잡기", "30초 — ‘짧게 보기’만 먼저. 더 필요할 때 아래를 펼치기")}
 ${shortCard(s)}${s.mem ? `\n${memCard(s.mem)}` : ""}
