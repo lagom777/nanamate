@@ -20,7 +20,6 @@ export const spec = {
   authors: "45문항(듣기 17) · 70분 · 절대평가 · 실제 시험지 " + N + "회 풀어보기",
   affiliation: "듣기 · 독해 유형 6파트 · 전략 · 수능 풀어보기(채점·듣기 음성·대본)",
   summary: true, summaryBlurb: "파트별 유형 지도·표·함정을 카드 한 장씩에 — 시험 직전 훑어보기용", maps,
-  extraLinks: [{ href: "../aboutMyVocab/index.html", label: "🔊 나만의 영단어장", num: "VOCAB", blurb: "단어·어원 · 뜻 가리기 · ★ 표시 · 발음 듣기" }],
   motion: true, motionBlurb: "유형별 풀이를 움직이는 그림으로 — 신호어·흐름 화살표·빈자리·대명사 추적", kind: "paper", qn: 45, minutes: 70,
   practiceBlurb: `실제 시험지 ${N}회 · 45문항 · 듣기 음성 · 답안지 채점 · 채점 후 듣기 대본`,
   chapters,
