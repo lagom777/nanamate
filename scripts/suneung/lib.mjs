@@ -596,7 +596,7 @@ a.outline-card:hover { transform:translateY(-2px); border-color:var(--accent); }
 .stat-note { font-size:.78em; color:var(--text-mute); margin:8px 0 30px; }
 .formula { font-family:var(--font-mono); line-height:1.9; padding:14px 18px; margin:18px 0; border-radius:10px; background:var(--bg-elevated); border:1px solid var(--border); overflow-x:auto; }
 .formula sub, .formula sup, td sub, td sup, p sub, p sup, li sub, li sup { font-size:.72em; }
-.warning-box { padding:14px 18px; margin:18px 0; border-radius:10px; border-left:4px solid #f59e0b; background:rgba(245,158,11,.10); }
+.warning-box { padding:14px 18px; margin:18px 0; border-radius:10px; border: 1px solid color-mix(in srgb, #f59e0b 30%, transparent); background:rgba(245,158,11,.10); }
 .tbl-wrap { overflow-x:auto; margin:18px 0; }
 table { border-collapse:collapse; width:100%; font-size:.92em; }
 th, td { border:1px solid var(--border); padding:8px 12px; text-align:left; vertical-align:top; line-height:1.55; }
@@ -636,9 +636,9 @@ main li { color:var(--text-dim); margin-bottom:4px; line-height:1.7; }
 .sum-sub { color:var(--text-mute); margin-top:-6px; }
 .sum-sec h3 { margin:26px 0 6px; font-size:1.05em; color:var(--accent); }
 .sum-sec h4 { margin:14px 0 4px; font-size:.95em; }
-.sum-traps { margin-top:22px; padding:6px 18px 10px; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:10px; background:var(--bg-card); }
+.sum-traps { margin-top:22px; padding:6px 18px 10px; border:1px solid var(--border);  border-radius:10px; background:var(--bg-card); }
 .sum-traps h3 { margin:12px 0 4px; font-size:1.05em; }
-.sum-quick { margin:12px 0 14px; padding:14px 18px; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:12px; background:var(--bg-elevated); }
+.sum-quick { margin:12px 0 14px; padding:14px 18px; border:1px solid var(--border);  border-radius:12px; background:var(--bg-elevated); }
 .sum-q-one { margin:0 0 8px; font-weight:600; color:var(--text); }
 .sum-q-one b { color:var(--accent); margin-right:6px; }
 .sum-q-how { margin:0 0 8px; padding-left:20px; }

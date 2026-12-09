@@ -12,7 +12,7 @@ const at = ko2.findIndex((c) => c.file === "08-classic-poetry.html") + 1;
 const chapters = [...(await load("ko-1")), ...ko2.slice(0, at), ...(await load("ko-vocab")), ...(await load("ko-anthology")), ...ko2.slice(at), ...(await load("ko-3")), ...(await load("st-ko"))];
 // 고전시가 명작 읽기의 작품 상자(.poem) 스타일
 const extraCss = `
-.poem { margin:20px 0; padding:16px 20px 14px; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:12px; background:var(--bg-card); }
+.poem { margin:20px 0; padding:16px 20px 14px; border:1px solid var(--border);  border-radius:12px; background:var(--bg-card); }
 .poem-h { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 12px; margin-bottom:10px; }
 .poem-h b { font-family:var(--font-display); font-size:1.08em; color:var(--text); }
 .poem-h span { font-size:.8em; color:var(--text-mute); }

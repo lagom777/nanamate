@@ -117,7 +117,7 @@ export const mapCss = `
 .mg-card h3 { display:flex; align-items:center; gap:8px; margin:0 0 10px; padding:0; font-size:1.02em; line-height:1.35; color:var(--text); font-family:var(--font-body); }
 .mg-card h3 i { font-style:normal; display:grid; place-items:center; width:28px; height:28px; border-radius:8px; background:color-mix(in srgb, var(--c) 14%, transparent); font-size:15px; flex:none; }
 .mg-card > * + * { margin-top:10px; }
-.mg-f { padding:9px 12px; border-radius:10px; background:color-mix(in srgb, var(--c) 9%, var(--bg-elevated)); border-left:3px solid var(--c); font-family:var(--font-mono); font-size:.86em; line-height:1.85; color:var(--text); overflow-x:auto; white-space:pre-wrap; }
+.mg-f { padding:9px 12px; border-radius:10px; background:color-mix(in srgb, var(--c) 9%, var(--bg-elevated)); border: 1px solid color-mix(in srgb, var(--c) 30%, transparent); font-family:var(--font-mono); font-size:.86em; line-height:1.85; color:var(--text); overflow-x:auto; white-space:pre-wrap; }
 .mg-kv { margin:0; display:grid; gap:6px; }
 .mg-kv > div { display:grid; grid-template-columns:auto minmax(0,1fr); gap:4px 10px; align-items:baseline; }
 .mg-kv dt { padding:1px 9px; border-radius:6px; background:color-mix(in srgb, var(--c) 14%, transparent); color:var(--c); font-size:.8em; font-weight:700; white-space:nowrap; }

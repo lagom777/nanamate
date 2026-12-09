@@ -179,7 +179,7 @@
 #practice-root .pr-kakao { background: #FEE500 !important; color: #191919 !important; border: 0 !important; font-weight: 700; border-radius: 8px; padding: 7px 12px; cursor: pointer; }
 #practice-root .pr-auth-out { background: transparent !important; color: var(--text) !important; border: 0 !important; padding: 0; cursor: pointer; font: inherit; text-decoration: underline; }
 
-.pr-trap { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--pr-bad, #e5484d); background: rgba(229, 72, 77, 0.08); border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.65; color: var(--text); }
+.pr-trap { margin: 8px 0; padding: 8px 12px; border: 1px solid color-mix(in srgb, var(--pr-bad, #e5484d) 30%, transparent); background: rgba(229, 72, 77, 0.08); border-radius: 8px; font-size: 14px; line-height: 1.65; color: var(--text); }
 .pr-trap b { color: var(--pr-bad, #e5484d); margin-right: 4px; }
 
 /* AI 해설·분석 (내 API 키) */
@@ -193,18 +193,18 @@
 /* AI 답변 읽기 쉽게: 제목 줄 · 형광펜 굵은 글씨 · 이름표 · 핵심 상자 · ①~⑤ 색 · 목록 · 표 */
 .pr-ai-body { font-size: 15px; line-height: 1.8; }
 /* AI가 알려 준 내용은 한눈에 구분: 색 테두리 상자 + '🤖 AI' 머리표, 목록은 ✔, 결론 문장은 진하게 */
-.pr-ai-body { margin: 6px 0 4px; padding: 10px 14px 4px; border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--pr-line)); border-left: 4px solid var(--accent); border-radius: 12px; background: color-mix(in srgb, var(--accent) 4%, var(--pr-card)); }
+.pr-ai-body { margin: 6px 0 4px; padding: 10px 14px 4px; border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--pr-line));  border-radius: 12px; background: color-mix(in srgb, var(--accent) 4%, var(--pr-card)); }
 .pr-ai-body::before { content: '🤖 AI'; display: inline-block; margin: 0 0 8px; padding: 1px 9px; border-radius: 999px; font: 700 11.5px var(--font-mono, monospace); line-height: 1.7; color: #fff; background: var(--accent); }
 .pr-ai-body .pr-ai-ks { font-weight: 700; color: var(--text); }
 .pr-ai-body ul { list-style: none; padding-left: 2px; }
 .pr-ai-body ul > li { position: relative; padding-left: 24px; }
 .pr-ai-body ul > li::before { content: '✔'; position: absolute; left: 2px; top: 0; font-weight: 800; color: var(--accent); }
 .pr-ai-body p { margin: 0 0 10px; }
-.pr-ai-body .pr-ai-h { margin: 16px 0 6px; padding-left: 10px; border-left: 3px solid var(--accent); font-size: 15.5px; font-weight: 800; line-height: 1.5; color: var(--text); }
+.pr-ai-body .pr-ai-h { margin: 16px 0 6px; padding-left: 10px;  font-size: 15.5px; font-weight: 800; line-height: 1.5; color: var(--text); }
 .pr-ai-body .pr-ai-h:first-child { margin-top: 2px; }
 .pr-ai-body strong { font-weight: 700; color: var(--text); background: linear-gradient(transparent 58%, color-mix(in srgb, var(--accent) 28%, transparent) 0); padding: 0 1px; }
 .pr-ai-body .pr-ai-lab { display: inline-block; margin-right: 4px; padding: 0 7px; border-radius: 6px; font-size: 12.5px; font-weight: 700; line-height: 1.75; color: var(--accent); background: color-mix(in srgb, var(--accent) 13%, transparent); }
-.pr-ai-body .pr-ai-call { margin: 6px 0 12px; padding: 9px 12px; border-left: 3px solid var(--accent); border-radius: 8px; background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.pr-ai-body .pr-ai-call { margin: 6px 0 12px; padding: 9px 12px; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); border-radius: 8px; background: color-mix(in srgb, var(--accent) 8%, transparent); }
 .pr-ai-body .pr-ai-n { font-weight: 800; color: var(--accent); }
 .pr-ai-body .pr-ai-qt { font-weight: 600; color: var(--text); }
 .pr-ai-body .pr-ai-tie { font-weight: 700; color: var(--accent); }
@@ -271,7 +271,7 @@
 .pr-vis-tl li { position: relative; display: grid; grid-template-columns: minmax(58px, auto) 1fr; gap: 10px; margin: 0; padding: 6px 0 6px 18px; border-left: 2px solid color-mix(in srgb, var(--accent) 35%, var(--pr-line)); }
 .pr-vis-tl li::before { content: ''; position: absolute; left: -7px; top: 11px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; background: var(--pr-card); border: 2.5px solid var(--accent); }
 .pr-vis-tl li.hot::before { background: var(--pr-ans, #dc2626); border-color: var(--pr-ans, #dc2626); }
-.pr-vis-tl li.hot { background: color-mix(in srgb, var(--pr-ans, #dc2626) 7%, transparent); border-radius: 0 8px 8px 0; }
+.pr-vis-tl li.hot { background: color-mix(in srgb, var(--pr-ans, #dc2626) 7%, transparent); border-radius: 8px; }
 .pr-vis-tl li.hot span { font-weight: 700; }
 .pr-ai-body .pr-vt-y { font: 800 13px var(--font-mono, monospace); color: var(--text); }
 .pr-vis-graph svg { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; font-family: var(--font-body, sans-serif); overflow: visible; }

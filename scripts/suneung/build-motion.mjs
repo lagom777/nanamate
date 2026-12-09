@@ -49,6 +49,13 @@ export const MOTION = {
     footer: "심리학 개론 범위 · 그림 속 수치와 사례는 개념 설명용 예시",
     units: [u("Ⅰ", "심리학의 기초", "#B69CFF"), u("Ⅱ", "마음의 작동", "#4FD1E8"), u("Ⅲ", "사람과 개인차", "#7BE07F"), u("Ⅳ", "사회 속의 나", "#F4B544"), u("Ⅴ", "마음의 건강", "#FF7A8A")],
   },
+  // 한의학 기초: 장면은 scripts/kmed/ 에 있고, 장 노트는 scripts/kmed/build-kmed.mjs 가 같은 폴더(aboutKoreanMedicine/chNN.html)에 만든다.
+  kmed: {
+    folder: "aboutKoreanMedicine", name: "한의학", back: "← 한의학 기초", noPractice: true, sort: true, intro: "#F4B544",
+    scenes: ["../kmed/kmed-scenes.js", "../kmed/kmed-scenes-1.js", "../kmed/kmed-scenes-2.js", "../kmed/kmed-scenes-3.js", "../kmed/kmed-scenes-4.js"],
+    footer: "한의학 개론 범위 · 공부용 그림이며 진료를 대신하지 않음 · 그림 속 예는 개념 설명용",
+    units: [u("Ⅰ", "한의학의 바탕", "#F4B544"), u("Ⅱ", "몸과 병", "#7BE07F"), u("Ⅲ", "진단", "#4FD1E8"), u("Ⅳ", "치료", "#FF7A8A"), u("Ⅴ", "한국 한의학과 오늘", "#B69CFF")],
+  },
 };
 
 const PHYSICS = path.join(LEARN, "aboutSuneungPhysics1/motion.html");

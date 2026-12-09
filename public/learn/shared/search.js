@@ -22,6 +22,7 @@
     {"n": "지구과학", "e": "Earth Science", "d": "판구조론, 대기, 해양, 기후변화 3D 지구", "u": "aboutEarthScience/index.html", "c": "자연과학", "a": "#1565c0"},
     {"n": "천문학", "e": "Astronomy", "d": "태양계, 은하, 블랙홀, 우주 탐사 3D 궤도", "u": "aboutAstronomy/index.html", "c": "자연과학", "a": "#6366f1"},
     {"n": "뇌과학", "e": "Neuroscience", "d": "뉴런, 기억, 의식, 신경가소성, BCI", "u": "aboutNeuroscience/index.html", "c": "자연과학", "a": "#818cf8"},
+    {"n": "한의학", "e": "Korean Medicine", "d": "기초부터 17장: 음양·오행·기혈·장부·경락·병인·사진·변증·치료 원칙·한약·처방·침뜸·동의보감·사상의학·양생·과학적 근거", "u": "aboutKoreanMedicine/index.html", "c": "자연과학", "a": "#3f7a5a"},
     {"n": "수학", "e": "Mathematics", "d": "수와 집합부터 미분·적분까지 개념 3D 시각화", "u": "aboutMath/index.html", "c": "자연과학", "a": "#f43f5e"},
     {"n": "인공지능", "e": "Artificial Intelligence", "d": "역사~Transformer, LLM, 생성모델, 안전성", "u": "aboutAI/index.html", "c": "IT", "a": "#7b5cff"},
     {"n": "하네스 엔지니어링", "e": "Agent Harness Engineering", "d": "루프·툴·컨텍스트·검증·오케스트레이션 + 실전 도구", "u": "aboutHarness/index.html", "c": "IT", "a": "#14b8a6"},

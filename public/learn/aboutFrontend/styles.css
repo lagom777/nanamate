@@ -286,7 +286,7 @@ pre {
   color: #e2e8f0;
   padding: 22px 26px;
   border-radius: 8px;
-  border-left: 4px solid var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
   overflow-x: auto;
   font-family: var(--font-mono);
   font-size: 0.86em;
@@ -298,7 +298,7 @@ pre code { background: none; padding: 0; color: inherit; font-weight: 400; }
 
 blockquote {
   border: none;
-  border-left: 3px solid var(--accent);
+  
   padding: 8px 0 8px 24px;
   margin: 26px 0;
   font-family: var(--font-display);
@@ -569,10 +569,10 @@ ol li::marker {
 /* ================= Info boxes ================= */
 .info-box {
   background: var(--accent-glow);
-  border-left: 3px solid var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
   padding: 16px 22px;
   margin: 20px 0;
-  border-radius: 0 8px 8px 0;
+  border-radius: 8px;
   font-size: 0.96em;
 }
 .info-box::before {
@@ -581,10 +581,10 @@ ol li::marker {
 }
 .warning-box {
   background: rgba(249,115,22,0.1);
-  border-left: 3px solid var(--orange);
+  border: 1px solid color-mix(in srgb, var(--orange) 30%, transparent);
   padding: 16px 22px;
   margin: 20px 0;
-  border-radius: 0 8px 8px 0;
+  border-radius: 8px;
   font-size: 0.96em;
 }
 .warning-box::before {

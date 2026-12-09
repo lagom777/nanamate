@@ -74,7 +74,7 @@ const css = `
 .lw-card dt { color:var(--text-mute); font-size:.92em; }
 .lw-card dd { margin:0; color:var(--text-dim); }
 .lw-todo { color:var(--text-mute); font-style:italic; }
-.lw-q { margin:8px 0 0; padding:8px 12px; border-left:3px solid var(--accent); background:var(--bg-elevated); border-radius:0 8px 8px 0; font-size:.95em; line-height:1.9; color:var(--text); }
+.lw-q { margin:8px 0 0; padding:8px 12px; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); background:var(--bg-elevated); border-radius: 8px; font-size:.95em; line-height:1.9; color:var(--text); }
 .lw-rd { display:inline-flex; gap:2px; }
 .lw-rd label { display:inline-flex; align-items:center; gap:1px; padding:0 4px; border:1px solid var(--border); border-radius:6px; cursor:pointer; color:var(--text-mute); font-size:.92em; }
 .lw-rd input { margin:0 2px 0 0; accent-color:var(--accent); }
