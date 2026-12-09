@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>문법과 맞춤법은 글을 쓰는 사람과 읽는 사람이 약속한 공통의 규칙이다. 규칙을 지키면 독자가 내용에 집중할 수 있고, 어기면 사소한 실수 하나가 글 전체의 신뢰를 떨어뜨린다. 한국어에서는 되·돼, 안·않, -율·-률처럼 발음이 비슷해 헷갈리는 표기와 띄어쓰기가 특히 자주 문제가 된다. 규칙을 통째로 외우기보다 원리를 이해하면 새로운 단어를 만나도 스스로 판단할 수 있다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>맞춤법은 발음이 아니라 형태와 의미를 기준으로 정해진다. 되·돼는 '하다'를 넣어 보고, 안·않은 '아니'와 '아니하'로 풀어 보며, 조사는 앞말에 붙이고 의존명사는 띄운다. 이 원리들을 익히면 자주 틀리는 표기 대부분을 스스로 가릴 수 있다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🎯 한 문장으로!</h3>
 <p>맞춤법은 헷갈리는 단어에 다른 말을 '대신 넣어 보는' 간단한 시험으로 거의 다 잡아낼 수 있어요! 🕵️</p>
 <h3>🤔 왜 알아야 해?</h3>
@@ -74,7 +74,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>한국어 맞춤법의 큰 원리는 '소리대로 적되 어법에 맞게 적는다'는 것이다. 발음만 따르면 같은 말이 상황마다 달리 적혀 알아보기 어려우므로, 단어의 본래 형태를 살려 일관되게 적는다. 그래서 '꽃이'를 [꼬치]로 발음해도 '꽃'이라는 형태를 유지해 '꽃이·꽃을·꽃밭'처럼 적는다. 되·돼의 구분도 이 원리에서 나온다. '되다'의 어간 '되-'에 어미 '-어'가 붙어 줄면 '돼'가 되므로, 어미가 붙는 자리인지 아닌지로 갈린다. 안·않은 품사가 다른데, '안'은 부사라 독립해 띄어 쓰고 '않-'은 보조용언 '아니하다'의 어간이라 다른 말과 결합한다. -율·-률은 앞 음절의 받침에 따라 갈려, 받침이 없거나 'ㄴ' 받침이면 '-율'(비율·백분율), 그 밖의 받침이면 '-률'(확률·법률)을 쓴다. 띄어쓰기는 단어를 단위로 띄우되 조사는 예외적으로 붙인다. 이런 규칙들은 따로 노는 암기 항목이 아니라 형태와 품사라는 같은 뿌리에서 갈라져 나온 가지다.</p>
 <h3>핵심 메커니즘</h3>
@@ -106,12 +106,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>각 세트에서 성격이 다른 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#38bdf8","prompt":"넷 중 성격이 다른 하나를 고르세요","rounds":[{"items":["은","는","을","것"],"odd":3,"why":"'것'은 의존명사, 나머지는 조사"},{"items":["수","때","것","를"],"odd":3,"why":"'를'은 조사, 나머지는 의존명사"},{"items":["맞춤법","띄어쓰기","비문","조사"],"odd":2,"why":"'비문'은 잘못된 문장, 나머지는 표기 규칙 요소"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#38bdf8","questions":[{"q":"되·돼 구분에 대입하는 말은?","choices":["가다","하다","보다","주다"],"answer":1},{"q":"앞말에 붙여 쓰는 품사는?","choices":["조사","의존명사","부사","감탄사"],"answer":0},{"q":"모음 뒤에 쓰는 표기는?","choices":["-률","-렬","-력","-율"],"answer":3},{"q":"한글 맞춤법의 큰 원리는?","choices":["발음만 따른다","뜻만 따른다","소리대로 어법에 맞게","외래어 우선"],"answer":2},{"q":"현행 한글 맞춤법 고시 연도는?","choices":["1988년","1933년","1948년","2005년"],"answer":0}]};</script>
 </main></div>

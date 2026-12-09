@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -41,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>매일 작은 인정·접촉·관심에 80% 이상 긍정 반응하는 관계가 6년 후에도 함께 있고, 33% 이하인 관계는 거의 모두 깨진다(Gottman, 1999).</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🙌 한 줄로 이해하기</h3><p>사이좋음의 비결은 큰 이벤트가 아니라, 매일의 작은 '응!' 한 마디야!</p>
   <h3>🤔 왜 중요할까?</h3><p>사이가 나빠지는 건 갑자기 크게 싸워서가 아니야. 매일의 작은 무관심이 조금씩 쌓여서 그래. 그러니 사이를 좋게 만드는 것도 <strong>매일의 작은 관심</strong>에서 시작해! 큰 선물이나 이벤트보다 하루 5분의 관심이 훨씬 힘이 세단다. 이건 부부뿐 아니라 친구·형제·가족 사이에도 똑같이 통해. 💪</p>
   <div class="info-card"><h4>🌱 이 단어만 알면 끝!</h4><ul><li><strong>말 걸기(bid)</strong>: "이것 봐!", "오늘 어땠어?" 같은 작은 신호</li><li><strong>4가지 나쁜 습관</strong>: 비난·비웃기·핑계 대기·무시하기</li><li><strong>화해 시도</strong>: 싸우는 중에 분위기를 푸는 한마디</li><li><strong>비폭력 대화(NVC)</strong>: 탓하지 않고 내 마음 전하기</li><li><strong>마법의 비율</strong>: 좋은 말 5 : 나쁜 말 1</li></ul></div>
@@ -59,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Gottman의 Love Lab은 부부 15분 대화로 6년 후 이혼을 91% 정확도로 예측한다. 핵심 변수는 ① 긍정:부정 비율, ② 4 horsemen 빈도, ③ flooding(생리적 과각성), ④ repair attempt의 수용 여부이다. 비판은 "왜 너는 또 그래"의 인격 공격이고 대안은 "내가 ~할 때 ~하다고 느꼈다"의 NVC 방식이다. 경멸은 가장 강력한 이혼 예측자로 sarcasm·눈굴림·조롱이 포함된다. EFT는 이 외에 attachment cycle(예: 추격-도망)을 직접 다루어 정서적 상호 의존을 재건한다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 NVC 4단계 공식</h4><p>① 관찰(평가 없이 사실만): "이번 주 3번 늦었어" ② 감정: "외로웠어" ③ 욕구: "함께 있는 시간이 필요해" ④ 요청(구체·실행 가능): "다음 주는 두 번 정시 퇴근할 수 있어?" — 비판·경멸 없이 자기 정서를 전달하는 표준 프로토콜이다.</p></div>
   <h3>대표 예제</h3>
@@ -76,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>각 라운드에서 성격이 다른 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#ec4899","prompt":"넷 중 성격이 다른 하나를 고르세요","rounds":[{"items":["비판","경멸","방어","Bid"],"odd":3,"why":"Bid는 연결 시도, 나머지는 관계 파괴 행동"},{"items":["관찰","감정","욕구","경멸"],"odd":3,"why":"경멸만 NVC 단계가 아님"},{"items":["차단","칭찬","비판","경멸"],"odd":1,"why":"칭찬만 4 horsemen이 아님"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#ec4899","questions":[{"q":"작은 연결 시도를 뜻하는 용어는?","choices":["Bid","Repair","Flooding","Horseman"],"answer":0},{"q":"안정 관계의 긍정:부정 비율은?","choices":["1:1","5:1","2:1","10:1"],"answer":1},{"q":"4 horsemen에 속하지 않는 것은?","choices":["비판","경멸","방어","칭찬"],"answer":3},{"q":"NVC 4단계의 첫 단계는?","choices":["요청","감정","관찰","욕구"],"answer":2},{"q":"가장 강력한 이혼 예측자는?","choices":["경멸","방어","비판","차단"],"answer":0}]};</script>
 </main></div>

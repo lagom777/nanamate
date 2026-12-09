@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -67,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="04-web-vulns.html" style="text-decoration:none;">← 4. 웹 취약점</a><a href="06-system.html" style="text-decoration:none;">6. 시스템·엔드포인트 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔑 한마디로 말하면</h3>
   <p>두 개만 구분하면 돼요! <strong>인증(AuthN)</strong>은 "너 누구야?" 확인하기, <strong>인가(AuthZ)</strong>는 "너 뭐 할 수 있어?" 정하기예요. 비밀번호·문자인증·지문·"구글로 로그인"은 전부 인증이고, "이 사람은 관리자니까 회원 목록을 볼 수 있어"는 인가랍니다.</p>
   <h3>🎮 우리 생활 속 이야기</h3>
@@ -107,7 +107,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>OAuth 2.0의 보안 모범사례는 <strong>OAuth 2.0 Security Best Current Practice(RFC 9700, 2025)</strong>로 정립되어 있습니다. 핵심: ① Implicit·ROPC grant 폐기, ② Authorization Code + PKCE를 모든 클라이언트에 의무화(공개·기밀 무관), ③ Redirect URI 엄격 매칭(부분 매칭 금지), ④ state·nonce 파라미터로 CSRF·재전송 방어, ⑤ refresh token 회전(rotation)과 detection, ⑥ DPoP·mTLS로 토큰 도난 방지. OAuth 2.1 드래프트는 이 권고를 통합한 차세대 사양입니다.</p>
   <p>세션 관리도 인증의 핵심입니다. 서버 측 세션(쿠키에 session ID, 서버 메모리/Redis에 상태)과 JWT 같은 stateless 토큰은 트레이드오프가 다릅니다. 서버 세션은 즉시 무효화 가능하지만 수평 확장이 부담, JWT는 stateless라 확장이 쉽지만 로그아웃·권한 변경 즉시 반영이 어렵습니다. 실무는 둘을 혼합합니다: 짧은 access token(15분) + 긴 refresh token(7일~30일) + 서버 측 revocation list.</p>
@@ -178,12 +178,8 @@ ph.verify(hashed, "user-password-here")   # 일치 시 True, 아니면 예외</c
   <div class="success-box"><strong>🎓 도전 과제:</strong> 본인의 사이드 프로젝트 하나에 Keycloak 또는 Ory를 셋업하고, ① Authorization Code + PKCE로 로그인, ② Passkey 등록·로그인, ③ Refresh token rotation + 도난 탐지, ④ OPA Rego로 RBAC 정책 외부화, ⑤ HIBP API로 침해 비밀번호 차단까지 한 사이클로 구현해보세요. 보안 면접의 '인증·인가' 질문 80%가 직관적으로 답하게 됩니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 인증·인가 용어 상황 판단</h2>
-<p>각 용어를 알맞은 설명과 연결하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#475569","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"인증(AuthN)","def":"당신이 누구인지 증명"},{"term":"인가(AuthZ)","def":"무엇을 할 수 있는지 결정"},{"term":"MFA","def":"서로 다른 요소 둘 이상 결합"},{"term":"OAuth 2.0","def":"인가 위임 프레임워크"},{"term":"RBAC","def":"역할에 권한을 묶는 모델"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#475569","questions":[{"q":"'당신이 누구인지' 증명하는 절차는?","choices":["인가(AuthZ)","인증(AuthN)","감사","인코딩"],"answer":1},{"q":"OAuth는 본래 무엇을 위한 프로토콜인가?","choices":["인증","암호화","인가","해시"],"answer":2},{"q":"역할에 권한을 묶는 인가 모델은?","choices":["RBAC","ABAC","ReBAC","MFA"],"answer":0},{"q":"JWT에서 허용하면 안 되는 알고리즘은?","choices":["RS256","HS256","alg:none","ES256"],"answer":2},{"q":"같은 요소 2개는 무엇이 아닌가?","choices":["MFA","인증","비밀번호","토큰"],"answer":0}]};</script>
 </main>

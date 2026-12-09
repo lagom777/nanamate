@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -85,15 +85,15 @@
   <p>혈액의 pH는 7.35~7.45로 유지됩니다. 탄산-탄산수소 완충계(H₂CO₃/HCO₃⁻)가 핵심 역할을 합니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🍋🧼 산과 염기가 뭐예요?</h3>
   <p><strong>산</strong>은 물에 녹으면 <strong>신맛</strong>이 나요! 레몬, 식초처럼요. 🍋 화학적으로는 <strong>H⁺(수소 이온)</strong>를 내놓는 물질이에요.</p>
   <p><strong>염기</strong>는 만지면 <strong>미끈미끈</strong>해요. 비누처럼요! 🧼 염기는 H⁺를 받거나 OH⁻를 내놓아요.</p>
@@ -126,7 +126,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>원리 깊이 들어가기</h3>
   <p>물은 스스로 약하게 이온화합니다(자체 이온화): 2H₂O ⇌ H₃O⁺ + OH⁻. 25°C에서 이온곱 상수는 Kw = [H⁺][OH⁻] = 1.0×10⁻¹⁴이며, 여기서 pH + pOH = 14가 유도됩니다. 산의 세기는 산해리상수 Ka로 정량화됩니다. 약산 HA ⇌ H⁺ + A⁻에서 Ka = [H⁺][A⁻]/[HA]이고, Ka가 클수록(pKa = −log Ka가 작을수록) 강한 산입니다. 강산(HCl, HNO₃, H₂SO₄)은 사실상 완전히 해리되어 [H⁺] ≈ 산의 농도가 됩니다. 약산은 일부만 해리되므로 [H⁺] = √(Ka·C) 같은 근사로 구합니다.</p>
   <p>중화 반응의 본질은 H⁺ + OH⁻ → H₂O이며, 25°C에서 강산-강염기 중화열은 약 −57.1 kJ/mol로 일정합니다. 완충 용액은 약산 HA와 그 짝염기 A⁻(또는 약염기와 짝산)가 함께 있을 때 작동합니다. 외부에서 H⁺가 들어오면 A⁻가 흡수하고, OH⁻가 들어오면 HA가 중화하여 pH 변화를 완화합니다. 이때 Henderson-Hasselbalch 식 pH = pKa + log([A⁻]/[HA])로 pH를 계산하며, [A⁻] = [HA]일 때 pH = pKa이고 완충 능력이 최대가 됩니다.</p>
@@ -191,12 +191,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 산·염기 용어 상황 판단</h2>
-<p>산·염기 용어와 그 설명을 알맞게 연결하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#00e896","prompt":"산·염기 용어와 설명을 짝지으세요","pairs":[{"term":"산","def":"양성자 H⁺를 내놓는 물질"},{"term":"염기","def":"H⁺를 받거나 OH⁻를 내놓는 물질"},{"term":"pH","def":"산성·염기성의 세기를 나타내는 눈금"},{"term":"중화 반응","def":"산 + 염기 → 물 + 염"},{"term":"완충 용액","def":"산·염기를 넣어도 pH가 잘 안 변함"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e896","questions":[{"q":"브뢴스테드-로우리 산의 정의는?","choices":["H⁺ 받음","전자 받음","H⁺ 내놓음","OH⁻ 내놓음"],"answer":2},{"q":"중성 용액의 pH 값은?","choices":["7","0","14","1"],"answer":0},{"q":"25°C에서 pH + pOH 값은?","choices":["7","10","14","100"],"answer":2},{"q":"완충 용액의 구성은?","choices":["강산+강염기","약산+짝염기","물만","소금물"],"answer":1},{"q":"혈액의 정상 pH 범위는?","choices":["1~2","13~14","10~11","7.35~7.45"],"answer":3}]};</script>
 </main>

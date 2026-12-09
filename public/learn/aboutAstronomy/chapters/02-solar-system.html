@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
 <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -98,14 +98,14 @@
   <p>토성계를 13년간 탐사하며 엔셀라두스의 간헐천과 타이탄의 메탄 호수를 발견했습니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄로 말하면?</h3><p>태양계는 <strong>태양</strong>과, 태양 중력에 붙잡혀 함께 도는 식구들(행성·왜소행성·소행성·혜성)이 모인 '우주 가족'이에요! ☀️</p>
   <h3>🤔 왜 중요할까?</h3><p>지구는 태양에서 딱 알맞은 거리에 있어서 생명이 살 수 있어요. 옆 동네 화성·금성을 보면, 위치가 조금만 달라도 행성 운명이 확 바뀐다는 걸 알 수 있죠. 지금까지 인류의 우주 탐험은 거의 다 이 태양계 안에서 일어났고, 다른 별을 이해하는 첫 출발점이기도 해요. 🚀</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말들</h4><ul><li><strong>천문단위(AU)</strong> — 지구에서 태양까지 거리 (약 1.5억 km!) 📏</li><li><strong>지구형 행성</strong> — 수성·금성·지구·화성 (작고 단단한 돌덩이)</li><li><strong>목성형 행성</strong> — 목성·토성·천왕성·해왕성 (크고 가벼운 가스·얼음 거인)</li><li><strong>왜소행성</strong> — 명왕성·세레스처럼 좀 작은 행성</li><li><strong>오르트 구름</strong> — 태양계를 감싼 혜성 창고 ❄️</li></ul></div>
@@ -115,7 +115,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>태양계 형성은 약 46억 년 전 거대한 가스·먼지 원반(원시 태양 성운)이 중력 수축하면서 시작되었습니다. 중앙에 태양이, 주변 원반에 미행성체들이 응집해 행성이 만들어졌습니다. 안쪽은 온도가 높아 휘발성 물질이 날아가 단단한 행성이, 바깥쪽은 차가워 얼음·가스를 가둘 수 있어 거대 행성이 형성되었습니다. 행성 운동은 케플러 3법칙(T² ∝ a³)과 뉴턴 만유인력으로 정확히 기술됩니다. 행성 이동(Grand Tack, Nice 모델)으로 현재 배열을 설명합니다.</p>
   <h3>핵심 공식과 의미</h3><div class="formula">T² = (4π²/GM) a³ &nbsp;&nbsp;&nbsp; v_escape = √(2GM/r)</div>
   <h3>대표 예제</h3>
@@ -132,12 +132,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 행성 분류하기</h2>
-<p>각 행성을 지구형·목성형 행성으로 나눠 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#7b9fff","prompt":"각 행성을 지구형/목성형으로 분류하세요","groups":[{"name":"지구형 행성","items":["수성","금성","지구","화성"]},{"name":"목성형 행성","items":["목성","토성","해왕성"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7b9fff","questions":[{"q":"태양계가 형성된 시기는 약 몇 년 전인가?","choices":["46억 년","138억 년","100만 년","4500만 년"],"answer":0},{"q":"다음 중 지구형 행성이 아닌 것은?","choices":["수성","금성","화성","목성"],"answer":3},{"q":"지구와 태양 사이 거리는 몇 AU인가?","choices":["0.39AU","1.00AU","1.52AU","5.20AU"],"answer":1},{"q":"눈선(frost line)은 태양에서 약 몇 AU인가?","choices":["2.7AU","1.0AU","5.2AU","9.6AU"],"answer":0},{"q":"2012년 성간 공간에 진입한 탐사선은?","choices":["카시니","보이저 2호","보이저 1호","퍼서비어런스"],"answer":2}]};</script>
 </main>

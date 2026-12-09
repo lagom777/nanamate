@@ -98,17 +98,17 @@ ${items.join("\n")}
 }
 
 function tabs(easy, hard) {
-  return `<h2>난이도별 한 줄 정리</h2>
+  return `<h2>한 줄 정리 — 요약 / 상세</h2>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">쉬움</button>
-  <button class="difficulty-tab" data-target="hard">고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 ${easy}
 </div>
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 ${hard}
 </div>`;
 }

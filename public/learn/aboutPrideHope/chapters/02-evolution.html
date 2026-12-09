@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -41,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>자긍심은 "내가 가치 있는 사람임을 집단에 알리는 신호"이며, 희망은 "보상이 없는 어두운 길에서 계속 걷게 하는 내적 동력"이다. 두 정서가 함께 작동해야 인간 특유의 장기 협력과 성취가 가능해진다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>👀 한 줄로 이해하기</h3><p>자긍심은 "내가 잘했어!"를 사람들에게 보여주는 신호등 🚦, 희망은 깜깜할 때도 앞으로 한 발 내딛게 해주는 손전등 🔦 이야.</p>
   <h3>🤔 왜 중요할까?</h3><p>동물은 대부분 눈앞의 먹이만 좇아. 먹이가 없으면 바로 멈추지. 그런데 사람은 5년 뒤 시험을 위해 오늘 책을 펴고, 30년 뒤를 위해 저축도 해! 이렇게 먼 미래를 향해 달릴 수 있는 건 '희망'이라는 엔진 덕분이야. 그리고 자긍심은 내 노력을 남들이 알아보게 해줘서 더 많은 기회를 얻게 해줘. 이 두 감정이 힘을 합쳐서 문명이 만들어졌대! 🏛️</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말</h4><ul>
@@ -71,7 +71,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Tracy의 자긍심 신호 가설(pride signal hypothesis)은 자긍심을 "지위 신호 시스템"으로 본다. 이 시스템은 두 가지 진화적 기능을 수행한다 — 우월성(dominance) 신호와 존경(prestige) 신호다. 진정 자긍심은 존경 기반 지위를, 오만 자긍심은 우월성 기반 지위를 추구한다. 두 경로는 모두 적응적이지만 사회적 비용이 다르다. 한편 희망의 진화적 기능은 불확실한 환경에서 행동 지속성을 유지하는 것이다. 다윈은 정서를 "행동 준비 시스템"으로 정의했는데, 희망은 그중에서도 가장 시간 지평이 긴 시스템이다. 호프 시스템은 인간 뇌의 전전두엽 확장과 함께 진화했고, 도파민 보상 예측 회로를 길게 늘이는 적응이었다.</p>
   <h3>핵심 메커니즘</h3>
   <div class="info-card"><h4>📐 자긍심·희망의 적응적 기능</h4><p>자긍심 = 성취 → 사회 신호 → 지위 → 자원 접근. 희망 = 미래 보상 예측 → 도파민 유지 → 행동 지속 → 장기 성취. 두 시스템이 결합하면 인간은 다른 종이 따라올 수 없는 협력적 장기 프로젝트를 수행할 수 있다.</p></div>
@@ -97,12 +97,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>넷 중 성격이 다른 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#f472b6","prompt":"넷 중 성격이 다른 하나를 고르세요","rounds":[{"items":["가슴 펴기","팔 들기","미소","어깨 처지기"],"odd":3,"why":"어깨 처지기는 수치심 표정"},{"items":["존경 신호","우월성 신호","지위 신호","단기 보상"],"odd":3,"why":"단기 보상은 희망과 대비되는 동물적 동력"},{"items":["희망","장기 보상 지향","도파민 지속","승리 자세"],"odd":3,"why":"승리 자세는 자긍심 표현"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f472b6","questions":[{"q":"자긍심은 성취를 무엇으로 바꾸나?","choices":["사회 신호","물질 자원","신체 능력","언어"],"answer":0},{"q":"장기 목표 지속의 정서 엔진은?","choices":["분노","공포","희망","혐오"],"answer":2},{"q":"자긍심 표정의 특징은?","choices":["문화별 학습","선천적·보편","최근 발명","동물만"],"answer":1},{"q":"Tracy 지위 신호의 두 경로는?","choices":["우월성과 존경","공포와 분노","사랑과 미움","과거와 미래"],"answer":0},{"q":"시각장애인 선수 자긍심 연구자는?","choices":["Bandura","Freud","Snyder","Tracy & Matsumoto"],"answer":3}]};</script>
 </main></div>

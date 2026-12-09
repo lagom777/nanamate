@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -98,14 +98,14 @@
   <a href="02-plate-tectonics.html">판구조론 →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌍 한 줄 요약!</h3>
   <p>지구는 양파처럼 여러 겹으로 되어 있어! 🧅 바깥부터 <strong>지각·맨틀·외핵·내핵</strong> 4층이야.</p>
   <h3>🤔 왜 알아야 할까?</h3>
@@ -130,7 +130,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>지구 내부 구조는 화학적 분류와 역학적 분류 두 가지 방식으로 나뉩니다. 화학적으로는 지각·맨틀·핵으로 구분되고, 역학적으로는 암석권(lithosphere)·연약권(asthenosphere)·중간권(mesosphere)·외핵·내핵으로 구분됩니다. 암석권은 지각과 상부 맨틀의 일부를 합친 것으로 단단한 판을 이루고, 그 아래의 연약권은 부분 용융 상태로 변형이 쉬워 판이 그 위를 미끄러져 움직일 수 있습니다. 670km 깊이에서 일어나는 광물의 상전이(감람석 → 와즐레이트 → 링우다이트 → 페로브스카이트)는 상부와 하부 맨틀을 가르는 중요한 경계입니다. 외핵은 약 4,000–5,000°C의 액체 철 합금으로, 그 안에서의 자기유체역학적 대류가 지구 자기장을 생성합니다. 내핵은 5,150km 깊이부터 시작되며 매년 약 1mm씩 자라고 있습니다.</p>
   <h3>메커니즘과 모델</h3>
@@ -182,12 +182,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 지구 내부 층 순서</h2>
-<p>지표에서 중심으로, 지구 내부 층을 얕은 곳부터 깊은 곳 순서대로 클릭하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#1565c0","prompt":"지표에서 가장 가까운 층부터 깊은 순서대로 클릭하세요","steps":["지각","맨틀","외핵","내핵"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#1565c0","questions":[{"q":"지구 내부에서 액체 상태인 층은?","choices":["지각","맨틀","외핵","내핵"],"answer":2},{"q":"지구 부피의 약 84%를 차지하는 층은?","choices":["맨틀","지각","외핵","내핵"],"answer":0},{"q":"지구 자기장을 만드는 층은?","choices":["지각","내핵","맨틀","외핵"],"answer":3},{"q":"외핵이 액체라는 결정적 증거는?","choices":["P파 소멸","S파 소멸","높은 온도","빠른 자전"],"answer":1},{"q":"지각과 맨틀의 경계 불연속면은?","choices":["구텐베르크면","레만면","모호면","연약권"],"answer":2}]};</script>
 </main>

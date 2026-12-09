@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>퇴고는 다 쓴 글을 다시 읽고 고치는 일이다. 좋은 글은 한 번에 완성되지 않는다. 초고는 생각을 쏟아 내는 단계이고, 퇴고는 그 생각을 독자가 읽기 좋게 다듬는 단계다. 편집은 더 큰 틀, 즉 글의 구조·흐름·분량까지 손보는 작업을 포함한다. '쓰기'와 '고치기'를 나누어 생각하는 것이 글을 다듬는 첫걸음이다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>퇴고는 큰 것에서 작은 것 순서로 한다. 먼저 글 전체의 구조와 논리(빠진 곳·순서)를 보고, 그다음 문단과 문장(군더더기·모호함)을, 마지막으로 맞춤법·띄어쓰기 같은 세부를 점검한다. 시간을 두고 거리를 둔 뒤 다시 읽고, 소리 내어 읽으면 어색함이 잘 드러난다. 핵심 원칙은 '덜어 내기'다. 뺄 수 있는 말은 대개 빼는 편이 낫다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🎯 한 문장으로!</h3>
 <p>퇴고는 다 쓴 글을 독자의 눈으로 다시 읽으며, 큰 구조부터 작은 맞춤법까지 차례로 고쳐 더 잘 읽히게 만드는 일이에요! 🔧</p>
 <h3>🤔 왜 알아야 해?</h3>
@@ -74,7 +74,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>글쓰기 연구에서는 글쓰기를 '계획-작성-수정'이 반복되는 순환 과정으로 본다. 여기서 수정은 단순한 마무리 손질이 아니라, 글을 거듭 발전시키는 핵심 단계다. 초보와 능숙한 필자의 가장 큰 차이도 바로 이 수정 단계에서 드러난다. 초보는 주로 단어를 바꾸거나 오타를 고치는 표면적 수정에 머무는 반면, 능숙한 필자는 문단의 순서를 바꾸고 단락을 통째로 옮기거나 들어내는 구조적 수정을 한다. 이를 체계화한 것이 '단계별 퇴고'다. 흔히 거시적 수정(revising)과 미시적 교정(editing/proofreading)으로 나누는데, 거시적 단계에서는 글의 목적·논리·구성·흐름처럼 큰 틀을 보고, 미시적 단계에서는 문장의 명료함과 맞춤법 같은 세부를 본다. 이 둘을 동시에 하려 하면 둘 다 어설퍼진다. 그래서 '읽을 때마다 한 종류의 문제만 본다'는 원칙이 효율적이다.</p>
 <h3>핵심 메커니즘</h3>
@@ -106,12 +106,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 거시 vs 미시 분류</h2>
-<p>퇴고 항목을 거시적 수정과 미시적 교정으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#38bdf8","prompt":"퇴고 단계를 거시적 수정과 미시적 교정으로 분류하세요","groups":[{"name":"거시적 수정","items":["구조 점검","문단 순서","논리 흐름"]},{"name":"미시적 교정","items":["맞춤법","오타","띄어쓰기"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#38bdf8","questions":[{"q":"퇴고에서 가장 먼저 볼 것은?","choices":["구조와 논리","맞춤법","오타","띄어쓰기"],"answer":0},{"q":"퇴고의 핵심 원칙은?","choices":["덧붙이기","꾸미기","덜어 내기","늘리기"],"answer":2},{"q":"세부 오류를 바로잡는 일은?","choices":["편집","윤문","초고","교정"],"answer":3},{"q":"능숙한 필자의 수정 방식은?","choices":["표면적 수정","구조적 수정","단어 교체만","오타 수정만"],"answer":1},{"q":"글쓰기의 순환 과정은?","choices":["계획-작성-수정","작성-제출-평가","구상-낭독-출판","읽기-쓰기-말하기"],"answer":0}]};</script>
 </main></div>

@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -89,14 +89,14 @@
   <p>물체를 초점 거리 안에 놓으면 허상(확대된 정립상)이 됩니다. 돋보기의 원리예요!</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 마디로!</h3><p>광학은 "빛이 어떻게 휘고, 튕기고, 모여서 그림(상)을 만드는가"를 알려줘요. 빛은 똑바로 가지만, 물이나 유리를 만나면 살짝 휘어요!</p>
   <h3>🤔 왜 알아야 할까?</h3><p>물속의 젓가락이 툭 꺾여 보이는 것(굴절), 거울 속 내 모습이 좌우 바뀌어 보이는 것(반사), 안경으로 잘 안 보이던 게 또렷해지는 것(렌즈) 모두 빛의 장난이에요! 👓</p>
   <div class="info-card"><h4>🌱 이 말만 알면 돼요</h4><ul><li>입사각·반사각: 빛이 거울과 이루는 각도</li><li>굴절률: 물질 속에서 빛이 느려지는 정도 (n=c/v)</li><li>초점: 나란히 온 빛이 한 점에 모이는 곳</li><li>실상·허상: 진짜 모인 빛 vs 거울 뒤에 있는 것처럼 보이는 상</li><li>분산: 색깔마다 휘는 정도가 달라지는 것</li></ul></div>
@@ -107,7 +107,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>기하광학은 파장이 매우 짧을 때의 극한이며, 빛을 광선으로 다룹니다. 페르마의 원리는 "빛은 시간을 최소로 하는 경로를 간다"로, 반사·굴절 법칙이 모두 이 원리에서 나옵니다. 물리광학은 파동성을 고려해 간섭과 회절을 다룹니다. 영의 이중슬릿 실험에서 무늬 간격은 d sinθ = mλ로 주어집니다. 단일슬릿 회절은 sin α/α 형태의 패턴을 만들고, 회절격자는 분광기의 핵심입니다. 렌즈에서 가우스 공식 1/f=1/p+1/q와 배율 m=-q/p는 상의 위치와 크기를 결정합니다. 수차(구면, 색수차)는 실제 광학계 설계의 주요 고려 요소입니다.</p>
   <h3>핵심 공식과 의미</h3><div class="formula">d sinθ = mλ &nbsp;&nbsp; m = -q/p &nbsp;&nbsp; sinθ_c = n₂/n₁</div>
   <h3>대표 예제</h3>
@@ -144,12 +144,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>각 묶음에서 성격이 다른 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#00d4ff","prompt":"어울리지 않는 하나를 고르세요","rounds":[{"items":["전파","적외선","음파","X선"],"odd":2,"why":"음파만 전자기파가 아닙니다"},{"items":["반사","굴절","전반사","엔트로피"],"odd":3,"why":"엔트로피는 열역학 개념입니다"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00d4ff","questions":[{"q":"진공에서 빛의 속도는?","choices":["3×10⁶ m/s","343 m/s","3×10⁸ m/s","9.8 m/s"],"answer":2},{"q":"반사의 법칙은?","choices":["입사각=반사각","입사각>반사각","입사각<반사각","항상 90°"],"answer":0},{"q":"광섬유의 원리는?","choices":["분산","회절","간섭","전반사"],"answer":3},{"q":"스넬의 법칙 식은?","choices":["n₁cosθ₁=n₂cosθ₂","n₁sinθ₁=n₂sinθ₂","n₁θ₁=n₂θ₂","sinθ₁=sinθ₂"],"answer":1},{"q":"초점 안에 둔 물체의 상은?","choices":["도립 실상","축소 실상","확대 허상","상이 없음"],"answer":2}]};</script>
 </main>

@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -67,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="../index.html" style="text-decoration:none;">← 표지</a><a href="02-crypto.html" style="text-decoration:none;">2. 암호학 입문 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🍪 한마디로 말하면</h3>
   <p>정보보안은 <strong>내 소중한 것을 지키는 놀이의 규칙</strong>이에요! 딱 세 가지만 기억하면 돼요. 남이 <strong>못 보게</strong>(기밀성), 남이 <strong>못 바꾸게</strong>(무결성), 내가 <strong>필요할 때 늘 쓰게</strong>(가용성). 이 셋을 합쳐 <strong>CIA</strong>라고 불러요. 스파이 조직 CIA랑은 다른 거예요! 😆</p>
   <h3>🎮 우리 생활 속 이야기</h3>
@@ -108,7 +108,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>CIA Triad는 1970년대 미 국방부의 신뢰 컴퓨터 시스템 평가 기준(TCSEC, Orange Book)에서 정립된 개념입니다. 이후 NIST는 여기에 <strong>인증(Authentication)·인가(Authorization)·감사(Audit·Accountability)</strong>를 더한 'AAA'와 <strong>부인 방지(Non-repudiation)</strong>를 추가해 6대 속성으로 확장했습니다. ISO/IEC 27000 시리즈는 이를 자산 분류·위험 평가·통제 선정의 체계로 발전시켰습니다.</p>
   <p>위험 평가는 정성적(High/Medium/Low) 방식과 정량적(ALE = SLE × ARO) 방식으로 나뉩니다. SLE(Single Loss Expectancy)는 1회 사고 손실, ARO(Annualized Rate of Occurrence)는 연간 발생 빈도, ALE(Annualized Loss Expectancy)는 연간 기대 손실입니다. 통제 도입 비용이 ALE 감소분보다 작아야 경제적으로 타당합니다.</p>
@@ -164,12 +164,8 @@ def review(component, data_flows):
   <div class="success-box"><strong>🎓 도전 과제:</strong> 본인이 자주 쓰는 웹 서비스 하나(예: 사내 위키, 개인 블로그)를 골라 DFD(Data Flow Diagram)를 그리고, 각 데이터 흐름에 STRIDE 6개 위협을 매핑한 뒤 현재 적용된 통제와 누락된 통제를 표로 정리해보세요. 이 작업 하나로 위협 모델링의 핵심 감각을 얻을 수 있습니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 보안 위험의 순서</h2>
-<p>위험을 다루는 네 단계를 올바른 순서로 쌓아보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#475569","prompt":"보안 분석의 흐름을 순서대로 놓으세요","steps":["자산","위협","취약점","통제"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#475569","questions":[{"q":"CIA 3원칙이 아닌 것은?","choices":["기밀성","무결성","가용성","확장성"],"answer":3},{"q":"'모든 입력은 ◯◯이다'의 빈칸은?","choices":["안전","적대적","무결","고정"],"answer":1},{"q":"위험 공식의 요소가 아닌 것은?","choices":["위협","취약점","비용","영향"],"answer":2},{"q":"STRIDE의 S가 위협하는 속성은?","choices":["인증","무결성","가용성","기밀성"],"answer":0},{"q":"ALE 계산식으로 옳은 것은?","choices":["SLE+ARO","SLE×ARO","ARO÷SLE","SLE−ARO"],"answer":1}]};</script>
 </main>

@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -93,15 +93,15 @@
   <p>같은 분자식이지만 원자 연결 순서가 다른 분자. 예: 부탄과 아이소뷰테인(2-메틸프로페인)</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🧬 유기화학이 뭐예요?</h3>
   <p><strong>탄소(C)</strong>를 뼈대로 만들어진 물질들을 연구하는 분야예요! 탄소는 정말 특별한 원자거든요. 우리 몸(단백질·지방·DNA), 플라스틱, 옷, 휘발유까지 우리 주변 대부분이 탄소로 되어 있어요. 😲</p>
   <h3>🤲 탄소는 '손이 4개'예요</h3>
@@ -130,7 +130,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>유기 분자의 구조는 탄소의 혼성화로 설명됩니다. 단일결합 탄소(알케인)는 sp³ 혼성으로 약 109.5°의 정사면체 구조, 이중결합 탄소(알켄)는 sp² 혼성으로 약 120°의 평면 구조, 삼중결합 탄소(알카인)는 sp 혼성으로 180°의 직선 구조를 가집니다. 이중·삼중결합은 σ결합 1개와 π결합으로 이루어지는데, π결합은 회전이 막혀 있어 알켄에서 시스/트랜스(기하) 이성질체가 생깁니다. 벤젠 같은 방향족은 6개의 p 오비탈 전자가 고리 전체에 비편재화되어 공명 안정화되며, 그래서 첨가보다는 치환 반응을 합니다. 반응 유형은 크게 첨가(알켄+H₂, +HX), 치환(알케인의 할로젠화, 방향족 치환), 제거(알코올 탈수로 알켄 생성), 산화·환원(알코올↔알데하이드↔카복실산)으로 나뉩니다. 작용기의 우선순위에 따라 IUPAC 명명이 정해집니다.</p>
   <h3>핵심 반응과 예시</h3>
@@ -192,12 +192,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 유기 화합물 분류</h2>
-<p>각 항목을 포화 탄화수소, 불포화 탄화수소, 작용기 중 알맞은 그룹으로 분류하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#00e896","prompt":"포화·불포화·작용기로 분류하세요","groups":[{"name":"포화 탄화수소","items":["메테인 CH₄","알케인"]},{"name":"불포화 탄화수소","items":["에텐 C₂H₄","알켄"]},{"name":"작용기","items":["-OH","-COOH","-NH₂"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e896","questions":[{"q":"탄소가 형성하는 공유결합 수는?","choices":["2개","3개","4개","6개"],"answer":2},{"q":"알케인의 일반식은?","choices":["CₙH₂ₙ","CₙH₂ₙ₊₂","C₆H₆","CₙH₂ₙ₋₂"],"answer":1},{"q":"벤젠의 분자식은?","choices":["C₆H₆","CH₄","C₂H₆","C₂H₄"],"answer":0},{"q":"-COOH 작용기의 이름은?","choices":["하이드록시","아미노","케톤","카복시"],"answer":3},{"q":"분자식 같고 연결 구조 다른 분자는?","choices":["동위원소","구조 이성질체","이온","동소체"],"answer":1}]};</script>
 </main>

@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -136,14 +136,14 @@ app.use('/api/posts', require('./routes/posts'));</div>
   <p>차단 모드를 켜고 끄면서 Auth 미들웨어의 역할을 확인해보세요. next()를 호출하지 않으면 어떻게 되는지 시각적으로 이해할 수 있습니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🤔 이게 뭐냐면?</h3><p>미들웨어는 요청과 응답 사이를 지나가는 "통과 게이트"예요! 🚪 라우팅은 "어떤 주소로 온 손님을 어떤 함수한테 보낼지" 정하는 지도고요. 🗺️</p>
   <h3>👀 왜 중요할까?</h3><p>로그인 검사, 기록 남기기, 데이터 정리, 압축 같은 일은 모든 API가 공통으로 필요해요. 🔁 미들웨어로 한곳에 모아두면, 진짜 중요한 일에만 집중할 수 있어서 코드가 깔끔해지고 실수도 줄어요. ✨</p>
   <div class="info-card"><h4>🌱 이 말은 꼭 알아두자</h4><ul><li><strong>미들웨어</strong>: (req, res, next) 모양의 처리 함수 🧩</li><li><strong>next()</strong>: "다음 게이트로 넘겨!" 하는 호출 ➡️</li><li><strong>라우터</strong>: 메서드 + 주소 → 담당 함수 연결 🔗</li><li><strong>경로 매개변수</strong>: /users/:id 의 :id 부분 🏷️</li><li><strong>에러 미들웨어</strong>: 인자가 4개 (err, req, res, next) 🚨</li></ul></div>
@@ -153,7 +153,7 @@ app.use('/api/posts', require('./routes/posts'));</div>
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Express 미들웨어는 함수 체인 패턴의 단순한 구현이지만, 비동기 흐름·에러 전파·조건부 분기를 다 표현해야 해서 설계가 까다롭습니다. app.use는 전역, router.use는 라우터 범위, app.METHOD는 단일 라우트에 적용됩니다. 라우트 매칭은 path-to-regexp가 담당하며 동적 매개변수(:id), 와일드카드, 옵셔널 세그먼트를 지원합니다. 비동기 핸들러에서 throw된 예외는 Express 4.x까지는 next로 자동 전파되지 않아 express-async-errors 같은 래퍼가 필요했고, 5.x부터 표준에 포함되었습니다. CORS, helmet, compression, morgan은 거의 모든 프로젝트의 기본 셋업입니다.</p>
   <h3>핵심 코드 패턴</h3>
   <pre><code>// 시간 측정 미들웨어
@@ -181,12 +181,8 @@ app.use((err, req, res, next) =&gt; {
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 미들웨어 체인 순서 맞추기</h2>
-<p>요청이 통과하는 Express 미들웨어 체인의 일반적인 순서를 맞춰보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#00ff88","prompt":"요청이 거치는 미들웨어 체인을 순서대로 배열하세요","steps":["Logger (로깅)","CORS","Parser (본문 파싱)","Auth (인증)","Handler (라우트 핸들러)"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00ff88","questions":[{"q":"다음 미들웨어로 제어를 넘기는 호출은?","choices":["next()","send()","listen()","get()"],"answer":0},{"q":"에러 처리 미들웨어의 인자 개수는?","choices":["2개","3개","4개","5개"],"answer":2},{"q":"미들웨어 실행 순서를 결정하는 것은?","choices":["알파벳 순","등록 순서","파일 크기","무작위"],"answer":1},{"q":"/users/:id에서 :id의 명칭은?","choices":["쿼리 문자열","헤더","바디","경로 매개변수"],"answer":3},{"q":"모든 요청에 미들웨어를 거는 방법은?","choices":["app.use()","router.get()","app.listen()","next()"],"answer":0}]};</script>
 </main>

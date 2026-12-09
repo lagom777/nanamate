@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -26,14 +26,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 추론→행동→관찰이 멈춤 조건까지 도는 순환</span>
 <h2>에이전트 루프란 무엇인가</h2><p>에이전트 루프(agent loop)는 모델이 한 번의 답으로 끝나지 않고 <strong>추론(Reason)→행동(Act)→관찰(Observe)</strong>을 반복하며 목표에 다가가는 순환입니다. 모델은 다음에 무엇을 할지 생각하고, 도구를 호출(행동)하고, 그 결과를 관찰한 뒤, 그 관찰을 컨텍스트에 더해 다시 생각합니다. 이 순환을 멈출 때를 판단하는 것이 하네스의 핵심 책임입니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>단일 응답이 <strong>한 번의 직선 사격</strong>이라면, 에이전트 루프는 <strong>조준→발사→탄착 관찰→재조준</strong>을 반복하는 사격입니다 — 빗나가도 보고 고칠 수 있습니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>에이전트 루프는 AI가 <strong>생각하고 → 행동하고 → 결과를 보고 → 다시 생각하기</strong>를 목표를 이룰 때까지 뱅글뱅글 반복하는 거예요. 🔄</p>
   <h3>😮 왜 재밌을까?</h3><p>챗봇은 한 번 답하면 끝이에요. 하지만 진짜 일하는 AI는 달라요. 코드를 한 줄 쓰고, 실행해 보고, 에러를 읽고, 고치고, 다시 실행해요. 이 '한 번 더 해보기'를 가능하게 하는 게 루프예요. 신기하게도 <strong>같은 모델</strong>인데 한 바퀴만 돌면 못 풀던 문제를, 여러 바퀴 돌면 자기 실수를 보고 스스로 풀어내요! 💪</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>추론(Reason)</strong>: 다음에 뭘 할지 모델이 곰곰이 생각하는 단계</li><li><strong>행동(Act)</strong>: 도구를 눌러 실제로 뭔가 하는 단계</li><li><strong>관찰(Observe)</strong>: 행동의 결과(출력·에러)를 받아 보는 단계</li><li><strong>ReAct</strong>: 추론과 행동을 번갈아 엮는 대표 패턴</li><li><strong>종료 조건(Stop)</strong>: 루프를 언제 멈출지 정하는 기준</li></ul></div>
@@ -43,7 +43,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>메커니즘 깊이 — 한 바퀴 안에서 일어나는 일</h3><p>한 사이클은 대체로 이렇게 흐릅니다. <strong>① 추론</strong>: 모델이 현재 컨텍스트(목표 + 지금까지의 관찰)를 보고 다음 행동을 결정합니다. 도구를 부를 수도, 끝났다고 판단할 수도 있습니다. <strong>② 행동</strong>: 모델이 도구 호출을 출력하면, 하네스가 그 호출을 파싱해 실제 도구를 실행합니다(코드 실행, 파일 읽기, 검색 등). <strong>③ 관찰</strong>: 도구의 반환값(혹은 에러)을 받아 컨텍스트에 추가합니다. <strong>④ 반복/종료</strong>: 새 관찰이 더해진 컨텍스트로 다시 ①로 돌아가거나, 종료 조건을 만나면 멈춥니다. 핵심은 <strong>관찰이 다음 추론의 입력</strong>이라는 점 — 그래서 모델이 자기 행동의 결과에 '반응'할 수 있습니다.</p>
   <h3>ReAct 패턴과 멈춤</h3>
   <div class="info-card"><h4>🛠️ 사례 1 — ReAct</h4><p>ReAct(Yao 외, 2022/2023)는 추론(생각)과 행동(도구 호출)을 한 줄씩 번갈아 엮는 패턴입니다. 모델이 "이걸 확인해야겠다"고 생각하고 검색 도구를 부른 뒤, 결과를 관찰해 다음 생각으로 잇습니다. 생각만 하는 방식(추론만)이나 도구만 부르는 방식보다, 둘을 엮을 때 더 안정적으로 근거 있는 답에 도달합니다.</p></div>
@@ -58,12 +58,8 @@
   <h3>관련 분야</h3><ul><li>강화학습의 행위-관찰 루프 / 부분관찰(POMDP) 관점</li><li>제어이론의 피드백 루프와 수렴·발산</li><li>컨텍스트 엔지니어링(관찰 누적 관리)과 검증·자기수정</li></ul>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 모델 능력은 고정이고 도구도 그대로일 때, 무한루프를 막으면서 자기수정 이득은 최대한 살리는 종료 조건을 단 3가지로 설계한다면 무엇을 고르겠습니까? (힌트: 검증 통과, step/예산 상한, 진전 없음 감지)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 에이전트 루프 한 바퀴 순서 맞추기</h2>
-<p>코딩 에이전트가 버그를 고치는 한 사이클의 단계를 올바른 순서대로 클릭해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#14b8a6","prompt":"에이전트 루프 한 바퀴를 올바른 순서로 클릭하세요","steps":["목표·관찰을 보고 다음 행동을 추론","도구를 호출해 행동(코드 실행)","반환값·에러를 관찰","관찰을 컨텍스트에 추가","종료 조건 확인 후 반복 또는 멈춤"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#14b8a6","questions":[{"q":"에이전트 루프의 기본 순환 순서는?","choices":["입력→출력","추론→행동→관찰","질문→답변→종료","학습→추론→배포"],"answer":1},{"q":"추론과 행동을 번갈아 엮는 대표 패턴의 이름은?","choices":["RAG","ReAct","MapReduce","Chain"],"answer":1},{"q":"한 사이클에서 '관찰'의 결과는 무엇이 되는가?","choices":["바로 최종 답","다음 추론의 입력","폐기됨","사용자에게만 표시"],"answer":1},{"q":"무한루프를 막기 위한 안전 종료 조건으로 적절한 것은?","choices":["최대 step·토큰·시간 상한","모델이 좋아질 때까지","항상 한 번만 돈다","사용자가 끌 때까지"],"answer":0},{"q":"단일 응답과 비교해 루프의 핵심 이득은?","choices":["토큰 절약","관찰 기반 자기수정","속도 향상","모델 교체"],"answer":1}]};</script>
 </main></div>

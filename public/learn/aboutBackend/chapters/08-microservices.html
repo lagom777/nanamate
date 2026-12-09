@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -134,14 +134,14 @@ const result = await breaker.fire(orderId);</div>
   <p>서킷 브레이커 모드를 켜고 주문을 처리해보세요. Payment 서비스가 장애일 때 요청이 어떻게 처리되는지 관찰하고, 연쇄 장애 방지 원리를 이해해보세요.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🤔 이게 뭐냐면?</h3><p>마이크로서비스는 큰 앱을 하나로 뭉치지 않고, "작은 서비스 여러 개로 쪼개서" 각자 따로 배포하고 키우는 방법이에요! 🧩 레고 블록을 하나씩 조립하는 느낌이죠. 🧱</p>
   <h3>👀 왜 중요할까?</h3><p>넷플릭스, 우버, 카카오, 토스 같은 큰 서비스는 수십~수백 개의 작은 서비스로 돌아가요! 🏢 결제팀, 추천팀, 알림팀이 서로 방해하지 않고 동시에 일할 수 있거든요. 하지만 작은 팀에는 오히려 독이 될 수도 있어서, 좋은 점과 힘든 점을 꼭 함께 알아야 해요. ⚖️</p>
   <div class="info-card"><h4>🌱 이 말은 꼭 알아두자</h4><ul><li><strong>모놀리식</strong>: 다 붙어있는 한 덩어리 앱 🍞</li><li><strong>API 게이트웨이</strong>: 외부 손님이 들어오는 정문 🚪</li><li><strong>서비스 디스커버리</strong>: 어떤 서비스가 어디 있는지 찾기 🔍</li><li><strong>서킷 브레이커</strong>: 고장이 번지지 않게 딱 끊는 차단기 🔌</li><li><strong>분산 추적</strong>: 요청이 어떤 서비스들을 거쳤는지 따라가기 👣</li></ul></div>
@@ -151,7 +151,7 @@ const result = await breaker.fire(orderId);</div>
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>서비스 경계는 비즈니스 도메인의 Bounded Context를 기준으로 나누는 것이 정석입니다(DDD). 한 서비스는 한 가지 책임만 갖고, 자신만의 DB를 소유하며, 다른 서비스의 DB에 직접 접근하지 않습니다. 동기 통신(HTTP/gRPC)은 일관성을 다루기 쉬우나 가용성이 결합되고, 비동기 통신(이벤트)은 결합도를 낮추지만 일관성을 별도로 설계해야 합니다. 분산 트랜잭션은 2PC 대신 Saga(Choreography 또는 Orchestration)와 보상 트랜잭션으로 표현합니다. 인증은 보통 API 게이트웨이에서 일괄 처리하고 내부 통신은 mTLS와 JWT로 보강합니다.</p>
   <h3>핵심 통신 패턴</h3>
   <pre><code>// gRPC 클라이언트 호출(타임아웃 + 재시도 + 서킷브레이커)
@@ -172,12 +172,8 @@ const result = await circuit.execute(() =&gt;
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 어울리지 않는 하나 고르기</h2>
-<p>각 묶음에서 성격이 다른 하나를 찾아보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#00ff88","prompt":"같은 부류가 아닌 하나를 고르세요","rounds":[{"items":["API Gateway","서킷 브레이커","사가 패턴","모놀리식"],"odd":3,"why":"모놀리식은 아키텍처 유형, 나머지는 마이크로서비스 패턴"},{"items":["Closed","Open","Half-Open","Locked"],"odd":3,"why":"서킷 브레이커 상태는 Closed/Open/Half-Open 세 가지"},{"items":["Consul","etcd","Kubernetes DNS","RabbitMQ"],"odd":3,"why":"RabbitMQ는 메시지 브로커, 나머지는 서비스 디스커버리"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00ff88","questions":[{"q":"모든 외부 요청의 단일 진입점은?","choices":["API Gateway","DB","캐시","DNS"],"answer":0},{"q":"모든 기능이 한 코드베이스에 있는 구조는?","choices":["마이크로서비스","서버리스","모놀리식","분산 캐시"],"answer":2},{"q":"연쇄 장애를 막는 패턴은?","choices":["사가 패턴","서킷 브레이커","캐싱","라우팅"],"answer":1},{"q":"서킷 브레이커의 상태가 아닌 것은?","choices":["Closed","Open","Half-Open","Locked"],"answer":3},{"q":"사가 패턴의 실패 시 롤백 수단은?","choices":["재부팅","캐시 삭제","보상 트랜잭션","포트 변경"],"answer":2}]};</script>
 </main>

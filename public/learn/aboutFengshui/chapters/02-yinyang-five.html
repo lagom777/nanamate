@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>풍수의 모든 이론은 결국 하나의 전제 위에 서 있다. 만물은 <strong>기(氣)</strong>라는 보이지 않는 에너지로 이루어지며, 그 기는 끊임없이 흐른다는 것이다. 이 장에서는 기가 무엇인지, 그리고 그 기의 운동을 설명하는 두 개의 큰 틀인 <strong>음양(陰陽)</strong>과 <strong>오행(五行)</strong>을 살펴본다. 이 세 개념을 이해하면 이후의 형세론, 이기론, 양택과 음택이 모두 같은 뿌리에서 갈라져 나온 것임을 알 수 있다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>기는 만물을 이루며 흐르는 에너지로, 풍수는 좋은 기(생기)가 머무는 자리를 찾는 기술이라고 본다. 음양은 대립하면서도 서로를 보완하는 두 기운이며, 오행은 목·화·토·금·수 다섯 기운의 순환으로, 서로 돕는 상생과 서로 누르는 상극의 관계를 이룬다. 풍수는 이 음양오행의 논리로 방위·물·계절을 배속해 어떤 곳에 기가 응집되는지(명당) 또는 흩어지는지를 판단한다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🌟 한 줄로 말하면?</h3>
 <p>'기(氣)'는 세상 곳곳에 흐른다고 여긴 기운이고, '음양'과 '오행'은 그 기운이 어떻게 변하는지 알려주는 두 장의 지도야. 🗺️</p>
 
@@ -78,7 +78,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>기 개념은 동아시아 사상 전반에 깊이 뿌리내려 있으며, 풍수만의 것이 아니라 한의학, 무예, 도가 수련에서도 공유된다. 풍수에서 기는 땅속을 따라 흐르는 지기(地氣)로 구체화되어, 산줄기를 타고 흘러내려 특정한 곳에 응집된다고 여겨진다. 음양 사상은 본래 양지(陽地)와 음지(陰地), 즉 산의 남쪽과 북쪽을 가리키던 말에서 출발했다고 보는 견해가 있으며, 이후 우주 만물을 두 기운의 상호작용으로 설명하는 보편 원리로 확장되었다. 음과 양은 고정된 실체가 아니라 상대적이고 가변적인 관계로 이해된다. 낮이 양이라면 밤은 음이지만, 같은 낮 안에서도 아침은 양 중의 양, 저녁은 양 중의 음으로 다시 나뉜다. 오행은 전국시대 무렵 정립된 것으로 전해지며, 다섯 기운의 변환과 순환으로 자연과 인사(人事)의 변화를 설명하는 틀이 되었다. 풍수는 이 두 체계를 결합해, 한 자리의 기가 어떤 성질을 띠는지, 주변 요소들과 상생하는지 상극하는지를 종합적으로 판단한다. 따라서 음양오행은 풍수의 '문법'이라고 할 수 있다.</p>
 
@@ -116,12 +116,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 오행 상생 순환 맞추기</h2>
-<p>오행이 서로 낳는 상생의 순서대로 나열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#14b8a6","prompt":"오행 상생의 순서대로 놓으세요","steps":["목(木)","화(火)","토(土)","금(金)","수(水)"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#14b8a6","questions":[{"q":"오행에 속하지 않는 것은?","choices":["목","화","풍","수"],"answer":2},{"q":"수극화(水克火)의 뜻은?","choices":["물이 불을 끔","불이 쇠를 녹임","흙이 물을 막음","쇠가 나무를 벰"],"answer":0},{"q":"화생토에서 화(火)가 낳는 것은?","choices":["목","금","수","토"],"answer":3},{"q":"동쪽에 배속되는 오행은?","choices":["금","수","목","화"],"answer":2},{"q":"생명을 북돋는 좋은 기를 부르는 말은?","choices":["살기","생기","지기","화기"],"answer":1}]};</script>
 </main></div>

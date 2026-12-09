@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -41,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>놀람은 발달의 엔진이다. 영아가 예측 모델을 갱신하는 매 순간이 곧 인지 발달의 단계다. Habituation-dishabituation 패러다임은 영아 인지 연구의 가장 강력한 측정 도구다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>👶 한 줄로 이해하기</h3><p>아기는 예상과 다른 걸 더 오래 쳐다봐. 이게 바로 과학자들이 말 못하는 아기 머릿속을 들여다보는 거의 유일한 창문이야!</p>
   <h3>🤔 왜 중요할까?</h3><p>아기가 뭘 알고 뭘 모르는지 알면 더 잘 키울 수 있어. 그리고 사람이 세상 규칙을 어떻게 배우는지 알면 똑똑한 AI도 더 잘 만들 수 있지. 그냥 놀이 같은 '까꿍놀이'가 사실은 "물건은 안 보여도 사라진 게 아니야"를 가르치는 수업이라는 걸 알면, 평범한 놀이가 엄청난 공부가 돼! 😲</p>
   <div class="info-card"><h4>🌱 알아두면 좋은 말</h4><ul><li><strong>습관화</strong>: 같은 걸 자꾸 보면 반응이 시들해지는 거야.</li><li><strong>탈습관화</strong>: 새것이 나오면 다시 반응이 커지는 거야.</li><li><strong>응시 시간</strong>: 아기가 뭔가를 쳐다보는 시간이야(마음 재는 자!).</li><li><strong>VOE 실험</strong>: 예상을 깨서 아기가 뭘 아는지 알아내는 방법이야.</li><li><strong>까꿍놀이</strong>: 사물 영속성을 가르치는 세계에서 제일 오래된 놀이!</li></ul></div>
@@ -59,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Robert Fantz가 1961년 도입한 preferential looking 패러다임이 발달 인지과학의 출발점이다. Renée Baillargeon은 1985년 violation-of-expectation 방법을 정교화해, 3.5개월 영아도 사물의 견고성(solidity)을 이해함을 보였다. Elizabeth Spelke의 core knowledge 이론은 영아가 사물·수·공간·행위자·사회 다섯 도메인의 "타고난 지식 모듈"을 갖고 태어난다고 본다. 1세 전후 영아는 사회적 기대 위반에도 민감해져, 도와주는 도형과 방해하는 도형을 구별한다(Hamlin 2007). 4세 무렵에는 마음 이론(theory of mind)이 발달해, 거짓 신념 과제(false belief task)에서 타인의 잘못된 기대를 추론할 수 있게 된다. 모든 단계에서 공통점은 "예측 오차가 학습을 견인한다"는 사실이다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 Habituation-Dishabituation</h4><p>1단계: 같은 자극 반복 → 응시 시간 점차 감소(habituation). 2단계: 새 자극 제시 → 응시 시간 다시 증가(dishabituation). 응시 시간이 회복되면 영아가 두 자극을 구별했다는 증거다.</p></div>
   <h3>대표 예제</h3>
@@ -76,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 습관화 실험 순서 맞추기</h2>
-<p>영아 응시 시간 실험이 진행되는 순서대로 배열하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#fbbf24","prompt":"습관화-탈습관화 실험의 순서는?","steps":["같은 자극을 반복 제시","응시 시간이 점차 감소(습관화)","새 자극을 제시","응시 시간이 다시 증가(탈습관화)","두 자극을 구별했다고 판단"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#fbbf24","questions":[{"q":"영아는 예상 밖 자극을?","choices":["외면한다","더 오래 본다","운다","잔다"],"answer":1},{"q":"까꿍놀이가 가르치는 것은?","choices":["언어","걷기","사물 영속성","숫자"],"answer":2},{"q":"자극 반복 시 반응 감소는?","choices":["습관화","탈습관화","강화","각성"],"answer":0},{"q":"영아 인지 측정 척도는?","choices":["체중","키","수면시간","응시 시간"],"answer":3},{"q":"Spelke의 이론 이름은?","choices":["핵심 지식","정신분석","행동주의","다중지능"],"answer":0}]};</script>
 </main></div>

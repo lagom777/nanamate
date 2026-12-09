@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -60,15 +60,15 @@
   <p>유전 정보 저장과 전달. DNA(디옥시리보핵산)와 RNA(리보핵산). 뉴클레오타이드의 중합체.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🧬 생화학이 뭐예요?</h3>
   <p>우리 몸을 이루고 움직이는 분자들을 연구하는 학문이에요! 밥(탄수화물), 살(단백질), 유전 설계도(핵산) 같은 것들이 어떤 화학 반응으로 만들어지고 쓰이는지 알아보죠. 🔬</p>
   <h3>🏭 세포는 아주 작은 '공장'이에요!</h3>
@@ -106,7 +106,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>메커니즘과 원리 깊이 들어가기</h3>
   <p>생체 고분자는 모두 <strong>탈수 축합(condensation)</strong>으로 만들어지고 <strong>가수분해</strong>로 분해됩니다. 두 포도당이 글리코사이드 결합으로 이어질 때 물 1분자가 빠지고, 두 아미노산은 한쪽의 카복실기(–COOH)와 다른 쪽 아미노기(–NH₂) 사이에서 물이 빠지며 <strong>펩타이드 결합(–CO–NH–)</strong>을 형성합니다. 단백질은 1차(아미노산 서열) → 2차(α-나선·β-병풍, 수소결합) → 3차(곁사슬 상호작용으로 접힌 입체 구조) → 4차(소단위 조립) 구조 단계로 기능을 갖춥니다.</p>
   <p>효소의 촉매 작용은 <strong>전이상태를 안정화</strong>하여 활성화 에너지를 낮추는 것이 핵심입니다. 단순히 열쇠-자물쇠 모델을 넘어, 기질이 결합하면 효소가 모양을 바꿔 더 잘 맞물리는 <strong>유도적합(induced fit)</strong> 모델로 설명합니다. 반응 속도는 미카엘리스-멘텐 식으로 기술되며, Km은 효소가 기질에 대해 갖는 친화도(작을수록 친화도 큼), Vmax는 효소가 포화되었을 때의 최대 속도입니다.</p>
@@ -200,12 +200,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 단백질 구조 단계</h2>
-<p>단백질이 기능을 갖추기까지의 구조 단계를 순서대로 클릭하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#00e896","prompt":"단백질 구조 형성 단계를 순서대로 클릭하세요","steps":["1차: 아미노산 서열","2차: α-나선·β-병풍","3차: 입체 구조로 접힘","4차: 소단위 조립"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e896","questions":[{"q":"단백질을 이루는 단위체는?","choices":["포도당","아미노산","뉴클레오타이드","지방산"],"answer":1},{"q":"유전 정보를 저장하는 분자는?","choices":["단백질","지질","핵산","탄수화물"],"answer":2},{"q":"세포의 에너지 화폐는?","choices":["ATP","DNA","포도당","효소"],"answer":0},{"q":"효소가 낮추는 것은?","choices":["온도","pH","질량","활성화 에너지"],"answer":3},{"q":"단백질을 구성하는 아미노산 종류 수는?","choices":["4종","10종","20종","36종"],"answer":2}]};</script>
 </main>

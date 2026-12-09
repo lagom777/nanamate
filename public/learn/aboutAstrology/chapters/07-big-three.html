@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>출생 차트에는 수많은 행성과 별자리가 얽혀 있지만, 그 가운데서도 가장 먼저 보는 세 가지가 있다. 바로 태양 별자리, 달 별자리, 상승궁(어센던트)이다. 점성술에서는 이 셋을 묶어 '빅3(Big Three)'라고 부르며, 한 사람의 성격을 입체적으로 그려내는 출발점으로 여긴다. 이 챕터는 빅3가 각각 무엇을 상징하는지, 왜 태양 별자리 하나만으로는 부족한지를 다룬다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>태양 별자리는 의식적 자아와 정체성을, 달 별자리는 감정과 내면의 본능을, 상승궁은 첫인상과 외적 페르소나를 나타낸다고 본다. 흔히 알고 있는 '내 별자리'는 태양 별자리 하나뿐이며, 점성술에서는 "태양 별자리만 보면 절반도 못 본다"고 강조한다. 빅3를 함께 읽어야 비로소 한 사람의 다층적인 모습이 드러난다고 본다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🌟 한 줄로 이해하기</h3>
 <p>빅3는 태양(나의 핵심 ☀️)·달(나의 마음 🌙)·상승궁(남이 보는 나 🎭)이에요! 이 셋을 합쳐 봐야 한 사람 성격이 입체적으로 보인다고 여겨요.</p>
 
@@ -78,7 +78,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>점성술 전통에서 태양·달·상승궁은 각기 다른 차원의 '나'를 담당한다고 본다. 태양은 한 사람이 의식적으로 지향하는 자아, 살아가며 빛내고자 하는 핵심 정체성을 상징한다. 그래서 흔히 "당신은 본질적으로 어떤 사람인가"라는 물음의 답으로 읽힌다. 반면 달은 의식 아래에서 작동하는 감정과 본능, 안정감을 느끼는 방식, 어린 시절부터 몸에 밴 반응 양식을 나타낸다고 여겨진다. 달은 겉으로 잘 드러나지 않기 때문에, 가까운 사람만 알아채는 '내면의 나'로 묘사되곤 한다. 상승궁은 태어난 순간 동쪽 지평선에 떠오르던 별자리로, 세상을 향해 내미는 첫인상과 외적 페르소나, 자신을 드러내는 방식을 가리킨다. 전통적으로 상승궁은 차트 전체의 출발점이자 1하우스의 시작점으로 매우 중시되어 왔다. 이 셋의 조합이 다르면 같은 태양 별자리라도 전혀 다른 인상을 줄 수 있다고 본다. 그래서 현대 점성술 입문서는 거의 예외 없이 빅3에서 해석을 시작한다.</p>
 
@@ -116,12 +116,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 빅3와 의미 짝짓기</h2>
-<p>빅3의 각 요소를 그것이 상징하는 의미와 연결해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#c084fc","prompt":"빅3 요소와 그 의미를 짝지으세요","pairs":[{"term":"태양 별자리","def":"의식적 자아와 정체성"},{"term":"달 별자리","def":"감정·내면과 본능"},{"term":"상승궁","def":"첫인상과 외적 태도"},{"term":"출생 시각","def":"상승궁 계산에 꼭 필요"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#c084fc","questions":[{"q":"빅3에 포함되지 않는 것은?","choices":["태양","달","상승궁","수성"],"answer":3},{"q":"달 별자리가 상징하는 것은?","choices":["첫인상","감정·내면","직업","재물"],"answer":1},{"q":"첫인상을 나타내는 요소는?","choices":["태양","달","상승궁","토성"],"answer":2},{"q":"달이 별자리를 옮기는 주기는?","choices":["약 2.5일","약 한 달","약 1년","약 일주일"],"answer":0},{"q":"차트의 주인을 정하는 기준은?","choices":["태양 별자리","달 별자리","MC","상승궁"],"answer":3}]};</script>
 </main></div>

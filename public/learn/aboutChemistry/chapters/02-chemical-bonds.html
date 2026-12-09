@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-molecule.js"></script>
@@ -53,15 +53,15 @@
   <p>이온 결합, 공유 결합, 금속 결합의 전자 공유 및 이동 원리를 파악하고, VSEPR 이론을 통해 분자의 3차원 입체 구조와 극성을 해석합니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🤝 화학 결합이 뭐예요?</h3>
   <p>원자들은 혼자 있으면 불안해요. 그래서 서로 <strong>손을 잡아</strong> 더 편안한 상태가 되려고 해요. 이렇게 원자끼리 손잡는 걸 <strong>화학 결합</strong>이라고 불러요! 🤝 방법은 전자를 <strong>주고받거나</strong> <strong>나눠 쓰는</strong> 거예요.</p>
   <h3>🎯 왜 손을 잡을까?</h3>
@@ -93,7 +93,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>화학 결합의 본질을 가장 잘 설명하는 이론은 발렌스 결합이론(VB)과 분자 오비탈 이론(MO)입니다. VB 이론은 결합을 원자 오비탈의 겹침으로 보고, sp³, sp², sp 같은 혼성화 개념을 도입합니다. 메테인의 정사면체 구조는 탄소의 2s와 2p 오비탈이 sp³로 혼성화되어 109.5° 각도로 배치되기 때문입니다. 반면 MO 이론은 원자 오비탈이 결합성·반결합성 분자 오비탈을 만든다고 봅니다. 산소 분자의 상자성은 MO 이론으로만 설명됩니다. VSEPR 이론은 중심 원자 주변 전자쌍이 반발을 최소화하도록 배치된다는 단순한 원리이지만, 물(굽은형), 암모니아(삼각뿔), 메테인(정사면체)의 모양을 잘 예측합니다. 결합의 극성은 전기음성도 차이로 정해지며, 전체 분자의 극성은 결합 극성의 벡터 합으로 결정됩니다. CO₂는 결합은 극성이지만 분자는 무극성입니다.</p>
   <h3>핵심 공식과 반응식</h3>
@@ -160,12 +160,8 @@
 <h2>🚀 초고급 3D 게임 — 분자 조립</h2>
 <p>원자 풀에서 원자를 골라 중심 원자에 결합시켜 목표 분자(H₂O·CO₂·NH₃·CH₄)를 완성하세요. 원자가(H=1·O=2·N=3·C=4) 규칙에 맞게 결합해야 클리어됩니다.</p>
 <div id="nm-molecule"></div>
-<h2>🕹️ 직접 해보기 — 결합 용어 상황 판단</h2>
-<p>화학 결합 용어와 그 설명을 알맞게 연결하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#00e896","prompt":"결합 용어와 설명을 짝지으세요","pairs":[{"term":"이온 결합","def":"전자를 주고받아 형성되는 +/- 인력"},{"term":"공유 결합","def":"전자를 함께 나눠 갖는 결합"},{"term":"금속 결합","def":"자유 전자가 양이온 사이를 떠도는 결합"},{"term":"전기음성도","def":"원자가 전자를 끌어당기는 힘"},{"term":"옥텟 규칙","def":"바깥 껍질을 8개로 채우려는 경향"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e896","questions":[{"q":"이온결합의 예로 옳은 것은?","choices":["H₂O","NaCl","CH₄","CO₂"],"answer":1},{"q":"비금속끼리 전자쌍을 공유하는 결합은?","choices":["금속결합","이온결합","수소결합","공유결합"],"answer":3},{"q":"금속의 전기 전도성 원인은?","choices":["자유전자","양성자","중성자","전자쌍"],"answer":0},{"q":"VSEPR에서 전자쌍 4개의 형태는?","choices":["직선형","평면삼각형","정사면체","정팔면체"],"answer":2},{"q":"ΔEN ≥ 1.7이면 어떤 결합인가?","choices":["무극성공유","극성공유","이온결합","금속결합"],"answer":2}]};</script>
 </main>

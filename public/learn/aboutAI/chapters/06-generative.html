@@ -18,8 +18,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -189,16 +189,16 @@ Stable Diffusion 3(2024)와 Flux는 이 프레임워크를 채택하였다.
 <p class="fig-title">그림 12. GAN의 적대적 학습 구조. G는 D를 속이려 하고, D는 진위를 구별하려 한다. 두 네트워크가 경쟁하며 균형점(Nash Equilibrium)에 도달.</p>
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="05-llm.html" style="text-decoration:none;">← 대규모 언어모델</a><a href="07-rl-multimodal.html" style="text-decoration:none;">강화학습·멀티모달 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎨 한마디로 말하면?</h3>
   <p>생성형 AI는 <strong>텍스트·그림·음악·영상을 처음부터 새로 만들어내는</strong> AI예요! 예전 AI가 "이건 고양이야"라고 알아맞히기만 했다면, 생성형 AI는 <strong>화가·작곡가처럼 직접 창작</strong>해요. DALL·E·Midjourney는 그림 🖼️, Suno는 음악 🎵, Sora는 영상 🎬을 만들어요!</p>
   <div class="analogy">🌫️ 안개에서 그림 찾기! 깨끗한 사진에 노이즈를 점점 뿌려서 완전 흰 잡음으로 만들어요. 그다음 AI한테 "이 잡음에서 노이즈를 한 단계씩 지워봐!"라고 가르치면, 나중엔 잡음에서 새 그림을 뚝딱 만들어내요. 이게 디퓨전이에요!</div>
@@ -221,7 +221,7 @@ Stable Diffusion 3(2024)와 Flux는 이 프레임워크를 채택하였다.
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>VAE(Kingma & Welling, 2013)는 인코더 q_φ(z|x)와 디코더 p_θ(x|z)를 함께 학습하며, ELBO 손실 L = E_q[log p_θ(x|z)] − KL(q_φ(z|x)||p(z))를 최적화합니다. 잠재변수 z를 가우시안으로 reparameterize하여 미분 가능하게 만듭니다. GAN(Goodfellow 2014)은 minimax 게임 min_G max_D E_x[log D(x)] + E_z[log(1−D(G(z)))]로, 생성기 G가 D의 판별을 속이는 과정에서 데이터 분포를 학습합니다. 그러나 모드 붕괴(mode collapse)와 학습 불안정성이 큰 문제였고, WGAN(2017), StyleGAN(2019)이 이를 개선했습니다. Diffusion Model(Ho et al., DDPM 2020)은 forward process q(x_t|x_(t-1)) = N(√(1-β_t)x_(t-1), β_t I)로 데이터에 노이즈를 점진적으로 추가하고, reverse process p_θ(x_(t-1)|x_t)를 학습해 샘플링합니다. 학습 목표는 단순한 MSE 노이즈 예측 손실 L = E[||ε − ε_θ(x_t, t)||²]입니다. Score-based view(Song & Ermon, 2019)는 ∇_x log p(x)를 추정하는 것으로 동치입니다. 텍스트-이미지는 CLIP(Radford 2021)으로 조건 임베딩을 만들고, classifier-free guidance(CFG)로 conditional/unconditional 차이를 증폭합니다.</p>
   <h3>핵심 개념과 코드</h3>
@@ -274,12 +274,8 @@ image.save("corgi.png")</code></pre>
   <div class="success-box"><strong>🎓 도전 과제:</strong> MNIST에 대해 작은 U-Net 디퓨전 모델을 PyTorch로 구현하고, DDPM과 DDIM 샘플링을 비교 구현해보세요. 그 다음 클래스 조건 임베딩을 추가해 classifier-free guidance를 직접 구현하면 텍스트-이미지 모델의 핵심을 모두 경험할 수 있습니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 생성모델 계열 분류</h2>
-<p>각 개념이 어느 생성모델에 속하는지 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"scenario","color":"#b8441c","prompt":"생성모델 선택 게임 — 상황에 맞는 모델 계열을 고르세요 (맞히면 이유 공개)","rounds":[{"situation":"위조범(생성자)과 감식관(판별자)이 서로 속이려 경쟁하며 가짜 이미지를 진짜처럼 만들고 싶어요.","choices":["VAE","GAN","Diffusion","선형회귀"],"answer":1,"why":"GAN은 생성자 vs 판별자 적대 학습이 핵심이에요."},{"situation":"깨끗한 이미지에 노이즈를 천천히 섞었다가, 반대로 노이즈를 걷어내며 새 이미지를 만들고 싶어요.","choices":["GAN 생성자만","Diffusion","결정 트리","k-NN"],"answer":1,"why":"확산 모델은 노이즈 추가(forward) → 제거(reverse) 과정입니다."},{"situation":"데이터를 압축해 잠재공간(z)에 넣고, 다시 복원하는 동시에 그 z에서 새 샘플을 뽑고 싶어요.","choices":["VAE","SVM","페이지랭크","A* 탐색"],"answer":0,"why":"VAE는 인코더-디코더 + 잠재 분포(ELBO)로 생성합니다."},{"situation":"텍스트 조건으로 고품질 이미지를 안정적으로 뽑는 최신 파이프라인(예: Stable Diffusion 계열)을 고르면?","choices":["순수 기호 규칙 기반","Latent Diffusion + CFG","k-means만","퍼셉트론 1층"],"answer":1,"why":"잠재 확산 + Classifier-Free Guidance가 텍스트-이미지 생성의 주류예요."}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b8441c","questions":[{"q":"노이즈를 제거하며 생성하는 모델은?","choices":["VAE","GAN","확산 모델","SVM"],"answer":2},{"q":"GAN의 두 구성요소는?","choices":["생성기·판별기","인코더·디코더","쿼리·키","액터·크리틱"],"answer":0},{"q":"GAN의 고질적 문제는?","choices":["메모리 부족","모드 붕괴","토큰 한계","느린 입력"],"answer":1},{"q":"Stable Diffusion의 확산 공간은?","choices":["픽셀 공간","주파수 공간","잠재 공간","시간 공간"],"answer":2},{"q":"VAE가 최적화하는 우도의 하한은?","choices":["MSE","KL 발산","JSD","ELBO"],"answer":3}]};</script>
 </main>

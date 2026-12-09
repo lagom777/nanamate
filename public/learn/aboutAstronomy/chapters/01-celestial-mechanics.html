@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-orbit.js"></script>
@@ -100,14 +100,14 @@
   <p>이심률을 0에 가깝게 설정하면 원에 가까운 궤도를, 0.9에 가깝게 하면 긴 타원 궤도를 관찰할 수 있습니다. 질량비를 변화시키면 무거운 천체도 흔들리는 것을 확인해 보세요 — 이것이 외계행성을 발견하는 시선속도법의 원리입니다!</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄로 말하면?</h3>
   <p>천체역학은 행성·달·별이 서로 끌어당기는 <strong>중력</strong> 때문에 어떻게 움직이는지 알려주는 과학이에요! 🪐</p>
   <h3>🤔 왜 재밌을까?</h3>
@@ -135,7 +135,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>뉴턴의 만유인력 법칙에서 케플러의 세 법칙이 자연스럽게 유도됩니다. 타원 궤도는 역제곱 중심력 문제의 일반해이며, 궤도 방정식은 r(θ) = a(1-e²)/(1+e·cosθ)로 표현됩니다. 여기서 a는 긴반지름, e는 이심률입니다. 면적 속도 일정 법칙은 각운동량 보존 L = r×mv의 직접적 결과입니다. 행성이 근일점에서 빠르고 원일점에서 느린 이유가 여기에 있습니다.</p>
   <h3>핵심 공식</h3>
@@ -164,12 +164,8 @@
 <h2>🚀 초고급 3D 게임 — 궤도 잡기</h2>
 <p>행성을 당겼다 놓아(슬링샷) 초기 속도를 주세요. 별의 역제곱 중력에 끌려 궤도를 그립니다. 별에 추락하지도 화면 밖으로 이탈하지도 않고 목표 시간 동안 안정 궤도를 유지하면 클리어! 적정 속도는 원형 궤도 속도 v=√(GM/r) 근처입니다.</p>
 <div id="nm-orbit"></div>
-<h2>🕹️ 직접 해보기 — 천체역학 용어 상황 판단</h2>
-<p>케플러·뉴턴의 핵심 용어와 설명을 연결해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#7b9fff","prompt":"천체역학 핵심 용어와 설명을 짝지으세요","pairs":[{"term":"케플러 제1법칙","def":"행성은 태양을 초점으로 한 타원 궤도를 돈다"},{"term":"케플러 제2법칙","def":"같은 시간에 같은 면적을 쓸고 지나간다"},{"term":"만유인력","def":"두 질량이 거리 제곱에 반비례해 끌어당김"},{"term":"이심률","def":"궤도 타원이 찌그러진 정도"},{"term":"라그랑주 점","def":"중력 균형으로 안정한 위치, JWST는 L2"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7b9fff","questions":[{"q":"케플러 제1법칙에서 행성 궤도의 모양은?","choices":["원","직선","타원","나선"],"answer":2},{"q":"같은 시간에 같은 면적을 쓰는 케플러 법칙은?","choices":["제1법칙","제2법칙","제3법칙","만유인력 법칙"],"answer":1},{"q":"탈출 속도는 원형 궤도 속도의 몇 배인가?","choices":["½배","2배","√2배","3배"],"answer":2},{"q":"1846년 궤도 분석으로 위치가 예측된 행성은?","choices":["해왕성","천왕성","토성","명왕성"],"answer":0},{"q":"JWST가 위치한 라그랑주 점은?","choices":["L1","L4","L5","L2"],"answer":3}]};</script>
 </main>

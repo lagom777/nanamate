@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -25,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 드래그로 돌려보기 — 양쪽 꼬리의 빨간 기각역을 확인</span>
 <h2>가설검정이란 무엇인가</h2><p>가설검정(hypothesis testing)은 표본 데이터가 <strong>"단순한 우연"인지 "귀무가설을 뒤집을 증거"인지를 확률로 판정하는</strong> 추론통계의 핵심 절차입니다. 일단 <strong>귀무가설(null hypothesis, H0)</strong> — "차이가 없다, 효과가 없다" — 을 참이라고 가정한 뒤, 그 가정 아래서 관찰된 결과가 얼마나 이상한 일인지를 <strong>p값</strong>으로 재고, 미리 정한 <strong>유의수준(significance level, α)</strong>보다 작으면 귀무가설을 기각합니다. 신약 효과 판정, A/B 테스트, 품질 기준 위반 여부 판단 등 경영의 의사결정 곳곳에서 쓰입니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>가설검정의 판정 규칙: <strong>p값 &lt; 유의수준 α → 귀무가설 H0 기각</strong>(대립가설 H1 채택). p값은 "H0가 참일 때, 지금 관찰된 것보다 극단적인 결과가 나올 확률"입니다. 판정에는 두 가지 실수 가능성 — 참인 H0를 기각하는 <strong>1종 오류</strong>(확률 α)와 거짓인 H0를 채택하는 <strong>2종 오류</strong>(확률 β) — 이 따라붙습니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>가설검정은 <strong>"이게 정말 우연일까?"를 숫자로 따져 보는 방법</strong>이에요. 우연이라고 하기엔 너무 이상한 결과가 나오면, 처음에 믿고 있던 것(귀무가설)을 버려요.</p>
   <h3>😮 왜 재밌을까?</h3><p>법정에서는 <strong>"무죄 추정의 원칙"</strong>이 있어요. 확실한 증거가 없으면 일단 무죄! ⚖️ 가설검정도 똑같아요. <strong>귀무가설 = "무죄(차이 없음)"</strong>, 데이터라는 증거가 아주아주 강력하면 <strong>"유죄 판결 = 귀무가설 기각"</strong>이에요. 무고한 사람을 감옥에 볼 수는 없으니, 유죄 판결의 기준을 아주 엄격하게 미리 정해 두죠 — 그 기준이 바로 <strong>유의수준</strong>이에요.</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>귀무가설(H0)</strong>: "차이 없음, 효과 없음"이라고 일단 믿는 가설 — 법정의 '무죄'</li><li><strong>대립가설(H1)</strong>: "차이가 있다!"라고 입증하고 싶은 가설 — 법정의 '유죄' 주장</li><li><strong>유의수준(α)</strong>: 판결을 얼마나 엄격하게 할지 미리 정한 기준(보통 5%)</li><li><strong>p값</strong>: 귀무가설이 맞다고 쳤을 때 이런 결과(또는 더 심한 결과)가 나올 확률</li><li><strong>기각</strong>: "우연이라 하기엔 너무 이상해!" 하며 귀무가설을 버리는 결정</li></ul></div>
@@ -42,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>귀무가설과 대립가설의 설정</h3><p><strong>귀무가설(H0)</strong>은 "차이가 없다, 효과가 없다, 기존 상태와 같다"는 보수적 주장으로, 등호(=)를 포함해 모수의 값을 특정합니다(예: H0: μ = 200g). <strong>대립가설(H1)</strong>은 연구자가 데이터로 입증하고 싶은 상반된 주장입니다(예: H1: μ ≠ 200g). 검정은 H0를 참이라고 전제한 뒤 표본 데이터가 그 전제와 얼마나 모순되는지를 재는 <strong>귀류법적 절차</strong>입니다 — 모순이 크면 전제(H0)를 버리는 것이죠. H1의 방향에 따라 <strong>양측검정</strong>(μ ≠ μ₀, 크든 작든 차이 자체에 관심)과 <strong>단측검정</strong>(μ &gt; μ₀ 또는 μ &lt; μ₀, 방향에 대한 사전적 근거가 있을 때만 사용)으로 나뉩니다.</p>
   <h3>유의수준, 검정통계량, 기각역, p값</h3><p><strong>검정통계량</strong>은 표본 결과를 표준화한 값이고, <strong>기각역</strong>은 H0가 참일 때 나오기 드문(확률 α 이하) 값들의 영역이며 그 경계를 <strong>임계값(critical value)</strong>이라 합니다. <strong>p값</strong>은 H0가 참일 때 관찰된 검정통계량보다 극단적인 값이 나올 확률로, <strong>p &lt; α이면 H0를 기각</strong>합니다.</p>
   <div class="info-card"><h4>📋 가설검정 5단계 절차</h4><ul><li><strong>1단계</strong>: 가설 설정 — H0와 H1(양측/단측 결정)</li><li><strong>2단계</strong>: 유의수준 α 결정 — 관례적으로 0.05, 엄격하게는 0.01</li><li><strong>3단계</strong>: 검정통계량 계산 — 표본에서 t값 등을 산출</li><li><strong>4단계</strong>: 판정 — 검정통계량이 기각역에 드는지, 또는 p &lt; α인지 확인</li><li><strong>5단계</strong>: 결론 — p &lt; α이면 "H0 기각", 아니면 "기각하지 않음"(H0가 참이라고 '증명'된 것이 아니라 증거 부족으로 기각을 유보하는 것)</li></ul></div>
@@ -56,12 +56,8 @@
   <h3>통계적 유의성 vs 실무적 중요성, 다중검정 문제</h3><p><strong>통계적으로 유의하다</strong>는 것은 "우연이라 보기 어렵다"는 뜻일 뿐 "경영적으로 중요하다"는 뜻이 아닙니다 — 전환율이 0.01%p 올라도 유의할 수 있지만 그 효과가 캠페인 비용을 정당화하는지는 별개의 문제입니다. 또한 여러 가설을 한꺼번에 검정하면 <strong>다중검정(multiple testing)</strong> 문제가 생깁니다: 모두 참인 H0 20개를 각각 α = 0.05로 검정하면, 하나 이상이 우연히 유의할 확률은 1 − 0.95²⁰ ≈ <strong>0.64</strong>에 달합니다. Bonferroni 보정(α를 검정 수로 나눔)처럼 보정 절차가 필요한 이유입니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 한 제약회사가 신약의 부작용 20종을 각각 α = 0.05로 검정했더니 "두통 발생률 증가" 하나만 유의하게 나왔다고 발표했습니다. 20개 모두 실제 효과가 없어도 하나쯤은 우연히 유의할 확률이 약 64%라는 사실을 떠올려 보세요. 학술지에 "유의한 결과"만 주로 실린다면 어떤 왜곡이 생길까요? (힌트: 출판편향과 다중검정의 만남)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 1종 오류 vs 2종 오류 분류</h2>
-<p>각 용어가 1종 오류와 관련된 것인지, 2종 오류와 관련된 것인지 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#7c3aed","prompt":"각 용어를 1종 오류 / 2종 오류 그룹으로 분류하세요","groups":[{"name":"1종 오류 관련","items":["유의수준 α","거짓양성(무죄인데 유죄)","참인 H0를 기각"]},{"name":"2종 오류 관련","items":["오류확률 β","거짓음성(유죄인데 무죄)","거짓인 H0를 채택"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7c3aed","questions":[{"q":"귀무가설(H0)에 대한 올바른 설명은?","choices":["대립가설이 참이라는 증거이다","표본에서 직접 관찰되는 평균값이다","차이나 효과가 없다고 놓고 검정의 출발점이 되는 가설","이미 참이라고 증명된 사실이다"],"answer":2},{"q":"p값 < 0.05의 의미로 올바른 것은?","choices":["귀무가설이 참일 확률이 5% 미만이다","귀무가설이 참이라고 가정할 때 관찰된 것보다 극단적인 결과가 나올 확률이 5% 미만이다","대립가설이 참일 확률이 95% 이상이다","실험 결과가 95% 정확하다는 뜻이다"],"answer":1},{"q":"1종 오류(Type I error)란?","choices":["거짓인 귀무가설을 채택하는 오류","검정통계량을 잘못 계산하는 오류","참인 귀무가설을 기각하는 오류","표본을 너무 적게 뽑는 오류"],"answer":2},{"q":"양측검정은 언제 사용하는가?","choices":["차이의 방향(크다/작다)에 관심이 없고 차이 자체만 검정할 때","귀무가설이 확실히 참일 때","표본 크기가 30 미만일 때","p값이 0.5보다 클 때"],"answer":0},{"q":"유의수준(α)의 정의로 올바른 것은?","choices":["대립가설이 참일 확률","참인 귀무가설을 기각할 확률의 상한으로 연구자가 미리 정하는 값","검정통계량의 절댓값","표본 크기의 제곱근"],"answer":1}]};</script>
 </main></div>

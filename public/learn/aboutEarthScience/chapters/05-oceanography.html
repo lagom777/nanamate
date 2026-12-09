@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -110,14 +110,14 @@
   <a href="06-climate-change.html">기후변화 →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌍 한 줄 요약!</h3>
   <p>바다는 지구 표면의 71%를 덮고 있어! 🌊 거대한 강처럼 흐르며 지구의 기후를 조절해.</p>
   <h3>🤔 왜 알아야 할까?</h3>
@@ -142,7 +142,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>해양 순환은 표층 순환과 심층(열염)순환으로 구분됩니다. 표층 순환은 주로 바람과 코리올리 효과의 균형으로 형성된 에크만 수송에 의해 결정되며, 아열대 환류(gyre)와 적도 해류 시스템이 대표적입니다. 멕시코 만류·쿠로시오·아굴라스 같은 서안 강화 해류는 코리올리 매개변수의 위도 변화(베타 효과)로 동안보다 좁고 빠릅니다. 심층 순환은 북대서양과 남극에서 표층수가 냉각·결빙으로 염분이 증가해 침강하면서 시작되는 자오면 전복 순환(AMOC)으로, 약 1,000년 시간 규모로 지구를 일주합니다. 해수의 밀도는 온도와 염분에 의해 결정되며, T-S 다이어그램으로 수괴(water mass)를 식별합니다. 엘니뇨-남방진동(ENSO)은 태평양 적도 부근의 해양-대기 결합 변동성으로, 전 세계 기후에 영향을 미칩니다.</p>
   <h3>메커니즘과 모델</h3>
@@ -194,12 +194,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 해양 용어 상황 판단</h2>
-<p>해양 용어와 알맞은 설명을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#1565c0","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"해류","def":"바다 속을 흐르는 물의 흐름"},{"term":"염분","def":"바닷물에 녹은 소금의 양"},{"term":"조석","def":"달·태양 인력으로 바닷물이 오르내림"},{"term":"수온약층","def":"수온이 급격히 변하는 층"},{"term":"용승","def":"깊은 물이 표층으로 올라옴"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#1565c0","questions":[{"q":"해양이 차지하는 지구 표면 비율은?","choices":["51%","61%","71%","81%"],"answer":2},{"q":"표층 해류를 일으키는 주된 원인은?","choices":["바람","달의 인력","지진","화산"],"answer":0},{"q":"해수의 평균 염분은?","choices":["1.5%","2.5%","4.5%","3.5%"],"answer":3},{"q":"열염순환을 구동하는 것은?","choices":["바람","밀도 차","조석","지구 자전"],"answer":1},{"q":"열염순환 전체에 걸리는 시간은?","choices":["약 10년","약 100년","약 1,000년","약 10만 년"],"answer":2}]};</script>
 </main>

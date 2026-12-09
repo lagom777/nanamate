@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -16,14 +16,14 @@
 <h2>뇌공학과 AI 개요</h2><p>Brain-Computer Interfaces & NeuroAI의 핵심 메커니즘을 3D 시뮬레이션과 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>뇌-컴퓨터 인터페이스(BCI), 신경 조절술(DBS·TMS), 뇌 과학 기반 인공지능(NeuroAI)의 현재와 윤리적 과제를 조망합니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🧠 한 줄로 이해하기</h3><p>뇌공학은 <strong>뇌 신호를 읽고 자극해서 기계와 연결하는 기술</strong>이에요! 🤖 뉴로AI는 뇌의 원리로 AI를 만들거나, AI로 뇌를 이해하는 분야고요.</p>
   <h3>💡 왜 중요할까?</h3><p>척수를 다친 환자가 <strong>생각만으로 로봇팔</strong>을 움직여요! 🦾 말하기 힘든 ALS 환자는 머릿속 문장을 글자로 바꿔 보여줄 수 있어요. 소리·시각을 도와주는 장치는 이미 수십만 명이 쓰고 있고요. 뇌-컴퓨터 인터페이스(BCI)는 앞으로 10년간 가장 큰 변화를 가져올 기술로 꼽혀요! 🚀</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말</h4><ul><li><strong>BCI</strong>: 뇌와 컴퓨터를 잇는 다리 🌉</li><li><strong>EEG</strong>: 머리 표면에서 뇌파를 재는 것 📈</li><li><strong>fMRI</strong>: 혈류로 뇌 활동을 찍는 사진 🧲</li><li><strong>침습 vs 비침습</strong>: 두개골 안이냐 밖이냐 🔬</li><li><strong>뉴로모픽</strong>: 뇌 구조를 흉내 낸 하드웨어 💻</li></ul></div>
@@ -33,7 +33,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>BCI 파이프라인은 신호 획득 → 전처리 → 특징 추출 → 디코딩 → 피드백입니다. EEG는 시간 분해능이 좋지만 공간 분해능이 낮고(~cm), fMRI는 반대(공간 mm, 시간 초)입니다. 침습형(Utah array, Neuralink N1)은 수백 채널의 단일 뉴런 활동을 기록해 정밀한 운동 명령을 디코딩합니다. 뉴로피드백·BCI 게임은 비침습 EEG의 대표 응용입니다. 한편 뇌 자극은 TMS(자기), tDCS(전기), DBS(심부전극), FUS(초음파)로 분류되며 우울·강박·파킨슨 등에 임상 적용됩니다.</p>
   <h3>핵심 개념</h3><div class="info-card"><h4>📐 디코더 모델</h4><p>선형 회귀 → 칼만 필터 → 딥러닝(RNN/Transformer)로 진화. 신호 → 의도 매핑의 핵심.</p></div>
   <h3>대표 예제</h3>
@@ -49,12 +49,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 공개 EEG 데이터셋(예: BCI Competition IV)으로 운동 상상 4분류 디코더를 CNN·Transformer로 비교 학습하고, 피험자 간 일반화 성능을 분석하세요.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>각 줄에서 성격이 다른 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#818cf8","prompt":"각 줄에서 성격이 다른 하나를 고르세요","rounds":[{"items":["EEG","fMRI","Utah array","TMS"],"odd":3,"why":"나머지는 뇌 신호를 읽는 기술, TMS는 자극 기술"},{"items":["TMS","tDCS","DBS","EEG"],"odd":3,"why":"나머지는 뇌 자극 기술, EEG는 측정 기술"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#818cf8","questions":[{"q":"뇌-컴퓨터 인터페이스의 약자는?","choices":["EEG","fMRI","BCI","DBS"],"answer":2},{"q":"두피 표면에서 뇌파를 측정하는 것은?","choices":["fMRI","EEG","BCI","TMS"],"answer":1},{"q":"뇌 구조를 모방한 하드웨어는?","choices":["BCI","EEG","fMRI","뉴로모픽"],"answer":3},{"q":"달팽이관에 전극을 삽입하는 장치는?","choices":["인공와우","BrainGate","Neuralink","Stentrode"],"answer":0},{"q":"혈관을 통해 전극을 삽입하는 BCI는?","choices":["인공와우","BrainGate","Stentrode","Utah array"],"answer":2}]};</script>
 </main></div>

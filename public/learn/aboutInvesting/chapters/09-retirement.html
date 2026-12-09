@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>은퇴·재무설계는 일하지 않는 노후에도 안정적으로 생활할 수 있도록 자산을 모으고 쓰는 전체 과정을 다룬다. 단순히 목돈을 마련하는 것을 넘어, 그 돈을 언제 어떻게 헐어 쓸지, 장수·인플레이션·의료비 같은 위험에 어떻게 대비할지를 함께 설계한다. 정답이 하나로 정해진 분야가 아니라, 개인의 상황과 가정에 따라 결론이 달라지는 영역으로 본다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>은퇴 설계는 '얼마를 모을까'와 '얼마씩 꺼낼까'의 두 축으로 이뤄진다. 필요자금 추정, 4% 인출 룰 같은 인출 전략, 시퀀스 리스크·장수·의료·인플레이션 리스크 관리, 생애주기별 단계 설계, 보험의 보완 역할까지를 종합적으로 다룬다. 어떤 가정을 쓰느냐에 따라 결론이 크게 달라지므로 단정보다는 점검과 조정이 핵심이다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>😀 한 줄로 말하면?</h3>
 <p>은퇴 설계란 "쉬는 동안 쓸 돈"을 미리 모으고, 그 돈이 다 떨어지지 않게 천천히 꺼내 쓰는 계획이야. 🏖️</p>
 <h3>🤔 왜 배워야 할까?</h3>
@@ -62,7 +62,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>은퇴 필요자금 추정은 보통 '연간 지출 × 필요 연수'에서 출발하되, 인플레이션과 투자수익을 반영해 현재가치·미래가치로 보정한다. 자주 쓰이는 단순화 방법이 '25배 법칙'인데, 연간 지출의 25배를 모으면 그 4%로 한 해를 살 수 있다는 4% 룰의 뒷면이다. 4% 룰은 미국의 재무설계 연구에서 과거 시장 데이터를 바탕으로, 주식·채권 혼합 포트폴리오에서 30년간 자산이 고갈되지 않을 인출률을 추정한 데서 비롯됐다고 본다. 다만 이는 특정 국가·기간·자산배분을 가정한 결과여서, 저금리·고평가 국면이나 다른 나라에는 그대로 적용하기 어렵다는 비판이 꾸준하다. 인출 전략에는 고정금액·고정비율·물가연동·가드레일(시장 상황에 따라 인출액을 조정) 방식 등이 있다. 여기서 결정적으로 중요한 개념이 시퀀스 리스크(수익률 순서 위험)다. 같은 평균 수익률이라도 은퇴 초반에 큰 하락이 오면, 떨어진 자산에서 계속 돈을 빼야 해 회복력이 크게 손상된다. 그래서 은퇴 직전·직후를 '취약 구간'으로 보고 현금·채권 비중을 높이거나 인출을 유연하게 조정하는 방법이 논의된다.</p>
 <h3>핵심 메커니즘</h3>
@@ -86,12 +86,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 위험과 전략 분류</h2>
-<p>은퇴 설계 개념을 노후 위험과 인출 전략으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#16c784","prompt":"은퇴 설계 개념을 위험과 전략으로 분류해 보세요","groups":[{"name":"노후 위험","items":["장수 리스크","시퀀스 리스크","인플레이션"]},{"name":"인출 전략","items":["4% 룰","25배 법칙","가드레일"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#16c784","questions":[{"q":"4% 룰은 첫해 자산의 몇 %를 쓰나?","choices":["2%","8%","10%","4%"],"answer":3},{"q":"오래 살아 돈이 먼저 바닥날 위험은?","choices":["장수 리스크","시퀀스 리스크","인플레이션","의료비 부담"],"answer":0},{"q":"25배 법칙은 무엇의 25배를 모으나?","choices":["월급","연간 지출","총자산","부채"],"answer":1},{"q":"은퇴 초반 하락장이 치명적인 위험은?","choices":["장수 리스크","금리 리스크","시퀀스 리스크","의료비 리스크"],"answer":2},{"q":"은퇴 연도 맞춰 위험자산 줄이는 펀드?","choices":["헤지펀드","인덱스펀드","MMF","TDF"],"answer":3}]};</script>
 </main></div>

@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-market.js"></script>
@@ -20,15 +20,15 @@
 <h2>미시경제학 개요</h2><p>Supply, Demand & Market Equilibrium의 핵심 원리를 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>수요와 공급의 상호작용으로 균형 가격과 거래량이 결정되는 메커니즘과 시장 효율성, 탄력성의 원리를 학습합니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한마디로!</h3>
   <p>미시경제학은 "왜 이 물건은 이 가격일까?"를 알려주는 학문이에요. 🏷️</p>
   <h3>🤔 왜 재밌을까?</h3>
@@ -57,7 +57,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>미시경제학의 핵심 분석 도구는 수요·공급 곡선과 효용함수입니다. 수요곡선은 가격이 하락할수록 수요량이 증가하는 우하향 형태를 보이며, 이는 한계효용 체감의 법칙에서 비롯됩니다. 공급곡선은 가격이 오를수록 생산량이 늘어나는 우상향 형태이며, 한계비용 증가의 법칙이 작동합니다. 시장균형은 두 곡선이 교차하는 점에서 형성되며, 이때 사회 전체의 잉여(소비자잉여+생산자잉여)가 극대화됩니다. 가격탄력성은 가격이 변할 때 수량이 얼마나 민감하게 반응하는지를 측정하며, 필수재는 비탄력적이고 사치재는 탄력적입니다. 또한 정부의 가격상한제·하한제, 조세, 보조금은 시장균형을 왜곡시켜 자중손실(deadweight loss)을 유발할 수 있습니다.</p>
   <h3>핵심 모델/공식</h3>
@@ -99,12 +99,8 @@
 <h2>🚀 초고급 3D 게임 — 시장 균형</h2>
 <p>38초 안에 하늘색 가격선을 위아래로 움직여 균형가격을 추정하고 <strong>거래 실행</strong>을 누르세요. 가격이 높으면 초과공급(잉여), 낮으면 초과수요(부족)가 입체 막대로 나타나며, 실패할 때마다 왜 가격을 내려야 하거나 올려야 하는지 즉시 알려줍니다. 시장마다 세 번의 실행 기회와 시간 보너스, 실패·재도전이 있습니다.</p>
 <div id="nm-market"></div>
-<h2>🕹️ 직접 해보기 — 가격 균형 찾기</h2>
-<p>수요·공급으로 시장 가격이 균형을 찾아가는 단계를 순서대로 맞춰 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#0891b2","prompt":"시장이 균형가격을 찾아가는 과정을 순서대로 클릭하세요","steps":["수요곡선 형성(우하향)","공급곡선 형성(우상향)","가격이 높으면 초과공급","가격이 낮으면 초과수요","수요=공급, 균형가격 결정"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0891b2","questions":[{"q":"수요와 공급이 일치하는 지점의 가격은?","choices":["기회비용","균형가격","한계효용","공급"],"answer":1},{"q":"수요곡선의 일반적인 형태는?","choices":["우하향","우상향","수직","수평"],"answer":0},{"q":"포기한 다른 선택의 가치를 뜻하는 말은?","choices":["한계효용","수요","균형가격","기회비용"],"answer":3},{"q":"2015년 담배값 인상 후 단기 판매량 변화는?","choices":["약 5% 감소","약 12% 감소","약 24% 감소","약 40% 감소"],"answer":2},{"q":"필수재의 가격탄력성 특징은?","choices":["탄력적","비탄력적","무한탄력","단위탄력"],"answer":1}]};</script>
 </main></div>

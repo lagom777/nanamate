@@ -1,6 +1,6 @@
 /* shared/game-data.test.mjs — 인라인 NANAMATE_GAME 코퍼스(416페이지) 계약/회귀 테스트
    각 학습게임 HTML에서 window.NANAMATE_GAME 블록을 추출·JSON.parse 후
-   shared/learngame3d.js가 소비하는 타입별 계약을 검증한다.
+   타입별 계약을 검증한다. (2026-12-09 일반 과목의 템플릿 3D 학습게임 learngame3d.js 는 삭제 — 지금 남은 블록은 수능 노트의 짝 맞추기로, shared/practice-simple.js 가 그린다.)
    프로덕션 파일 무편집. node --test shared/game-data.test.mjs */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -30,7 +30,7 @@ function parseBlocks(rel) {
 function nonEmptyStr(s) { return typeof s === 'string' && s.trim().length > 0; }
 
 /**
- * 타입별 게임 데이터 계약 검증 (learngame3d.js가 소비하는 형태).
+ * 타입별 게임 데이터 계약 검증 (옛 learngame3d.js 계약 — 지금은 practice-simple.js 가 matching 을 그린다).
  * - type: 7타입 중 하나, color: '#'로 시작하는 문자열
  * - sequence / matching / grouping / oddone: 기존 계약
  * - trace: stages 길이 >= 2, 각 name 비어있지 않음
@@ -112,16 +112,9 @@ test('NANAMATE_GAME 페이지 열거(grep) 결과 존재', () => {
   assert.ok(FILES.length > 0, 'grep 결과 비어있지 않음');
 });
 
-test('learngame3d: 2열 matching 엔진 폐기, 구 페이로드는 liftMatching으로 승격', () => {
-  const src = readFileSync(resolve(ROOT, 'shared/learngame3d.js'), 'utf8');
-  assert.ok(src.includes('function liftMatching'), 'liftMatching 존재');
-  assert.equal(src.includes('function setupMatching'), false, 'setupMatching 제거');
-  assert.equal(src.includes("if (type === 'matching')"), false, 'matching 디스패치 제거');
-});
-
 /* 신규 3타입(trace·slots·scenario)은 챕터 코퍼스 도입이 아직 진행 중이라, 계약 자체를 픽스처로 고정한다.
  * 코퍼스에 해당 타입이 0개인 순간에도 검증기가 살아있는지(그리고 무력화되지 않았는지) 보장한다.
- * 형태는 learngame3d.js:21 ok-guard 및 setupTrace·setupSlots·setupScenario가 소비하는 것과 1:1. */
+ * 형태는 옛 learngame3d.js 의 setupTrace·setupSlots·setupScenario 계약 그대로. */
 const VALID = {
   trace: { type: 'trace', color: '#6366f1', stages: [{ name: '토큰화', why: '문장을 조각낸다' }, { name: '임베딩' }] },
   slots: { type: 'slots', color: '#6366f1', slots: [{ label: 'Q', answer: '질의' }, { label: 'K', answer: '키' }], distractors: ['미끼'] },

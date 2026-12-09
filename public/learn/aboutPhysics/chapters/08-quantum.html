@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -88,14 +88,14 @@
 <h3>양자 얽힘</h3>
 <p>두 입자가 얽히면, 하나를 측정하는 순간 다른 입자의 상태가 즉시 결정됩니다. 아인슈타인은 이를 "으스스한 원격 작용"이라 불렀지만, 실험으로 확인된 실재입니다.</p>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 마디로!</h3><p>양자역학은 "아주 작은 세계에서는 입자가 동시에 여러 가능성을 가진다"는 신기한 이야기예요. 살펴보는(측정하는) 순간, 딱 하나로 정해져요!</p>
   <h3>🤔 왜 알아야 할까?</h3><p>반도체, LED, 레이저, MRI, 태양전지가 전부 양자 효과로 움직여요. 앞으로 나올 양자컴퓨터나 양자암호 같은 미래 기술도 여기서 시작한답니다. 💻</p>
   <div class="info-card"><h4>🌱 이 말만 알면 돼요</h4><ul><li>양자: 에너지가 계단처럼 띄엄띄엄한 덩어리로만 있음</li><li>중첩: 여러 상태가 동시에 겹쳐 있는 것</li><li>측정: 여러 가능성 중 하나가 무작위로 뽑히는 것</li><li>불확정성: 위치와 속도를 동시에 딱 맞게는 알 수 없어요</li><li>얽힘: 두 입자가 멀리 떨어져도 짝꿍처럼 이어져 있음</li></ul></div>
@@ -106,7 +106,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>슈뢰딩거 방정식 iℏ∂ψ/∂t = Hψ는 양자역학의 핵심 운동방정식입니다. 파동함수 ψ는 복소수 값이지만 |ψ|²이 위치 확률 밀도가 됩니다. 정상상태에서는 Hψ = Eψ로 환원되며, 무한 우물·조화진동자·수소 원자가 정확히 풀리는 대표 예입니다. 양자수 n, ℓ, m, s가 원자의 전자 상태를 분류하고, 파울리 배타원리가 주기율표를 설명합니다. 측정은 연산자의 고유상태로의 사영이며, 같은 상태도 다른 관측량은 동시에 정확히 측정 불가능합니다(비가환 연산자). 시간발전은 유니타리 연산자 U(t)로 기술됩니다.</p>
   <h3>핵심 공식과 의미</h3><div class="formula">iℏ∂ψ/∂t = Hψ &nbsp;&nbsp; [x, p] = iℏ &nbsp;&nbsp; E_n = -13.6/n² eV</div>
   <h3>대표 예제</h3>
@@ -142,12 +142,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 양자 개념 골라내기</h2>
-<p>각 묶음에서 양자역학과 어울리지 않는 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#00d4ff","prompt":"어울리지 않는 하나를 고르세요","rounds":[{"items":["중첩","얽힘","불확정성","마찰력"],"odd":3,"why":"마찰력은 고전역학 개념입니다"},{"items":["플랑크 양자 가설","드브로이 파동","슈뢰딩거 방정식","쿨롱 법칙"],"odd":3,"why":"쿨롱 법칙은 전자기학입니다"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00d4ff","questions":[{"q":"|ψ(x)|²의 의미는?","choices":["에너지","확률 밀도","속도","온도"],"answer":1},{"q":"드브로이 파장 공식은?","choices":["λ=h/p","λ=hp","λ=p/h","λ=h+p"],"answer":0},{"q":"불확정성 원리의 식은?","choices":["E=hf","F=ma","ΔxΔp≥ℏ/2","PV=nRT"],"answer":2},{"q":"STM의 원리가 되는 현상은?","choices":["광전효과","핵분열","간섭","양자 터널링"],"answer":3},{"q":"수소 라이먼 알파의 파장은?","choices":["약 600 nm","약 121.6 nm","약 343 nm","약 21 cm"],"answer":1}]};</script>
 </main>

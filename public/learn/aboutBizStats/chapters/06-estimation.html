@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -25,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 표본을 여러 번 뽑아 만든 신뢰구간 막대들</span>
 <h2>모수추정과 신뢰구간</h2><p>모수추정(estimation)은 표본의 통계량으로 모집단의 <strong>모수(parameter)</strong> — 모평균 μ, 모비율 p, 모분산 σ² — 를 알아내는 과정입니다. 표본평균 x̄ 하나로 모평균을 찍는 것이 <strong>점추정(point estimation)</strong>이고, "모평균은 이 범위 안에 있을 것이다"라고 폭을 가진 구간으로 제시하는 것이 <strong>구간추정(interval estimation)</strong>입니다. 추정은 본질적으로 불확실하므로, 실무에서는 그 불확실성의 크기까지 함께 밝히는 <strong>신뢰구간(confidence interval)</strong>이 표준입니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>신뢰구간 = 점추정값 ± 오차한계. 모평균의 95% 신뢰구간은 <strong>x̄ ± 1.96·(σ/√n)</strong>이고, 여기서 σ/√n은 표본평균의 표준편차인 <strong>표준오차(standard error)</strong>, 1.96·(σ/√n)은 <strong>오차한계(margin of error)</strong>입니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>모수추정은 <strong>일부(표본)를 보고 전체(모집단)의 평균이나 비율을 맞히는 것</strong>이에요. 하나의 숫자로 콕 찍으면 점추정, 범위로 넉넉하게 말하면 구간추정이에요.</p>
   <h3>😮 과녁 찍기 vs 링 던지기</h3><p>욕조 물 온도가 궁금해요. 🛁 손을 한 번 넣어 보고 "딱 40도야!"라고 외치는 게 <strong>점추정</strong>이에요. 맞을 수도 있지만 틀리기 쉽죠. 그 대신 "한 38도에서 42도 사이일 거야"라고 말하는 게 <strong>구간추정</strong>이에요. 과녁 한 점을 정확히 맞히는 대신, 과녁을 덮을 만한 <strong>링을 던지는</strong> 거예요. ⭕ 링이 넓을수록 과녁을 덮기 쉽지만 너무 넓으면 "30~50도요"처럼 쓸모가 없어요. 그래서 '넓이'와 '맞힐 자신감' 사이에서 균형을 잡아요.</p>
   <h3>💯 95% 신뢰란?</h3><p>"95% 신뢰구간"은 <strong>이 방법으로 100번 조사하면 그중 95번은 진짜 모수를 덮는 구간</strong>이 만들어진다는 뜻이에요. 링 던지기 100번 중 95번은 과녁을 덮는 방법이라는 거죠. 그래서 한 번 만든 구간도 꽤 믿을 만하지만, 5번 중 한 번꼴로는 빗나갈 수 있다는 것도 기억해요.</p>
@@ -42,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>점추정과 좋은 추정량의 조건</h3><p><strong>점추정(point estimation)</strong>은 표본에서 계산한 하나의 통계량(추정량)으로 모수를 추정합니다 — 모평균 μ에는 표본평균 x̄, 모비율 p에는 표본비율 p̂, 모분산 σ²에는 표본분산 s²를 씁니다. 어떤 추정량이 '좋은' 추정량인지는 세 가지 기준으로 판단합니다. ① <strong>불편성(unbiasedness)</strong>: 추정량의 기댓값이 모수와 같다 — E(x̄) = μ. 표본분산에서 n이 아니라 n−1로 나누는 이유가 바로 불편성을 맞추기 위해서입니다. ② <strong>효율성(efficiency)</strong>: 불편추정량들 중 분산이 가장 작을수록 좋다 — 같은 정보로 더 정밀하게 추정. ③ <strong>일치성(consistency)</strong>: 표본크기 n이 커질수록 추정량이 모수에 가까워진다 — x̄의 분산 σ²/n이 0으로 수렴하므로 x̄는 일치추정량입니다.</p>
   <h3>모평균의 신뢰구간 (σ를 아는 경우)</h3><p>모집단이 정규분포이거나 표본이 충분히 크면(중심극한정리), 표본평균은 평균 μ, 표준편차 <strong>σ/√n(표준오차)</strong>인 정규분포를 따릅니다. 따라서 모평균의 (1−α)×100% 신뢰구간은 <strong>x̄ ± z<sub>α/2</sub>·(σ/√n)</strong>입니다. 오차한계 E = z·(σ/√n)이 구간의 반폭입니다.</p>
   <div class="info-card"><h4>📏 신뢰수준별 임계값 z<sub>α/2</sub></h4><ul><li><strong>90%</strong> → z = 1.645</li><li><strong>95%</strong> → z = 1.96 (가장 많이 사용)</li><li><strong>99%</strong> → z = 2.576</li></ul><p>예: 카페 대기시간 n=100, x̄=5.2분, σ=2분이면 95% 신뢰구간 = 5.2 ± 1.96×(2/10) = 5.2 ± 0.392 = <strong>[4.81, 5.59]분</strong>.</p></div>
@@ -58,12 +58,8 @@
   <h3>비율 추정의 최대 오차한계</h3><p>모비율 신뢰구간 p̂ ± z·√(p̂(1−p̂)/n)에서 p̂(1−p̂)는 p̂ = 0.5일 때 최댓값 0.25를 가집니다. 그래서 여론조사는 보수적으로 p̂ = 0.5를 넣어 표본크기를 설계합니다 — n = z²·0.25/E². E = 3.1%p, 95% 신뢰수준이면 n = 1.96²×0.25/0.031² ≈ 999로, 뉴스에 표본 1,000명이 반복해서 등장하는 이유입니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 같은 공장에서 매일 제품 100개를 뽑아 평균 무게의 95% 신뢰구간을 만든다고 해 보세요. 100일치 구간 100개를 겹쳐 그리면 약 95개가 진짜 μ를 지나는 세로선을 포함하고 약 5개는 빗나갑니다. 어느 날 하나가 빗나갔다고 그날의 '계산'이 틀린 게 아닙니다 — 절차가 애초에 5%의 실패율을 허용하도록 설계된 것입니다. 그렇다면 신뢰수준을 99.9%로 올리면 왜 실무에서 잘 쓰지 않을까요? (힌트: 오차한계 E 공식을 보세요)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 신뢰구간 만들기 순서</h2>
-<p>모평균의 신뢰구간을 만드는 절차를 올바른 순서대로 나열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#7c3aed","prompt":"신뢰구간을 만드는 순서대로 클릭하세요","steps":["① 표본평균 x̄ 계산","② 표준오차 σ/√n 계산","③ 신뢰수준에 맞는 임계값 선택 (z 또는 t)","④ 오차한계 E = 임계값 × 표준오차 계산","⑤ 신뢰구간 x̄ ± E 제시"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해 보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7c3aed","questions":[{"q":"95% 신뢰수준에서 z 임계값은?","choices":["1.645","1.96","2.576","2.807"],"answer":1},{"q":"신뢰구간이 넓어지는 조건은?","choices":["표본크기를 늘린다","신뢰수준을 낮춘다","신뢰수준을 높인다(95%→99%)","표준오차가 줄어든다"],"answer":2},{"q":"점추정이란?","choices":["하나의 값으로 모수를 추정하는 것","구간으로 모수를 추정하는 것","모수를 확률로 표현하는 것","표본을 두 번 뽑는 것"],"answer":0},{"q":"t분포를 써야 하는 경우는?","choices":["σ를 알고 표본이 클 때","σ를 모르고 표본이 작을 때","비율을 추정할 때","모집단이 이산형일 때"],"answer":1},{"q":"추정량의 불편성이란?","choices":["추정량의 분산이 가장 작다","표본이 커지면 모수에 수렴한다","추정량의 기댓값이 모수와 같다","추정량이 항상 모수보다 크다"],"answer":2}]};</script>
 </main></div>

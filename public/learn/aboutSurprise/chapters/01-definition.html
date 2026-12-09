@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -41,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>놀람은 예측 오차(prediction error)에 대한 신경 반응이다. 뇌는 끊임없이 다음 순간을 예측하고, 예측이 빗나가는 순간 놀람이 발생해 모델을 갱신하라는 신호를 보낸다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>😲 한 줄로 이해하기</h3><p>놀람은 "어? 이거 생각이랑 다른데?" 하고 뇌가 1초 동안 켜는 반짝 경보등이야!</p>
   <h3>🤔 왜 중요할까?</h3><p>놀람이 없으면 우리는 아무것도 못 배워. 모든 배움은 "어, 이게 아니네?" 하는 작은 놀람에서 시작하거든. 그런데 놀랄 일이 너무 많으면 피곤하고, 하나도 없으면 심심해서 축 처져. 그래서 딱 알맞게 놀라는 게 제일 좋아. 놀람을 잘 다루는 사람이 제일 빨리 크는 사람이야! 🚀</p>
   <div class="info-card"><h4>🌱 알아두면 좋은 말</h4><ul><li><strong>예측 오차</strong>: 내가 생각한 것과 진짜 일어난 일의 "차이"야.</li><li><strong>정향 반응</strong>: 새로운 게 나타나면 고개와 눈이 휙 돌아가는 반응이야.</li><li><strong>깜짝 반사</strong>: 큰 소리에 0.1초 만에 몸이 움찔하는 가장 빠른 놀람!</li><li><strong>호기심</strong>: 놀람이 "더 알고 싶다"로 바뀐 마음이야.</li><li><strong>중립 감정</strong>: 좋지도 나쁘지도 않은, 아직 정해지지 않은 상태야.</li></ul></div>
@@ -59,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>심리학에서 놀람은 Ekman의 6대 기본 감정 중 가장 지속 시간이 짧은 감정이다. Sokolov가 1963년 체계화한 정향 반응(orienting response)은 새로운 자극에 대한 자율신경·근골격·감각 시스템의 통합 반응이다. 인지과학에서는 놀람을 "예측 오차의 정서적 표지"로 본다. 뇌가 끊임없이 생성하는 예측 모델과 실제 입력 사이의 불일치가 크면 클수록 놀람의 강도가 커진다. 정보이론에서 Shannon은 surprisal을 −log P(x)로 정의했는데, 발생 확률이 낮은 사건일수록 놀람값이 크다. 흥미롭게도 놀람은 정서가(valence) 자체는 중립이며, 후속 평가가 긍정이면 기쁨·호기심으로, 부정이면 공포·혐오로 바뀐다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 Shannon surprisal</h4><p>surprisal(x) = −log₂ P(x). 사건의 확률이 절반이면 1비트, 1/8이면 3비트의 놀람이다. 뇌의 놀람 강도는 이 surprisal 값과 거의 비례한다.</p></div>
   <h3>대표 예제</h3>
@@ -76,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 놀람의 정체 찾기</h2>
-<p>네 개 중 성격이 다른 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#fbbf24","prompt":"놀람의 본질과 어울리지 않는 하나는?","rounds":[{"items":["예측 오차","정향 반응","깜짝 반사","조건 반사"],"odd":3,"why":"조건 반사는 학습된 반사이지 놀람 신호가 아니다"},{"items":["1~2초","중립 정서","좋고 나쁨이 정해짐","학습 게이트웨이"],"odd":2,"why":"놀람은 좋고 나쁨이 없는 중립 상태다"},{"items":["호기심","기쁨","공포","권태"],"odd":3,"why":"권태는 놀람이 분기되는 후속 감정이 아니다"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#fbbf24","questions":[{"q":"놀람의 지속 시간은?","choices":["10초","1~2초","1분","1시간"],"answer":1},{"q":"놀람의 좋고 나쁨은?","choices":["긍정","부정","중립","양가"],"answer":2},{"q":"0.1초 만에 나는 반응은?","choices":["깜짝 반사","정향 반응","호기심","습관화"],"answer":0},{"q":"Shannon surprisal 공식은?","choices":["log P(x)","P(x)","1/P(x)","−log P(x)"],"answer":3},{"q":"놀람은 무엇에 대한 반응?","choices":["보상","예측 오차","통증","피로"],"answer":1}]};</script>
 </main></div>

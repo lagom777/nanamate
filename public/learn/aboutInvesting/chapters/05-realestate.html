@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>부동산은 토지와 그 위의 건물처럼 위치가 고정된 실물 자산을 사고팔거나 빌려주며 수익을 얻는 투자 영역이다. 거주의 수단이자 자산 증식의 수단이라는 이중성을 가지며, 한국에서는 가계 자산의 큰 비중을 차지한다. 주식·채권과 달리 거래 금액이 크고 대출(레버리지)을 끼는 경우가 많아 금리와 규제에 민감하다. 또한 사고파는 데 시간과 비용이 많이 들어 유동성이 낮다는 점이 특징이다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>부동산 투자는 주거용·상업용 매매와 임대(전세·월세)로 나뉘며, 입지와 금리에 크게 좌우된다. 대출로 자기자본을 키우면 수익도 손실도 함께 커지므로 LTV·DSR 같은 규제와 갭투자의 위험을 이해하는 것이 출발점이다. 직접 보유 외에 REITs로 소액·간접 투자도 가능하다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>😀 한 줄로 말하면?</h3>
 <p>부동산 투자는 "움직이지 않는 비싼 집이나 땅"을 사거나 빌려주어 값이 오르는 이득과 세를 받는 이득을 노리는 거야. 보통 대출을 끼기 때문에 금리와 위치가 성공을 좌우해! 🏠</p>
 <h3>🤔 왜 배워야 할까?</h3>
@@ -74,7 +74,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>부동산 투자의 수익은 크게 두 갈래에서 나온다. 하나는 자산 가격이 오를 때 얻는 시세 차익(자본 이득)이고, 다른 하나는 임대를 주고 받는 임대 수익이다. 주거용은 사람이 사는 아파트·주택 등으로 수요가 안정적인 편이고, 상업용은 사무실·상가·물류센터처럼 경기와 공실 위험에 더 민감하다. 임대 방식에서 한국은 전세가 두드러지는데, 임차인은 목돈을 보증금으로 맡기고 집주인은 그 돈을 운용하거나 다른 자산 매입에 활용한다. 부동산 가격은 입지, 인구·세대 수, 공급량, 그리고 무엇보다 금리에 강하게 반응한다. 금리가 낮으면 대출 부담이 줄어 매수 수요가 늘고, 금리가 오르면 이자 부담이 커져 수요가 위축되기 쉽다. 또한 부동산은 정부 정책의 영향을 크게 받는 자산이어서 대출 규제, 세제, 공급 대책이 시장 흐름을 바꾸기도 한다. 거래 한 건의 금액이 크고 등기·중개·세금 등 부대비용이 높아, 짧은 기간에 자주 사고팔기 어렵다는 구조적 특성도 함께 이해해야 한다.</p>
 <h3>핵심 메커니즘</h3>
@@ -106,12 +106,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 부동산 방식 분류</h2>
-<p>부동산 투자 방식을 알맞은 그룹으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#16c784","prompt":"부동산 투자 방식을 종류별로 분류해 보세요","groups":[{"name":"임대(빌려 살기)","items":["전세","월세"]},{"name":"직접 보유","items":["매매","레버리지"]},{"name":"간접 투자","items":["REITs"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#16c784","questions":[{"q":"남의 돈으로 더 큰 자산을 사는 것은?","choices":["레버리지","리밸런싱","분산투자","갭투자"],"answer":0},{"q":"소액 부동산 간접투자 상품은?","choices":["전세","REITs","월세","분양"],"answer":1},{"q":"큰 보증금을 맡기는 한국 특유 제도는?","choices":["월세","매매","전세","리스"],"answer":2},{"q":"소득 대비 원리금 상환 비율 규제는?","choices":["LTV","PER","NAV","DSR"],"answer":3},{"q":"전세 끼고 적은 돈으로 집 사는 방식은?","choices":["공모주","갭투자","리츠","재개발"],"answer":1}]};</script>
 </main></div>

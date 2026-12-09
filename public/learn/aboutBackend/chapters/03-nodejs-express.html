@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -149,14 +149,14 @@ async function readAll() {
   <p>시각화에서 Timer, I/O, Microtask를 번갈아 추가해보세요. Microtask가 다른 태스크보다 항상 먼저 처리되는지 관찰해보세요.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🤔 이게 뭐냐면?</h3><p>원래 자바스크립트는 웹 브라우저 안에서만 살았어요. 🕸️ 그런데 Node.js가 "브라우저 밖에서도 자바스크립트를 돌릴 수 있게" 해줬어요! Express는 그 위에서 웹 서버를 뚝딱 만들게 도와주는 인기 짱 도구예요. 🛠️</p>
   <h3>👀 왜 중요할까?</h3><p>슬랙, 우버, 페이팔, 넷플릭스 일부가 Node.js로 돌아가요! 🚀 프론트엔드랑 같은 언어(자바스크립트)로 백엔드까지 만들 수 있어서, 한 언어만 배워도 앞뒤 다 만들 수 있어요. 그래서 처음 시작하기 정말 좋아요. 👍</p>
   <div class="info-card"><h4>🌱 이 말은 꼭 알아두자</h4><ul><li><strong>런타임</strong>: 자바스크립트를 실제로 돌리는 엔진 (V8) ⚙️</li><li><strong>이벤트 루프</strong>: 여러 일을 차례차례 처리하는 똑똑한 순번 담당 🔄</li><li><strong>npm/pnpm</strong>: 필요한 부품을 설치해주는 도구 상자 📦</li><li><strong>미들웨어</strong>: 요청과 응답 사이에서 일하는 함수 🚪</li><li><strong>라우터</strong>: 어떤 주소를 어떤 함수에 연결할지 정하는 지도 🗺️</li></ul></div>
@@ -166,7 +166,7 @@ async function readAll() {
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Node.js의 이벤트 루프는 6단계 페이즈(timers → pending callbacks → idle/prepare → poll → check → close)로 구성됩니다. setImmediate vs setTimeout, process.nextTick, Promise(microtask)의 우선순위 차이가 여기서 결정됩니다. libuv 워커 스레드 풀은 기본 4개로 fs, crypto, dns 같은 시스템 호출을 처리합니다. CPU 집약 작업은 worker_threads로 분리하지 않으면 이벤트 루프가 막혀 전체 응답이 느려집니다. Express의 미들웨어는 함수 시그니처 (req, res, next)를 따르며, next() 호출 여부와 에러 미들웨어(err, req, res, next)의 4-인자 시그니처가 분기 기준입니다.</p>
   <h3>핵심 코드 패턴</h3>
   <pre><code>const express = require('express');
@@ -193,12 +193,8 @@ app.get('/api/users/:id', async (req, res, next) =&gt; {
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 어울리지 않는 하나 고르기</h2>
-<p>각 묶음에서 성격이 다른 하나를 찾아보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#00ff88","prompt":"같은 부류가 아닌 하나를 고르세요","rounds":[{"items":["Timers","Poll","Check","npm"],"odd":3,"why":"npm은 패키지 매니저, 나머지는 이벤트 루프 단계"},{"items":["콜백","Promise","async/await","V8"],"odd":3,"why":"V8은 실행 엔진, 나머지는 비동기 작성 방식"},{"items":["express.json()","app.get()","setTimeout()","app.use()"],"odd":2,"why":"setTimeout은 타이머, 나머지는 Express API"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00ff88","questions":[{"q":"Node.js가 기반으로 하는 엔진은?","choices":["libuv","npm","V8","Express"],"answer":2},{"q":"Node.js의 패키지 관리 도구는?","choices":["npm","Docker","Redis","Nginx"],"answer":0},{"q":"setTimeout 콜백이 실행되는 단계는?","choices":["Poll","Close","Check","Timers"],"answer":3},{"q":"가장 높은 우선순위로 처리되는 큐는?","choices":["Timer 큐","Microtask 큐","I/O 큐","Close 큐"],"answer":1},{"q":"권장되는 비동기 작성 방식은?","choices":["콜백 중첩","동기 처리","async/await","이벤트 폴링"],"answer":2}]};</script>
 </main>

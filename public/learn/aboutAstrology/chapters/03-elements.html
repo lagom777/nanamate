@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>점성술은 12별자리를 두 개의 좌표로 분류한다. 하나는 <strong>4원소</strong>(불·흙·공기·물)이고, 다른 하나는 <strong>3특질</strong>(활동·고정·변통)이다. 이 두 축이 교차하면 4×3=12가 되어 각 별자리에 단 하나뿐인 조합이 부여된다. 이 장에서는 원소와 특질이 무엇을 의미하는지, 그리고 둘을 합쳐 별자리를 읽어내는 '문법'이 어떻게 작동하는지를 다룬다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>원소는 별자리의 <em>기질</em>(불=열정, 흙=현실, 공기=지성, 물=감정)을 정하고, 특질은 그 기질이 <em>움직이는 방식</em>(활동=시작, 고정=유지, 변통=적응)을 정한다. 12별자리는 원소 한 개와 특질 한 개를 짝지어 각자 고유한 성격을 얻는다. 예를 들어 양자리는 '불+활동', 황소자리는 '흙+고정', 쌍둥이자리는 '공기+변통'이다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🌟 한 줄로 이해하기</h3>
 <p>별자리는 '원소(어떤 성질인가)'와 '특질(어떻게 움직이는가)'을 하나씩 섞어 만든 12가지 조합이에요. 마치 재료 + 요리법 같죠! 🍳</p>
 
@@ -78,7 +78,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>4원소 개념은 점성술 고유의 발명이 아니라 고대 그리스 자연철학에서 빌려온 것이라고 본다. 엠페도클레스가 만물을 불·흙·공기·물의 네 뿌리로 설명했고, 이후 이 사상이 의학과 점성술 전통에 깊이 스며들었다고 전해진다. 점성술은 12별자리를 황도 위 순서대로 불→흙→공기→물의 순환으로 배열한다. 그래서 양자리(불)부터 시작해 황소(흙), 쌍둥이(공기), 게(물)로 이어지고, 이 네 칸짜리 주기가 세 번 반복되어 12별자리를 채운다. 각 원소에는 별자리가 정확히 셋씩 배정되며, 이 셋을 묶어 '삼각자리(트라인·trine)'라 부른다. 한편 특질은 계절의 흐름에서 나온다고 본다. 각 계절의 시작에 활동궁, 한가운데에 고정궁, 끝물에 변통궁이 놓인다. 같은 특질을 공유하는 별자리는 넷씩 묶여 '사각자리(스퀘어 계열)'를 이룬다. 결국 원소(3개씩 4묶음)와 특질(4개씩 3묶음)이 서로 어긋나게 교차하면서, 어떤 두 별자리도 같은 원소와 같은 특질을 동시에 공유하지 않게 된다. 이것이 12별자리가 모두 다른 조합을 갖는 수학적 이유다.</p>
 
@@ -116,12 +116,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 원소별로 별자리 모으기</h2>
-<p>각 별자리를 같은 원소 묶음으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#c084fc","prompt":"별자리를 4원소에 맞게 분류하세요","groups":[{"name":"불","items":["양자리","사자자리"]},{"name":"흙","items":["황소자리","처녀자리"]},{"name":"공기","items":["쌍둥이자리","천칭자리"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#c084fc","questions":[{"q":"불 원소에 속하는 별자리는?","choices":["양자리","황소자리","게자리","천칭자리"],"answer":0},{"q":"흙 원소의 기질로 가장 알맞은 것은?","choices":["현실적·안정","열정적·즉흥","감정적·직관","지적·소통"],"answer":0},{"q":"활동(cardinal) 특질 별자리는?","choices":["게자리","사자자리","처녀자리","전갈자리"],"answer":0},{"q":"쌍둥이자리의 원소+특질 조합은?","choices":["공기+변통","불+활동","물+고정","흙+변통"],"answer":0},{"q":"4원소 × 3특질 = 별자리 개수는?","choices":["12개","7개","16개","10개"],"answer":0}]};</script>
 </main></div>

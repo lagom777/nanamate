@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-chord.js"></script>
@@ -17,14 +17,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 코드 진행 — 3음을 쌓은 4개의 화음 기둥이 차례로 울리는 I-V-vi-IV</span>
 <h2>화성학</h2><p>Harmony, Chords & Progressions의 핵심 개념을 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>3화음(트라이어드)과 7화음, 다이아토닉 코드, 케이던스(종지법)와 대중음악의 핵심 코드 진행 패턴을 다룹니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎹 한 줄로 이해하기</h3><p>화성학은 두 음 이상을 같이 울려 만드는 어울림(코드)과, 그 코드들이 이어지는 흐름(진행)을 배우는 거예요!</p>
   <h3>😲 왜 재밌을까?</h3><p>똑같은 멜로디라도 코드가 바뀌면 분위기가 완전히 달라져요. 카펜터스의 〈Top of the World〉, 비틀즈의 〈Let It Be〉, 그리고 수많은 K-팝 발라드가 쓰는 「I-V-vi-IV」 진행은 한 번 들으면 마음이 편안해지는 마법 코드 묶음이에요. 네 코드로 수많은 곡을 만들어 「포 코드(four-chord)·머니 코드」 또는 「Axis 진행」이라 불러요. (파헬벨의 「캐논」은 이와 닮았지만 더 긴 I-V-vi-iii-IV-I-IV-V 진행이에요.) ✨</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말</h4><ul>
@@ -46,7 +46,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3><p>장조 음계의 일곱 음에 3화음을 쌓으면 I, ii, iii, IV, V, vi, vii°가 만들어지며, 이 다이아토닉 화음 체계가 기능 화성(functional harmony)의 토대가 된다. I과 vi는 토닉(안정), IV와 ii는 서브도미넌트(전개), V와 vii°는 도미넌트(긴장)로 작동하며, 이 세 기능이 순환하며 조성감을 형성한다. 7화음(seventh chord)은 3화음 위에 7도를 더해 색채감을 풍부하게 하며, 재즈와 팝의 정체성을 결정한다. 전조(modulation)는 곡의 중심 조성을 다른 조로 옮기는 기법으로, 5도권을 따라 가까운 조로 자연스럽게 이동하면 매끄럽고, 먼 조로 갑자기 옮기면 극적인 효과가 난다. 차용 화음(borrowed chord)은 동주음 단조에서 빌려와 색채를 더하는 기법으로, K-팝 발라드의 「♭VII-IV-I」 같은 진행이 대표적이다.</p>
   <h3>대표 작품 분석</h3>
   <div class="info-card"><h4>🎵 작품 1 — 파헬벨 「캐논 D」</h4><p>D-A-Bm-F#m-G-D-G-A의 8마디 진행을 변주하며, 모든 팝 발라드 진행의 원형이 된 곡이다.</p></div>
@@ -73,12 +73,8 @@
 <h2>🚀 초고급 3D 게임 — 화음 쌓기</h2>
 <p>3D 건반에서 근음과 목표 화음(장3·단3·감3·증3·속7화음)이 주어지면, 정확한 반음 간격의 건반을 클릭해 화음을 완성하세요. 음이 실제로 울리고, 화음이 맞으면 동시에 화음이 연주됩니다.</p>
 <div id="nm-chord"></div>
-<h2>🕹️ 직접 해보기 — 화성 용어 상황 판단</h2>
-<p>화성학의 핵심 용어와 설명을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#ec4899","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"코드","def":"두 음 이상이 동시에 울리는 화음"},{"term":"3화음","def":"근음·3음·5음으로 된 기본 코드"},{"term":"으뜸음","def":"곡의 중심이 되는 음과 코드"},{"term":"코드 진행","def":"코드들이 차례로 이어지는 흐름"},{"term":"전조","def":"곡의 중심 조성을 다른 조로 옮김"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#ec4899","questions":[{"q":"근음·3음·5음으로 된 기본 코드는?","choices":["7화음","3화음","9화음","텐션"],"answer":1},{"q":"곡의 중심이 되는 음과 코드는?","choices":["딸림음","버금음","으뜸음","이끔음"],"answer":2},{"q":"도·미·솔을 동시에 누르면 무슨 코드?","choices":["A 마이너","G 메이저","D 마이너","C 메이저"],"answer":3},{"q":"V와 vii° 화음의 기능은?","choices":["도미넌트","토닉","서브도미넌트","모달"],"answer":0},{"q":"「포 코드(머니 코드)·Axis」라 불리는 팝 필수 진행은?","choices":["ii-V-I","I-V-vi-IV","I-IV-I-IV","vi-ii-V-I"],"answer":1}]};</script>
 </main></div>

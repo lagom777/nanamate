@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -25,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 복리로 계단식으로 커지는 자산과 굴리는 동전</span>
 <h2>화폐의 시간가치란</h2><p>같은 100만 원이라도 <strong>오늘 받는 돈</strong>과 <strong>1년 뒤 받는 돈</strong>의 가치는 다릅니다. 오늘의 100만 원은 은행에 맡겨 이자를 받을 수 있고, 물가가 오르는 만큼 미래의 돈은 살 수 있는 것이 줄며, 약속한 돈을 떼일 위험도 있습니다. 이처럼 <strong>시간이 흐륨에 따라 달라지는 돈의 가치</strong>를 화폐의 시간가치(Time Value of Money)라 하며, 재무관리의 모든 평가 — 투자안 분석, 채권·주식 가치평가, 기업가치 계산 — 는 이 개념 위에 서 있습니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>미래의 돈을 오늘 기준으로 바꾸는 작업을 <strong>할인(discounting)</strong>, 오늘의 돈을 미래 기준으로 키우는 작업을 <strong>복리 계산(compounding)</strong>이라 합니다. 이 둘을 잇는 다리가 <strong>할인율(이자율)</strong>입니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p><strong>오늘의 100만 원이 1년 뒤의 100만 원보다 더 비싸요.</strong> 오늘 받으면 저금해서 이자를 더 받을 수 있기 때문이에요.</p>
   <h3>❄️ 눈덩이 굴리기 (복리)</h3><p>눈사람을 만들 때 작은 눈덩이를 굴리면 어떻게 되나요? 처음엔 조금씩 커지다가, 눈덩이가 클수록 한 번 굴릴 때마다 <strong>더 많은 눈이 붙어서</strong> 점점 빨리 커지죠. ⛄ 돈도 똑같아요. 원금에 붙은 이자가 다음 해에는 원금과 함께 굴어가며 이자를 또 낳아요. 이걸 <strong>복리</strong>라고 해요.</p><p>반대로 <strong>단리</strong>는 처음 원금에만 이자를 줘요. 눈덩이를 굴리는 게 아니라 옆에 눈을 조금씩 따로 쌓는 셈이죠. 그래서 시간이 지날수록 복리가 단리를 멀리 앞서 나가요!</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>미래가치(FV)</strong>: 오늘의 돈이 미래에 얼마가 되는지</li><li><strong>현재가치(PV)</strong>: 미래의 돈을 오늘 가치로 바꾼 것</li><li><strong>단리</strong>: 원금에만 이자가 붙는 방식</li><li><strong>복리</strong>: 원금+이자에 다시 이자가 붙는 방식</li><li><strong>할인율</strong>: 미래의 돈을 오늘 가치로 바꿀 때 쓰는 이자율</li></ul></div>
@@ -42,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>단리와 복리</h3><p><strong>단리(simple interest)</strong>는 매기 원금에만 이자가 붙습니다. 100만 원을 연 10% 단리로 10년 맡기면 매년 10만 원씩, 만기에 200만 원을 받습니다. <strong>복리(compound interest)</strong>는 원금과 누적 이자를 합한 금액에 다시 이자가 붙습니다. 같은 조건에서 복리라면 만기에 약 259만 원(100×1.1¹⁰)을 받습니다. 30년으로 늘리면 단리는 400만 원인데 복리는 약 1,745만 원 — 기간이 길수록 격차가 기하급수적으로 벌어집니다. 아인슈타인이 복리를 '세계 8대 불가사의'라 불렀다는 일화가 나올 만큼 복리의 힘은 시간의 함수입니다.</p>
   <h3>미래가치와 현재가치</h3>
   <div class="formula">미래가치 FV = PV × (1 + r)ⁿ</div>
@@ -67,12 +67,8 @@
   <p>결국 재무관리에서 '가치'를 말하는 거의 모든 공식은 화폐의 시간가치 공식의 응용이며, 할인율과 현금흐름 추정이 평가의 정확도를 좌우합니다. 이 챕터의 공식들이 이후 채권·주식 평가, 자본예산, 기업가치 평가 챕터에서 그대로 재등장하는 이유입니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 친구가 "오늘 100만 원"과 "1년 뒤 110만 원" 중 하나를 고르라 합니다. 시중금리가 연 10%일 때 두 선택지의 현재가치는 같습니다(110/1.1=100). 그런데 금리가 연 12%로 오르면 어떻게 될까요? 1년 뒤 110만 원의 현재가치는 110/1.12 ≈ 98.2만 원으로 낮아지니 오늘 100만 원이 유리해집니다. 이처럼 <strong>할인율이 오르면 미래 현금흐름의 현재가치는 떨어진다</strong> — 이 관계가 채권 가격과 금리의 역관계, 금리 인상기 주식시장 약세의 논리로 이어집니다.</div>
 </div>
-<h2>🕹️ 직접 해보기 — 투자 의사결정 순서 배열하기</h2>
-<p>화폐의 시간가치를 이용한 투자 의사결정 절차를 올바른 순서로 배열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#0f766e","prompt":"현재가치법(NPV)에 따른 투자 의사결정 절차를 순서대로 나열하세요","steps":["미래 현금흐름 추정","할인율 결정","현재가치로 환산","투자액(비용)과 비교","투자 의사결정"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0f766e","questions":[{"q":"100만 원을 연 10% 복리로 2년 예치하면 만기 금액은?","choices":["110만 원","120만 원","121만 원","130만 원"],"answer":2},{"q":"72법칙으로 연이율 8%일 때 원금이 2배가 되는 기간은 약 얼마인가?","choices":["약 9년","약 8년","약 7년","약 6년"],"answer":0},{"q":"매년 5만 원을 영원히 받는 영구연금의 가치는? (금리 연 5%)","choices":["50만 원","75만 원","110만 원","100만 원"],"answer":3},{"q":"단리와 복리의 차이로 올바른 것은?","choices":["복리는 원금에만 이자가 붙는다","복리는 이자에도 다시 이자가 붙는다","1년이면 단리와 복리 차이가 크다","단리가 장기 투자에 항상 유리하다"],"answer":1},{"q":"현재가치(PV)의 정의로 올바른 것은?","choices":["미래에 받을 돈의 액면 금액","오늘 투자한 돈의 원금","미래 현금흐름을 할인율로 할인한 오늘의 가치","물가 상승분을 더한 명목 금액"],"answer":2}]};</script>
 </main></div>

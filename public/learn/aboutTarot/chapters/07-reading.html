@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -112,15 +112,15 @@
 
 <div class="info-card"><h4>핵심 한눈에</h4><p>리딩은 '직관 + 상징 + 위치 + 상호작용'을 종합해 이야기로 풀어내는 작업이다. 열린 질문에서 출발하고, 한 장을 따로 떼어 단정하지 않으며, 같은 카드도 질문과 맥락에 따라 의미가 달라진다는 점을 전제로 한다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🃏 한 줄로 이해하기</h3>
 <p>카드 읽기는 그림 한 장의 뜻을 외워서 답하는 게 아니라, 펼쳐진 카드들을 이어서 하나의 '이야기'로 들려주는 일이야!</p>
 
@@ -151,7 +151,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>리딩은 흔히 네 겹의 정보를 겹쳐 읽는 작업으로 설명한다. 첫째는 직관으로, 카드를 펼친 순간의 첫인상이다. 둘째는 카드 자체의 상징으로, 그림에 담긴 인물·도구·풍경·숫자가 가리키는 보편적 의미다. 셋째는 위치로, 스프레드에서 그 카드가 어떤 자리에 놓였는가다. 같은 '죽음' 카드라도 '과거' 자리에 있으면 이미 지나간 변화로, '조언' 자리에 있으면 놓아주라는 권유로 읽는 식이다. 넷째는 카드 간 상호작용으로, 이웃한 카드가 의미를 더하거나 덜어 준다. 리더는 이 네 겹을 따로 보지 않고 하나의 이야기로 묶는다. 이때 핵심 기법이 스토리텔링이다. 카드를 왼쪽에서 오른쪽으로, 혹은 위치 순서대로 따라가며 "그래서 다음에는…"으로 이어 가면 흩어진 카드가 한 편의 서사가 된다. 또한 질문 자체가 결과를 크게 좌우하므로, '예/아니오'보다 상황을 넓게 보게 하는 열린 질문을 권한다. 그리고 어떤 단계에서도 한 장을 떼어 단정하지 않는 것이 원칙이다.</p>
 
@@ -190,12 +190,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 리딩 네 겹 순서</h2>
-<p>카드를 읽을 때 정보를 쌓는 네 겹의 순서대로 클릭하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#b18cf0","prompt":"리딩의 네 겹을 순서대로 클릭하세요","steps":["직관 (첫인상)","상징 (카드의 뜻)","위치 (자리의 역할)","상호작용 (이웃 카드)"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b18cf0","questions":[{"q":"리딩에서 권장하는 질문 유형은?","choices":["닫힌 질문","예/아니오 질문","열린 질문","유도 질문"],"answer":2},{"q":"리딩 비유에서 카드 한 장은?","choices":["단어","문법","문장","책"],"answer":0},{"q":"리딩의 기본 태도로 옳은 것은?","choices":["한 장으로 단정","키워드만 암기","정답 강요","이야기로 엮기"],"answer":3},{"q":"죽음 카드가 과거 자리에 나오면?","choices":["임박한 재앙","이미 지나간 변화","금전 손실","새로운 만남"],"answer":1},{"q":"메이저 카드가 많이 나오면?","choices":["사소한 일상","행운 보장","큰 흐름 작동","질문 오류"],"answer":2}]};</script>
 </main></div>

@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -26,14 +26,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 모델(코어)을 둘러싼 하네스 구성요소들</span>
 <h2>하네스란 무엇인가</h2><p>하네스(harness)는 거대 언어 모델(LLM)을 실제로 <strong>일하게</strong> 만드는 주변 런타임 전체입니다. 모델에게 도구를 쥐여주고, 결과를 관찰하게 하고, 컨텍스트를 관리하고, 결과를 검증하며, 필요하면 여러 에이전트를 조율합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>모델이 <strong>엔진</strong>이라면 하네스는 <strong>자동차</strong>입니다 — 같은 엔진이라도 어떤 차에 얹느냐에 따라 갈 수 있는 곳이 달라집니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>하네스는 AI 모델을 진짜로 <strong>일하게</strong> 만들어 주는 '몸통'이에요. 모델한테 도구를 쥐여 주고, 결과를 보게 해 주고, 틀리면 다시 하게 해 줘요.</p>
   <h3>😮 왜 재밌을까?</h3><p>챗봇에 한 번 물어보고 답 받으면 끝! 하지만 진짜 일하는 AI는 달라요. 코드를 직접 짜고, 실행해 보고, 에러가 나면 "앗!" 하고 고치고, 테스트까지 스스로 돌려요. 이걸 가능하게 하는 게 하네스예요. 신기한 건, <strong>똑같은 모델</strong>인데도 하네스가 좋으면 척척박사가 되고, 나쁘면 헤매요. 🤯</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>하네스(Harness)</strong>: 모델을 감싸서 일하게 해 주는 몸통 전체</li><li><strong>에이전트(Agent)</strong>: 스스로 도구를 쓰며 목표를 향해 일하는 AI</li><li><strong>루프(Loop)</strong>: 생각 → 행동 → 관찰을 뱅글뱅글 반복하는 것</li><li><strong>도구(Tool)</strong>: 모델이 눌러 쓰는 버튼(검색·실행·파일 같은 능력)</li><li><strong>컨텍스트(Context)</strong>: 모델이 한 번에 볼 수 있는 정보 묶음</li></ul></div>
@@ -43,7 +43,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>하네스의 구성요소</h3><p>잘 만든 하네스는 대체로 다음 층들로 이뤄집니다. <strong>① 에이전트 루프</strong>: 생각(reason)→행동(act, 도구 호출)→관찰(observe)을 반복하며 멈출 때를 판단합니다. <strong>② 툴 인터페이스</strong>: 모델이 호출할 도구의 스키마·에러·권한을 정의합니다. <strong>③ 컨텍스트 관리</strong>: 한정된 컨텍스트 창에 무엇을 넣고 뺄지, 길어지면 어떻게 요약·검색할지 결정합니다. <strong>④ 검증/게이트</strong>: 결과가 목표를 충족하는지 테스트·자기검증으로 확인합니다. <strong>⑤ 오케스트레이션</strong>: 여러 서브에이전트를 병렬·직렬로 조율합니다. <strong>⑥ 메모리</strong>: 세션을 넘어 상태를 유지합니다. <strong>⑦ 안전·권한</strong>: 위험한 행동에 승인 게이트와 샌드박스를 둡니다.</p>
   <h3>왜 하네스가 성능을 좌우하나</h3>
   <div class="info-card"><h4>🛠️ 사례 1</h4><p>모델은 그대로 두고 '실행→오류 관찰→수정' 루프만 붙여도, 한 번에 답하는 방식보다 코딩 정확도가 크게 오릅니다. 모델이 자기 실수를 '볼' 기회를 하네스가 만들어 주기 때문입니다.</p></div>
@@ -58,12 +58,8 @@
   <h3>관련 분야</h3><ul><li>컨텍스트 엔지니어링 / 검색 증강(RAG)</li><li>프로그램 합성과 자기수정</li><li>분산 시스템(오케스트레이션·재현성)</li></ul>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 모델 능력이 고정되어 있다고 가정합시다. 그래도 결과 품질을 2배로 끌어올릴 하네스 레버 3가지를 꼽는다면 무엇일까요? (힌트: 검증, 컨텍스트, 도구 입도)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 하네스 구성요소 상황 판단</h2>
-<p>하네스의 핵심 구성요소와 그 역할을 떠올리며 큰 그림을 익혀 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#14b8a6","prompt":"하네스 구성요소와 역할을 짝지으세요","pairs":[{"term":"에이전트 루프","def":"생각·행동·관찰을 반복"},{"term":"툴 인터페이스","def":"외부 능력 호출 통로"},{"term":"컨텍스트 관리","def":"창에 무엇을 넣고 뺄지 결정"},{"term":"검증/게이트","def":"결과가 목표를 충족하는지 확인"},{"term":"오케스트레이션","def":"여러 에이전트 조율"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#14b8a6","questions":[{"q":"하네스를 자동차에 비유하면 모델은 무엇인가?","choices":["바퀴","엔진","핸들","계기판"],"answer":1},{"q":"에이전트 루프의 기본 순환은?","choices":["생각→행동→관찰","입력→출력","질문→답변","학습→추론"],"answer":0},{"q":"모델이 외부 능력을 쓰게 해 주는 것은?","choices":["컨텍스트","도구(툴)","메모리","루프"],"answer":1},{"q":"'같은 모델인데 결과가 다르다'의 주된 이유는?","choices":["랜덤","하네스 설계 차이","날씨","사용자 나이"],"answer":1},{"q":"확실해야 할 분기·반복 흐름은 어디에 두는 게 좋은가?","choices":["모델 판단","하네스 코드","사용자","무작위"],"answer":1}]};</script>
 </main></div>

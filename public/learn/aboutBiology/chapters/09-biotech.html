@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -50,14 +50,14 @@
   <p>재조합 DNA 기술, PCR, CRISPR 유전자 가위, 줄기세포 공학 등 현대 생명공학 기술의 원리와 의약·농업·산업 분야의 응용을 다룹니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔍 한 줄로 이해하기</h3>
   <p>생명공학은 생물의 능력을 빌리거나 살짝 바꿔서 사람에게 도움이 되는 제품과 기술을 만드는 분야예요! 🧫</p>
   <h3>🤔 왜 중요할까?</h3>
@@ -86,7 +86,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>유전자 클로닝의 기본 도구는 제한효소·라이게이스·플라스미드·숙주세포입니다. 이들로 외래 유전자를 벡터에 넣어 박테리아에서 발현시킵니다. CRISPR-Cas9는 가이드 RNA로 표적 서열을 인식하고 Cas9가 이중나선을 절단해 NHEJ(비상동말단연결) 또는 HDR(상동방향수복)로 수선됩니다. 유도만능줄기세포(iPSC)는 분화된 세포에 4개의 전사인자(OSKM)를 도입해 만들 수 있어 환자 맞춤형 모델·치료의 토대가 됩니다. 항체의약품은 단클론항체 기술로 표적 특이성을 확보하고, ADC(항체-약물 결합체), 이중특이항체로 발전합니다. 효소공학은 합리적 설계와 진화 공학을 결합해 특정 반응에 최적화된 효소를 얻습니다.</p>
   <h3>메커니즘과 사례</h3>
@@ -135,12 +135,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 어울리지 않는 하나</h2>
-<p>네 개 중 성격이 다른 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#00e676","prompt":"넷 중 어울리지 않는 하나를 고르세요","rounds":[{"items":["제한효소","라이게이스","플라스미드","항생제"],"odd":3,"why":"항생제는 약물이고 나머지는 유전자 클로닝 도구"},{"items":["CRISPR","베이스 에디팅","프라임 에디팅","전기영동"],"odd":3,"why":"전기영동은 분석 도구이고 나머지는 유전자 편집 기술"},{"items":["인슐린 생산","CAR-T 치료","줄기세포 치료","화석 분석"],"odd":3,"why":"화석 분석은 생명공학 응용이 아님"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e676","questions":[{"q":"DNA를 정밀하게 자르고 고치는 도구는?","choices":["PCR","CRISPR","전기영동","GFP"],"answer":1},{"q":"다양한 세포로 분화하는 세포는?","choices":["줄기세포","적혈구","신경세포","근육세포"],"answer":0},{"q":"인슐린을 대량 생산하는 데 쓰는 생물은?","choices":["식물","박테리아","바이러스","곰팡이"],"answer":1},{"q":"CRISPR에서 표적을 인식하는 것은?","choices":["제한효소","플라스미드","가이드 RNA","Cas9"],"answer":2},{"q":"환자 T세포로 암을 공격하는 치료는?","choices":["iPSC","백신","항생제","CAR-T"],"answer":3}]};</script>
 </main>

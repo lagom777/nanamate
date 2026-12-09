@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -41,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>혐오의 본질은 "경계 너머로 밀어내라(rejection)"는 행동 동기다. 신체적 오염 회피에서 출발해 동물성·대인·도덕 혐오로 확장되며, 한 번 형성되면 비가역적(irrevocability)이라는 특성이 강력한 편견의 토대가 된다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>😖 한 줄로 이해하기</h3><p>혐오는 "으웩, 이건 더러워! 가까이 오지 마!"라고 우리 뇌가 켜는 경고등이야. 🚨</p>
   <h3>🤔 왜 중요할까?</h3><p>아주 먼 옛날, 사람들은 상한 음식이나 벌레를 먹으면 배탈이 났어. 그래서 뇌가 "저건 위험해, 먹지 마!"라고 알려주는 알람을 만들었지. 이게 바로 혐오야! 덕분에 우리는 썩은 음식을 피하고 병도 막을 수 있어. 그런데 이 알람은 음식뿐 아니라 사람이나 행동에도 울릴 때가 있어서 조심해야 해. 잘못 울리면 친구를 괜히 미워하게 될 수도 있거든. 🙅</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말</h4><ul><li><strong>오염 회피</strong>: "더러운 건 피해!"라는 혐오의 진짜 목적이야.</li><li><strong>섬엽</strong>: 혐오 스위치가 켜지는 뇌 속 작은 방이야. 🧠</li><li><strong>비가역성</strong>: 한번 "으웩!" 하면 잘 안 지워지는 성질이야.</li><li><strong>도덕 혐오</strong>: 나쁜 행동을 봤을 때 드는 "역겨워" 느낌이야.</li></ul></div>
@@ -59,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Paul Rozin의 4분류는 혐오를 core(음식·맛), animal-reminder(피·시체·신체 분비물), interpersonal(낯선 사람과의 접촉), moral(부도덕)로 나눈다. 네 영역이 동일한 섬엽 회로를 공유한다는 점이 핵심이다. Mark Schaller의 행동면역 시스템 이론은 혐오를 "병에 걸리기 전에 회피하라"는 진화 심리 모듈로 본다. 이 모듈이 외집단·낯선 사람·비대칭적 신체에 과민하게 반응하면 편견의 토대가 된다. Rozin은 혐오의 contagion(전이) 원리를 실증했다 — 깨끗한 옷도 한 번 시체에 닿았다고 들으면 다시 입기 어렵다. 이 비합리적 비가역성이 혐오를 분노·공포와 구별 짓는 결정적 특징이다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 Rozin 4분류 매트릭스</h4><p>Core(음식·맛) → Animal-reminder(피·시체·신체) → Interpersonal(타인 접촉) → Moral(부도덕). 4단계가 같은 섬엽 회로를 공유하기 때문에, 음식 혐오에 익숙한 뇌는 사람 혐오로도 쉽게 확장된다.</p></div>
   <h3>대표 예제</h3>
@@ -76,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — Rozin 4분류 분류하기</h2>
-<p>아래 항목을 Rozin의 혐오 4분류에 맞게 끌어다 놓아 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#84cc16","prompt":"각 대상을 Rozin 혐오 분류에 맞게 묶어보세요","groups":[{"name":"core(음식·맛)","items":["상한 음식","쓴맛"]},{"name":"animal-reminder(신체)","items":["피","시체"]},{"name":"moral(부도덕)","items":["부도덕한 행위","규범 위반"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#84cc16","questions":[{"q":"혐오의 본질적 기능은?","choices":["수면 유도","기억 강화","오염 회피","에너지 충전"],"answer":2},{"q":"혐오의 중심 뇌 영역은?","choices":["해마","섬엽","소뇌","시상"],"answer":1},{"q":"혐오의 비가역성이란?","choices":["잘 안 사라짐","빨리 사라짐","매일 변함","측정 불가"],"answer":0},{"q":"Rozin 4분류가 아닌 것은?","choices":["core","animal-reminder","interpersonal","날씨"],"answer":3},{"q":"행동면역 시스템을 제안한 학자는?","choices":["Rozin","Darwin","Schaller","Nussbaum"],"answer":2}]};</script>
 </main></div>

@@ -409,8 +409,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -710,14 +710,14 @@ dog.speak();  // "뽀삐이 멍멍 울었습니다."
                 <a href="04-dom-manipulation.html" class="nav-btn next">다음: DOM 조작 →</a>
             </div>
 
-            <h2>📚 난이도별 학습</h2>
-            <p>본인 수준에 맞춰 탭 선택. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+            <h2>📚 요약 / 상세</h2>
+            <p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
             <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
             <div class="difficulty-content" data-level="easy">
-              <span class="difficulty-badge easy">🟢 쉬움</span>
+              <span class="difficulty-badge easy">⚡ 요약</span>
               <h3>🎯 딱 한 줄!</h3>
               <p>JavaScript(JS)는 웹페이지에 <strong>움직임</strong>을 넣는 말이에요. 클릭하면 반응하고, 입력하면 계산하고! 🤖</p>
               <h3>😎 왜 배워요?</h3>
@@ -755,7 +755,7 @@ dog.speak();  // "뽀삐이 멍멍 울었습니다."
             </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
                 <p>JavaScript는 단일 스레드 이벤트 루프 기반 언어로, 콜 스택(Call Stack), 태스크 큐(Task Queue), 마이크로태스크 큐(Microtask Queue)가 협력해 비동기 작업을 처리합니다. <code>Promise.then</code>은 마이크로태스크로, <code>setTimeout</code>은 매크로태스크로 스케줄링되며 마이크로태스크가 항상 우선합니다. 클로저(Closure)는 함수가 선언될 당시의 렉시컬 환경을 기억하는 메커니즘으로 모듈 패턴, 메모이제이션, 커링의 토대가 됩니다. <code>this</code>는 호출 방식(메서드/함수/생성자/화살표)에 따라 결정되며, 화살표 함수는 자체 <code>this</code>가 없어 상위 스코프를 그대로 사용합니다. ES2015 이후 도입된 디스트럭처링·스프레드·템플릿 리터럴·옵셔널 체이닝·널리시 코얼레싱은 가독성을 크게 개선합니다.</p>
                 <h3>핵심 코드 패턴</h3>
@@ -832,12 +832,8 @@ function trigger(t, k) { /* deps 실행 */ }</code></pre>
                 </div>
 </div>
         
-<h2>🕹️ 직접 해보기 — 이벤트 루프 분류하기</h2>
-<p>이벤트 루프를 이루는 요소들을 역할별로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#0ea5e9","prompt":"이벤트 루프 구성요소를 역할별로 분류하세요","groups":[{"name":"비동기 큐","items":["마이크로태스크 큐","태스크 큐"]},{"name":"동기 실행","items":["콜 스택"]},{"name":"외부 처리","items":["Web APIs","setTimeout"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0ea5e9","questions":[{"q":"재할당이 불가능한 선언은?","choices":["var","let","const","function"],"answer":2},{"q":"JavaScript의 스레드 모델은?","choices":["단일 스레드","듀얼 스레드","멀티 스레드","무스레드"],"answer":0},{"q":"백틱과 ${}를 쓰는 문법은?","choices":["구조 분해","스프레드","화살표 함수","템플릿 리터럴"],"answer":3},{"q":"Promise.then이 들어가는 큐는?","choices":["콜 스택","마이크로태스크 큐","태스크 큐","렌더 큐"],"answer":1},{"q":"외부 함수의 변수를 기억하는 것은?","choices":["호이스팅","프로토타입","클로저","이벤트 루프"],"answer":2}]};</script>
 </main>

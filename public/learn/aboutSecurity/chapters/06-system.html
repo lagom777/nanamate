@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -67,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="05-auth.html" style="text-decoration:none;">← 5. 인증과 권한</a><a href="07-pentest.html" style="text-decoration:none;">7. 침투테스트와 레드팀 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>💻 한마디로 말하면</h3>
   <p>시스템 보안은 <strong>내 컴퓨터·휴대폰 자체를 지키는 일</strong>이에요! 프로그램마다 할 수 있는 일을 딱 필요한 만큼만 정해주고, 수상한 프로그램의 행동을 지켜봐요. 옛날 백신(안티바이러스)이 똑똑하게 자라난 게 <strong>EDR</strong>이랍니다.</p>
   <h3>🎮 우리 생활 속 이야기</h3>
@@ -107,7 +107,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>EDR의 텔레메트리는 OS 후크 지점에 따라 다릅니다. Windows는 ETW(Event Tracing for Windows), 커널 콜백, AMSI(Anti-Malware Scan Interface)로 PowerShell·.NET·VBScript 등 동적 코드 실행을 가시화합니다. macOS는 Endpoint Security Framework(2019부터 KEXT 대체)로 syscall·파일·프로세스 이벤트를 사용자 공간 에이전트에 전달합니다. 리눅스는 audit, eBPF(가장 유연), kprobes·uprobes·tracepoints를 활용합니다. 2024년 CrowdStrike 사태(BSoD 800만 대) 이후 Microsoft는 커널 모드 의존도 축소를 위한 새 API를 제안 중입니다.</p>
   <p>탐지 로직은 점점 <strong>MITRE ATT&amp;CK 매핑</strong>으로 표준화되었습니다. T1059(Command and Scripting), T1055(Process Injection), T1003(Credential Dumping), T1078(Valid Accounts) 같은 기법별로 탐지 룰이 작성되고, 조직의 ATT&amp;CK 커버리지를 heat map으로 시각화합니다. Atomic Red Team, Caldera는 이 ATT&amp;CK 기법을 안전하게 시뮬레이션해 탐지 공백을 검증합니다.</p>
@@ -173,12 +173,8 @@ sudo auditctl -w /etc/passwd -p wa -k passwd-changes</code></pre>
   <div class="success-box"><strong>🎓 도전 과제:</strong> 가상머신에 Ubuntu를 설치한 뒤 ① auditd + Sysmon for Linux + Falco를 셋업하고, ② Atomic Red Team에서 T1059·T1003·T1055를 차례로 시뮬레이션해 어느 도구가 어떤 이벤트를 잡는지 매트릭스로 정리해보세요. 그 다음 빈 칸(탐지 공백)을 Sigma/Falco 룰로 메우면 SOC 운영의 핵심 사이클을 한 사이클로 체험할 수 있습니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 멀웨어와 방어 분류</h2>
-<p>각 항목을 멀웨어 종류와 엔드포인트 방어 수단으로 나눠보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#475569","prompt":"항목을 알맞은 그룹으로 분류하세요","groups":[{"name":"멀웨어 종류","items":["웜","랜섬웨어","루트킷","트로이목마"]},{"name":"엔드포인트 방어","items":["EDR","seccomp","AppArmor"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#475569","questions":[{"q":"안티바이러스가 진화한 차세대 솔루션은?","choices":["VPN","DNS","EDR","CSP"],"answer":2},{"q":"파일 암호화 후 몸값을 요구하는 멀웨어는?","choices":["웜","루트킷","트로이목마","랜섬웨어"],"answer":3},{"q":"필요한 만큼만 권한을 주는 원칙은?","choices":["최소권한","최대권한","공유권한","무권한"],"answer":0},{"q":"디스크에 흔적을 거의 안 남기는 기법은?","choices":["fileless","ECB","SQLi","CSRF"],"answer":0},{"q":"2017 WannaCry의 멀웨어 유형은?","choices":["트로이목마","웜","루트킷","스파이웨어"],"answer":1}]};</script>
 </main>

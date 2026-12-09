@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -295,15 +295,15 @@ window.addEventListener('resize', () => {
   <a href="06-nosql.html" style="text-decoration:none;">← NoSQL</a>
   <a href="08-modeling.html" style="text-decoration:none;">데이터 모델링 →</a>
 </div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎮 한 줄로 말하면?</h3>
   <p>분산 데이터베이스는 <strong>데이터를 여러 컴퓨터(노드)에 나눠 두고 다 같이 일하게 하는 시스템</strong>이에요! 🖥️🖥️🖥️</p>
 
@@ -347,7 +347,7 @@ window.addEventListener('resize', () => {
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>CAP 정리(Brewer)는 네트워크 분할 상황에서 일관성과 가용성 중 하나를 포기해야 한다는 명제입니다. PACELC는 분할이 없을 때도 지연(Latency)과 일관성 중 하나를 골라야 한다는 확장 모델입니다. 일관성 모델은 강한 일관성, 선형성(Linearizability), 순차 일관성, 인과 일관성, 결과적 일관성으로 단계가 있습니다. 복제 토폴로지는 단일 리더(Primary-Replica), 다중 리더(Multi-Master), 리더리스(Dynamo 스타일)로 나뉘며, 각각 충돌 해소 전략이 다릅니다. 샤딩은 범위 기반(Range), 해시 기반(Hash), 디렉토리 기반(Lookup)으로 나뉘며, 핫스팟을 피하고 리밸런싱 비용을 줄이는 설계가 핵심입니다. 합의 알고리즘 Raft와 Paxos는 분산 시스템에서 단일 진실의 원천을 정하는 데 사용되며, etcd, Consul, CockroachDB가 Raft 기반입니다. 분산 트랜잭션은 2PC와 Saga가 대표적이며, 현대 NewSQL은 외부 일관성을 제공하기 위해 정밀한 시계 동기화나 HLC를 활용합니다.</p>
 
@@ -437,12 +437,8 @@ SELECT * FROM users WHERE user_id = 12345;</code></pre>
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>같은 묶음에 어울리지 않는 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#0d6efd","prompt":"성격이 다른 하나를 고르세요","rounds":[{"items":["해시 샤딩","레인지 샤딩","디렉토리 샤딩","복제"],"odd":3,"why":"나머지는 샤딩 방식, 복제는 데이터 복사 기법"},{"items":["일관성","가용성","분할내성","샤딩"],"odd":3,"why":"나머지는 CAP 정리의 세 요소, 샤딩은 분산 기법"},{"items":["마스터-슬레이브","멀티마스터","피어-투-피어","수직 확장"],"odd":3,"why":"나머지는 복제 토폴로지, 수직 확장은 확장 방식"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0d6efd","questions":[{"q":"서버를 추가해 확장하는 방식은?","choices":["수직 확장","수평 확장","단일 확장","캐시 확장"],"answer":1},{"q":"데이터를 규칙대로 여러 서버에 나누는 것은?","choices":["복제","캐싱","샤딩","백업"],"answer":2},{"q":"같은 데이터를 여러 서버에 복사하는 것은?","choices":["복제","샤딩","정규화","인덱싱"],"answer":0},{"q":"CAP 중 동시에 보장 가능한 최대 개수는?","choices":["1개","3개","4개","2개"],"answer":3},{"q":"일부 샤드에 데이터가 몰리는 문제는?","choices":["데드락","핫스팟","팬텀 리드","오버플로"],"answer":1}]};</script>
 </main>

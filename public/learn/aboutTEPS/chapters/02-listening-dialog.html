@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -72,14 +72,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="01-overview.html" style="text-decoration:none;">← 1. 개요</a><a href="03-listening-talk.html" style="text-decoration:none;">3. 청해 담화 공략 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>텝스 대화 듣기는 "보기까지 귀로 듣는" 문제가 많아서, 눈으로 보기만 복습하면 안 돼요! 👂</p>
@@ -95,7 +95,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>유형별 공략</h3>
   <p><strong>문장·짧은 대화 연결</strong>: 화행(부탁·제안·거절·확인) 패턴을 암기 수준으로. <strong>긴 대화</strong>: 역할(직원–고객 등)과 목적 먼저. 의도 문제는 어조·강세 단서, 세부 문제는 메모 슬롯으로 대응합니다. 오답은 대개 부분 일치·과장·반대 정보입니다.</p>
   <h3>주간 루틴 예시</h3>
@@ -109,12 +109,8 @@
   <p>대화 청취는 bottom-up(음소→단어)과 top-down(상황 예측)이 동시에 작동합니다. 고득점자는 top-down 예측으로 부하를 줄이고, 핵심 슬롯(who/what/when/why)만 정밀 청취합니다. 선택지 청취형은 작업기억 부하가 크므로, 문항 간 리셋 습관이 중요합니다.</p>
   <div class="success-box"><strong>🎓:</strong> 1주간 매일 긴 대화 5개를 ① 오디오만 ② 스크립트 대조 ③ 화행 태깅 순으로 돌리고, 의도·추론 문항 정답률 변화를 기록하세요.</div>
 </div>
-<h2>🕹️ 직접 해보기</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "sequence", "color": "#7c3aed", "prompt": "대화 문항 풀이 루틴 순서를 맞추세요", "steps": ["유형 확인(연결/의도/세부)", "선행 발화 화행 파악", "핵심 슬롯 메모(숫자·시간)", "선택지 청취 비교", "오답 스크립트 대조"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "TEPS 청해 영역 만점은?", "choices": ["60점", "100점", "200점", "240점"], "answer": 3}, {"q": "대화 유형에서 선행 발화를 분류하는 기준은?", "choices": ["문법 시제만", "화행(부탁·제안·거절 등)", "단어 수", "알파벳 순"], "answer": 1}, {"q": "세부 문제 메모의 우선 대상은?", "choices": ["모든 형용사", "숫자·시간·이름·원인", "접속사만", "제목"], "answer": 1}, {"q": "재생 1회 구간에서 놓친 문항의 대처로 맞는 것은?", "choices": ["끝까지 되새기기", "찍고 표시 후 다음 문항으로 리셋", "답안지 비워두기", "재생 요청하기"], "answer": 1}, {"q": "대화 연습 때 선택지 청취형의 권장 방식은?", "choices": ["선택지를 미리 텍스트로 읽고 풀기", "오디오만으로 풀고 틀린 것만 스크립트 확인", "한글 번역부터 보기", "스크립트 암기만"], "answer": 1}]};</script>
 </main>

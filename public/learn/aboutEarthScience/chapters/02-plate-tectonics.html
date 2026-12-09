@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-tectonics.js"></script>
@@ -107,14 +107,14 @@
   <a href="03-minerals-rocks.html">광물과 암석 →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌍 한 줄 요약!</h3>
   <p>지구 껍데기는 커다란 퍼즐 조각(판)으로 나뉘어 있어! 🧩 이 조각들이 천천히 움직이면서 산·바다·지진·화산을 만들어.</p>
   <h3>🤔 왜 알아야 할까?</h3>
@@ -139,7 +139,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>판구조론은 1960년대 해저 확장설(Hess, Dietz)과 고지자기 줄무늬 발견(Vine-Matthews-Morley)을 통해 통합 이론으로 정립되었습니다. 지구의 암석권은 약 7개의 주요 판(태평양·북미·남미·유라시아·아프리카·인도-호주·남극판)과 그 외 다수의 작은 판으로 구성됩니다. 판은 평균 100km 두께의 단단한 외각이며, 그 아래 연약권 위에서 미끄러져 움직입니다. 발산 경계에서는 해령(MOR)이 형성되어 새 해양 지각이 만들어지고, 수렴 경계에서는 섭입대가 형성되어 오래된 해양 지각이 맨틀로 재흡수됩니다. 변환 경계에서는 횡적 미끄러짐이 일어나며, 가장 유명한 예가 산안드레아스 단층과 북대서양의 변환 단층들입니다. 판 이동의 평균 속도는 연 1–10cm로, 판마다 다릅니다.</p>
   <h3>메커니즘과 모델</h3>
@@ -194,12 +194,8 @@
 <h2>🚀 초고급 3D 게임 — 판 구조</h2>
 <p>두 지각판을 직접 드래그해 수렴·발산·변환 운동을 만들고, 프롬프트가 요구하는 지형(산맥·해령·변환단층·해구)을 솟아오르게 하세요.</p>
 <div id="nm-tectonics"></div>
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>각 묶음에서 성격이 다른 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#1565c0","prompt":"어울리지 않는 하나를 고르세요","rounds":[{"items":["발산 경계","수렴 경계","변환 경계","연약권"],"odd":3,"why":"연약권은 판 경계 종류가 아니라 판이 미끄러지는 맨틀 층이다"},{"items":["해령","섭입대","산안드레아스 단층","열곡대"],"odd":2,"why":"산안드레아스 단층은 변환 경계, 나머지는 발산·수렴 지형이다"},{"items":["슬랩 풀","해령 밀기","맨틀 대류","고지자기 줄무늬"],"odd":3,"why":"고지자기 줄무늬는 판 운동의 증거이지 구동력이 아니다"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#1565c0","questions":[{"q":"1912년 대륙이동설을 주장한 사람은?","choices":["헤스","베게너","디에츠","모건"],"answer":1},{"q":"두 판이 서로 멀어지는 경계는?","choices":["수렴 경계","변환 경계","발산 경계","섭입대"],"answer":2},{"q":"산안드레아스 단층의 경계 유형은?","choices":["발산 경계","수렴 경계","충돌 경계","변환 경계"],"answer":3},{"q":"판 운동에 가장 크게 기여하는 힘은?","choices":["해령 밀기","섭입대 끌기","맨틀 대류","해저 확장"],"answer":1},{"q":"대륙-대륙 수렴 경계의 결과는?","choices":["해구","호상열도","열곡대","습곡산맥"],"answer":3}]};</script>
 </main>

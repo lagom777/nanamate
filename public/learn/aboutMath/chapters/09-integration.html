@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -67,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="08-differentiation.html" style="text-decoration:none;">← 8. 미분 — 변화율의 수학</a><a href="../index.html" style="text-decoration:none;">표지로 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄 요약</h3>
   <p>적분은 "잘게 썰어 다 더하기"예요. 곡선 아래를 가느다란 막대로 채우고 막대를 무한히 가늘게 하면 정확한 넓이가 돼요. 게다가 이 더하기는 미분의 정확한 반대! 미분을 거꾸로 하면 적분이 풀려요.</p>
   <h3>🤔 이걸 왜 배워요?</h3>
@@ -102,7 +102,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>기본정리가 성립하는 이유를 스케치하면: 넓이 함수 A(x) = ∫ₐˣ f를 정의하고 A′를 계산합니다. A(x+h) − A(x)는 폭 h의 가는 띠의 넓이로, 연속성에 의해 ≈ f(x)·h. 따라서 A′(x) = f(x) — <strong>"넓이의 변화율은 곡선의 높이"</strong>라는 한 문장이 미분과 적분을 잇습니다. 8장의 MVT가 증명의 엄밀화를 담당합니다.</p>
   <p>치환적분 ∫f(g(x))g′(x)dx = ∫f(t)dt (t = g(x))는 연쇄법칙의 역재생이고, 정적분에서는 <strong>적분 한계도 함께 바뀐다</strong>는 것이 핵심 주의점입니다. 부분적분 ∫u dv = uv − ∫v du는 곱의 법칙의 역이며, "미분하면 단순해지는 것을 u로"(로그·다항식), "적분해도 복잡해지지 않는 것을 dv로"(지수·삼각)가 선택 요령입니다.</p>
@@ -139,12 +139,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> ① f(x) = x²의 [0,1] 리만 합 Σ(i/n)²(1/n) = (n+1)(2n+1)/6n²을 직접 유도하고 n→∞에서 1/3을 확인하기(위 3D가 하던 일을 손으로). ② 부분적분으로 ∫ln x dx = x ln x − x + C 유도하기. ③ 동전 100번 던지기에서 앞면 60회 이상의 확률을 CLT 정규근사(μ=50, σ=5, z=2)로 추정해 보기 — "±2σ 바깥 2.5%"가 실제 판단에 쓰이는 경험입니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 정적분이 만들어지는 순서</h2>
-<p>넓이를 구하는 적분의 흐름을 순서대로 쌓아보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#f43f5e","prompt":"정적분 개념이 만들어지는 순서대로 배열하세요","steps":["곡선 아래를 직사각형으로 자르기","리만 합","정적분 ∫ₐᵇf dx (극한)","원시함수 F 찾기","기본정리 F(b)−F(a)"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f43f5e","questions":[{"q":"정적분은 무엇의 극한인가?","choices":["리만 합","평균값","도함수","점화식"],"answer":0},{"q":"∫₀¹ x² dx의 값은?","choices":["1","½","⅓","¼"],"answer":2},{"q":"정규분포 μ±σ 안의 확률은?","choices":["50%","95%","99.7%","약 68%"],"answer":3},{"q":"F′=f일 때 ∫ₐᵇ f dx는?","choices":["F(a)−F(b)","F(b)−F(a)","F(b)+F(a)","F(ab)"],"answer":1},{"q":"부분적분이 거꾸로 쓰는 법칙은?","choices":["연쇄법칙","몫의 법칙","곱의 법칙","지수법칙"],"answer":2}]};</script>
 </main>

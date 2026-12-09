@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -67,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="02-reading.html" style="text-decoration:none;">← 2. Reading 공략</a><a href="04-speaking.html" style="text-decoration:none;">4. Speaking 공략 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 문장으로!</h3>
   <p>듣기(Listening)는 영어 강의 3개랑 대화 2개를 듣고 문제 28개를 푸는 부분이에요. 👂 딱 한 번만 들려줘요! 노트는 적어도 돼요. 처음엔 어렵지만 매일 30분씩 들으면 25점도 넘길 수 있어요! 🎧</p>
   <h3>🤔 왜 중요해요?</h3>
@@ -104,7 +104,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>L2 청해 처리는 Field(2008)의 <strong>"bottom-up + top-down + meaning-building"</strong> 3층 모델로 설명됩니다. ① 음성 신호 → 음소 인식(bottom-up), ② 어휘 인출, ③ 구문 parsing, ④ 명제 구성, ⑤ schema 통합(top-down). L2 학습자는 보통 1~2층에서 작업기억이 소진되어 4~5층이 약합니다. TOEFL에서 "들리긴 들렸는데 의미가 안 잡혔다"는 경험의 정확한 인지 모델입니다.</p>
   <p>훈련은 약한 층을 의식적으로 보강합니다. 음소·연음 약점이면 minimal pair 드릴 + 섀도잉, 어휘 약점이면 AWL 발음 + 학술 청해 다독, schema 약점이면 분야별 강의 다양화. 동시에 <strong>noticing the gap</strong>(transcript 대조로 못 들은 부분 자각)이 모든 단계의 메타인지 도구입니다.</p>
@@ -168,12 +168,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 60일 Listening 자동화 프로젝트: ① 1주차 ETS 모의로 약점 유형 식별, ② 매일 TPO 1강의 정밀(30분) + TED 1편 다독(15분), ③ AWL 학술 발음 매일 10개 Forvo/YouGlish 확인, ④ 주 1회 자기 청해 속도(WPM 이해 가능 한계) 측정, ⑤ 마지막 주 ETS 공식 2회 모의. 약점 유형별 정확도가 객관적으로 향상되는 경험은 다른 시험·실생활 청해에 그대로 응용됩니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 강의 vs 대화 분류</h2>
-<p>각 특징이 강의(Lecture)에 속하는지 대화(Conversation)에 속하는지 분류해보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#06b6d4","prompt":"Listening 인풋 특징을 알맞은 곳에 분류하세요","groups":[{"name":"강의 (Lecture)","items":["한 명의 교수","학술 어휘 비중","3~5분 길이"]},{"name":"대화 (Conversation)","items":["학생+직원","캠퍼스 어휘 비중","2~3분 길이"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#06b6d4","questions":[{"q":"Listening의 강의(Lecture) 개수는?","choices":["2개","3개","4개","5개"],"answer":1},{"q":"Listening의 총 문제 수는?","choices":["20문제","24문제","28문제","30문제"],"answer":2},{"q":"음성은 몇 번 들려주는가?","choices":["1번","2번","3번","무제한"],"answer":0},{"q":"비중이 가장 큰 문제 유형은?","choices":["Gist","Attitude","Function","Detail"],"answer":3},{"q":"못 들은 표현을 따라 말하는 훈련은?","choices":["스키밍","딕테이션","섀도잉","패러프레이즈"],"answer":2}]};</script>
 </main>

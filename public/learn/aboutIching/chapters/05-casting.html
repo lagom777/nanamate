@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -40,15 +40,15 @@
 <p>작괘법(作卦法)은 주역으로 점을 칠 때 하나의 괘를 뽑아 세우는 절차를 말한다. 64괘 중 어떤 괘가 나올지를 정하는 방법으로, 전통적으로는 산가지를 헤아리는 시초법(蓍草法)이 정식이고, 후대에는 동전을 던지는 척전법(擲錢法)이 널리 쓰였다. 어떤 방법을 쓰든 아래 초효(初爻)에서 위 상효(上爻)로 여섯 효를 차례로 쌓아 한 괘를 완성한다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>점을 치려면 먼저 질문을 분명히 정하고, 시초법이나 척전법으로 효를 하나씩 얻어 모두 여섯 효를 아래부터 위로 쌓는다. 시초법은 49개의 산가지를 세 차례 변역(變易)하여 한 효를 얻고 이를 여섯 번 반복하니 모두 18변(十八變)으로 한 괘를 이룬다. 척전법은 동전 세 닢을 여섯 번 던져, 한 면을 양(3), 다른 면을 음(2)으로 셈해 세 닢의 합이 6·7·8·9 중 무엇인지로 각 효의 음양과 변효 여부를 정한다. 정성껏 한 번 뽑는 태도가 점법의 바탕이라고 여긴다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🎲 한마디로 말하면?</h3>
 <p>작괘법(作卦法)은 동전이나 산가지로 여섯 개의 효를 하나씩 뽑아, 아래에서 위로 차곡차곡 쌓아 한 괘를 만드는 방법이야. 🧱</p>
 
@@ -78,7 +78,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>시초법은 주역 점법의 정식으로, 50개의 산가지(시초)를 준비하는 데서 시작한다. 이 가운데 하나를 따로 빼어 쓰지 않고 두니 실제로 운용하는 것은 49개다. 이 49개를 둘로 나누고, 한쪽에서 하나를 덜어내며, 양쪽을 각각 넷씩 헤아려 나머지를 거두는 조작을 거친다. 이렇게 손가락 사이에 거두는 나머지를 모으는 과정을 한 번 마치는 것을 1변(變)이라 한다. 같은 조작을 세 번 거듭하면(3변) 한 효(爻)가 정해지고, 이때 나온 수가 6·7·8·9 중 하나로 갈린다. 한 효를 얻는 데 3변이 들고 한 괘는 여섯 효이므로, 모두 18번의 변역, 곧 십팔변(十八變)으로 한 괘를 완성한다. 그래서 옛 책에서 "십팔변이성괘(十八變而成卦)"라 말한다. 척전법은 이 번거로운 과정을 동전 던지기로 대신한 후대의 간편법으로, 정밀함보다 손쉬움을 택한 방식이다.</p>
 
@@ -116,12 +116,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 작괘 순서 맞추기</h2>
-<p>괘 하나를 뽑아 세우는 차례대로 클릭하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#cf9b34","prompt":"척전법으로 괘를 세우는 순서대로","steps":["질문을 분명히 정한다","동전 세 닢을 던진다","합으로 효의 음양을 정한다","초효부터 위로 6효를 쌓는다","변효를 표시한다"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#cf9b34","questions":[{"q":"동전 세 닢을 던지는 점법은?","choices":["시초법","척전법","매화역수","육효법"],"answer":1},{"q":"효는 어디서부터 쌓는가?","choices":["위 상효부터","가운데부터","아래 초효부터","아무 데나"],"answer":2},{"q":"시초법에서 실제 운용하는 산가지 수는?","choices":["18개","36개","49개","50개"],"answer":2},{"q":"동전 합이 9일 때의 효는?","choices":["노양","노음","소양","소음"],"answer":0},{"q":"시초법으로 한 괘를 이루는 변역 수는?","choices":["3변","6변","12변","18변"],"answer":3}]};</script>
 </main></div>

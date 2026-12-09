@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -16,15 +16,15 @@
 <h2>크립토와 핀테크 개요</h2><p>Cryptocurrency, Blockchain & FinTech의 핵심 원리를 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>블록체인 분산원장, 스마트 계약, 암호화폐와 디파이(DeFi), 중앙은행 디지털화폐(CBDC)가 금융 생태계에 미치는 변화를 조망합니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한마디로!</h3>
   <p>크립토와 핀테크는 디지털 기술로 "돈과 금융"을 새롭게 바꾸는 영역이에요. 📱</p>
   <h3>🤔 왜 신기할까?</h3>
@@ -53,7 +53,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>화폐의 세 기능(교환매개·가치저장·계산단위) 관점에서 비트코인은 변동성이 커서 교환매개 기능이 약하지만, 디지털 금으로서 가치저장 기능이 부각됩니다. 스테이블코인은 가치 안정으로 교환매개 기능을 회복하지만 발행자 신뢰와 준비자산 투명성 문제가 따릅니다. 블록체인의 합의 알고리즘은 작업증명(PoW)과 지분증명(PoS)으로 구분되며, 에너지 소비·탈중앙성·확정성에서 트레이드오프가 존재합니다. 디파이는 자동시장조성자(AMM, Uniswap의 x·y=k 공식), 담보 대출(Aave, Compound), 합성자산을 핵심 구성요소로 합니다. 임퍼머넌트 로스는 유동성 공급자가 가격 변동 시 발생하는 기회비용 손실입니다. 토큰경제는 네트워크 가치(Metcalfe의 법칙)와 토큰 인플레이션 일정의 영향을 받습니다.</p>
   <h3>핵심 모델/공식</h3>
@@ -92,12 +92,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 한국 원화 거래소와 해외 거래소 간 김치프리미엄 시계열을 분석해 자본통제·환율·차익거래 마찰 변수와의 관계를 정량 추정해 보세요.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 송금이 처리되는 과정</h2>
-<p>블록체인에서 거래가 기록되는 단계를 순서대로 맞춰 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#0891b2","prompt":"블록체인에서 거래가 확정되는 과정을 순서대로 클릭하세요","steps":["거래 요청 발생","분산된 컴퓨터에 전파","합의 알고리즘으로 검증","새 블록에 기록","앞 블록 해시로 연결"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0891b2","questions":[{"q":"달러 등에 가치 연동된 암호자산은?","choices":["비트코인","스테이블코인","토큰증권","디파이"],"answer":1},{"q":"중앙은행이 발행하는 디지털 화폐는?","choices":["디파이","스테이블코인","블록체인","CBDC"],"answer":3},{"q":"비트코인 백서의 분량은?","choices":["9페이지","50페이지","100페이지","300페이지"],"answer":0},{"q":"Terra/Luna 붕괴로 증발한 금액은?","choices":["40억 달러","100억 달러","400억 달러","1조 달러"],"answer":2},{"q":"유니스왑 AMM의 핵심 공식은?","choices":["x+y=k","x·y=k","x−y=k","x/y=k"],"answer":1}]};</script>
 </main></div>

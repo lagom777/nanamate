@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-geometry.js"></script>
@@ -70,16 +70,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="03-functions.html" style="text-decoration:none;">← 3. 함수와 그래프</a><a href="05-trigonometry.html" style="text-decoration:none;">5. 삼각함수 — 원과 파동 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄 요약</h3>
   <p>피타고라스 정리는 "직각삼각형의 두 짧은 변으로 만든 정사각형 두 개를 합치면, 빗변으로 만든 정사각형이 딱 채워진다"는 넓이 이야기예요. 위 3D의 타일 9칸 + 16칸 = 25칸이 증명 전부!</p>
   <h3>🤔 이걸 왜 배워요?</h3>
@@ -104,7 +104,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>유클리드 <em>원론</em>의 다섯 번째 공준(평행선 공준: 한 점을 지나 주어진 직선에 평행한 직선은 단 하나)은 2000년간 "증명되어야 할 정리"로 의심받았습니다. 19세기에 보여진 답은 충격적이었습니다: 이 공준을 부정해도 모순 없는 기하가 존재합니다. 평행선이 무한히 많은 <strong>쌍곡기하</strong>(로바쳅스키), 하나도 없는 <strong>구면(타원)기하</strong>(리만). 구면 위 삼각형의 내각 합은 180°보다 크고, 그 초과분이 넓이에 비례합니다 — "내각 합 180°"는 진리가 아니라 평탄한 공간의 성질이었던 것입니다.</p>
   <p>피타고라스 정리도 같은 운명입니다. 휘어진 공간에서는 성립하지 않으며, 일반화된 버전(계량 텐서 ds² = gᵢⱼdxⁱdxʲ)이 그 자리를 차지합니다. 아인슈타인의 일반상대성이론은 "중력 = 공간의 휘어짐"을 정확히 이 언어로 씁니다.</p>
@@ -144,12 +144,8 @@
 <h2>🚀 초고급 3D 게임 — 3D 기하</h2>
 <p>초록·파랑 점을 끌어 직각변 a, b를 정하면 빗변 c와 세 변 위 정사각형(넓이 a²·b²·c²)이 3D로 솟습니다. 목표 빗변(3-4-5, 6-8-10, 5-12-13)을 만들어 a²+b²=c²를 직접 완성하세요. 빈 곳을 끌면 입체를 회전할 수 있습니다.</p>
 <div id="nm-geometry"></div>
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>네 개 중 성격이 다른 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#f43f5e","prompt":"성격이 다른 하나를 고르세요","rounds":[{"items":["sin","cos","tan","빗변"],"odd":3,"why":"sin·cos·tan은 삼각비, 빗변은 변의 이름"},{"items":["합동","닮음","빗변","피타고라스 정리"],"odd":2,"why":"빗변만 도형의 부분, 나머지는 관계·정리"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f43f5e","questions":[{"q":"피타고라스 정리는?","choices":["a²+b²=c²","a+b=c","a²−b²=c²","ab=c²"],"answer":0},{"q":"삼각형 내각의 합은?","choices":["90°","360°","180°","270°"],"answer":2},{"q":"닮음비 k일 때 넓이비는?","choices":["k","2k","k³","k²"],"answer":3},{"q":"sin θ의 정의는?","choices":["밑변/빗변","높이/빗변","높이/밑변","빗변/높이"],"answer":1},{"q":"거리 공식의 바탕이 되는 정리는?","choices":["사인법칙","나머지정리","피타고라스 정리","인수정리"],"answer":2}]};</script>
 </main>

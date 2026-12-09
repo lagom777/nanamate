@@ -323,8 +323,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -726,14 +726,14 @@ self.addEventListener('install', (event) => {
         <a href="09-build-deploy.html" class="nav-button next">다음: 빌드도구와 배포 →</a>
       </div>
 
-      <h2>📚 난이도별 학습</h2>
-      <p>본인 수준에 맞춰 탭 선택. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+      <h2>📚 요약 / 상세</h2>
+      <p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
       <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
       <div class="difficulty-content" data-level="easy">
-        <span class="difficulty-badge easy">🟢 쉬움</span>
+        <span class="difficulty-badge easy">⚡ 요약</span>
         <h3>🎯 딱 한 줄!</h3>
         <p>성능 최적화는 사이트가 <strong>빠르게 뜨고 매끄럽게 반응</strong>하게 만드는 일이에요. 느리면 사람들이 바로 나가버려요! 🏃💨</p>
         <h3>😎 왜 배워요?</h3>
@@ -771,7 +771,7 @@ self.addEventListener('install', (event) => {
       </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
         <p>브라우저 렌더링은 Critical Rendering Path를 따릅니다. HTML 파싱 → DOM·CSSOM 생성 → Render Tree → Layout → Paint → Composite. 이 경로의 어느 단계가 늦어도 LCP는 미뤄집니다. 가장 흔한 병목은 (1) 렌더 차단 CSS·JS, (2) 큰 동기 JS의 메인 스레드 점유, (3) 거대한 이미지의 디코드 시간, (4) 폰트 로딩 지연으로 인한 FOIT/FOUT입니다. 해결책으로는 <code>defer</code>/<code>async</code>·<code>type="module"</code> 사용, <code>rel="preload"</code>·<code>rel="preconnect"</code> 힌트, <code>fetchpriority="high"</code>로 LCP 이미지 우선순위 부여, AVIF/WebP 포맷 + responsive image, <code>font-display: swap</code> 등이 있습니다. JS 측면에선 코드 스플리팅(route-based, component-based), 트리 셰이킹, lazy import가 핵심이며, INP는 Long Task(50ms 초과) 분할이 관건입니다.</p>
         <h3>핵심 코드 패턴</h3>
@@ -849,12 +849,8 @@ const result = await api.heavyCompute(input);  // 메인 스레드 블록 X
         </div>
 </div>
     
-<h2>🕹️ 직접 해보기 — 성능 항목 분류하기</h2>
-<p>웹 성능 항목을 측정 지표와 최적화 기법으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#0ea5e9","prompt":"웹 성능 항목을 측정 지표와 최적화 기법으로 분류하세요","groups":[{"name":"측정 지표","items":["LCP","INP","CLS","TTFB"]},{"name":"최적화 기법","items":["코드 스플리팅","트리 쉐이킹","캐싱"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0ea5e9","questions":[{"q":"LCP의 목표 시간은?","choices":["0.1초","1초","2.5초","5초"],"answer":2},{"q":"Core Web Vitals를 정의한 회사는?","choices":["Google","Apple","Meta","Amazon"],"answer":0},{"q":"미사용 코드를 제거하는 기법은?","choices":["코드 스플리팅","트리 셰이킹","레이지 로딩","캐싱"],"answer":1},{"q":"JPEG보다 25~35% 작은 포맷은?","choices":["PNG","GIF","BMP","WebP"],"answer":3},{"q":"CLS가 측정하는 것은?","choices":["응답 지연","로딩 속도","레이아웃 이동","메모리 사용"],"answer":2}]};</script>
 </main>

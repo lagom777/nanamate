@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol><li><a href="../index.html">⚖️ 표지</a></li><li><a href="01-intro.html">1. 법학 개론</a></li><li><a href="02-constitutional.html">2. 헌법</a></li><li><a href="03-civil.html">3. 민법 기초</a></li><li><a href="04-criminal.html">4. 형법 기초</a></li><li><a href="05-labor.html">5. 근로기준법</a></li><li><a href="06-property.html">6. 부동산/재산법</a></li><li><a href="07-consumer.html">7. 소비자 보호법</a></li><li><a href="08-ip.html">8. 지식재산권</a></li><li><a href="09-digital-law.html">9. 디지털 법률</a></li></ol></aside>
@@ -15,14 +15,14 @@
 <h2>디지털 법률</h2><p>Digital Law, Privacy & AI Regulation의 핵심 개념을 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>개인정보보호법(GDPR), 잊힐 권리, 사이버 범죄, AI 생성물의 저작권과 규제 동향 등 디지털 시대의 법적 쟁점을 다룹니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>💻 한마디로 말하면?</h3><p>디지털 법률은 <strong>"인터넷·앱·AI 세상에서 지켜야 할 규칙"</strong>이에요. 온라인에도 현실처럼 법이 다 살아 있어요! 🌐</p>
   <h3>🔒 내 정보는 아주 소중해!</h3><p><strong>개인정보</strong>는 "나를 알아볼 수 있는 정보"예요. 이름과 주민번호는 물론, 놀랍게도 <em>IP 주소·쿠키·지문 같은 생체정보</em>까지 다 포함돼요! 그래서 회사는 내 정보를 모을 때 꼭 <strong>"모아도 돼요?"라고 물어보고(동의)</strong>, 안전하게 지켜야 해요. 🛡️</p>
   <div class="info-card"><h4>🌱 이 단어만 알면 반은 끝!</h4><ul>
@@ -41,7 +41,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>한국 개인정보보호법은 EU GDPR과 유사한 구조로 진화했습니다(2023 개정). 정보 주체의 권리(열람·정정·삭제·이동·자동화 결정 거부), 동의 기반 처리, 손해배상, 과징금(매출 3% 이내)이 핵심입니다. 정보통신망법은 명예훼손·악성코드·스팸·DDoS를 규율합니다. 전자상거래법·전자서명법·전자금융거래법은 디지털 거래의 법적 기반이며, 개정된 전자서명법은 공인인증서 독점을 폐지했습니다. EU AI Act는 위험 기반 접근(금지·고위험·제한적·최소 위험)으로 분류·규제합니다. 한국 AI 기본법(2024)도 비슷한 틀을 도입했습니다.</p>
   <h3>핵심 절차</h3><div class="info-card"><h4>📐 개인정보 사고 대응</h4><p>유출 인지 → 72시간 내 신고(개인정보위·KISA) → 정보 주체 통지 → 원인 분석·재발 방지 → 조사 협조.</p></div>
   <h3>대표 예제</h3>
@@ -57,12 +57,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 본인이 만들거나 사용하는 서비스 1개를 골라 개인정보 흐름도·동의 흐름·AI 결정 지점을 도식화하고 GDPR/한국법 기준으로 리스크를 평가하세요.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 디지털 법률 용어 상황 판단</h2>
-<p>디지털 법률의 핵심 용어와 알맞은 설명을 연결해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#1d4ed8","prompt":"디지털 법률 용어와 설명을 짝지으세요","pairs":[{"term":"개인정보보호법","def":"개인 정보 처리를 규제하는 법"},{"term":"정보통신망법","def":"인터넷·네트워크를 규율하는 법"},{"term":"전자서명","def":"종이 서명과 동등한 디지털 서명"},{"term":"딥페이크","def":"AI가 만든 가짜 영상"},{"term":"AI 기본법","def":"위험도별 AI 시스템 규제법"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#1d4ed8","questions":[{"q":"살아 있는 개인 식별 정보는?","choices":["개인정보","영업비밀","저작물","가상자산"],"answer":0},{"q":"전자서명의 법적 효력은?","choices":["효력 없음","종이 서명과 동등","보조 자료","공증 필요"],"answer":1},{"q":"AI가 만든 가짜 영상을 뜻하는 말은?","choices":["다크패턴","마이데이터","패스키","딥페이크"],"answer":3},{"q":"개인정보 유출 시 신고 기한은?","choices":["24시간","48시간","72시간","7일"],"answer":2},{"q":"개인정보보호법 과징금 상한은?","choices":["매출 1% 이내","매출 3% 이내","매출 5% 이내","매출 10% 이내"],"answer":1}]};</script>
 </main></div>

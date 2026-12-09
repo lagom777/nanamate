@@ -10,8 +10,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -130,14 +130,14 @@
   <a href="../index.html">표지로 →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌍 한 줄 요약!</h3>
   <p>지구가 우리에게 주는 자원(에너지·금속·물·토양)은 한정돼 있어! 🌱 환경을 해치지 않고 슬기롭게 써야 해.</p>
   <h3>🤔 왜 알아야 할까?</h3>
@@ -162,7 +162,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>광상은 광물이 경제적으로 채광 가능한 농도로 농집된 곳을 말하며, 마그마 분화·열수 작용·풍화·퇴적 등 다양한 과정으로 형성됩니다. 정마그마광상(크롬·백금족), 열수광상(구리·금·은), 잔류광상(보크사이트), 퇴적광상(철광상·석탄), 사광상(다이아몬드·금)이 대표 유형입니다. 화석연료 형성에는 수백만 년이 필요해, 현재 사용 속도는 형성 속도보다 약 10⁶배 빠릅니다. 신재생에너지는 태양광·풍력·수력·지열·바이오매스로 분류되며, 발전단가(LCOE)가 화석연료와 경쟁력 있는 수준에 도달했습니다. 수자원은 지표수·지하수로 구성되고, 지하수 함양과 양수의 균형이 깨지면 지하수면이 하강해 지반 침하·해수 침입을 유발합니다. 토양은 모암 풍화와 유기물 축적으로 형성되며, A·B·C층의 단면 구조를 가집니다. 환경 오염은 대기·수질·토양·소음·방사능 등으로 분류되며, 각각 측정 지표와 규제 기준이 다릅니다.</p>
   <h3>메커니즘과 모델</h3>
@@ -214,12 +214,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 에너지 분류하기</h2>
-<p>각 에너지를 화석연료와 재생에너지로 분류해보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#1565c0","prompt":"에너지를 화석연료·재생에너지로 분류하세요","groups":[{"name":"화석연료","items":["석탄","석유","천연가스"]},{"name":"재생에너지","items":["태양에너지","풍력","지열"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#1565c0","questions":[{"q":"지구의 물 중 담수의 비율은?","choices":["약 2.5%","약 10%","약 25%","약 50%"],"answer":0},{"q":"재생에너지가 아닌 것은?","choices":["태양광","석탄","풍력","지열"],"answer":1},{"q":"유기물이 풍부한 표토층은?","choices":["O층","B층","A층","R층"],"answer":2},{"q":"열수 광상의 대표 광물은?","choices":["크롬·백금","철광석","소금·석고","금·은·구리"],"answer":3},{"q":"석유의 근원 물질은?","choices":["고대 식물","해양 미생물 유해","광물 침전","토양 유기물"],"answer":1}]};</script>
 </main>

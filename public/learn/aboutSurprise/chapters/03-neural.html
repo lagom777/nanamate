@@ -6,8 +6,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
@@ -41,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>도파민 phasic burst는 곧 보상 예측 오차(RPE)의 신경적 표지다. 동시에 해마 회로는 새로움에 가장 민감해, 놀란 순간이 가장 잘 기억되는 신경적 이유를 설명한다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🧠 한 줄로 이해하기</h3><p>놀란 순간 뇌에서 도파민과 노르에피네프린이 팡! 나와서 기억 담당 '해마'에게 "이거 꼭 저장해!"라고 외쳐.</p>
   <h3>🤔 왜 중요할까?</h3><p>평범한 등굣길은 기억 안 나는데, 크게 넘어진 날은 모든 장면이 생생하지 않아? 그건 놀란 순간 나온 뇌 물질이 기억을 아주 진하게 만들기 때문이야. 이 원리를 알면 외우고 싶은 걸 더 잘 외울 수 있어! 왜 어떤 광고는 한 번 보고 기억나고, 어떤 수업은 백 번 들어도 잊히는지도 여기서 설명돼. 놀람이 클수록 더 잘 기억된다는 뜻이야. ✨</p>
   <div class="info-card"><h4>🌱 알아두면 좋은 말</h4><ul><li><strong>도파민</strong>: "생각과 다르다!"를 알려주는 의욕 뇌 물질이야.</li><li><strong>노르에피네프린</strong>: 정신 번쩍 들게 집중을 켜주는 물질이야.</li><li><strong>해마</strong>: 새로운 걸 제일 잘 기억하는 기억 대장이야.</li><li><strong>편도체</strong>: 위험한지 아닌지 살피는 경비원이야.</li><li><strong>VTA</strong>: 도파민 만드는 세포들이 모여 있는 뇌 속 공장이야.</li></ul></div>
@@ -59,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Wolfram Schultz가 1997년 Science에 발표한 도파민 뉴런 실험은 신경과학사의 분기점이다. 원숭이가 예상보다 빨리·많이 보상을 받으면 VTA 도파민 뉴런이 phasic burst(50-150ms의 강한 발화)를 보이고, 예상대로면 무반응, 예상보다 적으면 발화 억제(dip)를 보였다. 이는 Rescorla-Wagner의 학습 이론에서 가정한 "예측 오차" 신호가 실제로 신경 차원에 존재함을 증명했다. Locus coeruleus(LC)의 노르에피네프린 시스템은 Aston-Jones와 Cohen이 제안한 adaptive gain theory에 따라 작동한다. 즉 새로움·중요성에 따라 LC는 phasic 또는 tonic 모드로 전환되며, phasic 모드에서 가장 효율적인 학습이 일어난다. 해마는 CA1·CA3 회로에 novelty detector가 존재해, dopaminergic VTA-CA1 loop를 통해 단발성 학습(one-shot learning)을 가능케 한다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 도파민 RPE 방정식</h4><p>δ = r + γV(s') − V(s). 보상 r과 다음 상태 가치 V(s')의 합에서 현재 가치 V(s)를 뺀 값이 도파민 신호다. 양수면 burst, 음수면 dip, 0이면 baseline. 강화학습 알고리즘 TD-learning의 신경 기반이다.</p></div>
   <h3>대표 예제</h3>
@@ -76,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 뇌 부위와 역할 짝짓기</h2>
-<p>각 신경 요소를 알맞은 기능과 연결하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#fbbf24","prompt":"신경 요소와 그 기능을 짝지으세요","pairs":[{"term":"도파민","def":"보상 예측 오차를 부호화"},{"term":"노르에피네프린","def":"뇌 전체 각성을 끌어올림"},{"term":"해마","def":"새로움에 민감한 기억 중추"},{"term":"편도체","def":"위협 평가와 정서 강화"},{"term":"VTA","def":"도파민 뉴런이 모인 중뇌"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#fbbf24","questions":[{"q":"예측 오차를 부호화하는 물질?","choices":["도파민","인슐린","멜라토닌","콜라겐"],"answer":0},{"q":"청반(LC)의 전달물질은?","choices":["도파민","노르에피네프린","세로토닌","아세틸콜린"],"answer":1},{"q":"새로움에 민감한 기억 중추?","choices":["소뇌","척수","해마","시신경"],"answer":2},{"q":"도파민 RPE를 발표한 사람?","choices":["Pavlov 1927","Ekman 1969","Freud 1900","Schultz 1997"],"answer":3},{"q":"VTA에 모인 뉴런은?","choices":["도파민 뉴런","운동 뉴런","감각 뉴런","해마 뉴런"],"answer":0}]};</script>
 </main></div>

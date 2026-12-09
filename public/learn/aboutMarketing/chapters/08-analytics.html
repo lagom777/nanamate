@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -44,15 +44,15 @@
 <p>이 챕터에서는 데이터 분석의 핵심 전략과 프레임워크를 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>CAC, LTV, ROAS, 코호트 분석 등 핵심 지표(KPI)를 데이터 기반으로 추적하여 마케팅 퍼널의 병목을 해결하고 효율을 극대화합니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3>
   <p>마케팅 데이터 분석은 "뭐가 잘 되고, 뭘 바꿔야 할까?"를 <strong>숫자로 답하는 일</strong>이에요. 🔢 광고비·매출·손님 행동을 전부 데이터로 보고, 다음에 뭘 할지 결정의 근거를 만들어요.</p>
 
@@ -91,7 +91,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>전략 깊이</h3>
   <p>중급 단계에서는 ‘지표 트리(metric tree)’를 통해 상위 비즈니스 KPI를 하위 행동 지표로 분해합니다. 예를 들어 매출은 (방문자 × 전환율 × 객단가)로 분해되고, 다시 방문자는 (광고 노출 × CTR), 전환율은 (페이지 체류 × 카트 추가율 × 결제 완료율)로 분해됩니다. 이런 분해가 명확해야 ‘어디를 개선해야 매출이 가장 크게 움직이는가’를 데이터로 답할 수 있습니다. 또한 코호트 분석은 신규 사용자 획득 채널의 진짜 가치를 평가하는 핵심 도구이며, ‘N+1주 리텐션 곡선’과 ‘LTV 곡선’을 함께 보면 채널별 진짜 효율이 드러납니다. 한편 A/B 테스트는 단순 ‘이긴 안 채택’이 아니라 통계적 유의성, 실험력(power), 다중 비교 보정, 코호트 간 이질성을 함께 고려해야 신뢰할 수 있는 결정을 내릴 수 있습니다. 또 ‘데이터 인프라(이벤트 트래킹, 트래킹 플랜, 데이터 사전)’가 잘 정리되어야 분석이 빠르고 일관되게 돌아갑니다.</p>
 
@@ -136,12 +136,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 가상의 SaaS 기업을 위해 노스 스타 지표 1개·인풋 지표 6개로 구성된 메트릭 트리를 설계하고, MMM·인크리멘털 테스트·LTV 모델을 결합한 트라이앵귤레이션 측정 플랜을 작성해 보세요.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 분석 개념 분류하기</h2>
-<p>각 항목을 알맞은 그룹으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#e040fb","prompt":"항목을 알맞은 그룹으로 분류하세요","groups":[{"name":"분석 기법","items":["코호트 분석","퍼널 분석","A/B 테스트"]},{"name":"지표·도구","items":["KPI","대시보드","노스 스타 지표"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#e040fb","questions":[{"q":"핵심 성과 지표의 약자는?","choices":["KPI","CTA","UGC","SEO"],"answer":0},{"q":"단계별 이탈로 병목 찾는 분석은?","choices":["코호트 분석","회귀 분석","퍼널 분석","감성 분석"],"answer":2},{"q":"두 변형을 비교하는 실험은?","choices":["코호트","대시보드","MMM","A/B 테스트"],"answer":3},{"q":"초기 페이스북의 핵심 지표는?","choices":["매출 1억","친구 7명 추가","좋아요 수","방문 10회"],"answer":1},{"q":"주간 학습 루프로 성장한 한국 기업은?","choices":["토스","쿠팡","네이버","카카오"],"answer":0}]};</script>
 </main>

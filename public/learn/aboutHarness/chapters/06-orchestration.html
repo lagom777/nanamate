@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
@@ -26,14 +26,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 오케스트레이터가 서브에이전트들을 팬아웃·취합하는 모습</span>
 <h2>멀티에이전트 오케스트레이션이란</h2><p>한 에이전트가 모든 일을 혼자 하는 대신, <strong>오케스트레이터</strong>(orchestrator)가 작업을 잘게 나눠 여러 <strong>서브에이전트</strong>(subagent)에게 맡기고, 그 결과를 모아 다음 단계로 넘기는 설계입니다. 분업·병렬 팬아웃(fan-out), 파이프라인, 토론(debate)과 판정단(judge), 적대적 검증 같은 패턴으로 더 정확하고 빠르며 신뢰할 수 있는 결과를 만듭니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>한 명의 만능 작업자보다 <strong>역할이 나뉜 팀</strong>이 낫습니다 — 오케스트레이터는 팀장처럼 일을 쪼개 나눠 주고, 결과를 모아 검토하고, 합쳐 최종 결과를 냅니다. 확실해야 할 흐름은 <strong>코드로 고정</strong>하고, 열린 판단만 에이전트에게 맡깁니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>오케스트레이션은 한 AI에게 다 시키는 대신, 일을 쪼개서 <strong>여러 AI에게 나눠 맡기고</strong> 결과를 모아 합치는 거예요. 🎻</p>
   <h3>😮 왜 재밌을까?</h3><p>한 사람이 조사도 하고 글도 쓰고 검토도 하면 지치고 실수하죠. 그런데 조사 담당, 글쓰기 담당, 검토 담당으로 팀을 나누면 각자 한 가지에 집중해서 더 잘해요! AI도 똑같아요. 여러 에이전트가 <strong>동시에</strong> 일하면 빨라지고, 서로 답을 <strong>검토</strong>하면 실수와 환각(없는 사실을 지어내는 것)이 줄어요. 같은 모델인데 '혼자'보다 '잘 짠 팀'이 훨씬 똑똑해요! 🤝</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>오케스트레이터(Orchestrator)</strong>: 일을 쪼개 나눠 주고 결과를 모으는 지휘자</li><li><strong>서브에이전트(Subagent)</strong>: 한 가지 일을 맡아 처리하는 하위 에이전트</li><li><strong>팬아웃(Fan-out)</strong>: 일을 여러 에이전트에게 동시에 뿌리기</li><li><strong>파이프라인(Pipeline)</strong>: 한 단계 결과가 다음 단계 입력이 되는 직렬 흐름</li><li><strong>판정단(Judge)</strong>: 여러 답을 비교해 더 나은 걸 고르는 심사 에이전트</li></ul></div>
@@ -43,7 +43,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>메커니즘 깊이</h3><p>오케스트레이션 패턴은 크게 몇 갈래로 나뉩니다. <strong>① 파이프라인(직렬)</strong>: 단계 A의 출력을 단계 B의 입력으로 넘기는 선형 흐름입니다. 의존 관계가 있을 때 씁니다. <strong>② 팬아웃/팬인(병렬)</strong>: 독립적인 하위 작업을 여러 서브에이전트에 동시에 뿌리고(fan-out), 끝나면 결과를 한곳에 모읍니다(fan-in). 지연시간을 크게 줄입니다. <strong>③ 배리어(barrier)</strong>: 병렬 작업이 <strong>전부</strong> 끝날 때까지 기다렸다가 다음 단계로 넘어가는 동기화 지점입니다. 한 갈래만 늦어도 전체가 그만큼 기다리므로(스트래글러) 타임아웃·부분취합 전략이 필요합니다. <strong>④ 토론(debate)·판정(judge)</strong>: 여러 에이전트가 같은 문제에 서로 다른 답·근거를 내고 반박한 뒤, 별도의 판정 에이전트가 비교해 고릅니다. <strong>⑤ 적대적 검증(adversarial)</strong>: 한 에이전트가 답을 내면 다른 에이전트가 일부러 결함·반례를 찾는 비평가(critic) 역할을 합니다.</p>
   <h3>설계 관점 — 결정론적 제어흐름</h3>
   <div class="info-card"><h4>🛠️ 사례 1 · 병렬 조사 팬아웃</h4><p>오케스트레이터가 한 질문을 5개의 하위 질문으로 쪼개 서브에이전트 5개에 동시에 던지고, 각자 검색·요약해 온 결과를 합성 단계로 모읍니다. 직렬로 5번 하는 것보다 훨씬 빠르고, 각 에이전트의 컨텍스트가 자기 하위 질문에만 집중해 깔끔합니다. 분기·반복·취합 같은 '확실해야 하는 흐름'은 모델 판단이 아니라 <strong>하네스 코드</strong>로 고정합니다.</p></div>
@@ -58,12 +58,8 @@
   <h3>관련 분야</h3><ul><li>분산 시스템(스케줄링·배리어·부분 실패 처리)</li><li>검증·자기수정·LLM 판정(LLM-as-a-judge)</li><li>맵리듀스식 팬아웃/팬인 합성 패턴</li></ul>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 한 번의 직렬 호출로 답하는 단일 에이전트와, 3개가 토론한 뒤 판정하는 멀티에이전트가 있습니다. 후자가 전자를 이기려면 어떤 조건이 충족돼야 할까요? (힌트: 오류의 독립성, 판정의 정확도, 늘어난 비용 대비 품질 이득)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 토론·판정 파이프라인 순서 맞추기</h2>
-<p>오케스트레이터가 토론·판정 방식으로 답을 만드는 흐름을 올바른 순서대로 클릭해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#14b8a6","prompt":"토론·판정 오케스트레이션의 실행 순서를 맞추세요","steps":["오케스트레이터가 작업을 하위 문제로 분해","서브에이전트들에게 동시에 팬아웃","각 에이전트가 답·근거를 생성","서로의 답을 반박하는 토론 라운드","판정 에이전트가 답들을 비교·심사","검증 게이트 통과 후 최종 결과 취합"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#14b8a6","questions":[{"q":"오케스트레이터의 역할로 가장 알맞은 것은?","choices":["직접 모든 답을 작성","일을 쪼개 나눠 주고 결과를 취합","컨텍스트를 압축","도구 스키마를 정의"],"answer":1},{"q":"독립적인 하위 작업을 여러 에이전트에 동시에 뿌리는 것은?","choices":["파이프라인","팬아웃(fan-out)","배리어","판정"],"answer":1},{"q":"병렬 작업이 전부 끝날 때까지 기다리는 동기화 지점은?","choices":["배리어(barrier)","팬아웃","토론","스트래글러"],"answer":0},{"q":"멀티에이전트에서 품질 이득이 커지는 핵심 조건은?","choices":["에이전트 수가 많을수록 무조건","오류가 서로 독립적일수록","온도가 0일수록","컨텍스트가 길수록"],"answer":1},{"q":"앞 단계의 근거 없는 주장이 뒤 단계로 번지는 문제를 막는 방법은?","choices":["에이전트를 더 늘린다","출처·확신도 표기와 검증 게이트","컨텍스트를 늘린다","온도를 높인다"],"answer":1}]};</script>
 </main></div>

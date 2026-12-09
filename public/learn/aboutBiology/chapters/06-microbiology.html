@@ -11,8 +11,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -50,14 +50,14 @@
   <p>세균, 고세균, 균류, 바이러스 등 미시 세계 생명체의 구조와 대사 특성을 이해하고, 면역 반응과 감염병 대응의 원리를 다룹니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔍 한 줄로 이해하기</h3>
   <p>미생물학은 박테리아·바이러스·곰팡이처럼 너무 작아서 눈에 안 보이는 생명체들과 그들이 하는 일을 연구하는 학문이에요! 🔬</p>
   <h3>🤔 왜 중요할까?</h3>
@@ -86,7 +86,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>박테리아는 그람양성/음성으로 분류되며, 세포벽 구조의 차이가 항생제 감수성에 영향을 줍니다. 박테리아의 유전자 수평 전달(접합·형질도입·형질전환)은 빠른 적응의 비결입니다. 바이러스는 DNA형/RNA형, 외피 유무, 복제 전략에 따라 분류되며, 인플루엔자처럼 유전자 재조합으로 새로운 변종이 등장하면 팬데믹의 위험이 커집니다. 곰팡이는 효모형과 사상형이 있고, 발효와 항생제 생산에 활용됩니다. 면역계와 미생물의 상호작용은 평형 관계이며, 정상 미생물군의 교란(dysbiosis)은 다양한 만성 질환과 연결됩니다.</p>
   <h3>메커니즘과 사례</h3>
@@ -135,12 +135,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 미생물 분류</h2>
-<p>각 항목을 알맞은 미생물 종류로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#00e676","prompt":"각 특징을 알맞은 미생물로 분류하세요","groups":[{"name":"박테리아","items":["핵이 없는 단세포","그람 염색으로 분류","항생제로 치료"]},{"name":"바이러스","items":["숙주 없이 증식 불가","DNA 또는 RNA 입자","항생제 효과 없음"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e676","questions":[{"q":"핵이 없는 단세포 생물은?","choices":["박테리아","바이러스","곰팡이","효모"],"answer":0},{"q":"숙주 없이 증식하지 못하는 미생물은?","choices":["박테리아","곰팡이","바이러스","세균"],"answer":2},{"q":"세균을 죽이거나 억제하는 약물은?","choices":["백신","항생제","호르몬","효소"],"answer":1},{"q":"1928년 페니실린을 발견한 사람은?","choices":["왓슨","파스퇴르","다윈","플레밍"],"answer":3},{"q":"감기에 항생제가 효과 없는 이유는?","choices":["바이러스 질환","세균 질환","곰팡이 질환","유전 질환"],"answer":0}]};</script>
 </main>

@@ -5,8 +5,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol><li><a href="../index.html">📝 표지</a></li><li><a href="../daily.html">📅 일일 학습 — 오늘의 문제</a></li><li><a href="01-overview.html">1. 시험 구조 총람</a></li><li><a href="02-listening-part1-2.html">2. LC Part 1·2</a></li><li><a href="03-listening-part3.html">3. LC Part 3</a></li><li><a href="04-listening-part4.html">4. LC Part 4</a></li><li><a href="05-reading-part5.html">5. RC Part 5</a></li><li><a href="06-reading-part6.html">6. RC Part 6</a></li><li><a href="07-reading-part7-single.html">7. RC Part 7 단일 지문</a></li><li><a href="08-reading-part7-multi.html">8. RC Part 7 복수 지문</a></li><li><a href="09-vocabulary-business.html">9. 어휘·비즈니스</a></li><li><a href="10-strategies-practice.html">10. 전략·모의고사</a></li></ol></aside>
@@ -15,15 +15,15 @@
 <h2>시험 구조 총람</h2><p>Test Format &amp; Scoring Overview의 핵심 개념을 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>토익 LC(100문항 45분)·RC(100문항 75분) 구성 체계와 상대평가 채점 방식, 목표 점수대별 파트별 시간 배분 전략을 다룹니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준(TOEIC 점수대)에 맞춰 탭 선택. 언어 토글로 영어 원문 학습도 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어 원문 학습도 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움 · 기본/실전 입문</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급 · 고득점 심화 (800+)</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약 · 기본/실전 입문</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세 · 고득점 심화 (800+)</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 말하면?</h3>
   <p>토익은 듣기 45분 + 읽기 75분 = <strong>총 120분에 200문항</strong>을 푸는 시험이에요. 한 문제에 겨우 <strong>36초</strong>! 점수는 <strong>10점부터 990점</strong>까지 나와요. ⏱️</p>
 
@@ -56,7 +56,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>패턴 깊이</h3>
   <p>파트별 배치를 알면 시간 전략이 보입니다. LC는 방송이 진행을 주도하므로 내가 속도를 조절할 수 없습니다. Part 1(6문항)과 Part 2(25문항)는 문제당 보기를 들으며 바로 답하고, Part 3(39문항)과 Part 4(30문항)는 한 대화·담화당 3문항 세트라 음원 전 8초의 문제 미리 읽기(question preview)가 생명줄입니다. RC는 75분을 자유롭게 나눌 수 있어 표준 분배가 중요합니다: Part 5(12~15분) → Part 6(7~8분) → Part 7 → 마킹 5분. Part 7이 54문항으로 RC의 절반 이상이라, 앞 파트에서 번 시간이 곧 점수입니다. 점수 체계는 맞힌 개수(raw score)를 회차별 환산표로 5~495로 바꾸는 상대평가 방식이라, 같은 개수를 맞혀도 회차에 따라 점수가 조금씩 다릅니다.</p>
 
@@ -101,12 +101,8 @@
   <div class="success-box"><strong>🎓 만점 도전:</strong> 문항 구성(6+25+39+30 / 30+16+54)을 외우고, 영역별 환산 구조(각 5~495, 총 10~990)로 목표 정답 수까지 역산하는 학습자는 공부의 모든 선택이 전략이 됩니다. 구조를 아는 것이 만점의 출발점입니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 파트 분류 게임</h2>
-<p>7개 파트를 LC와 RC로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#f59e0b","prompt":"7개 파트를 알맞은 영역으로 분류하세요","groups":[{"name":"LC (듣기 100문항·45분)","items":["Part 1 사진 묘사 (6문항)","Part 2 질의응답 (25문항)","Part 3 짧은 대화 (39문항)","Part 4 설명문 (30문항)"]},{"name":"RC (읽기 100문항·75분)","items":["Part 5 문장완성 (30문항)","Part 6 텍스트완성 (16문항)","Part 7 독해 (54문항)"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해 보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f59e0b","questions":[{"q":"토익 총 문항 수와 시험 시간은?","choices":["100문항·60분","200문항·120분","150문항·90분","200문항·150분"],"answer":1},{"q":"LC Part 3(짧은 대화)의 문항 수는?","choices":["25문항","30문항","39문항","54문항"],"answer":2},{"q":"토익 총점의 범위는?","choices":["0~1000점","10~990점","100~900점","5~495점"],"answer":1},{"q":"영역(LC·RC)별 점수 범위는?","choices":["각 5~495점","각 10~990점","각 0~500점","각 100~450점"],"answer":0},{"q":"RC Part 7 독해의 구성은?","choices":["단일 지문 54문항","단일 29 + 복수 25","복수 지문만 25문항","텍스트완성 16문항"],"answer":1}]};</script>
 </main></div>

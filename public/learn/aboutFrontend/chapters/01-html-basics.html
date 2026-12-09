@@ -342,8 +342,8 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
@@ -540,14 +540,14 @@
                 <a href="02-css-layout.html" class="nav-btn next">다음: CSS와 레이아웃 →</a>
             </div>
 
-            <h2>📚 난이도별 학습</h2>
-            <p>본인 수준에 맞춰 탭 선택. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+            <h2>📚 요약 / 상세</h2>
+            <p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
             <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
             <div class="difficulty-content" data-level="easy">
-              <span class="difficulty-badge easy">🟢 쉬움</span>
+              <span class="difficulty-badge easy">⚡ 요약</span>
               <h3>🎯 딱 한 줄!</h3>
               <p>HTML은 웹페이지의 <strong>뼈대</strong>를 만드는 말이에요. "여기는 제목!", "여기는 사진!" 하고 태그로 이름표를 붙이는 거죠. 🦴</p>
               <h3>😎 왜 배워요?</h3>
@@ -586,7 +586,7 @@
             </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
                 <p>HTML 문서는 브라우저에 의해 파싱되어 DOM(Document Object Model) 트리로 변환됩니다. 파서는 토큰화(Tokenization)와 트리 구축(Tree Construction)이라는 두 단계를 거쳐 각 태그를 노드로 만들고 부모-자식 관계를 형성합니다. 이때 <code>&lt;script&gt;</code> 태그는 기본적으로 파싱을 차단하기 때문에, <code>defer</code>나 <code>async</code> 속성으로 로딩 전략을 제어해야 렌더링 성능이 떨어지지 않습니다. <code>&lt;meta charset="UTF-8"&gt;</code>은 가능한 한 head 최상단에 둬야 인코딩 오해석을 막을 수 있고, <code>&lt;meta name="viewport"&gt;</code>는 모바일 반응형의 출발점입니다. 폼은 <code>required</code>, <code>pattern</code>, <code>minlength</code>처럼 브라우저 단계에서 검증을 시도하지만, 보안상 서버 측 검증을 반드시 병행해야 합니다.</p>
                 <h3>핵심 코드 패턴</h3>
@@ -657,12 +657,8 @@ customElements.define('user-card', UserCard);</code></pre>
                 </div>
 </div>
         
-<h2>🕹️ 직접 해보기 — HTML 핵심 용어 상황 판단</h2>
-<p>HTML 기본 용어와 설명을 연결해 보며 개념을 정리해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#0ea5e9","prompt":"HTML 핵심 용어와 설명을 짝지어 보세요","pairs":[{"term":"태그","def":"꺽쇠로 감싼 표시"},{"term":"요소","def":"시작 태그+내용+종료 태그 전체"},{"term":"속성","def":"태그에 부여하는 추가 정보"},{"term":"시맨틱","def":"의미를 명확히 전달하는 태그"},{"term":"DOCTYPE","def":"HTML5 표준임을 알리는 선언"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0ea5e9","questions":[{"q":"HTML의 역할은?","choices":["구조와 내용 정의","스타일 정의","데이터베이스 관리","서버 통신"],"answer":0},{"q":"네비게이션 메뉴에 쓰는 태그는?","choices":["<header>","<nav>","<aside>","<footer>"],"answer":1},{"q":"이미지 설명을 넣는 속성은?","choices":["src","href","alt","title"],"answer":2},{"q":"보조 정보(사이드바)에 알맞은 태그는?","choices":["<main>","<article>","<section>","<aside>"],"answer":3},{"q":"HTML5 표준임을 알리는 선언은?","choices":["DOCTYPE","charset","viewport","lang"],"answer":0}]};</script>
 </main>
