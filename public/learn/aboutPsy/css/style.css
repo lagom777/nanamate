@@ -302,3 +302,45 @@ footer {
   .page-nav-bottom { flex-direction: column; gap: 8px; }
   .page-nav-bottom a { text-align: center; }
 }
+
+/* ===== 2026-12 개편: 단원 메뉴 · 요약/상세 · 움직이는 그림 · 확인 문제 (scripts/psy/build-psy.mjs) ===== */
+.hub-back-link { display: block; padding: 10px 14px; margin-bottom: 18px; border: 1px solid var(--border); text-decoration: none; border-radius: 10px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-align: center; }
+aside nav ol li a.active, aside nav ol li a.active:hover { background: var(--primary) !important; color: #fff !important; }
+aside nav li.nav-unit { margin: 14px 0 4px; padding: 0 12px; font-size: 11px; font-weight: 700; letter-spacing: 1px; color: var(--muted); }
+section.chapter > .vw-bar { margin-top: 18px; }
+.vw-bar { background: var(--bg-alt) !important; }
+.one-card { margin: 8px 0 22px; padding: 18px 20px; border-radius: 12px; background: var(--primary-light); border: 1px solid var(--border); border-left: 5px solid var(--primary); }
+.one-card .label, .say .label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; color: var(--primary); margin-bottom: 6px; }
+.one-card p { font-size: 17px; font-weight: 600; margin: 0; line-height: 1.6; }
+.one-card.slim p { font-size: 15.5px; }
+.why-chain { list-style: none; margin: 14px 0 0 !important; padding: 0; display: grid; gap: 6px; }
+.why-chain li { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 6px 10px; margin: 0 !important; font-size: 14.5px; }
+@media (max-width: 640px) { .why-chain li { grid-template-columns: 1fr; } .why-chain li b { transform: rotate(90deg); justify-self: start; margin-left: 12px; } }
+.why-chain li span { padding: 4px 10px; border-radius: 8px; background: var(--bg-alt); border: 1px solid var(--border); }
+.why-chain li b { color: var(--accent); }
+.mo-h { margin-top: 26px !important; }
+.mo-embed { position: relative; padding-top: calc(56.25% + 134px); margin: 12px 0 10px; }
+.mo-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 12px; background: #07111d; }
+.vw-mo figcaption a { color: var(--primary); }
+.cta { display: inline-block; padding: 10px 18px; border-radius: 10px; border: 0; background: var(--primary); color: #fff; font: 700 14.5px/1.2 inherit; font-family: inherit; cursor: pointer; text-decoration: none; }
+.vw-next .cta { background: var(--primary) !important; }
+.vw-body h2, .vw-s h2 { font-size: 21px; margin: 34px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--primary-light); color: var(--primary); }
+.vw-body h2:first-child { margin-top: 10px; }
+.qz-h { font-size: 21px; margin: 40px 0 6px; padding-top: 22px; border-top: 1px dashed var(--border); color: var(--primary); }
+.qz-lead { color: var(--muted); font-size: 14px; }
+.qz-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; }
+.quiz-item .qz-opts button { margin: 0; width: 100%; text-align: left; font-family: inherit; }
+.quiz-item button:disabled { cursor: default; }
+.qz-why { margin-top: 10px; padding: 10px 14px; border-radius: 8px; background: var(--bg-soft); font-size: 14px; }
+.quiz-item.ok .qz-why::before { content: "⭕ 정답 · "; font-weight: 700; color: var(--green); }
+.quiz-item.ng .qz-why::before { content: "❌ 오답 · "; font-weight: 700; color: var(--accent); }
+.qz-tag { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 1px 8px; border-radius: 6px; background: var(--primary-light); color: var(--primary); text-decoration: none; }
+.qz-score { margin-left: 10px; font-weight: 700; color: var(--primary); }
+.say { margin: 26px 0 4px; padding: 16px 20px; border-radius: 12px; background: var(--green-light); border-left: 4px solid var(--green); }
+.say .label { color: var(--green); }
+.say small { color: var(--muted); }
+[data-theme="dark"] .quiz-item button.correct { background: #1f3a24; color: #b8f0c0; border-color: #4caf50; }
+[data-theme="dark"] .quiz-item button.wrong { background: #3d1f22; color: #ffc4c4; border-color: #e53935; }
+@media (max-width: 640px) { .mo-embed { min-height: 360px; } }
+/* 폰: shared/light-theme.css 가 768px 이하에서 aside 를 relative 로 바꿔, 숨긴 메뉴가 화면 한 칸(100vh)을 비워 두던 것 — 다시 떠 있는 서랍으로 */
+@media (max-width: 900px) { html body > aside { position: fixed !important; border-bottom: none !important; } }

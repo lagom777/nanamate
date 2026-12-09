@@ -3,335 +3,274 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>뇌와 신경계 | 심리학 기초</title>
+<title>2. 연구 방법과 통계 — 심리학 기초</title>
+<meta name="description" content="연구 방법과 통계: 기술 · 상관 · 실험, 변인과 통제, 평균 · 표준편차 · 상관계수, 연구 윤리">
+<script>(function(){try{var t=localStorage.getItem('psy-theme');if(t)document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add(localStorage.getItem('nm:view')==='sum'?'vw-sum':'vw-full')}catch(e){document.documentElement.classList.add('vw-full')}})()</script>
 <link rel="stylesheet" href="css/style.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <link rel="stylesheet" href="../shared/light-theme.css">
-  <script defer src="../shared/i18n.js"></script>
-  <script defer src="../shared/support.js"></script>
-  <script defer src="../shared/search.js"></script>
-  <script defer src="../shared/difficulty.js"></script>
-  <script defer src="../shared/quizgame3d.js"></script>
-  <script defer src="../shared/learngame3d.js"></script>
-  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
+<link rel="stylesheet" href="../shared/light-theme.css">
+<link rel="stylesheet" href="../shared/views.css">
+<script defer src="../shared/i18n.js"></script>
+<script defer src="../shared/support.js"></script>
+<script defer src="../shared/search.js"></script>
+<script defer src="../shared/views.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
-
 <aside>
-  <a href="../index.html" class="hub-back-link" style="display:block;padding:10px 14px;margin-bottom:18px;background:linear-gradient(120deg,#7b5cff,#00d4ff);color:#fff;text-decoration:none;border-radius:10px;font-size:13px;font-weight:600;letter-spacing:0.04em;text-align:left;box-shadow:0 6px 18px -6px rgba(123,92,255,0.5);transition:transform .2s ease;" onmouseover="this.style.transform='translateY(-2px)'" onmouseout="this.style.transform='translateY(0)'">↑ 통합 허브</a>
+  <a href="../index.html" class="hub-back-link">↑ 통합 허브</a>
   <h1><a href="index.html">심리학 기초</a></h1>
   <div class="sub">PSYCHOLOGY FROM ZERO</div>
   <nav>
     <ol>
       <li><a href="index.html" class="chap">🏠 목차</a></li>
+      <li class="nav-unit">Ⅰ 심리학의 기초</li>
       <li><a href="ch01.html" class="chap">1. 심리학이란?</a></li>
-      <li><a href="ch02.html" class="chap">2. 뇌와 신경계</a></li>
-      <li><a href="ch03.html" class="chap">3. 감각과 지각</a></li>
-      <li><a href="ch04.html" class="chap">4. 학습</a></li>
-      <li><a href="ch05.html" class="chap">5. 기억</a></li>
-      <li><a href="ch06.html" class="chap">6. 발달</a></li>
-      <li><a href="ch07.html" class="chap">7. 성격</a></li>
-      <li><a href="ch08.html" class="chap">8. 사회심리학</a></li>
-      <li><a href="ch09.html" class="chap">9. 이상심리·치료</a></li>
+      <li><a href="ch02.html" class="chap">2. 연구 방법과 통계</a></li>
+      <li><a href="ch03.html" class="chap">3. 뇌와 신경계</a></li>
+      <li class="nav-unit">Ⅱ 마음의 작동</li>
+      <li><a href="ch04.html" class="chap">4. 감각과 지각</a></li>
+      <li><a href="ch05.html" class="chap">5. 의식 — 주의 · 수면 · 꿈</a></li>
+      <li><a href="ch06.html" class="chap">6. 학습</a></li>
+      <li><a href="ch07.html" class="chap">7. 기억</a></li>
+      <li><a href="ch08.html" class="chap">8. 사고와 언어</a></li>
+      <li><a href="ch09.html" class="chap">9. 지능</a></li>
       <li><a href="ch10.html" class="chap">10. 동기와 정서</a></li>
-      <li><a href="ch11.html" class="chap">11. 인지 — 사고·언어·지능</a></li>
-      <li><a href="ch12.html" class="chap">12. 의식 — 수면·꿈·각성</a></li>
-      <li><a href="ch13.html" class="chap">13. 스트레스와 건강심리</a></li>
-      <li><a href="ch14.html" class="chap">14. 심리검사의 세계</a></li>
-      <li><a href="ch15.html" class="chap">15. 긍정심리학</a></li>
-      <li><a href="quiz.html" class="chap">📝 확인 퀴즈</a></li>
+      <li class="nav-unit">Ⅲ 사람과 개인차</li>
+      <li><a href="ch11.html" class="chap">11. 발달</a></li>
+      <li><a href="ch12.html" class="chap">12. 성격</a></li>
+      <li><a href="ch13.html" class="chap">13. 심리검사</a></li>
+      <li class="nav-unit">Ⅳ 사회 속의 나</li>
+      <li><a href="ch14.html" class="chap">14. 사회심리학</a></li>
+      <li><a href="ch15.html" class="chap">15. 대인관계와 의사소통</a></li>
+      <li class="nav-unit">Ⅴ 마음의 건강</li>
+      <li><a href="ch16.html" class="chap">16. 스트레스와 건강</a></li>
+      <li><a href="ch17.html" class="chap">17. 이상심리</a></li>
+      <li><a href="ch18.html" class="chap">18. 심리치료</a></li>
+      <li><a href="ch19.html" class="chap">19. 습관과 중독</a></li>
+      <li><a href="ch20.html" class="chap">20. 긍정심리학</a></li>
+      <li class="nav-unit">모아 보기</li>
+      <li><a href="motion.html" class="chap">🎬 움직이는 그림 전체</a></li>
+      <li><a href="quiz.html" class="chap">📝 전 범위 퀴즈</a></li>
     </ol>
   </nav>
   <button id="theme-btn" onclick="toggleTheme()">다크 모드 전환</button>
 </aside>
-
 <main>
-  <div class="page-nav">
-    <a href="index.html">← 목차로</a>
-  </div>
-
+  <div class="page-nav"><a href="index.html">← 목차로</a></div>
   <section class="chapter" id="ch2">
-    <div class="chap-num">CHAPTER 02</div>
-    <h2>뇌와 신경계</h2>
-<span class="interact-hint" style="display:inline-block;font-size:.8em;color:#7a6692;font-family:monospace;margin:6px 0;">⟳ 뉴런 — 수상돌기로 받아 축삭으로 신호를 보낸다</span>
-<div class="scene-3d" id="sim-scene" style="width:100%;height:380px;margin:14px 0 28px;border-radius:14px;border:1px solid rgba(0,0,0,.12);background:#0e1117;overflow:hidden;position:relative;"></div>
-<script>(function(){
-  const c=document.getElementById('sim-scene');if(!c||typeof THREE==='undefined')return;const s=new THREE.Scene();
-  const cam=new THREE.PerspectiveCamera(50,c.clientWidth/c.clientHeight,0.1,1000);cam.position.set(0,0,8);cam.lookAt(0,0,0);
-  let r;try{r=new THREE.WebGLRenderer({antialias:true,alpha:true});}catch(e){return;}r.setSize(c.clientWidth,c.clientHeight);r.setPixelRatio(Math.min(window.devicePixelRatio,2));c.appendChild(r.domElement);
-  function lbl(txt,color){const fs=25,cv=document.createElement('canvas');let x=cv.getContext('2d');const font='700 '+fs+'px "Noto Sans KR",sans-serif';x.font=font;cv.width=Math.ceil(x.measureText(txt).width)+18;cv.height=fs+12;x=cv.getContext('2d');x.font=font;x.textAlign='center';x.textBaseline='middle';x.fillStyle=color||'#1f2430';x.fillText(txt,cv.width/2,cv.height/2);const tx=new THREE.CanvasTexture(cv);tx.minFilter=THREE.LinearFilter;const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,transparent:true,depthTest:false}));sp.scale.set(cv.width*0.0062,cv.height*0.0062,1);return sp;}
-  const COL=0xa855f7;const soma=new THREE.Mesh(new THREE.SphereGeometry(0.7,20,20),new THREE.MeshBasicMaterial({color:COL}));soma.position.x=-2;s.add(soma);for(let i=0;i<7;i++){const t=Math.PI*0.6+(i/6-0.5)*1.6;const ex=new THREE.Vector3(-2+Math.cos(t)*1.5,Math.sin(t)*1.5,0);s.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-2,0,0),ex]),new THREE.LineBasicMaterial({color:COL,transparent:true,opacity:0.6})));}const axon=new THREE.Mesh(new THREE.CylinderGeometry(0.12,0.12,3.6,12),new THREE.MeshBasicMaterial({color:COL,transparent:true,opacity:0.7}));axon.rotation.z=Math.PI/2;axon.position.x=0.2;s.add(axon);const term=new THREE.Mesh(new THREE.SphereGeometry(0.3,14,14),new THREE.MeshBasicMaterial({color:COL,transparent:true,opacity:0.6}));term.position.x=2.2;s.add(term);const pulse=new THREE.Mesh(new THREE.SphereGeometry(0.2,12,12),new THREE.MeshBasicMaterial({color:0xffe08a}));s.add(pulse);s.userData.pulse=pulse;
-  [['수상돌기(수신)','#c4b5fd',-3.4,1.5,0],['세포체(soma)','#e9d5ff',-2,-1.15,0],['축삭(전달)','#c4b5fd',0.2,-1.05,0],['축삭종말(출력)','#c4b5fd',2.6,1.05,0],['활동전위','#ffe08a',-2,1.45,0]].forEach(d=>{const t=lbl(d[0],d[1]);t.position.set(d[2],d[3],d[4]);s.add(t);});
-  const hintEl=document.querySelector('.interact-hint');
-  const caps=['⟳ 뉴런: 수상돌기로 받아 → 세포체 → 축삭 → 축삭종말로 신호를 보냅니다.','뉴런 내부는 전기(활동전위·노란 펄스)로, 뉴런 사이(시냅스)는 화학물질로 전달됩니다.','신경전달물질이 다음 뉴런 수상돌기에 붙어 다시 전기 신호를 일으킵니다.','도파민·세로토닌·아세틸콜린·GABA 등이 기분·운동·기억을 조절합니다.'];
-  let ci=0,ct=0;if(hintEl)hintEl.textContent=caps[0];
-  let md=false,px=0,py=0;c.addEventListener('mousedown',e=>{md=true;px=e.clientX;py=e.clientY;});window.addEventListener('mouseup',()=>md=false);c.addEventListener('mousemove',e=>{if(md){s.rotation.y+=(e.clientX-px)*0.005;s.rotation.x+=(e.clientY-py)*0.005;px=e.clientX;py=e.clientY;}});
-  let T=0;function a(){requestAnimationFrame(a);T+=0.016;ct+=0.016;if(ct>4.5){ct=0;ci=(ci+1)%caps.length;if(hintEl)hintEl.textContent=caps[ci];}const x=-2+((T*1.2)%3.6);s.userData.pulse.position.set(x,0,0);s.rotation.y+=0.001;r.render(s,cam);}a();
-  window.addEventListener('resize',()=>{cam.aspect=c.clientWidth/c.clientHeight;cam.updateProjectionMatrix();r.setSize(c.clientWidth,c.clientHeight);});
-})();</script>
+    <div class="chap-num">CHAPTER 02 · Ⅰ 심리학의 기초</div>
+    <h2>연구 방법과 통계</h2>
+    <div class="en">Research Methods & Statistics</div>
+    <div class="vw-bar" role="tablist" aria-label="보기 방식"><button type="button" role="tab" data-vw-go="sum">⚡ 요약</button><button type="button" role="tab" data-vw-go="full">📖 상세</button><span class="vw-hint">요약은 핵심만 · 상세는 절마다 설명과 움직이는 그림</span></div>
+<div class="vw-s">
+<div class="one-card"><span class="label">이 장에서 하나만 고른다면</span><p>상관은 ‘함께 변한다’까지만 말해 준다 — <b>원인</b>을 말하려면 한 가지만 바꾸고 나머지는 <b>무선 배정</b>으로 고르게 맞춘 <b>실험</b>이 필요하다.</p><ol class="why-chain"><li><span>직관과 일화는 쉽게 틀린다</span><b>→</b><span>가설을 세우고 잴 수 있는 조작적 정의로 바꿔 확인한다</span></li><li><span>두 변인이 함께 변해도 제3의 변인이 둘 다 움직였을 수 있다</span><b>→</b><span>상관만으로는 원인을 말할 수 없다</span></li><li><span>실험은 독립변인만 바꾸고 무선 배정으로 다른 차이를 고르게 나눈다</span><b>→</b><span>결과 차이를 독립변인의 효과로 볼 수 있다</span></li><li><span>표본은 우연히 들쭉날쭉하다</span><b>→</b><span>통계로 ‘우연만으로 이만한 차이가 날까’와 효과의 크기를 따진다</span></li><li><span>한 번의 유의한 결과는 우연이나 골라 보고한 결과일 수 있다</span><b>→</b><span>재현과 사전 등록으로 확인한다</span></li></ol></div>
 
-    <div class="en">Brain and Nervous System</div>
+<h2>꼭 알 것</h2>
+<table class="compare">
+<tr><th>개념</th><th>한 줄 뜻</th><th>예</th></tr>
+<tr><td><b>조작적 정의</b></td><td>개념을 잴 수 있는 절차로 바꾼 것</td><td>기억력 = 10분 뒤 적어 낸 단어 수</td></tr>
+<tr><td><b>상관계수 r</b></td><td>−1~+1. 부호는 방향, 0에서 먼 만큼 강하다</td><td>결석 일수와 성적은 부적 상관</td></tr>
+<tr><td><b>독립 · 종속변인</b></td><td>일부러 바꾸는 원인 / 그 결과로 재는 것</td><td>카페인 있음 · 없음 / 집중 점수</td></tr>
+<tr><td><b>무선 배정</b></td><td>제비뽑기로 집단을 나눠 원래 차이를 고르게</td><td>의욕 높은 사람이 한쪽에 몰리지 않게</td></tr>
+<tr><td><b>위약 · 이중맹검</b></td><td>똑같이 생긴 가짜 / 참가자도 연구자도 집단을 모름</td><td>진짜 약과 가짜 약을 비교</td></tr>
+<tr><td><b>표준편차</b></td><td>점수가 평균에서 평균적으로 퍼진 정도</td><td>정규분포면 ±1SD 안에 약 68%</td></tr>
+<tr><td><b>p값</b></td><td>효과가 없다면 이만한 결과가 우연히 나올 확률</td><td>p &lt; .05 → ‘통계적으로 유의’</td></tr>
+</table>
 
-    <p>모든 생각, 감정, 기억은 결국 <strong>뇌 속의 전기·화학 신호</strong>입니다. 심리학이 '뇌를 모르고도 마음을 이해할 수 있는가'는 오랜 논쟁이지만, 최소한 뇌의 기본 구조를 알아두면 다른 모든 챕터가 훨씬 쉬워집니다.</p>
+<h3>흐름 — 질문이 결론이 되기까지</h3>
+<div class="steps">
+<div class="step"><b>이론 → 가설</b> 확인할 수 있는 예측 하나로 좁힌다</div>
+<div class="step"><b>조작적 정의</b> 무엇을 어떻게 잴지 정한다</div>
+<div class="step"><b>방법 고르기</b> 기술(무엇이?) · 상관(함께 변하나?) · 실험(원인인가?)</div>
+<div class="step"><b>통계</b> 평균 · 표준편차로 요약하고, 우연인지 · 얼마나 큰지 따진다</div>
+<div class="step"><b>재현</b> 다시 해서 같은 결과가 나와야 믿는다</div>
+</div>
 
-    <h3>2.1 신경계의 전체 구조</h3>
-    <p>신경계는 크게 두 부분으로 나뉩니다.</p>
-    <div class="two-col">
-      <div class="col-box">
-        <h4>중추신경계 (CNS)</h4>
-        <p style="font-size:13px; margin:0;">뇌 + 척수. <b>정보를 처리·결정</b>하는 사령부입니다.</p>
-      </div>
-      <div class="col-box">
-        <h4>말초신경계 (PNS)</h4>
-        <p style="font-size:13px; margin:0;">몸 전체에 퍼진 신경. 감각을 CNS로 보내고, CNS의 명령을 근육에 전달합니다.</p>
-      </div>
-    </div>
-    <p>말초신경계는 다시 <strong>체성신경계</strong>(의식적 근육 운동)와 <strong>자율신경계</strong>(심장, 소화 등 자동 조절)로 나뉘고, 자율신경계는 또 <strong>교감신경</strong>(긴장·싸우기)과 <strong>부교감신경</strong>(이완·쉬기)으로 나뉩니다.</p>
+<div class="warn"><span class="label">함정</span>
+① <b>상관 ≠ 인과</b> — 아이스크림 판매와 물놀이 사고는 둘 다 기온 탓. ② <b>무선 표집</b>(누구를 뽑나 → 일반화)과 <b>무선 배정</b>(어느 집단에 넣나 → 인과)은 다르다. ③ p &lt; .05는 ‘가설이 95% 맞다’도 ‘효과가 크다’도 아니다. ④ r = −.7은 r = +.3보다 <b>강한</b> 관계다.</div>
 
-    <div class="example">
-      <span class="label">예시 — 밤에 혼자 골목을 걸을 때</span>
-      갑자기 뒤에서 발자국 소리 → 교감신경 활성화 → 심박수 ↑, 호흡 ↑, 동공 확대, 소화 ↓. "아, 그냥 옆집 아저씨였네" → 부교감신경 활성화 → 심박수 ↓, 호흡 안정.
-    </div>
+<h3 class="mo-h">🎬 움직이는 그림으로 한 번에 (3개)</h3>
+<div class="mo-embed"><iframe src="motion.html?embed&amp;only=4,5,6" loading="lazy" allowfullscreen title="연구 방법과 통계 — 움직이는 그림"></iframe></div>
+<p class="vw-next"><button type="button" class="cta" data-vw-go="full">📖 상세로 자세히 공부하기 →</button></p>
+</div>
+<div class="vw-f">
+<div class="one-card slim"><span class="label">이 장에서 하나만 고른다면</span><p>상관은 ‘함께 변한다’까지만 말해 준다 — <b>원인</b>을 말하려면 한 가지만 바꾸고 나머지는 <b>무선 배정</b>으로 고르게 맞춘 <b>실험</b>이 필요하다.</p></div>
+<nav class="vw-toc" aria-label="이 장 차례"><b>이 장 차례</b><ol><li><a href="#sec-1">과학적 방법 — 이론 · 가설 · 조작적 정의</a></li><li><a href="#sec-2">기술 연구 — 있는 그대로 적기</a></li><li><a href="#sec-3">상관 연구 — 함께 변하는가</a></li><li><a href="#sec-4">실험 — 원인을 확인하는 방법</a></li><li><a href="#sec-5">기술 통계 — 숫자 몇 개로 요약하기</a></li><li><a href="#sec-6">추론 통계 — 이 차이는 우연일까</a></li><li><a href="#sec-7">재현성 위기와 사전 등록</a></li><li><a href="#sec-8">연구 윤리 — 사람과 동물을 지키는 규칙</a></li></ol><span class="vw-toc-n">🎬 움직이는 그림 3개가 본문 곳곳에 있습니다</span></nav>
 
-    <h3>2.2 뇌의 주요 영역 — 4엽(lobe)</h3>
-    <p>대뇌피질(뇌의 겉면)은 네 개의 큰 영역으로 나뉩니다. 각각이 맡는 역할이 다릅니다.</p>
+<div class="vw-body">
 
-    <figure class="figure">
-      <svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg">
-        <path d="M 100 170 Q 90 70 200 55 Q 300 40 370 80 Q 430 110 430 180 Q 425 230 370 250 Q 280 275 180 260 Q 100 245 100 170 Z"
-              fill="#f3efe6" stroke="#5b4b8a" stroke-width="2.5"/>
-        <path d="M 100 170 Q 90 70 200 55 Q 225 50 235 80 L 235 175 Q 165 178 100 170 Z"
-              fill="#ffd6d6" stroke="#5b4b8a" stroke-width="2"/>
-        <path d="M 235 80 Q 300 40 370 80 Q 390 95 395 170 L 235 170 Z"
-              fill="#dce9f5" stroke="#5b4b8a" stroke-width="2"/>
-        <path d="M 100 170 L 235 170 L 235 255 Q 160 260 120 240 Q 90 220 100 170 Z"
-              fill="#fff0cc" stroke="#5b4b8a" stroke-width="2"/>
-        <path d="M 395 170 Q 430 172 430 180 Q 425 230 370 250 L 310 255 L 310 170 Z"
-              fill="#e0f0dc" stroke="#5b4b8a" stroke-width="2"/>
-        <ellipse cx="360" cy="275" rx="48" ry="28" fill="#ede9f5" stroke="#5b4b8a" stroke-width="2"/>
-        <rect x="245" y="255" width="22" height="50" rx="6" fill="#fde8dc" stroke="#5b4b8a" stroke-width="2"/>
+<h2 id="sec-1">1. 과학적 방법 — 이론 · 가설 · 조작적 정의</h2>
+<p>1장에서 본 것처럼 상식과 직관은 자주 틀립니다. 그래서 심리학은 “그럴 것 같다”를 <b>누구나 확인할 수 있는 절차</b>로 바꿉니다. 그 뼈대가 이론 → 가설 → 조작적 정의 → 자료 → 결론의 순환입니다.</p>
+<div class="term"><span class="word">이론 (theory)</span>여러 관찰을 묶어 <b>설명하고 예측하는</b> 원리들의 체계. 일상어의 ‘그냥 추측’과 다릅니다. 예: “잠은 낮에 배운 것을 굳힌다.”</div>
+<div class="term"><span class="word">가설 (hypothesis)</span>이론에서 끌어낸, <b>맞는지 틀린지 확인할 수 있는 예측</b>. 예: “전날 밤 4시간 잔 사람은 8시간 잔 사람보다 단어를 덜 기억할 것이다.”</div>
+<div class="term"><span class="word">조작적 정의 (operational definition)</span>추상적인 개념을 <b>측정하거나 조작하는 구체적 절차</b>로 바꾼 정의. 예: ‘기억력’ = “단어 30개를 본 뒤 10분 후 적어 낸 개수”.</div>
+<p>조작적 정의가 왜 중요할까요? 첫째, 같은 말이라도 사람마다 뜻이 다르면 결과를 비교할 수 없습니다. 둘째, 절차가 분명해야 다른 연구자가 <b>똑같이 다시 해 볼 수(재현, replication)</b> 있습니다. 한 번의 결과보다 여러 번 재현된 결과를 믿는 것이 과학의 기본 태도입니다.</p>
+<div class="example"><span class="label">예시 — ‘스트레스’를 재는 세 가지 방법</span>설문 점수(“지난 한 달 얼마나 긴장했나” 1~5점), 침 속 코르티솔 수치, 발표 직전의 심박 수. 무엇으로 재느냐에 따라 결과가 달라질 수 있으니 논문은 무엇으로 쟀는지를 반드시 밝힙니다.</div>
+<p>좋은 가설은 <b>틀릴 수 있는 형태</b>여야 합니다(반증 가능성, falsifiability — 철학자 포퍼). “사람의 운명은 이미 정해져 있다”는 어떤 결과가 나와도 반박할 수 없으니 과학적 가설이 아닙니다.</p>
+<div class="steps">
+<div class="step"><b>이론</b>에서 <b>가설</b>을 끌어낸다</div>
+<div class="step">개념을 <b>조작적 정의</b>로 바꾼다</div>
+<div class="step">알맞은 <b>연구 방법</b>으로 자료를 모은다 (기술 · 상관 · 실험)</div>
+<div class="step"><b>통계</b>로 정리하고 우연인지 따진다</div>
+<div class="step">발표하고, <b>재현</b>된 만큼 이론을 고치거나 굳힌다</div>
+</div>
 
-        <text x="160" y="125" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b4b8a">전두엽</text>
-        <text x="160" y="142" text-anchor="middle" font-size="10" fill="#6b6b6b">사고·계획·성격</text>
+<h2 id="sec-2">2. 기술 연구 — 있는 그대로 적기</h2>
+<p>연구의 첫 단계는 ‘무엇이 얼마나 일어나는가’를 정확히 적는 것입니다(→ 1장, 네 목표 중 ‘기술’). 대표적인 방법이 셋입니다.</p>
+<h3>사례 연구 (case study)</h3>
+<p>한 사람이나 소수를 <b>깊이</b> 조사합니다. 1953년 뇌전증 수술로 해마를 포함한 부위를 잃은 <b>H.M.(헨리 몰레이슨)</b>은 수술 뒤 새로운 일을 기억하지 못했지만 새 운동 기술은 배울 수 있었습니다. 이 한 사람이 ‘기억은 여러 종류이고 뇌에서 따로 처리된다’는 생각을 열었습니다(→ 7장). 드문 현상을 보여 주고 가설의 씨앗이 되지만, <b>한 사람의 이야기를 모두에게 일반화하기는 어렵습니다</b>.</p>
+<h3>자연 관찰 (naturalistic observation)</h3>
+<p>실험실이 아니라 <b>실제 환경에서</b> 손대지 않고 행동을 기록합니다. 제인 구달은 1960년부터 탄자니아에서 침팬지를 관찰해, 침팬지가 나뭇가지로 흰개미를 낚는 등 도구를 쓴다는 것을 기록했습니다. 자연스러운 행동을 볼 수 있지만 <b>왜</b> 그런지는 알 수 없고, 관찰자가 있다는 사실만으로 행동이 바뀔 수 있습니다.</p>
+<h3>조사 (survey)</h3>
+<p>많은 사람에게 설문이나 면접으로 묻습니다. 빠르고 싸게 많은 자료를 얻지만 함정이 둘 있습니다. ① <b>문항 표현</b>: “금지해야 하는가”와 “허용하지 말아야 하는가”는 같은 뜻인데도 응답 비율이 달라질 수 있습니다. ② <b>사회적 바람직성</b>: 사람은 좋게 보이는 쪽으로 답합니다(운동량은 늘려서, 음주량은 줄여서).</p>
+<h3>누구에게 물을까 — 표본과 무선 표집</h3>
+<div class="term"><span class="word">모집단 · 표본 · 무선 표집 (random sampling)</span>알고 싶은 집단 전체가 <b>모집단</b>, 실제로 조사한 일부가 <b>표본</b>. 모집단의 모든 사람이 <b>뽑힐 확률이 같게</b> 고르는 것이 무선 표집이며, 그래야 표본이 모집단을 닮습니다.</div>
+<div class="example"><span class="label">예시 — 240만 명도 틀릴 수 있다</span>1936년 미국 대선에서 한 잡지는 약 240만 명의 응답을 모아 랜던의 승리를 예측했지만 루스벨트가 압승했습니다. 명단이 전화 · 자동차를 가진 비교적 부유한 쪽에 치우쳤고, 답장을 보낸 사람도 치우쳐 있었기 때문입니다. 갤럽은 훨씬 작지만 고르게 뽑은 표본으로 결과를 맞혔습니다. <b>표본은 크기보다 대표성</b>이 먼저입니다.</div>
+<p>심리학 연구의 상당수가 서구 대학생에게서 나왔다는 점도 같은 문제입니다. 서구 · 교육받은 · 산업화된 · 부유한 · 민주 사회의 영어 머리글자를 따서 <b>WEIRD 표본</b>이라 부릅니다(헨릭 등, 2010). 그 결과가 다른 문화에서도 같은지는 따로 확인해야 합니다.</p>
+<table class="compare">
+<tr><th>방법</th><th>강점</th><th>약점</th></tr>
+<tr><td><b>사례 연구</b></td><td>드문 현상을 깊이 본다 · 가설의 씨앗</td><td>일반화가 어렵다</td></tr>
+<tr><td><b>자연 관찰</b></td><td>실제 환경의 자연스러운 행동</td><td>원인을 모른다 · 관찰자가 영향을 준다</td></tr>
+<tr><td><b>조사</b></td><td>많은 사람을 빠르게</td><td>문항 표현 · 꾸민 응답 · 표본 치우침</td></tr>
+</table>
 
-        <text x="315" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b4b8a">두정엽</text>
-        <text x="315" y="132" text-anchor="middle" font-size="10" fill="#6b6b6b">감각 통합</text>
+<h2 id="sec-3">3. 상관 연구 — 함께 변하는가</h2>
+<div class="term"><span class="word">상관 (correlation) · 상관계수 r</span>두 변인이 <b>함께 변하는 정도</b>. 상관계수 r은 −1에서 +1 사이 값입니다. <b>부호</b>는 방향(+는 한쪽이 클수록 다른 쪽도 크다, −는 한쪽이 클수록 다른 쪽은 작다), <b>0에서 먼 정도</b>는 강도입니다.</div>
+<figure class="vw-mo"><figcaption><b>🎬 상관 — r 읽기와 제3의 변인</b><a href="motion.html#s4">크게 보기 →</a></figcaption><div class="mo-embed"><iframe src="motion.html?embed&amp;only=4" loading="lazy" allowfullscreen title="상관 — r 읽기와 제3의 변인 — 움직이는 그림"></iframe></div></figure>
+<p>점 하나가 한 사람인 그림(산점도, scatterplot)에서 점들이 오른쪽 위로 오르는 선에 바짝 모이면 강한 정적 상관, 오른쪽 아래로 내려가면 부적 상관, 둥글게 퍼지면 0에 가깝습니다. <b>r = −.7은 r = +.3보다 강한 관계</b>입니다. 부호는 방향일 뿐 크기가 아닙니다.</p>
+<p>상관 연구는 쓸모가 큽니다. 일부러 조작할 수 없는 주제(흡연과 폐암, 학대와 이후의 우울)를 다룰 수 있고, 관계가 있으면 <b>예측</b>에 쓸 수 있습니다. 하지만 상관만으로는 원인을 말할 수 없습니다.</p>
+<h3>상관 ≠ 인과 — 세 가지 가능성</h3>
+<p>“자존감이 높은 학생이 성적도 좋다”는 상관이 있다고 합시다. 가능한 설명은 적어도 셋입니다.</p>
+<table class="compare">
+<tr><th>가능성</th><th>설명</th></tr>
+<tr><td>A → B</td><td>자존감이 높아서 공부를 잘한다</td></tr>
+<tr><td>B → A (역인과)</td><td>성적이 좋아서 자존감이 높아졌다</td></tr>
+<tr><td>C → A와 B (제3의 변인)</td><td>가정 환경 · 건강 같은 다른 요인이 둘 다 높였다</td></tr>
+</table>
+<p>여름에 아이스크림 판매량과 물놀이 사고는 함께 늘지만, 둘을 함께 움직인 것은 <b>기온</b>입니다. 이렇게 숨어서 두 변인을 함께 움직이는 요인을 <b>제3의 변인</b>이라 합니다.</p>
+<h3>착각 상관 (illusory correlation)</h3>
+<p>관계가 없는데 있다고 믿는 것입니다. “보름달 뜨는 밤엔 응급실이 붐빈다”는 믿음은 널리 퍼져 있지만, 기록을 모아 분석한 연구들에서는 뚜렷한 관계가 나오지 않았습니다. 보름달 밤에 바빴던 날은 기억에 남고, 보름달인데 한가했던 날은 잊히기 때문입니다. 혈액형과 성격의 관계도 대규모 조사에서 확인되지 않았습니다.</p>
+<div class="warn"><span class="label">주의</span>뉴스의 “○○하는 사람이 더 건강하다”는 대부분 상관 연구입니다. 제목이 “○○하면 건강해진다”로 바뀌는 순간 인과로 둔갑합니다. 결론보다 ‘어떻게 연구했나’를 먼저 확인하세요.</div>
 
-        <text x="170" y="215" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b4b8a">측두엽</text>
-        <text x="170" y="232" text-anchor="middle" font-size="10" fill="#6b6b6b">청각·언어·기억</text>
+<h2 id="sec-4">4. 실험 — 원인을 확인하는 방법</h2>
+<p>원인을 확인하려면 <b>한 가지만 바꾸고 나머지는 같게</b> 만들어야 합니다. 이것이 실험(experiment)입니다.</p>
+<div class="term"><span class="word">독립변인 (independent variable, IV) · 종속변인 (dependent variable, DV)</span>연구자가 일부러 바꾸는 <b>원인 후보</b>가 독립변인, 그 결과로 재는 것이 종속변인. “카페인이 집중력을 높이나?”에서 카페인을 마셨는지가 독립변인, 집중 과제 점수가 종속변인입니다.</div>
+<div class="term"><span class="word">실험 집단 · 통제 집단 · 무선 배정 (random assignment)</span>독립변인을 받는 쪽이 실험 집단, 받지 않는 비교 대상이 통제 집단. 참가자를 <b>제비뽑기처럼 무작위로</b> 두 집단에 나누는 것이 무선 배정입니다. 그러면 나이 · 성격 · 의욕 같은 원래 차이가 두 집단에 <b>고르게</b> 퍼집니다.</div>
+<figure class="vw-mo"><figcaption><b>🎬 실험 — 무선 배정에서 결론까지</b><a href="motion.html#s5">크게 보기 →</a></figcaption><div class="mo-embed"><iframe src="motion.html?embed&amp;only=5" loading="lazy" allowfullscreen title="실험 — 무선 배정에서 결론까지 — 움직이는 그림"></iframe></div></figure>
+<p>무선 배정을 하지 않고 “원하는 사람만 카페인을 마시게” 하면 원래 의욕이 높은 사람이 한쪽에 몰릴 수 있습니다. 그러면 점수 차이가 카페인 때문인지 의욕 때문인지 가를 수 없습니다. 이렇게 독립변인과 함께 변해 결과를 오염시키는 변인을 <b>혼입 변인(confounding variable)</b>이라 합니다.</p>
+<h3>기대가 결과를 바꾼다 — 위약과 이중맹검</h3>
+<ul>
+<li><strong>위약 효과(placebo effect)</strong> — 효과 성분이 없는 가짜(위약)를 받아도 ‘받았다’고 믿는 것만으로 증상이 나아지는 현상. 그래서 통제 집단에도 똑같이 생긴 가짜를 줍니다.</li>
+<li><strong>실험자 기대 효과</strong> — 연구자의 기대가 무의식중에 참가자에게 전해집니다. 1900년대 초 ‘영리한 한스’라는 말은 계산 문제에 발굽으로 답하는 것처럼 보였지만, 사실은 질문자의 미세한 표정 변화를 읽고 있었습니다.</li>
+<li><strong>이중맹검(double-blind)</strong> — 참가자도, 자료를 모으는 연구자도 누가 어느 집단인지 모르게 하는 절차. 두 가지 기대를 한꺼번에 막습니다.</li>
+</ul>
+<table class="compare">
+<tr><th>방법</th><th>묻는 것</th><th>할 수 있는 것</th><th>못 하는 것</th></tr>
+<tr><td><b>기술</b></td><td>무엇이 얼마나?</td><td>현상을 정확히 그린다</td><td>관계 · 원인</td></tr>
+<tr><td><b>상관</b></td><td>함께 변하나?</td><td>관계의 방향 · 강도, 예측</td><td>원인</td></tr>
+<tr><td><b>실험</b></td><td>원인인가?</td><td>원인과 결과를 가른다</td><td>윤리적으로 조작할 수 없는 주제 · 실험실 밖으로의 일반화는 따로 확인</td></tr>
+</table>
+<div class="warn"><span class="label">헷갈리기 쉬움</span><b>무선 표집</b>은 ‘누구를 연구에 뽑나’(→ 결과를 모집단에 일반화), <b>무선 배정</b>은 ‘뽑힌 사람을 어느 집단에 넣나’(→ 원인을 말할 수 있다)입니다. 이름은 비슷하지만 하는 일이 다릅니다.</div>
 
-        <text x="360" y="208" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b4b8a">후두엽</text>
-        <text x="360" y="225" text-anchor="middle" font-size="10" fill="#6b6b6b">시각</text>
+<h2 id="sec-5">5. 기술 통계 — 숫자 몇 개로 요약하기</h2>
+<p>자료를 모으면 숫자 더미가 됩니다. 기술 통계(descriptive statistics)는 그 더미를 <b>대표값</b>과 <b>퍼짐</b> 두 가지로 요약합니다.</p>
+<h3>대표값 — 평균 · 중앙값 · 최빈값</h3>
+<ul>
+<li><strong>평균(mean)</strong> — 모두 더해 개수로 나눈 값.</li>
+<li><strong>중앙값(median)</strong> — 크기순으로 줄 세웠을 때 한가운데 값.</li>
+<li><strong>최빈값(mode)</strong> — 가장 자주 나온 값.</li>
+</ul>
+<p>분포가 좌우 대칭이면 셋이 거의 같습니다. 하지만 한쪽으로 긴 꼬리가 있으면(<b>편포, skewed distribution</b>) 평균이 꼬리 쪽으로 끌려갑니다.</p>
+<div class="example"><span class="label">예시 — 평균의 함정</span>월급 200만 원인 직원 9명이 있는 회사에 월 2억 원을 받는 사장이 있으면, 10명의 평균 월급은 2,180만 원입니다. 그러나 중앙값은 200만 원입니다. 소득 · 집값처럼 꼬리가 긴 자료에서는 <b>중앙값이 더 대표적</b>입니다.</div>
+<h3>퍼짐 — 범위와 표준편차</h3>
+<div class="term"><span class="word">표준편차 (standard deviation, SD)</span>점수들이 평균에서 <b>평균적으로 얼마나 떨어져 있는지</b>를 나타내는 값. 클수록 들쭉날쭉, 작을수록 고르게 모여 있습니다. 범위(최댓값 − 최솟값)는 극단값 하나에 크게 흔들리지만, 표준편차는 모든 점수를 반영합니다.</div>
+<p>평균이 70점으로 같은 두 반도, 한 반은 대부분 65~75점이고(SD 작음) 다른 반은 30점부터 100점까지 흩어져 있을 수 있습니다(SD 큼). 평균만 보면 두 반이 같아 보이지만 가르치는 방법은 달라야 합니다.</p>
+<h3>정규분포 — 68 · 95 · 99.7</h3>
+<p>키나 지능 검사 점수처럼 많은 요인이 조금씩 더해져 정해지는 특성은 가운데가 높고 양쪽이 대칭으로 낮아지는 <b>종 모양</b>을 그립니다. 이것이 <b>정규분포(normal distribution)</b>입니다. 정규분포에서는 평균 ±1SD 안에 약 <b>68%</b>, ±2SD 안에 약 <b>95%</b>, ±3SD 안에 약 <b>99.7%</b>가 들어갑니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 정규분포 — 평균 · 표준편차 · 68-95-99.7</b><a href="motion.html#s6">크게 보기 →</a></figcaption><div class="mo-embed"><iframe src="motion.html?embed&amp;only=6" loading="lazy" allowfullscreen title="정규분포 — 평균 · 표준편차 · 68-95-99.7 — 움직이는 그림"></iframe></div></figure>
+<p>지능 검사는 평균 100, 표준편차 15가 되도록 점수를 맞춥니다. 그래서 약 68%가 85~115, 약 95%가 70~130 사이에 있습니다(→ 9장).</p>
 
-        <text x="415" y="295" font-size="11" font-weight="bold" fill="#5b4b8a">소뇌</text>
-        <text x="415" y="308" font-size="9" fill="#6b6b6b">균형·운동</text>
-        <text x="190" y="295" font-size="11" font-weight="bold" fill="#5b4b8a">뇌간</text>
-        <text x="170" y="308" font-size="9" fill="#6b6b6b">생명 유지</text>
-      </svg>
-      <figcaption>뇌의 옆면 도식. 대뇌피질의 4엽과 소뇌·뇌간.</figcaption>
-    </figure>
+<h2 id="sec-6">6. 추론 통계 — 이 차이는 우연일까</h2>
+<p>실험 집단 평균이 72점, 통제 집단이 68점이라면 카페인 효과가 있는 걸까요? 표본은 누구를 뽑았느냐에 따라 우연히 들쭉날쭉합니다. 추론 통계(inferential statistics)는 <b>이 정도 차이가 우연만으로도 쉽게 생길 수 있는지</b>를 따집니다.</p>
+<div class="term"><span class="word">통계적 유의성 · p값 (p-value)</span>“효과가 전혀 없다”(귀무가설)고 가정했을 때 <b>지금만큼 또는 그보다 큰 차이가 우연히 나올 확률</b>이 p값입니다. 관례적으로 p &lt; .05이면 ‘우연이라 보기 어렵다 → 통계적으로 유의하다’고 합니다.</div>
+<p>차이가 우연이 아닐 가능성은 세 조건에서 커집니다. ① 표본이 크다 ② 점수가 고르게 모여 있다(SD가 작다) ③ 두 평균의 차이가 크다.</p>
+<h3>p값이 말해 주지 않는 것</h3>
+<ul>
+<li><strong>가설이 맞을 확률이 아닙니다.</strong> p = .03은 “가설이 97% 맞다”가 아니라 “효과가 없다면 이런 결과는 3% 정도로 드물다”입니다.</li>
+<li><strong>효과의 크기를 말해 주지 않습니다.</strong> 수만 명을 조사하면 아주 작은 차이도 유의하게 나옵니다. ‘유의하다’는 ‘중요하다’가 아닙니다.</li>
+<li><strong>.05는 관례일 뿐입니다.</strong> p = .049와 .051은 사실상 같은 증거인데 선 하나로 ‘있다 / 없다’를 가르면 왜곡이 생깁니다. 미국통계학회도 2016년 성명에서 p값 하나로 결론을 내리지 말라고 경고했습니다.</li>
+</ul>
+<div class="term"><span class="word">효과 크기 (effect size)</span>차이가 <b>얼마나 큰가</b>를 나타내는 값. 대표적인 코헨의 d는 두 평균의 차이를 표준편차 단위로 잽니다. 관례적으로 0.2는 작은, 0.5는 중간, 0.8은 큰 효과로 봅니다. 요즘 논문은 p값과 함께 효과 크기와 신뢰구간을 보고합니다.</div>
 
-    <ul>
-      <li><strong>전두엽</strong> — 계획, 판단, 성격, 수의적 운동. 성격이 변했다는 뇌손상 사례(<i>피니어스 게이지</i>)가 유명합니다.</li>
-      <li><strong>두정엽</strong> — 촉각·위치 감각의 통합. "지금 내 손이 어디에 있는지" 아는 감각.</li>
-      <li><strong>측두엽</strong> — 청각 처리, 언어 이해(베르니케 영역), 기억(해마 근처).</li>
-      <li><strong>후두엽</strong> — 오직 시각만 담당. 손상되면 눈이 멀쩡해도 "볼 수" 없습니다.</li>
-      <li><strong>소뇌</strong> — 운동 협응과 균형. 자전거 타기 같은 절차적 기억.</li>
-      <li><strong>뇌간</strong> — 호흡·심박 같은 생명 유지 기능. 여기가 망가지면 생명이 위험.</li>
-    </ul>
+<h2 id="sec-7">7. 재현성 위기와 사전 등록</h2>
+<p>2015년, 270명이 넘는 연구자가 심리학 학술지 세 곳에 실린 연구 100편을 같은 방법으로 다시 해 보았습니다(Open Science Collaboration). 원래 연구는 거의 모두 유의한 결과였지만, 다시 했을 때 유의한 결과가 나온 것은 <b>약 36%</b>였고 효과 크기도 평균 절반 정도로 줄었습니다. 이를 <b>재현성 위기(replication crisis)</b>라 부릅니다.</p>
+<h3>왜 이런 일이 생겼나</h3>
+<ul>
+<li><strong>출판 편향</strong> — 유의한 결과만 실리고 ‘효과 없음’ 결과는 서랍에 묻혔습니다.</li>
+<li><strong>p-해킹</strong> — 분석 방법 · 뺄 참가자 · 측정치를 이리저리 바꾸다 p &lt; .05가 나오는 조합만 보고하는 것. 사기가 아니어도 생길 수 있습니다.</li>
+<li><strong>작은 표본</strong> — 참가자가 적으면 우연히 큰 효과가 나왔다가, 다시 하면 사라지기 쉽습니다.</li>
+</ul>
+<h3>재현이 약하거나 실패한 유명 연구</h3>
+<ul>
+<li><strong>모차르트 효과</strong> — 1993년 대학생이 모차르트 소나타를 10분 들은 뒤 공간 추론 점수가 잠시(10~15분) 올랐다는 짧은 보고가 “아기에게 모차르트를 들려주면 똑똑해진다”로 부풀려졌습니다. 이후 종합 분석에서 효과는 매우 작거나 거의 없었고, 음악이 기분과 각성을 잠깐 올린 결과로 보는 해석이 유력합니다.</li>
+<li><strong>자아 고갈</strong> — ‘의지력은 쓰면 닳는 연료’라는 연구는 2016년 20여 개 실험실이 함께 재현했을 때 효과가 거의 0이었습니다.</li>
+<li><strong>파워 포즈</strong> — 2분 동안 당당한 자세를 취하면 호르몬이 바뀐다는 2010년 결과는 더 큰 표본에서 재현되지 않았습니다(‘힘이 난다고 느끼는’ 효과는 논쟁 중).</li>
+</ul>
+<h3>해결책 — 열린 과학</h3>
+<div class="term"><span class="word">사전 등록 (preregistration)</span>자료를 모으기 <b>전에</b> 가설 · 표본 크기 · 분석 방법을 공개 저장소에 등록하는 것. 결과를 보고 나서 분석을 바꿀 수 없으니 p-해킹을 막습니다. 결과와 상관없이 실어 주기로 미리 약속하는 <b>등록 보고서</b>, 자료 공개, 여러 실험실이 함께 하는 대규모 재현도 늘고 있습니다.</div>
+<div class="warn"><span class="label">오해</span>“재현 실패 = 원래 연구자가 거짓말했다”가 아닙니다. 대부분은 작은 표본과 유연한 분석이 만든 <b>우연한 거짓 양성</b>입니다. 재현성 위기는 심리학이 스스로 잘못을 찾아 고치는 과정이기도 합니다.</div>
 
-    <div class="tip">
-      <span class="label">암기 팁</span>
-      <b>전두 = 프론트(front), 앞쪽</b> → 리더처럼 계획을 세운다.<br>
-      <b>후두 = 뒤쪽(back)</b> → 눈에서 온 시각 정보가 뒤통수까지 가서 처리됨.<br>
-      <b>측두 = 옆(temple, 관자놀이)</b> → 귀 근처 → 청각.
-    </div>
+<h2 id="sec-8">8. 연구 윤리 — 사람과 동물을 지키는 규칙</h2>
+<p>과거에는 지금 기준으로 용납할 수 없는 연구가 있었습니다. 미국의 터스키기 매독 연구(1932~1972)는 흑인 남성 환자들에게 치료제가 나온 뒤에도 치료하지 않고 병의 경과를 관찰했습니다. 이런 일을 막으려고 원칙이 생겼습니다.</p>
+<ul>
+<li><strong>사전 동의(informed consent)</strong> — 무엇을 하는지, 위험이 무엇인지 듣고 스스로 참여를 결정합니다. 언제든 그만둘 수 있습니다.</li>
+<li><strong>해를 최소화</strong> — 신체적 · 정신적 해를 줄이고, 얻을 것이 위험보다 커야 합니다.</li>
+<li><strong>비밀 보장</strong> — 개인 정보는 익명으로 처리합니다.</li>
+<li><strong>사후 설명(debriefing)</strong> — 연구가 끝나면 진짜 목적을 알려 줍니다. 속임(deception)을 썼다면 반드시 설명하고 오해를 풉니다.</li>
+</ul>
+<div class="term"><span class="word">IRB (institutional review board, 기관생명윤리위원회)</span>연구를 시작하기 전에 계획서가 위 원칙을 지키는지 심사하는 위원회. 오늘날 대학과 병원에서 사람을 대상으로 하는 연구는 IRB 승인을 받아야 합니다.</div>
+<p>밀그램의 복종 실험(1963)과 짐바르도의 스탠퍼드 감옥 실험(1971)은 참가자에게 큰 스트레스를 주어 윤리 논쟁을 불렀고, 감옥 실험은 방법에도 비판이 많습니다(→ 14장). 지금의 규정으로는 같은 방식으로 다시 하기 어렵습니다.</p>
+<h3>동물 연구</h3>
+<p>신경과학 · 학습 연구의 일부는 쥐 · 생쥐 같은 동물로 이루어집니다. 사람에게 할 수 없는 조작(뇌 특정 부위 손상, 새 약물 시험)이 가능하고, 그 결과가 치료제와 재활 기술로 이어졌습니다. 반대쪽에서는 동물의 고통을 사람의 이익으로 정당화할 수 있느냐고 묻습니다. 오늘날에는 동물실험윤리위원회의 심사를 받고 <b>3R 원칙</b> — 대체(Replacement, 가능하면 동물을 쓰지 않는다) · 감소(Reduction, 수를 줄인다) · 개선(Refinement, 고통을 줄인다) — 을 따르는 것이 표준입니다.</p>
 
-    <h3>2.3 뉴런 — 신경계의 기본 단위</h3>
-    <p>뉴런은 신경계를 이루는 세포입니다. 한 사람의 뇌에는 약 <strong>860억 개</strong>의 뉴런이 있고, 각 뉴런은 수천 개의 다른 뉴런과 연결됩니다.</p>
-
-    <figure class="figure">
-      <svg viewBox="0 0 620 220" xmlns="http://www.w3.org/2000/svg">
-        <g stroke="#5b4b8a" stroke-width="2" fill="none">
-          <path d="M 95 100 Q 60 50 25 30"/>
-          <path d="M 95 100 Q 55 60 20 55"/>
-          <path d="M 95 100 Q 50 85 15 85"/>
-          <path d="M 95 100 Q 55 115 20 115"/>
-          <path d="M 95 100 Q 55 140 20 150"/>
-          <path d="M 95 100 Q 60 150 30 170"/>
-          <path d="M 80 85 Q 50 45 30 20"/>
-          <path d="M 80 115 Q 45 130 25 160"/>
-        </g>
-        <circle cx="115" cy="100" r="28" fill="#ede9f5" stroke="#5b4b8a" stroke-width="2.5"/>
-        <circle cx="115" cy="100" r="10" fill="#5b4b8a"/>
-        <rect x="143" y="92" width="287" height="16" fill="#ede9f5" stroke="#5b4b8a" stroke-width="2"/>
-        <ellipse cx="185" cy="100" rx="25" ry="16" fill="#fff0cc" stroke="#d97757" stroke-width="2"/>
-        <ellipse cx="245" cy="100" rx="25" ry="16" fill="#fff0cc" stroke="#d97757" stroke-width="2"/>
-        <ellipse cx="305" cy="100" rx="25" ry="16" fill="#fff0cc" stroke="#d97757" stroke-width="2"/>
-        <ellipse cx="365" cy="100" rx="25" ry="16" fill="#fff0cc" stroke="#d97757" stroke-width="2"/>
-        <g stroke="#5b4b8a" stroke-width="2" fill="#ede9f5">
-          <line x1="430" y1="100" x2="470" y2="75"/>
-          <circle cx="475" cy="72" r="7"/>
-          <line x1="430" y1="100" x2="490" y2="100"/>
-          <circle cx="497" cy="100" r="7"/>
-          <line x1="430" y1="100" x2="470" y2="125"/>
-          <circle cx="475" cy="128" r="7"/>
-        </g>
-        <text x="30" y="195" font-size="12" font-weight="bold" fill="#5b4b8a">① 수상돌기</text>
-        <text x="30" y="210" font-size="9" fill="#6b6b6b">신호 수신</text>
-        <text x="105" y="165" font-size="12" font-weight="bold" fill="#5b4b8a">② 세포체</text>
-        <text x="280" y="165" text-anchor="middle" font-size="12" font-weight="bold" fill="#5b4b8a">③ 축삭 (미엘린 피복)</text>
-        <text x="280" y="178" text-anchor="middle" font-size="9" fill="#6b6b6b">신호 전달, 피복이 속도를 높임</text>
-        <text x="465" y="165" font-size="12" font-weight="bold" fill="#5b4b8a">④ 축삭종말</text>
-        <text x="465" y="178" font-size="9" fill="#6b6b6b">다음 뉴런에 신호 전달</text>
-        <path d="M 150 40 L 420 40" stroke="#d97757" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#neurArr)"/>
-        <text x="285" y="30" text-anchor="middle" font-size="11" font-weight="bold" fill="#d97757">신호는 한 방향으로</text>
-        <defs>
-          <marker id="neurArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-            <path d="M 0 0 L 10 5 L 0 10 z" fill="#d97757"/>
-          </marker>
-        </defs>
-      </svg>
-      <figcaption>뉴런의 구조 — 수상돌기(수신) → 세포체 → 축삭(전달) → 축삭종말(출력)</figcaption>
-    </figure>
-
-    <p>뉴런 <b>내부</b>에서는 신호가 <strong>전기적</strong>으로 이동하고, 뉴런 <b>사이</b>(시냅스)에서는 <strong>화학 물질</strong>(신경전달물질)이 건너갑니다. 이 화학 물질이 다음 뉴런의 수상돌기에 붙어 다시 전기 신호를 일으키죠.</p>
-
-    <div class="example">
-      <span class="label">비유</span>
-      뉴런을 <b>릴레이 주자</b>라고 생각해 보세요. 한 주자가 트랙(축삭)을 달려 바통(신경전달물질)을 다음 주자에게 건넵니다. 미엘린 피복은 스케이트 같아서 달리기 속도를 엄청 빠르게 만들어 줍니다.
-    </div>
-
-    <h3>2.4 주요 신경전달물질</h3>
-    <table class="compare">
-      <tr><th>이름</th><th>주요 역할</th><th>관련 문제</th></tr>
-      <tr><td><b>도파민</b></td><td>보상·쾌감·운동</td><td>부족 → 파킨슨병 / 과잉 → 조현병 양성증상</td></tr>
-      <tr><td><b>세로토닌</b></td><td>기분·수면·식욕</td><td>부족 → 우울증 (SSRI로 치료)</td></tr>
-      <tr><td><b>아세틸콜린</b></td><td>근육 수축·기억</td><td>부족 → 알츠하이머</td></tr>
-      <tr><td><b>GABA</b></td><td>억제성 (진정)</td><td>부족 → 불안장애, 발작</td></tr>
-      <tr><td><b>글루타메이트</b></td><td>흥분성 (학습)</td><td>과잉 → 편두통, 발작</td></tr>
-      <tr><td><b>노르에피네프린</b></td><td>각성·경계</td><td>스트레스 반응에 관여</td></tr>
-      <tr><td><b>엔도르핀</b></td><td>통증 완화·쾌감</td><td>운동 후 "러너스 하이"</td></tr>
-    </table>
+</div>
+</div>
+    <h2 class="qz-h">✅ 확인 문제</h2>
+    <p class="qz-lead">보기를 누르면 바로 채점하고 해설이 열립니다. 틀린 문제는 ‘내가 왜 그렇게 생각했나’를 한 줄로 적어 보세요.</p>
+<div class="quiz-item" data-quiz>
+  <div class="q">Q1. 한 연구자가 ‘공격성’을 ‘실험 뒤 상대의 음식에 넣은 매운 소스의 양(g)’으로 재기로 했다. 이것은 무엇인가?</div>
+  <div class="qz-opts"><button type="button">무선 배정</button><button type="button">이중맹검</button><button type="button" data-ok="1">조작적 정의</button><button type="button">사후 설명</button></div>
+  <div class="qz-why" hidden>추상적인 개념(공격성)을 잴 수 있는 구체적 절차로 바꾼 것이 조작적 정의입니다.</div>
+</div>
+<div class="quiz-item" data-quiz>
+  <div class="q">Q2. 아이스크림 판매량과 물놀이 사고 수 사이에 정적 상관이 있다. 가장 알맞은 해석은?</div>
+  <div class="qz-opts"><button type="button" data-ok="1">기온 같은 제3의 변인이 둘 다 높였을 수 있다</button><button type="button">아이스크림이 물놀이 사고를 일으킨다</button><button type="button">사고가 늘면 아이스크림이 더 팔린다</button><button type="button">상관이 강하므로 인과도 확인되었다</button></div>
+  <div class="qz-why" hidden>상관만으로는 원인을 말할 수 없습니다. 더운 날씨가 두 변인을 함께 움직였을 가능성이 큽니다.</div>
+</div>
+<div class="quiz-item" data-quiz>
+  <div class="q">Q3. 다음 상관계수 가운데 두 변인의 관계가 가장 강한 것은?</div>
+  <div class="qz-opts"><button type="button">+.30</button><button type="button">+.50</button><button type="button">0.00</button><button type="button" data-ok="1">−.85</button></div>
+  <div class="qz-why" hidden>강도는 0에서 얼마나 먼가로 봅니다. 부호(−)는 방향일 뿐이라 −.85가 가장 강합니다.</div>
+</div>
+<div class="quiz-item" data-quiz>
+  <div class="q">Q4. 새 공부 앱의 효과를 보려고, 쓰고 싶다고 손 든 학생들만 앱을 쓰게 하고 나머지와 성적을 비교했더니 앱 집단이 더 높았다. 가장 큰 문제는?</div>
+  <div class="qz-opts"><button type="button">종속변인을 재지 않았다</button><button type="button" data-ok="1">집단을 무선 배정하지 않아 의욕 같은 원래 차이가 섞였다</button><button type="button">표본이 너무 컸다</button><button type="button">위약을 주었다</button></div>
+  <div class="qz-why" hidden>스스로 고르게 하면 의욕이 높은 학생이 한쪽에 몰립니다(혼입 변인). 무선 배정을 해야 원인을 말할 수 있습니다.</div>
+</div>
+<div class="quiz-item" data-quiz>
+  <div class="q">Q5. 실험 결과 p = .03이 나왔다. 올바른 해석은?</div>
+  <div class="qz-opts"><button type="button">가설이 맞을 확률이 97%다</button><button type="button">효과의 크기가 크다</button><button type="button" data-ok="1">효과가 없다고 가정하면 이만한 차이가 우연히 나올 확률이 약 3%다</button><button type="button">다시 하면 97% 확률로 같은 결과가 나온다</button></div>
+  <div class="qz-why" hidden>p값은 ‘효과가 없다’는 가정 아래 이런 결과가 나올 확률입니다. 가설이 맞을 확률도, 효과의 크기도 아닙니다.</div>
+</div>
+<div class="quiz-item" data-quiz>
+  <div class="q">Q6. 한 동네의 가구 소득을 조사했더니 소수의 매우 부유한 가구 때문에 분포가 오른쪽으로 길게 늘어졌다. 이 동네의 ‘보통 가구’를 가장 잘 나타내는 값은?</div>
+  <div class="qz-opts"><button type="button">평균</button><button type="button" data-ok="1">중앙값</button><button type="button">범위</button><button type="button">최댓값</button></div>
+  <div class="qz-why" hidden>꼬리가 긴 편포에서는 평균이 극단값 쪽으로 끌려갑니다. 한가운데 값인 중앙값이 더 대표적입니다.</div>
+</div>
+    <div class="say"><span class="label">🗣️ 말로 설명해 보기</span>“상관은 인과가 아니다”를 제3의 변인 예 하나로 설명하고, 같은 질문을 무선 배정이 들어간 실험으로 바꾸면 어떻게 설계할지 1분 안에 말해 보세요.<br><small>막히는 곳이 생기면 그 절만 다시 보면 됩니다.</small></div>
   </section>
-
-  <div class="page-nav-bottom">
-    <a href="ch01.html">← 이전</a>
-    <div class="spacer"></div>
-    <a href="ch03.html">다음 →</a>
-  </div>
-
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
-<div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
-</div>
-
-<div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
-  <h3>🎯 한마디로 하면?</h3>
-  <p>뇌와 신경계는 우리 몸의 <b>중앙 컨트롤타워</b>예요! 🗼 생각·감정·움직임까지 전부 여기서 시작돼요. 놀랍게도 우리 뇌에는 신경세포가 약 <b>860억 개</b>나 있답니다. 😮</p>
-
-  <h3>🤔 이게 왜 재밌냐면</h3>
-  <p>신경계는 지금 이 순간에도 쉬지 않고 일하고 있어요.</p>
-  <ul>
-    <li>🔥 뜨거운 컵을 만지면 <b>0.1초</b> 만에 손을 떼죠? 이건 척수가 번개처럼 처리해요.</li>
-    <li>🚲 자전거는 한 번 배우면 평생 안 잊어버려요. 소뇌가 몸으로 기억하거든요.</li>
-    <li>😰 시험 전에 손에 땀이 나는 건 교감신경이 "긴장 모드!"를 켠 거예요.</li>
-  </ul>
-
-  <div class="info-card">
-    <h4>🌱 이 단어만 알면 돼!</h4>
-    <ul>
-      <li><strong>뉴런(Neuron)</strong>: 정보를 전달하는 신경세포</li>
-      <li><strong>시냅스(Synapse)</strong>: 뉴런과 뉴런이 만나는 틈</li>
-      <li><strong>신경전달물질(Neurotransmitter)</strong>: 그 틈을 건너 메시지를 전하는 화학물질</li>
-      <li><strong>중추신경계(CNS)</strong>: 뇌와 척수 (사령부)</li>
-      <li><strong>말초신경계(PNS)</strong>: 온몸에 뻗은 신경망 (전선)</li>
-    </ul>
-  </div>
-
-  <h3>📖 쉽게 풀어볼게!</h3>
-  <p>뉴런을 <b>이어달리기 선수</b>라고 생각해 봐요! 🏃‍♂️ 한 선수가 트랙(축삭)을 달려서 다음 선수에게 바통(신경전달물질)을 건네요. 이렇게 신호가 뉴런에서 뉴런으로 계속 이어지는 거예요. 그것도 <b>1000분의 1초</b> 단위로요! ⚡</p>
-  <p>그리고 뇌는 구역마다 하는 일이 달라요. 뒤통수(후두엽)는 <b>보는 일</b> 👀, 옆쪽(측두엽)은 <b>듣고 말하기</b> 👂, 위쪽(두정엽)은 <b>감각과 공간</b>, 앞쪽(전두엽)은 <b>계획과 결정</b>을 맡아요. 화났을 때 심호흡하면 진정되는 이유는 부교감신경이 "쉬어가자~" 하고 켜지기 때문이에요. 😌</p>
-
-  <div class="study-tip">
-    <strong>💡 이렇게 해봐:</strong> 뇌 부위 이름이 안 외워지면 자기 머리를 손가락으로 콕콕 짚어 봐요. 몸으로 움직이면서 외우면 훨씬 오래 남아요!
-  </div>
-
-  <h3>✅ 오늘의 정리</h3>
-  <ul>
-    <li>뇌는 약 860억 개 뉴런으로 이루어진 정보 공장! 🧠</li>
-    <li>뉴런은 시냅스에서 화학물질로 신호를 넘겨요.</li>
-    <li>중추신경계와 말초신경계가 팀워크로 일해요.</li>
-    <li>뇌는 구역마다 맡은 일이 달라요.</li>
-    <li>자율신경계는 내가 신경 안 써도 알아서 몸을 조절해요.</li>
-  </ul>
-</div>
-
-<div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
-<h3>이론 깊이</h3>
-  <p>신경전달은 활동전위(action potential)라는 전기 신호로 시작됩니다. 뉴런의 막은 평소 -70mV의 안정 전위를 유지하다가 자극이 임계값을 넘으면 나트륨 채널이 열려 +30mV까지 탈분극하고, 다시 칼륨 채널을 통해 재분극합니다. 이 신호가 축삭 종말에 도달하면 시냅스 소포에서 신경전달물질이 방출되어 다음 뉴런의 수용체에 결합합니다. 글루타메이트는 흥분성, GABA는 억제성으로 작동하며, 도파민은 보상과 운동, 세로토닌은 기분과 수면, 노르에피네프린은 각성, 아세틸콜린은 학습과 근육 수축에 관여합니다. 또한 뇌는 가소성(neuroplasticity)을 갖고 있어 경험에 따라 시냅스 연결이 강화되거나 약화됩니다(LTP, LTD). 헤브의 원리 "함께 발화하는 뉴런은 함께 연결된다"는 학습의 신경학적 기반이며, 성인이 된 뒤에도 해마의 치아이랑(dentate gyrus)에서 새로운 뉴런이 생성되는 성체 신경발생(adult neurogenesis)이 확인되었습니다. 자율신경계는 교감(투쟁-도피)과 부교감(휴식-소화)의 균형으로 항상성을 유지하며, 시상하부-뇌하수체-부신축(HPA axis)은 스트레스 반응의 핵심 회로입니다.</p>
-
-  <h3>고전 실험과 사례</h3>
-  <div class="info-card">
-    <h4>🧠 실험 1 — 펜필드의 운동·감각 호문쿨루스</h4>
-    <p>신경외과의 펜필드는 깨어 있는 환자의 뇌 표면에 미세 전류를 흘리며 어느 부위가 어떤 신체 부위와 연결되는지 지도화했습니다. 그 결과 손과 입술처럼 정밀한 부위는 뇌 영역을 크게 차지하고, 등처럼 둔감한 곳은 작게 차지하는 '왜곡된 인간상' 호문쿨루스가 그려졌습니다.</p>
-  </div>
-  <div class="info-card">
-    <h4>🧠 실험 2 — H.M. 환자(헨리 몰레이슨)</h4>
-    <p>간질 치료를 위해 양측 해마를 절제한 H.M.은 새로운 일화 기억을 형성하지 못했지만, 운동 기술 학습은 가능했습니다. 이 사례로 선언적 기억과 절차 기억이 서로 다른 신경 경로를 사용한다는 사실이 밝혀졌고, 인지신경과학의 토대가 마련되었습니다.</p>
-  </div>
-
-  <h3>임상/실생활 응용</h3>
-  <p>임상 현장에서 SSRI 항우울제는 세로토닌 재흡수를 차단해 시냅스 농도를 높이고, 파킨슨병에는 도파민 전구체 L-도파가 처방됩니다. 교육 현장에서는 수면 부족이 해마의 기억 응고화를 방해한다는 연구를 토대로 학습 시간 배분을 권하고, 운동선수에게는 멘탈 이미지 트레이닝이 운동 피질을 실제로 활성화한다는 점을 응용합니다.</p>
-
-  <div class="warning-box">
-    <strong>⚠️ 자주 하는 오해:</strong> "우리는 뇌의 10%만 쓴다"는 통념은 근거가 없습니다. fMRI 연구는 하루 동안 거의 모든 영역이 시점만 다를 뿐 활성화됨을 보여 줍니다.
-  </div>
-
-<h3>전문가 레벨</h3>
-  <p>현대 신경과학은 단일 뉴런 수준에서 거시적 회로 수준까지 다층적으로 분석합니다. 단일 뉴런 기록(patch clamp), 광유전학(optogenetics)으로 특정 신경회로의 기능을 인과적으로 조작할 수 있게 되었고, 코넥토믹스(connectomics)는 초파리·생쥐·인간 뇌의 시냅스 단위 지도를 그려 내고 있습니다. 예측부호화(predictive coding) 이론은 뇌가 외부 입력을 수동적으로 처리하는 것이 아니라, 내적 모형이 끊임없이 예측을 생성하고 오차 신호만을 상위 영역으로 전달한다고 봅니다. 자유에너지 원리(Friston)는 이를 일반화해 모든 생체 시스템이 변분 자유에너지를 최소화한다고 주장합니다. 한편 신경면역학은 미세아교세포(microglia)와 사이토카인이 시냅스 가지치기와 우울증 발병에 관여함을 밝혔고, 장-뇌 축(gut-brain axis) 연구는 장내 미생물이 미주신경과 면역 경로를 통해 정서·행동에 영향을 준다는 증거를 축적하고 있습니다.</p>
-
-  <h3>측정과 통계</h3>
-  <p>fMRI는 BOLD 신호로 간접적으로 신경 활동을 추정하며, 시간 분해능이 낮은 대신 공간 분해능이 높습니다. EEG/MEG는 반대로 시간 분해능이 뛰어나 ERP 분석에 적합합니다. 통계적으로는 다중비교 보정(FWE, FDR), 클러스터 기반 추론, 다변량 패턴 분석(MVPA), 그리고 최근에는 NPC(non-parametric combination)와 베이지안 계층 모형이 표준 도구로 자리 잡았습니다.</p>
-
-  <h3>최신 연구</h3>
-  <p>첫째, 뇌-기계 인터페이스(BMI): Neuralink, BrainGate 등이 사지마비 환자가 생각만으로 커서나 로봇팔을 제어하도록 합니다. 둘째, 사이키델릭 르네상스: 실로시빈, 케타민이 우울증·PTSD에 빠른 효과를 보이며 신경가소성을 촉진한다는 결과가 축적되고 있습니다. 셋째, 디지털 뇌 트윈: 개인의 fMRI·유전·행동 데이터로 뇌 모델을 시뮬레이션해 약물 반응을 예측하려는 시도가 진행 중입니다.</p>
-
-  <h3>관련 분야</h3>
-  <ul>
-    <li><strong>분자신경생물학</strong>: 시냅스 단백질과 유전자 조절</li>
-    <li><strong>계산신경과학</strong>: 신경회로의 수학적 모형화</li>
-    <li><strong>임상신경심리학</strong>: 뇌손상 환자의 인지 평가</li>
-  </ul>
-
-  <h3>추가 자료</h3>
-  <ul>
-    <li>책: 『Principles of Neural Science』(Kandel et al.)</li>
-    <li>책: 『The Brain that Changes Itself』(Doidge)</li>
-    <li>저널: Neuron, Nature Neuroscience</li>
-  </ul>
-
-  <div class="success-box">
-    <strong>🎓 사고 실험:</strong> 한 사람의 뇌를 뉴런 단위까지 완벽히 시뮬레이션한 디지털 복제본이 있다면, 그것은 '의식'을 가진 같은 사람일까요? 이 질문은 의식의 어려운 문제(hard problem)와 인격 동일성 논쟁을 자극합니다.
-  </div>
-</div>
-
-  <footer>© Psychology from Zero · 심리학 입문 학습 사이트</footer>
-
-<h2>🕹️ 직접 해보기 — 신경전달물질 상황 판단</h2>
-<p>각 신경전달물질을 그 주요 역할과 연결해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#d97757","prompt":"신경전달물질과 주요 역할을 짝지으세요","pairs":[{"term":"도파민","def":"보상·쾌감·운동"},{"term":"세로토닌","def":"기분·수면·식욕"},{"term":"아세틸콜린","def":"근육 수축·기억"},{"term":"GABA","def":"억제성(진정)"},{"term":"엔도르핀","def":"통증 완화·쾌감"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
-<div id="nm-quiz-host"></div>
-<script>window.NANAMATE_QUIZ={"color":"#d97757","questions":[{"q":"시각을 담당하는 뇌 영역은?","choices":["전두엽","후두엽","측두엽","두정엽"],"answer":1},{"q":"뇌의 뉴런 개수는 약?","choices":["860억 개","100개","1만 개","5억 개"],"answer":0},{"q":"부족하면 우울증과 관련된 물질은?","choices":["도파민","GABA","세로토닌","글루타메이트"],"answer":2},{"q":"중추신경계(CNS)를 이루는 것은?","choices":["근육과 뼈","심장과 폐","피부와 혈관","뇌와 척수"],"answer":3},{"q":"긴장·싸우기 반응을 맡는 신경은?","choices":["교감신경","부교감신경","체성신경","감각신경"],"answer":0}]};</script>
+  <div class="page-nav-bottom"><a href="ch01.html">← 1. 심리학이란?</a><span class="spacer"></span><a href="ch03.html">3. 뇌와 신경계 →</a></div>
 </main>
-
 <script src="js/main.js"></script>
 </body>
 </html>

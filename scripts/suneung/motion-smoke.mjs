@@ -86,7 +86,7 @@ export function checkMotion(file, { overlap = false } = {}) {
 
   const problems = [];
   const say = (i, msg) => problems.push(`#${i} ${S[i]?.title ?? "?"} — ${msg}`);
-  const chDir = path.join(path.dirname(file), "chapters");
+  const chDir0 = path.join(path.dirname(file), "chapters"), chDir = fs.existsSync(chDir0) ? chDir0 : path.dirname(file);   // 심리학은 장이 같은 폴더
   S.forEach((s, i) => {
     for (const k of ["title", "sub", "ch"]) if (typeof s[k] !== "string" || !s[k]) say(i, `${k} 없음`);
     if (!Array.isArray(s.fx) || !s.fx.length) say(i, "fx 없음");

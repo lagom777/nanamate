@@ -42,6 +42,13 @@ export const MOTION = {
     footer: "2022 개정 교육과정 통합사회1·2 범위 기준 · 그림 속 사례·수치는 개념 설명용 예시",
     units: [u("Ⅰ", "관점과 행복", "#F4B544"), u("Ⅱ", "환경·문화·공간", "#7BE07F"), u("Ⅲ", "인권과 정의", "#FF7A8A"), u("Ⅳ", "시장과 세계", "#4FD1E8"), u("Ⅴ", "미래와 지속가능한 삶", "#B69CFF")],
   },
+  // 심리학 기초(수능 과목 아님): 장면은 scripts/psy/ 에 있고, 장 노트는 scripts/psy/build-psy.mjs 가 같은 폴더(aboutPsy/chNN.html)에 만든다.
+  psy: {
+    folder: "aboutPsy", name: "심리학", back: "← 심리학 기초", noPractice: true, sort: true, intro: "#B69CFF",
+    scenes: ["../psy/psy-scenes.js", "../psy/psy-scenes-1.js", "../psy/psy-scenes-2.js", "../psy/psy-scenes-3.js", "../psy/psy-scenes-4.js", "../psy/psy-scenes-5.js"],
+    footer: "심리학 개론 범위 · 그림 속 수치와 사례는 개념 설명용 예시",
+    units: [u("Ⅰ", "심리학의 기초", "#B69CFF"), u("Ⅱ", "마음의 작동", "#4FD1E8"), u("Ⅲ", "사람과 개인차", "#7BE07F"), u("Ⅳ", "사회 속의 나", "#F4B544"), u("Ⅴ", "마음의 건강", "#FF7A8A")],
+  },
 };
 
 const PHYSICS = path.join(LEARN, "aboutSuneungPhysics1/motion.html");
@@ -102,7 +109,8 @@ export function renderMotion(key, files) {   // files: 장면 파일을 따로 �
   };
   head = rep(head, "<title>물리학Ⅰ 모션 노트</title>", `<title>${cfg.name} 모션 노트</title>`);
   head = rep(head, "물리학Ⅰ <span>모션 노트</span>", `${cfg.name} <span>모션 노트</span>`);
-  head = rep(head, "← 수능 물리학Ⅰ 노트", `← 수능 ${cfg.name} 노트`);
+  head = rep(head, "← 수능 물리학Ⅰ 노트", cfg.back || `← 수능 ${cfg.name} 노트`);
+  if (cfg.noPractice) head = rep(head, ` · <a class="back" href="practice.html">📝 기출 풀어보기</a>`, "");
   const reN = (s, re, b) => { if (!re.test(s)) throw new Error("missing: " + re); return s.replace(re, b); };
   head = reN(head, /\d+개 핵심 개념을/, `${n}개 핵심 개념을`);
   head = reN(head, /01 \/ \d+/, `01 / ${n + 1}`);

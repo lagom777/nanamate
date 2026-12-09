@@ -29,7 +29,7 @@
     {"n": "백엔드", "e": "Backend Development", "d": "서버, API, 인증, 마이크로서비스, DevOps", "u": "aboutBackend/index.html", "c": "IT", "a": "#22c55e"},
     {"n": "데이터베이스", "e": "Database Systems", "d": "SQL, 정규화, NoSQL, 분산DB, 설계 패턴", "u": "aboutDatabase/index.html", "c": "IT", "a": "#0d6efd"},
     {"n": "정보보안", "e": "Information Security", "d": "암호학, 네트워크 보안, 웹 취약점, 침투테스트", "u": "aboutSecurity/index.html", "c": "IT", "a": "#475569"},
-    {"n": "심리학", "e": "Psychology", "d": "뇌·지각·학습·기억·발달·성격·사회·정서", "u": "aboutPsy/index.html", "c": "인문", "a": "#a855f7"},
+    {"n": "심리학", "e": "Psychology", "d": "기초부터 20장: 연구 방법·뇌·지각·의식·학습·기억·사고·지능·정서·발달·성격·검사·사회·관계·스트레스·이상심리·치료·습관·긍정심리", "u": "aboutPsy/index.html", "c": "인문", "a": "#a855f7"},
     {"n": "철학", "e": "Philosophy", "d": "고대 그리스~현대 철학, 사상의 계보", "u": "aboutPhilosophy/index.html", "c": "인문", "a": "#d4a047"},
     {"n": "작문", "e": "Writing", "d": "문장 기초~에세이·스토리텔링·자기소개서·AI 작문", "u": "aboutWriting/index.html", "c": "인문", "a": "#ec6f9c"},
     {"n": "역사", "e": "World History", "d": "고대 문명~현대, 한국사 포함", "u": "aboutHistory/index.html", "c": "인문", "a": "#b45309"},
