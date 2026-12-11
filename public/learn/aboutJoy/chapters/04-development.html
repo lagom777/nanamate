@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -40,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>발달 단계마다 우세한 기쁨 회로가 달라진다. 영아기는 사회적 유대, 학령기는 자기 효능감, 청소년기는 또래 인정으로 기쁨의 무게중심이 이동한다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>😀 한 줄로 이해하기</h3><p>기쁨은 나이에 따라 모양을 바꿔 가며 쑥쑥 자라는 능력이에요. 🌱</p>
   <h3>🤔 왜 중요한가?</h3><p>어릴 때 나를 기쁘게 했던 게 뭐였는지 떠올려 보면, 지금 내게 뭐가 부족한지 힌트를 얻을 수 있어요. 💡 또 동생이나 친구를 도와줄 때 "이 나이엔 이런 기쁨이 필요하구나"를 알면 훨씬 잘 도와줄 수 있죠. 그리고 "어릴 땐 그렇게 재밌던 게 왜 지금은 시시할까?" 하는 궁금증도 풀려요. 우리는 자라면서 기쁨의 종류도 계속 업데이트해야 하거든요! 🔄</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말</h4><ul><li><strong>사회적 미소(Social smile)</strong>: 태어난 지 2개월부터 나오는 방긋 미소예요. 👶</li><li><strong>자기 효능감</strong>: "나도 할 수 있어!"라는 믿음에서 오는 기쁨이에요. 💪</li><li><strong>숙달 동기</strong>: 어려운 걸 해냈다는 것 자체가 주는 보상이에요. 🧗</li><li><strong>또래 기쁨</strong>: 청소년 때 확 커지는 '친구랑 노는 즐거움'이에요. 👯</li><li><strong>정서 조절</strong>: 기쁨을 느끼고 키우고 다스리는 마음 기술이에요.</li></ul></div>
@@ -58,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Bandura의 자기 효능감 이론은 "내가 영향력을 미칠 수 있다"는 믿음 자체가 기쁨의 원천이라고 본다. White의 effectance motivation은 인간에게 환경을 통제하려는 본능적 동기가 있고, 작은 통제 성공이 곧 보상이 된다고 설명한다. 4세 이후 아이들은 단순히 받는 기쁨에서 만드는 기쁨으로 이동한다. 청소년기엔 ventral striatum의 도파민 반응성이 일생 중 가장 높아져 또래 인정·새로움 추구·위험 감수가 큰 보상이 된다. 정서 조절 능력은 prefrontal cortex의 발달과 함께 점진적으로 정교해지며, 25세 전후까지 미완의 상태로 자란다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 청소년기 보상 비대칭</h4><p>NAc(보상)는 청소년기에 일찍 성숙하지만 PFC(억제)는 20대 중반까지 발달이 늦다. 이 비대칭이 청소년의 충동성·또래 동조·새로움 추구를 설명한다.</p></div>
   <h3>대표 예제</h3>
@@ -75,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 기쁨 발달 순서</h2>
-<p>나이에 따라 기쁨이 등장하는 순서대로 배열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#fde047","prompt":"발달 단계에 따른 기쁨의 등장 순서를 맞춰라","steps":["social smile(2개월)","까꿍놀이 예측 기쁨(6개월)","성취·숙달 기쁨(4세~)","또래 기쁨(청소년기)"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#fde047","questions":[{"q":"6개월 까꿍놀이에서 자라는 기쁨은?","choices":["예측 기쁨","또래 기쁨","성취 기쁨","의미 기쁨"],"answer":0},{"q":"청소년기에 폭발적으로 커지는 기쁨은?","choices":["성취 기쁨","또래 기쁨","감각 기쁨","애착 기쁨"],"answer":1},{"q":"'내가 할 수 있다'에서 오는 기쁨은?","choices":["옥시토신","또래 인정","savoring","자기 효능감"],"answer":3},{"q":"청소년기에 발달이 가장 늦은 뇌 영역은?","choices":["NAc","편도체","PFC(억제)","해마"],"answer":2},{"q":"자기 효능감 이론을 제안한 학자는?","choices":["Stern","Bandura","Ekman","White"],"answer":1}]};</script>
 </main></div>

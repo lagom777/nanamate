@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -58,14 +59,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="05-grammar.html" style="text-decoration:none;">← 5. 문법</a><a href="07-reading-advanced.html" style="text-decoration:none;">7. 독해 심화 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>독해도 240점으로 듣기와 같은 비중이에요. 글을 빨리, 정확히 읽는 훈련이 점수로 바로 와요. 📖</p>
@@ -79,19 +80,15 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>속도와 정확도</h3>
   <p>매일 지문 2개: ① 제한 시간 풀이 ② 무제한 정밀 분석. 오답은 "왜 정답이 더 나은지" 한 줄 기록. 주 1회 독해만 35문항 타이밍. 어휘가 막히면 morpheme(접두·접미)으로 추측 후 표시.</p>
 
 <h3>지문 소재별 특성</h3>
   <p>학술 지문은 정의·분류·인과가 뼈대, 사회·시사 지문은 주장-근거 구조, 과학 지문은 실험-결과-의의 순서로 읽으면 요지가 빨리 잡힙니다. 소재별로 읽는 목적(무엇을 증명/주장하려는 글인가)을 먼저 정하면 세부 정보가 주제에 매달려 정리됩니다.</p>
 </div>
-<h2>🕹️ 직접 해보기</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "sequence", "color": "#7c3aed", "prompt": "독해 풀이 순서를 맞추세요", "steps": ["문항 유형 확인", "주제·연결어 파악", "근거 문장 찾기", "선택지 소거", "표시 후 재검토"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "독해 영역 만점은?", "choices": ["60", "100", "200", "240"], "answer": 3}, {"q": "독해 문항 수는?", "choices": ["30", "35", "40", "45"], "answer": 1}, {"q": "2026 통합 시간 65분에서 독해에 남기길 권하는 대략 시간은?", "choices": ["10분", "20분", "40~45분", "60분"], "answer": 2}, {"q": "세부 정보 문제의 기본 풀이는?", "choices": ["제목만 읽기", "지문 전체 암기", "키워드 스캔으로 근거 찾기", "보기 한글 번역"], "answer": 2}, {"q": "추론 문제에서 피할 것은?", "choices": ["문장이 말한 범위 안의 답", "근거 문장 확인", "지문에 없는 말 지어내기", "연결어 확인"], "answer": 2}]};</script>
 </main>

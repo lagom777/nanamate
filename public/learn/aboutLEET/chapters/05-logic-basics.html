@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">⚖️ 표지</a></li>
@@ -24,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ P→Q 화살표와 대우(¬Q→¬P) 다이어그램</span>
 <h2>명제와 논리 기초</h2><p>추리논증의 출발점은 <strong>명제</strong>입니다 — 참인지 거짓인지를 판별할 수 있는 문장이죠. 그리고 명제를 잇는 가장 중요한 뼈대가 조걸문 <strong>'P이면 Q이다'(P→Q)</strong>입니다. 여기서 P는 Q의 <strong>충분조건</strong>, Q는 P의 <strong>필요조건</strong>이 됩니다. 원명제와 항상 참·거짓이 같은 <strong>대우(¬Q→¬P)</strong>와 달리, <strong>역(Q→P)</strong>과 <strong>이(¬P→¬Q)</strong>는 동치가 아니므로 섣불리 끌어오면 안 됩니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>조걸문 P→Q가 참일 때 보장되는 것은 딱 하나, <strong>대우 ¬Q→¬P</strong>뿐입니다. "땅이 젖었다"고 해서 "비가 온 것"이라고 단정하는 식의 <strong>역의 오류</strong>는 추리논증이 가장 좋아하는 함정입니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>"~이면 ~이다"라는 약속에서 <strong>방향을 거꾸로 읽으면 안 돼요</strong>. 앞은 뒤를 보장하지만, 뒤가 앞을 보장하지는 않아요!</p>
   <h3>🌧️ 비와 땅 이야기</h3><p>"<strong>비가 오면 땅이 젖는다</strong>"는 약속이 있어요. 🌧️ 비가 오면(P) → 땅이 젖는다(Q). 이 약속이 참이라고 해 봐요. 그런데 밖에 나가 보니 <strong>땅이 젖어 있어요</strong>. 그럼 비가 온 걸까요? 꼭 그렇진 않아요 — 누가 <strong>분무기로 물을 뿌렸을 수도</strong> 있고, 눈이 녹았을 수도 있으니까요! 💦</p><p>반대로 "<strong>땅이 안 젖었다</strong>"면 어떨까요? 그러면 비는 확실히 안 온 거예요. 비가 왔다면 땅이 젖었어야 하는데 안 젖었으니까요. 이게 바로 <strong>대우</strong>예요 — "Q가 아니면 P가 아니다"는 원래 약속과 항상 같이 참이에요. ✨</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>명제</strong>: 참·거짓을 판별할 수 있는 문장 ("오늘은 화요일이다" ⭕ / "문 닫아!" ❌)</li><li><strong>충분조건</strong>: "P이면 Q"에서 P — 이것만 있으면 결론이 보장돼요</li><li><strong>필요조건</strong>: "P이면 Q"에서 Q — 결론이 되려면 꼭 필요해요</li><li><strong>대우</strong>: "Q가 아니면 P가 아니다" — 원래 약속과 항상 참·거짓이 같아요</li><li><strong>역</strong>: "Q이면 P이다" — 원래 약속과 다를 수 있어요 (분무기!)</li></ul></div>
@@ -41,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>명제란 무엇인가</h3><p>명제(proposition)는 <strong>참·거짓을 판별할 수 있는 문장</strong>입니다. "서울은 대한민국의 수도이다"(참), "2는 홀수이다"(거짓)는 명제이지만, 명령문("문을 닫아라"), 의문문("몇 시입니까"), 감탄문은 참·거짓을 가릴 수 없으므로 명제가 아닙니다. LEET 추리논증의 지문과 선택지는 결국 이 명제들의 참·거짓 관계를 다루는 문제로 환원됩니다.</p>
   <h3>조걸문: 충분조건과 필요조건</h3><p>조걸문 <strong>'P이면 Q이다'(P→Q)</strong>가 참이라는 것은 "P가 성립하는 모든 경우에 Q도 성립한다"는 뜻입니다. 이때 <strong>P는 Q의 충분조건</strong> — P이면 그것으로 Q가 보장되기에 '충분'합니다. <strong>Q는 P의 필요조건</strong> — P가 성립하려면 Q가 반드시 성립해야 하기에 '필요'합니다. 헷갈릴 때는 화살표 방향으로 기억하세요. 앞(전건)이 충분조건, 뒤(후건)가 필요조건입니다. 예: "정사각형이면 직사각형이다"가 참일 때, 정사각형인 것은 직사각형이기에 충분하고, 직사각형인 것은 정사각형이기 위한 필요조건입니다(직사각형이 아니면 정사각형일 수 없으므로).</p>
   <div class="info-card"><h4>📐 조걸문의 네 형태</h4><ul><li><strong>원명제</strong>: P → Q ("비가 오면 땅이 젖는다")</li><li><strong>역</strong>: Q → P ("땅이 젖으면 비가 온다") — 원명제와 동치 <u>아님</u></li><li><strong>이</strong>: ¬P → ¬Q ("비가 안 오면 땅이 안 젖는다") — 원명제와 동치 <u>아님</u></li><li><strong>대우</strong>: ¬Q → ¬P ("땅이 안 젖으면 비가 안 온다") — 원명제와 <strong>항상 동치</strong></li></ul><p>참고로 역과 이는 서로 대우 관계라 둘끼리는 동치입니다.</p></div>
@@ -54,11 +55,8 @@
   <h3>동치와 근거 없는 전이</h3><p>논증 문제에서 "전제로부터 <strong>필연적으로</strong> 따라오는가"와 "그럴듯해 보이는가"를 구분해야 합니다. 동치 변형(대우, 드모르간, 이중부정)은 항상 허용되지만, 전이(transitivity)는 형태가 갖춰질 때만 유효합니다. P→Q와 Q→R이 있으면 P→R을 얻지만, P→Q와 R→Q로는 P와 R의 관계를 아무것도 얻을 수 없습니다(둘 다 Q의 충분조건일 뿐). "A이면 B, C이면 B, 따라서 A이면 C"는 전형적인 근거 없는 전이이자 역의 오류의 연쇄입니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> "시험에 합격하면 공부를 한 것이다"가 참이라고 가정해 봅시다. 이로부터 (a) 공부했으니 합격할 것이다, (b) 공부를 안 했으니 불합격이다, (c) 불합격했으니 공부를 안 한 것이다 — 셋 중 논리적으로 보장되는 것은 무엇일까요? 각각 역·이·대우 중 어느 형태인지 대조해 보세요. (힌트: 보장되는 것은 (c)뿐입니다.)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 논리 기초 용어 상황 판단</h2><p>명제와 조걸문의 핵심 용어를 설명과을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#b91c1c","prompt":"논리 기초 용어와 올바른 설명을 짝지으세요","pairs":[{"term":"명제","def":"참·거짓을 판별할 수 있는 문장"},{"term":"충분조건","def":"P이면 Q에서 P — 성립하면 결론이 보장되는 조건"},{"term":"필요조건","def":"P이면 Q에서 Q — 결론이 성립하려면 반드시 필요한 조건"},{"term":"대우","def":"¬Q→¬P — 원명제와 항상 참·거짓이 같은 명제"},{"term":"역","def":"Q→P — 원명제와 동치가 아닌, 방향을 뒤집은 명제"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b91c1c","questions":[{"q":"'P이면 Q이다'의 대우는?","choices":["Q이면 P이다","P가 아니면 Q가 아니다","Q가 아니면 P가 아니다","P이지만 Q가 아니다"],"answer":2},{"q":"'P이면 Q이다'가 참일 때, P는 Q의 어떤 조건인가?","choices":["충분조건","필요조건","필요충분조건","아무 조건도 아니다"],"answer":0},{"q":"원명제와 항상 동치(참·거짓이 같은) 관계인 것은?","choices":["역","이","부정","대우"],"answer":3},{"q":"다음 중 명제인 것은?","choices":["문을 닫아라.","서울은 대한민국의 수도이다.","지금 몇 시입니까?","아, 정말 아쉽다!"],"answer":1},{"q":"'모든 A는 B이다'의 부정은?","choices":["모든 A는 B가 아니다","어떤 B는 A가 아니다","어떤 A는 B가 아니다","모든 B는 A이다"],"answer":2}]};</script>
 </main></div>

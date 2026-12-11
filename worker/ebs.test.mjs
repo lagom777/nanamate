@@ -62,3 +62,12 @@ test('그림 모음: 주인 계정은 목록과 그림을 받고, 없는 키·�
   assert.equal((await call(env, '2027-sutk/bio1/..%2Fx', owner)).status, 404);
   assert.deepEqual(EBS.asked, ['2027-sutk/bio1/index.json', '2027-sutk/bio1/p138-1.webp', '2027-sutk/bio1/p999-9.webp']);
 });
+
+test('학력평가 키: hak/ 아래 회차 목록·통합 문항 그림만 받는다', () => {
+  assert.equal(ebsKey('/api/ebs/hak/exams.json'), 'hak/exams.json');
+  assert.equal(ebsKey('/api/ebs/hak/2026-g2m03/intsoc/q01.webp'), 'hak/2026-g2m03/intsoc/q01.webp');
+  assert.equal(ebsKey('/api/ebs/hak/2025-g1m10/intsci/q25.webp'), 'hak/2025-g1m10/intsci/q25.webp');
+  for (const bad of ['hak/2026-g3m03/intsoc/q01.webp', 'hak/2026-g2m13/intsoc/q01.webp', 'hak/2026-g2m03/bio1/q01.webp', 'hak/2026-g2m03/intsoc/q26.webp', 'hak/../exams.json', 'hak/index.json']) {
+    assert.equal(ebsKey('/api/ebs/' + bad), null, bad);
+  }
+});

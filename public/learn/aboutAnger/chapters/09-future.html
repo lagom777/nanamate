@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -40,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>현대 분노의 응용 영역은 (1) 알고리즘 기반 분노 증폭과 규제, (2) AI 갈등 중재와 affective computing, (3) BCI·웨어러블 기반 실시간 분노 조절, (4) 디지털 시민성 교육이다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>😤 딱 한 줄로!</h3><p>요즘 내 화의 절반은 내가 만든 게 아니라, 앱 알고리즘이 슬쩍 넣어준 거야! 🤖</p>
   <h3>🤔 왜 알아야 하냐면</h3><p>SNS를 한 시간만 봐도 나랑 상관없는 일에 괜히 화가 나본 적 있지? 그건 내가 예민해서가 아니라, 알고리즘이 일부러 화나는 글을 더 많이 보여주기 때문이야. 이걸 알면 화를 무조건 내 탓으로 돌리지 않게 돼. 앞으로는 AI가 싸움을 말리고, 스마트워치가 내 화를 감지하는 시대가 와. 그래서 "화와 어떻게 거리를 둘까"를 스스로 정하는 힘이 점점 중요해져. 📵</p>
   <div class="info-card"><h4>🌱 알아두면 좋은 말들</h4><ul><li><strong>분노 증폭</strong>: 알고리즘이 화나는 글을 더 많이 보여주는 것. 📈</li><li><strong>댓글 필터링</strong>: AI가 나쁜 댓글을 자동으로 걸러주는 기술.</li><li><strong>정서 컴퓨팅(affective computing)</strong>: AI가 사람 기분을 알아채고 반응하는 분야.</li><li><strong>디지털 시민성</strong>: 온라인에서 책임감 있게 말하는 능력.</li><li><strong>BCI</strong>: 뇌 신호를 읽는 "뇌-컴퓨터 연결" 기술. 🧠</li></ul></div>
@@ -58,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Brady, Crockett 연구진의 일련의 연구는 SNS에서 도덕적 분노 표현이 인게이지먼트(좋아요·리트윗·댓글)로 보상받으며, 사용자가 분노 표현을 학습 강화한다는 사실을 증명했다(PNAS 2017, 2021). 결정적인 점은 이것이 단순 자기 표현이 아니라 강화 학습 루프라는 점이다. 알고리즘은 분노에 인게이지먼트가 높음을 학습하고, 사용자는 인게이지먼트가 높은 분노 표현을 학습한다. 둘이 서로를 가르치며 분노가 증폭된다. EU의 DSA(Digital Services Act, 2022)와 한국의 정보통신망법·온플법(온라인 플랫폼 공정화법) 논의는 이런 알고리즘 증폭에 대한 규제 시도다. 댓글 AI 필터링은 한국 주요 플랫폼에서 표준화됐다. 네이버·다음 카카오는 클린봇 류 AI 필터로 혐오·분노 댓글을 자동 차단한다. affective computing은 Rosalind Picard가 1990년대 MIT 미디어랩에서 정립했고, 현재 표정·음성·생체 신호로 정서를 추정하는 단계까지 왔다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 분노 증폭 강화 학습 루프</h4><p>사용자 분노 표현 → 알고리즘이 인게이지먼트 측정 → 분노 콘텐츠 노출 우선순위 상향 → 다른 사용자 분노 학습 → 사용자 분노 표현 빈도 증가. 한 번 시작되면 자기 강화되는 폐쇄 루프다.</p></div>
   <h3>대표 예제</h3>
@@ -75,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 분노 증폭 루프</h2>
-<p>분노가 증폭되는 강화 학습 루프의 순서를 맞춰보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#ef4444","prompt":"분노 증폭 강화 학습 루프 순서대로 클릭하세요","steps":["사용자 분노 표현","알고리즘이 인게이지먼트 측정","분노 콘텐츠 노출 우선순위 상향","다른 사용자 분노 학습","사용자 분노 표현 빈도 증가"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#ef4444","questions":[{"q":"알고리즘은 분노 콘텐츠를?","choices":["차단한다","증폭한다","무시한다","삭제한다"],"answer":1},{"q":"affective computing의 의미는?","choices":["검색엔진","번역기","정서 인식 AI","청소 로봇"],"answer":2},{"q":"BCI가 뜻하는 것은?","choices":["배터리","뇌-컴퓨터 인터페이스","화면 밝기","와이파이"],"answer":1},{"q":"한국의 댓글 AI 필터 예는?","choices":["알파고","시리","클린봇","빅스비"],"answer":2},{"q":"affective computing 정립자는?","choices":["Zuboff","Picard","Crockett","Gilbert"],"answer":1}]};</script>
 </main></div>

@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -39,15 +40,15 @@
 <p>창조 신화는 세계와 신들, 그리고 인간이 어떻게 생겨났는가를 설명하는 이야기다. 그리스 신화에서는 태초의 카오스에서 대지의 여신 가이아와 하늘의 신 우라노스가 나타나고, 그들에게서 티탄 세대가 태어난다. 이후 크로노스가 우라노스를 거세하고 권력을 잡았으나, 다시 그의 아들 제우스 형제에게 타도당하면서 올림포스 신들의 시대가 열린다. 이러한 세대 교체의 서사는 혼돈에서 질서로 나아가는 우주의 형성 과정을 담고 있다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>카오스 → 가이아·우라노스(원초의 신들) → 티탄 세대 → 크로노스의 지배 → 제우스 형제의 티타노마키아 승리 → 올림포스 시대. 그 사이 프로메테우스가 인간에게 불을 전하고, 판도라의 항아리에서 재앙이 풀려난다. 폭력적 세대 교체와 인간의 기원이 한데 얽힌 이야기다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>한 줄로 이해하기</h3>
 <p>아무것도 없던 텅 빈 "카오스"에서 땅과 하늘이 생기고, 신들이 3대에 걸쳐 왕 자리를 물려주다 마침내 제우스가 대장이 된 이야기예요! 👑</p>
 
@@ -78,7 +79,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>그리스 창조 신화의 가장 체계적인 서술은 헤시오도스의 서사시 《신통기(Theogonia)》에 담겨 있다. 이 작품은 신들의 계보를 정리하면서 우주가 어떻게 형성되었는지를 노래한다. 첫머리에서 가장 먼저 생겨난 것은 카오스이고, 그 뒤를 이어 가이아(대지), 타르타로스(심연), 에로스(사랑의 충동)가 나타난다. 가이아는 짝 없이 우라노스(하늘)를 낳아 자신을 덮게 하고, 둘 사이에서 열두 티탄과 키클롭스, 헤카톤케이레스 같은 거대한 자식들이 태어난다. 우라노스가 자식들을 가이아의 품속(대지 깊은 곳)에 가두자, 가이아는 막내 크로노스에게 낫을 주어 아버지에게 맞서게 한다. 크로노스가 우라노스를 거세하면서 하늘과 땅이 영원히 분리되고, 권력의 첫 세대 교체가 일어난다. 그러나 크로노스 역시 자식에게 밀려나리라는 예언을 두려워해 태어나는 아이들을 삼키고, 어머니 레아가 막내 제우스를 숨겨 살려 낸다. 장성한 제우스는 형제자매를 토해 내게 한 뒤 그들과 함께 티탄들에게 맞서고, 이것이 십 년에 걸친 티타노마키아로 이어진다. 이 거대한 전쟁에서 승리한 제우스 형제는 패배한 티탄들을 타르타로스에 가두고 세계를 나누어 다스린다.</p>
 
@@ -118,12 +119,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 세대 교체 순서 맞추기</h2>
-<p>혼돈에서 올림포스까지, 세계가 생겨난 순서대로 카드를 배열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#e0b341","prompt":"창조 신화의 사건을 일어난 순서대로 배열하세요","steps":["카오스","가이아·우라노스","티탄 세대","크로노스의 지배","티타노마키아","올림포스 시대"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#e0b341","questions":[{"q":"태초에 가장 먼저 생긴 것은?","choices":["가이아","카오스","우라노스","에로스"],"answer":1},{"q":"아버지 우라노스를 거세한 신은?","choices":["제우스","포세이돈","크로노스","프로메테우스"],"answer":2},{"q":"인간에게 불을 전한 티탄은?","choices":["프로메테우스","크로노스","우라노스","타르타로스"],"answer":0},{"q":"판도라가 연 것의 원래 모습은?","choices":["상자","항아리","술잔","바구니"],"answer":1},{"q":"제우스를 숨겨 살린 어머니는?","choices":["가이아","헤라","테티스","레아"],"answer":3}]};</script>
 </main></div>

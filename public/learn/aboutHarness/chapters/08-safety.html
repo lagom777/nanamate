@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">🛠️ 표지</a></li>
@@ -25,14 +26,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 에이전트와 외부세계 사이의 안전 게이트</span>
 <h2>안전·권한·샌드박스란 무엇인가</h2><p>자율적으로 도구를 쓰는 에이전트는 <strong>실제 세계를 바꿀 힘</strong>을 갖습니다 — 파일을 지우고, 돈을 쓰고, 메일을 보내고, 코드를 배포합니다. 안전 계층은 그 힘을 <strong>의도한 범위 안</strong>으로 묶어 둡니다. 핵심은 세 가지입니다: <strong>권한 최소화</strong>(필요한 만큼만 줄 것), <strong>승인 게이트</strong>(비가역·외부 행동은 사람이 확인할 것), <strong>샌드박스</strong>(터질 수 있는 일을 격리된 공간에서 할 것).</p>
 <div class="info-card"><h4>핵심 개념</h4><p>에이전트를 <strong>유능하지만 처음 온 인턴</strong>이라고 생각하세요 — 일은 잘하지만, 본부 금고 열쇠를 첫날부터 주진 않습니다. 권한은 좁게 시작하고, 위험한 행동은 확인을 받고, 실험은 격리된 방에서 합니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>안전 계층은 AI가 '실수로 큰일을 저지르지' 못하게 막는 <strong>안전벨트</strong>예요. 위험한 일엔 확인을 받고, 실험은 격리된 방에서 하고, 권한은 꼭 필요한 만큼만 줘요. 🦺</p>
   <h3>😮 왜 재밌을까?</h3><p>똑똑한 에이전트일수록 더 적극적으로 움직여요. 그런데 적극적인 만큼 위험도 크죠 — 잘못 이해한 명령 하나로 파일 전체를 지우거나, 나쁜 웹페이지에 속아 비밀번호를 흘릴 수도 있어요! 😱 흥미로운 건, '얼마나 똑똑한가'보다 <strong>'무엇을 못 하게 막았는가'</strong>가 진짜 신뢰도를 좌우한다는 거예요. 안전은 성능을 깎는 게 아니라, AI를 마음 놓고 쓰게 해 주는 <strong>기본 조건</strong>이에요.</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>권한 최소화(Least Privilege)</strong>: 일에 꼭 필요한 권한만 주는 원칙</li><li><strong>승인 게이트(Approval Gate)</strong>: 위험한 행동 전에 사람 확인을 받는 관문</li><li><strong>샌드박스(Sandbox)</strong>: 망가져도 바깥엔 영향 없는 격리된 놀이방</li><li><strong>사람 개입(Human-in-the-loop)</strong>: 중요한 결정에 사람이 끼어드는 구조</li><li><strong>프롬프트 인젝션(Prompt Injection)</strong>: 외부 글에 숨긴 나쁜 지시로 에이전트를 속이는 공격</li></ul></div>
@@ -42,7 +43,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>메커니즘 깊이 — 안전은 여러 겹으로</h3><p>실무의 안전 계층은 한 가지 장치가 아니라 <strong>겹겹의 방어(defense in depth)</strong>입니다. <strong>① 위험행동 분류</strong>: 모든 도구 호출을 위험도로 나눕니다 — 읽기처럼 <em>안전</em>한 것, 파일 쓰기처럼 <em>되돌릴 수 있는</em> 것, 삭제·결제·배포처럼 <em>비가역</em>인 것. <strong>② 권한 최소화</strong>: 에이전트에게 주는 토큰·키·도구를 작업에 꼭 필요한 범위로 좁힙니다(읽기 전용 API 키, 특정 디렉터리만 접근 등). <strong>③ 승인 게이트</strong>: 비가역·외부 영향이 있는 행동 직전에 멈추고 사람의 승인을 받습니다. <strong>④ 샌드박스/격리</strong>: 컨테이너·가상머신·네트워크 차단으로 '터져도 바깥엔 영향 없는' 공간에서 실행합니다. <strong>⑤ 신뢰 경계</strong>: 사용자의 지시와 외부에서 읽어 온 데이터(웹·문서·툴 출력)를 분리해, 데이터를 '명령'으로 착각하지 않게 합니다.</p>
   <h3>실제로 어떻게 적용되나</h3>
   <div class="info-card"><h4>🛠️ 사례 1 — 승인 게이트로 막은 사고</h4><p>에이전트가 임시 파일을 정리하라는 지시를 받고 <code>rm -rf</code> 패턴의 명령을 만들었습니다. 비가역 행동으로 분류돼 실행 직전 승인을 요청했고, 사람이 경로가 너무 넓다는 걸 발견해 거부했습니다. 게이트가 없었다면 의도치 않은 파일까지 삭제됐을 상황입니다.</p></div>
@@ -57,12 +58,8 @@
   <h3>관련 분야</h3><ul><li>컴퓨터 보안 — 최소권한·능력 기반 접근·샌드박싱</li><li>AI 정렬/안전 — 프롬프트 인젝션·탈옥(jailbreak) 방어</li><li>인간-컴퓨터 상호작용(HCI) — 승인 UX와 감독 피로 관리</li></ul>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 에이전트에게 "이 디렉터리를 정리해 줘"라고만 시켰습니다. 모델을 전혀 신뢰하지 않는다고 가정할 때, 의도치 않은 데이터 삭제를 막을 하네스 차원의 안전장치 3가지를 설계해 보세요. (힌트: 권한 범위, 가역성, 승인 게이트)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 위험도로 행동 분류하기</h2>
-<p>에이전트의 도구 호출을 위험도에 따라 분류해 보며, 어디에 승인 게이트와 격리가 필요한지 감을 잡아 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#14b8a6","prompt":"각 행동을 위험도에 맞는 그룹으로 분류하세요","groups":[{"name":"안전(자동 실행)","items":["파일 읽기","로그 조회","코드 검색"]},{"name":"가역(로그+사후검토)","items":["파일 쓰기","브랜치 생성","임시 파일 만들기"]},{"name":"비가역(사전 승인)","items":["파일 삭제","결제 실행","프로덕션 배포"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#14b8a6","questions":[{"q":"'일에 꼭 필요한 만큼만 권한을 준다'는 원칙은?","choices":["권한 최소화","승인 게이트","샌드박스","신뢰 경계"],"answer":0},{"q":"되돌릴 수 없는 행동(삭제·결제) 직전에 사람의 확인을 받는 장치는?","choices":["감사 로그","승인 게이트","컨텍스트 관리","능력 기반 접근"],"answer":1},{"q":"망가져도 바깥에 영향이 없도록 격리된 실행 공간은?","choices":["루프","메모리","샌드박스","툴 스키마"],"answer":2},{"q":"외부 웹페이지에 숨긴 악성 지시로 에이전트를 속이는 공격은?","choices":["환각","프롬프트 인젝션","컨텍스트 오염 정렬","오케스트레이션"],"answer":1},{"q":"진짜 안전은 어디에서 나오는가?","choices":["모델에게 거절하라고 프롬프트로 부탁","하네스가 실행 자체를 강제로 막는 구조","더 큰 모델 사용","랜덤성 제거"],"answer":1}]};</script>
 </main></div>

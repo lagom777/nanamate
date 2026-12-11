@@ -1,5 +1,5 @@
 // 수능 영어 — 독해 후반 (어법·어휘, 빈칸, 간접 쓰기, 장문)
-// 2015 개정, 2027학년도 수능까지. 예문은 직접 작성한 것이다.
+// 예문은 직접 작성한 것이다.
 import { f, note, warn, tip, tbl, ex } from "../lib.mjs";
 
 export const chapters = [
@@ -73,6 +73,7 @@ ${tbl(
 <p><em>A number of students are waiting</em>에서 a number of는 many에 가깝고 주어의 핵은 students입니다. number라는 철자만 보고 단수 동사를 쓰면 틀립니다. each, every, either, neither가 주어의 핵이면 단수입니다. <em>Each of the players is ready</em>처럼 of 뒤에 복수명사가 있어도 each가 핵이면 단수 동사입니다.</p>
 <p>either A or B, neither A nor B, not only A but also B는 동사를 <strong>B</strong>, 곧 동사에 가까운 쪽에 맞춥니다. <em>Neither the players nor the captain is late</em>이고, <em>Neither the captain nor the players are late</em>입니다. and로 단수 주어 둘이 묶이면 복수가 됩니다. 반면 as well as, along with, together with, in addition to는 and처럼 수를 더하지 않습니다. <em>The captain as well as the players is ready</em>에서 동사는 captain에 맞습니다.</p>
 <p>There is/are의 진짜 주어는 be 뒤에 있습니다. <em>There are two maps on the desk</em>입니다. news, information, advice처럼 형태와 관계없이 셀 수 없는 말은 단수 취급입니다. <em>The information is useful</em>입니다. 시간을 하나의 양으로 보면 <em>Ten years is a long time</em>처럼 단수 동사를 씁니다.</p>
+<div data-motion="수 일치 — 꾸밈말을 걷으면 주어가 보인다"></div>
 
 <h3>시제</h3>
 <p>글의 기준 시제를 먼저 정합니다. 지난 대회를 회고하는 문단이면 과거가 기준입니다. 그 기준보다 더 앞선 일만 과거완료 had + p.p.로 표시합니다. <em>The play had already started when we arrived</em>에서 도착보다 시작이 먼저입니다. 순서를 나눌 필요가 없는 두 과거 동작은 둘 다 과거로 둡니다.</p>
@@ -89,6 +90,7 @@ ${tbl(
 </ul>
 <p>주격 관계대명사는 생략하지 않습니다. 목적격 관계대명사는 생략할 수 있습니다. 전치사를 관계사 앞으로 보내면 whom/which를 생략할 수 없습니다. <em>the pen with which she wrote</em>와 <em>the pen she wrote with</em>는 둘 다 가능하고, <em>the pen with she wrote</em>는 불가능합니다. 전치사 뒤의 관계사는 사물이면 which, 사람이면 whom입니다.</p>
 ${warn("선행사가 사람인지 사물인지만 보고 관계사를 고르면, 뒤 절이 완전한지 빈자리가 있는지를 놓칩니다. 사람·사물은 1차 분류이고, 최종 분류는 뒤 절의 성분입니다.")}
+<div data-motion="관계사 — which 뒤엔 빈자리, where 뒤엔 꽉 찬 문장"></div>
 
 <h3>분사와 분사구문</h3>
 <p>현재분사 -ing는 그 명사가 스스로 하는 동작·진행이고, 과거분사 -ed(불규칙이면 p.p.)는 당하는 상태·완료입니다. <em>The leaflet printed for new guides</em>에서 leaflet은 인쇄되는 대상이라 과거분사입니다. <em>A student sitting quietly</em>에서 student는 앉아 있는 주체라 현재분사입니다.</p>
@@ -127,6 +129,7 @@ ${tbl(
 <h3>능동과 수동</h3>
 <p>수동태는 be + 과거분사입니다. 능동문의 목적어가 수동문의 주어가 되므로, 목적어를 취하는 타동사만 수동이 됩니다. happen, occur, appear, arrive, rise, consist, disappear는 자동사라 수동으로 쓰지 않습니다. <em>The problem happened</em>와 <em>The group consists of four students</em>가 맞고, was happened, is consisted of는 틀립니다.</p>
 <p>rise는 스스로 오르는 자동사이고 raise는 무엇을 올리는 타동사입니다. <em>The curtain rose</em>와 <em>She raised her hand</em>를 구분합니다. lie(눕다)의 변화는 lie–lay–lain이고 자동사입니다. lay(놓다)의 변화는 lay–laid–laid이고 타동사입니다. 과거형 lay가 lie의 과거인지 lay의 현재인지는 목적어가 있는지, 뜻이 눕는 것인지 놓는 것인지로 가립니다.</p>
+<div data-motion="수동 — a가 끼면 목적어를 데려온다"></div>
 <p>의미상으로도 능동·수동이 갈립니다. 결과가 무엇을 보여 주면 the results show이고, 결과가 누군가에 의해 제시되면 the results are shown입니다. 감정은 사람이 be + 과거분사, 대상이 현재분사 또는 타동사의 능동입니다. <em>Visitors were interested</em>와 <em>The worksheet interested the visitors</em>는 같은 방향입니다. need 뒤에 동명사가 오면 수동의 뜻이 됩니다. <em>The clock needs repairing</em>은 <em>The clock needs to be repaired</em>와 같은 방향입니다.</p>
 
 <h3>접속사와 전치사</h3>
@@ -167,6 +170,7 @@ ${tbl(
 <li>재진술(in other words)이 있으면 그 문장을 기준으로 바로 앞 밑줄의 방향을 검산합니다. 재진술은 새 정보가 아니라 같은 말의 반복입니다.</li>
 <li>방향이 어긋난 밑줄 하나를 고릅니다. 어려운 단어와 어색한 단어를 구분합니다. 어렵지만 방향이 맞으면 오답(맞는 밑줄)입니다.</li>
 </ol>
+<div data-motion="30번 — 흐름과 거꾸로 가는 낱말"></div>
 ${warn("30번에서 모르는 단어를 보면 그 밑줄을 답으로 고르기 쉽습니다. 모르는 것은 난이도이고, 부적절한 것은 논리의 방향입니다. 나머지 네 밑줄이 앞뒤와 자연스럽게 이어지는지 먼저 확인하고, 방향이 뒤집힌 한 곳을 찾습니다.")}
 
 <h2>5. 정답·오답의 모습과 자주 하는 착각</h2>
@@ -289,6 +293,8 @@ ${tip("두 밑줄이 고민되면 각각에 ‘왜 맞는가’를 한 구절로
     lead: `<p>31번부터 34번까지는 빈칸에 들어갈 말을 다섯 개의 영어 선지에서 고릅니다. 빈칸은 단어·구·절일 때도 있고, 사례를 한 단계 위로 올린 추상적 진술일 때도 있으며, 연결어 자체가 빈칸인 경우도 있습니다. 정답은 글의 핵심을 다른 말로 다시 쓰거나, 여러 사례의 공통점을 추상화한 표현인 경우가 많습니다. 선지를 보기 전에 한국어로 한 줄을 예측하고, 부분적 사실·반대·지나친 일반화와 대조하는 것이 이 네 문항의 풀이입니다.</p>`,
     body: `<h2>1. 빈칸 문항이 묻는 것</h2>
 <p>29·30번 다음에 빈칸 네 문항이 이어집니다. 발문은 빈칸에 들어갈 말로 가장 적절한 것을 묻습니다. 칸이 하나인 문항이 많고, (A)와 (B) 두 칸을 한 쌍으로 고르는 문항도 있습니다. 31번은 상대적으로 짧은 구인 경우가 많고, 32번부터 34번으로 갈수록 문장에 가까운 추상적 진술인 경우가 많습니다. 해마다 칸의 길이가 완전히 같지는 않습니다. 번호만 보고 난도를 정하지 말고, 빈칸이 그 문장에서 어떤 성분인지를 먼저 봅니다.</p>
+<p><strong>빈칸은 글의 핵심이 빠진 자리이고, 그 핵심은 빈칸 밖에서 한 번 더 말해집니다.</strong> 왜 그런지 사슬로 보면 이렇습니다. 답은 하나로 정해져야 합니다 → 그래서 출제자는 빈칸에 들어갈 내용을 지문 안 다른 곳에 재진술·사례·대조로 남겨 둡니다 → 수험생은 그 흔적을 모아 빈칸을 되살립니다.</p>
+<p>빈칸을 ‘상상해서 채우는 칸’으로 보면 다섯 선지가 모두 그럴듯해 보입니다. ‘지문에 이미 있는 말을 다른 모양으로 찾는 칸’으로 보아야 고를 근거가 생깁니다. 그래서 빈칸 풀이의 첫 질문은 ‘무엇이 그럴듯한가’가 아니라 ‘이 말이 지문 어디에 또 있는가’입니다.</p>
 <p>유형은 셋입니다. 각 유형은 (1) 묻는 것 (2) 지문의 단서 (3) 풀이 절차 (4) 정답과 오답의 모습 (5) 그 자리에 필요한 표현으로 정리합니다.</p>
 ${tbl(
   ["유형", "묻는 것", "단서", "정답의 모습", "오답의 모습"],
@@ -302,10 +308,14 @@ ${tbl(
 <p>추상 개념 빈칸은 사례의 상위 개념을 묻습니다. 이름, 장소, 숫자 같은 사례의 껍데기가 아니라, 그 사례들이 공통으로 보여 주는 관계입니다. 주인이 단골의 이름을 부르고 늘 같은 빵을 남겨 둔다는 두 장면의 공통점은 ‘개인적인 관계’이고, 빵이라는 단어 자체는 아닙니다. 정답 선지에 bread가 없어도 되고, bread가 있는 선지가 오답일 수 있습니다.</p>
 <p>연결사 빈칸은 앞 내용과 뒤 내용의 관계를 묻습니다. however와 therefore는 둘 다 문장 앞에 올 수 있지만 방향이 반대입니다. For example은 일반 진술 뒤에 오고, In other words는 같은 말의 반복 앞에 옵니다. 수능 31~34번에서는 연결어가 빈칸 밖에 있고 빈칸에는 내용이 들어가는 형태가 더 흔합니다. 그때도 연결어가 내용 빈칸의 방향을 결정합니다. 연결어를 장식처럼 읽고 넘어가면 예측이 반대로 갑니다.</p>
 <p>두 칸짜리 문항은 칸마다 방향을 따로 적습니다. 다음은 그 연습입니다. <em>The team lost the first match by a wide margin. Players left the field in silence. The loss was (A)________, but the film of the game was (B)________, since it showed exactly what to fix.</em> 패배와 침묵은 (A)를 불쾌·실망 쪽으로 고정합니다. but은 (B)를 (A)와 반대로 놓고, since절은 (B)를 ‘고칠 점을 보여 주어 유용함’으로 고정합니다. painful / useless처럼 (B)만 뒤집힌 짝, welcome / useful처럼 (A)만 뒤집힌 짝이 오답입니다. 한 칸이 맞아 보여도 짝 전체를 답으로 고르지 않습니다.</p>
+<div data-motion="(A)(B) 빈칸 — 칸마다 방향을 따로 고정"></div>
+<p>왜 칸마다 따로 보아야 하는지도 사슬로 정리됩니다. 두 칸 선지는 짝으로 묶여 있습니다 → 한 칸이 맞으면 그 짝 전체가 맞는 듯한 인상이 생깁니다 → 출제자는 이 인상을 노려 한 칸만 뒤집은 짝을 섞어 둡니다. 그래서 (A)를 먼저 확정해 짝을 줄이고, 남은 짝에서 (B)만 비교합니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 두 칸 문항의 선지에는 (A)만 맞는 짝, (B)만 맞는 짝, 두 칸이 서로 자리를 바꾼 짝이 함께 들어 있는 것이 보통입니다. 칸 옆에 +/−를 적어 두면 이 세 종류가 한눈에 지워집니다.</p>
 ${note("빈칸의 위치", "빈칸이 글 끝에 있으면 결론인 경우가 많고, 한가운데 있으면 그 문장 앞뒤의 연결어가 역할을 정합니다. 위치 이름보다 연결어를 우선합니다.")}
 
 <h2>2. 전개 방식에서 빈칸의 힌트를 찾는 법</h2>
 <p>빈칸 문장은 글 안에서 역할을 맡습니다. 역할은 전개 방식이 알려 줍니다. 대조, 인과, 예시, 재진술이면 빈칸 힌트의 대부분을 읽을 수 있습니다. 표를 외우기보다, 빈칸 문장에서 가장 가까운 표지를 찾아 화살표를 긋는 습관이 필요합니다.</p>
+<p><strong>연결어는 빈칸과 옆 문장의 관계를 미리 알려 주는 표지입니다.</strong> 사슬은 이렇습니다. 옆 문장의 뜻은 이미 읽을 수 있습니다 → 연결어가 둘의 관계가 ‘같음’인지 ‘반대’인지 알려 줍니다 → 그러면 빈칸의 방향이 옆 문장에서 계산됩니다. 결국 빈칸을 푸는 일은 모르는 칸을 아는 문장과 등호(=)나 반대표(↔)로 잇는 일입니다.</p>
 ${tbl(
   ["전개", "표지", "빈칸이 가리키는 방향", "놓치기 쉬운 점"],
   [
@@ -324,8 +334,28 @@ ${tbl(
 ${warn("rather than, instead of, not A but B는 대조입니다. 빈칸이 B쪽이면 A를 버리고 남은 방향이 답입니다. A에 나온 명사를 빈칸 선지에서 다시 보면 필자가 배제한 쪽을 고르게 됩니다.")}
 ${tip("표지를 찾았으면 빈칸 옆에 ‘같음’ 또는 ‘반대’만 적어도 됩니다. 긴 번역보다 화살표가 선지를 빨리 지웁니다.")}
 
+<h3>연결사가 빈칸일 때 — 관계를 먼저 이름 붙이기</h3>
+<p><strong>연결사 빈칸은 두 문장 사이 관계의 이름을 고르는 문항입니다.</strong> 선지의 연결어를 하나씩 넣어 보며 읽으면 다섯 개가 모두 어색하지 않게 들립니다. 그래서 순서를 바꿉니다. 앞뒤 문장의 역할을 적고 → 둘의 관계를 우리말로 정하고 → 그 관계의 이름을 선지에서 찾습니다.</p>
+<p>관계는 세 질문을 차례로 물어 정합니다.</p>
+<ol>
+<li><strong>뒤 문장이 앞과 반대인가?</strong> 예이면 However, In contrast, On the other hand 쪽입니다.</li>
+<li><strong>뒤 문장이 앞 일반 진술의 새 사례인가?</strong> 예이면 For example입니다. 비슷한 사례를 하나 더 붙이면 Similarly, Likewise입니다.</li>
+<li><strong>뒤 문장이 앞에서 따라 나온 결론인가?</strong> 예이면 Therefore, Thus, As a result입니다. 같은 말을 쉽게 바꾸기만 하면 In other words입니다.</li>
+</ol>
+<p>예문으로 적용해 보겠습니다. <em>Some wild plants protect themselves with a bitter taste. A goat that bites one leaf often refuses the next leaf. The plant does not need to be deadly. ______, a mild bitter taste is enough to keep the animal away.</em> 역할을 적으면 일반 진술 → 예시(염소) → 한정(치명적일 필요 없음) → 빈칸 뒤 정리입니다.</p>
+<p>첫 질문: ‘치명적일 필요 없다’와 ‘약한 쓴맛으로 충분하다’는 반대인가? 아닙니다. 같은 방향입니다. 둘째 질문: 빈칸 뒤가 새 사례인가? 아닙니다. 사례는 이미 염소이고, 뒤 문장은 일반화입니다. 셋째 질문: 예시와 한정에서 따라 나온 결론인가? 그렇습니다. 그래서 Therefore입니다.</p>
+<div data-motion="연결사 빈칸 — 같은 방향인가, 반대인가"></div>
+${warn("In other words와 Therefore를 헷갈리기 쉽습니다. In other words는 앞 문장과 같은 내용을 다른 말로 다시 말할 때이고, Therefore는 앞의 근거에서 새 판단으로 한 걸음 나아갈 때입니다. 뒤 문장에 앞에 없던 판단(충분하다, 해야 한다)이 생기면 Therefore 쪽입니다.")}
+
 <h2>3. 정답 선지와 오답 선지의 전형</h2>
 <p>정답은 재진술과 추상화를 함께 가지는 경우가 많습니다. 재진술은 핵심 문장의 관계를 다른 영어로 다시 쓰는 일입니다. 출석이 줄고 숙제를 못 끝냈다는 내용이 backfired, crowded out homework처럼 다른 단어로 돌아옵니다. 추상화는 사례보다 위 층으로 올라가는 일입니다. 두 장면이 정답 한 문장 안에 모두 들어가야 합니다. 한 장면만 담는 선지는 재진술처럼 보여도 범위가 부족합니다.</p>
+<h3>추상화의 사다리 — 사례 → 공통점 → 빈칸의 말</h3>
+<p><strong>추상화는 사례 여러 개를 함께 담는 한 단계 위의 말을 찾는 일입니다.</strong> 왜 정답이 추상어로 나오는지 사슬로 보면 이렇습니다. 빈칸은 대개 글의 주장 문장에 있습니다 → 주장은 사례 하나가 아니라 사례 전체를 덮어야 합니다 → 그래서 사례 속 이름(빵, 공원, 염소)이 빠진 말이 됩니다 → 사례의 낱말을 그대로 담은 선지는 범위가 좁거나 관계가 다릅니다.</p>
+<p>사다리는 세 칸입니다. 맨 아래 칸에 사례를 적습니다. 가운데 칸에 사례들이 함께 보여 주는 관계를 우리말로 적습니다. 맨 위 칸에서 그 관계를 담은 선지를 찾습니다.</p>
+<p>가게 예문으로 올라가 보겠습니다. <em>Regular customers, though, come back for a different reason. They remember the owner who greets them by name and keeps their favorite bread. For them, loyalty grows out of ______.</em> 사례는 ‘이름으로 인사한다’와 ‘즐겨 찾는 빵을 남겨 둔다’입니다. 공통점은 ‘손님을 한 사람으로 알아본다’입니다. 맨 위 칸의 말은 a personal bond with the owner입니다. bread라는 낱말이 없어도 두 사례가 모두 들어갑니다.</p>
+<div data-motion="추상화 — 사례 둘의 공통점을 한 칸 위로"></div>
+<p><strong>수능은 이렇게 묻는다</strong> 추상 빈칸의 오답에는 사례의 낱말이 그대로 들어가는 일이 많습니다. 낱말이 겹쳐 친숙해 보이게 만드는 장치입니다. 정답은 오히려 지문에 한 번도 나오지 않은 상위어(bond, balance, shift, cost)일 수 있습니다. 낯선 상위어를 피하지 말고, 사례 둘을 그 말 안에 넣어 보아 들어가면 남깁니다.</p>
+${warn("상위어라고 다 정답은 아닙니다. 사례보다 너무 넓으면(모든 인간관계, 모든 사업) 지나친 일반화입니다. 사다리는 한 칸만 올라갑니다.")}
 <p>오답은 다음 셋으로 분류하면 선지를 지우는 이유가 분명해집니다.</p>
 ${tbl(
   ["오답 유형", "보이는 모습", "지문에서 확인하는 곳"],
@@ -344,6 +374,7 @@ ${f("정답 확인 세 질문<br>1. 예측한 한국어와 방향이 같은가<b
 
 <h2>4. 예측한 뒤 선지를 대조하는 절차</h2>
 <p>선지를 먼저 읽으면 오답의 표현이 글 안에 있었던 것처럼 남습니다. 빈칸은 선지를 가리고 예측한 다음에 대조합니다. 선지를 먼저 보고 근거를 끼워 맞추면 어느 선지든 그럴듯해 보이므로, 예측한 뒤 대조하는 순서를 바꾸지 않습니다.</p>
+<p>이유를 사슬로 적으면 이렇습니다. 오답 선지도 지문 낱말로 만들어집니다 → 선지를 먼저 읽으면 그 낱말이 익숙해집니다 → 익숙함이 근거처럼 느껴집니다 → 지문을 그 선지에 맞춰 다시 읽게 됩니다. 예측을 먼저 적으면 비교의 기준이 지문 쪽에 남습니다.</p>
 ${f("연결어 표시 → 한국어 한 줄 예측 → 방향 대조 → 범위 대조 → 문법 틀 대조")}
 <ol>
 <li><strong>발문에서 칸의 개수를 확인한다.</strong> 한 칸인지, (A)와 (B)인지 적습니다. 두 칸이면 칸마다 아래 과정을 반복합니다.</li>
@@ -354,6 +385,7 @@ ${f("연결어 표시 → 한국어 한 줄 예측 → 방향 대조 → 범위 
 <li><strong>선지를 그 구절과 대조한다.</strong> 방향이 다른 것, 품사가 다른 것, all·every·only로 범위가 커진 것을 지웁니다.</li>
 <li><strong>두 개가 남으면 역할을 다시 본다.</strong> 빈칸이 결론인지, 버려진 통념인지, 이유인지를 표지로 확정하고 역할이 다른 쪽을 지웁니다.</li>
 </ol>
+<div data-motion="빈칸 — 선지를 가리고 우리말로 먼저"></div>
 <p>다음 네 문장에 이 순서를 그대로 적용해 보겠습니다.</p>
 <p><em>The club raised the practice time from one hour to two. Attendance, however, began to fall. Several members said they could no longer finish their homework. The longer meeting ______.</em></p>
 <ul>
@@ -390,7 +422,24 @@ ${tbl(
 )}
 <p>정답 자리에 상위 개념어가 오는 경우가 많습니다. trade-off, balance, perspective, assumption, shift, tendency, constraint, cost처럼 사례의 이름을 벗긴 말입니다. 이 단어들이 정답 목록은 아닙니다. 선지에 이런 말이 보이면, 지문의 사례가 그 말 안에 실제로 들어가는지만 확인합니다. 상위어라도 방향이 반대면 오답입니다. cost가 ‘치러야 할 대가’인지 ‘돈’인지도 문맥으로 정합니다. 빈칸이 시간이 늘자 숙제를 못 했다는 내용이면 cost는 돈 액수가 아니라 잃은 시간입니다.</p>
 <p>선지의 범위 단어도 표현으로 취급합니다. all, every, always, never, only, completely, the most가 선지에만 있고 지문은 a, some, often, can, may에 머무르면 그 선지는 일반화 후보입니다. 지문도 분명히 every를 말하면 그 단어는 정답 쪽에 남을 수 있습니다. 선지에 있다고 자동으로 오답은 아니고, 지문의 한정과 비교해 더 넓은지만 봅니다.</p>
-<p>마지막 점검은 소리 내어 읽지 않아도 되는 한 줄입니다. 고른 선지를 빈칸에 넣었을 때, 바로 뒤의 재진술 문장과 모순이 없어야 합니다. 모순이 생기면 그 선지는 단어가 익숙해도 답이 아닙니다.</p>`,
+<p>마지막 점검은 소리 내어 읽지 않아도 되는 한 줄입니다. 고른 선지를 빈칸에 넣었을 때, 바로 뒤의 재진술 문장과 모순이 없어야 합니다. 모순이 생기면 그 선지는 단어가 익숙해도 답이 아닙니다.</p>
+
+<h2>7. 빈칸의 자리와 부정어에 따라 달라지는 읽기</h2>
+<p><strong>빈칸이 글의 어디에 있느냐에 따라 근거가 있는 쪽이 다릅니다.</strong> 주장 문장은 글의 앞이나 끝에 오는 일이 많고, 근거는 그 반대쪽에 놓입니다 → 그래서 빈칸이 앞이면 뒤를, 끝이면 앞을 근거로 읽습니다. 가운데 빈칸은 바로 앞뒤의 연결어가 근거의 방향을 정합니다.</p>
+${tbl(
+  ["빈칸 자리", "근거를 찾는 곳", "예측의 모양"],
+  [
+    ["첫 문장(주제문)", "뒤에 나오는 사례 전체", "사례들의 공통점을 한 단계 위로"],
+    ["가운데", "바로 앞뒤 문장과 연결어", "연결어가 정한 같음·반대"],
+    ["마지막 문장", "전환 뒤 내용, 재진술", "필자의 결론을 다른 말로"],
+  ],
+)}
+<p>첫 문장 빈칸을 예문으로 보겠습니다. <em>Good learners ______. A runner writes down her sleep hours every night and changes her plan when she sleeps badly. A cook tastes the soup after each spice instead of waiting until the end.</em> 첫 문장 뒤에 근거가 둘 있습니다. 달리기 선수와 요리사는 분야가 다르지만, 둘 다 끝까지 기다리지 않고 중간에 확인해 고칩니다. 예측은 ‘중간에 점검하고 고친다’입니다. sleep이나 soup이 들어간 선지는 한 사례에만 걸립니다.</p>
+<h3>부정어가 낀 빈칸</h3>
+<p><strong>빈칸 문장 속 not · hardly · rarely · unless · without은 예측 전체의 부호를 뒤집습니다.</strong> 사슬로 보면, 빈칸 앞에 not이 있습니다 → 빈칸에 들어갈 말은 필자가 ‘아니다’라고 한 쪽입니다 → 그래서 글의 결론과 반대인 말이 정답이 됩니다. 이때 결론과 같은 방향의 선지는 오히려 오답입니다.</p>
+<p>예문입니다. <em>Many visitors think a quiet museum is a boring one. Yet the guards say the quiet rooms are where people stay longest and look most closely. Silence, then, does not mean ______.</em> 글의 결론은 ‘조용한 방에서 사람들이 오래 머물고 자세히 본다’입니다. 빈칸 앞에 does not이 있으므로 빈칸에는 통념 쪽 말, 곧 a lack of interest(관심 없음)가 들어갑니다. close attention처럼 결론 쪽 말을 넣으면 ‘조용함은 집중을 뜻하지 않는다’가 되어 글과 반대입니다.</p>
+${warn("부정어가 있으면 예측을 두 번 적습니다. 먼저 글의 결론을 적고, 그다음 not을 붙였을 때 빈칸에 와야 할 말을 적습니다. 한 번에 적으면 부호를 잃기 쉽습니다.")}
+<p><strong>수능은 이렇게 묻는다</strong> 부정어 빈칸의 오답에는 글의 결론을 그대로 옮긴 선지가 들어갑니다. 결론과 같아 보여서 고르면, not과 합쳐져 정반대 문장이 됩니다. 고른 선지를 빈칸에 넣고 문장 전체를 우리말로 한 번 읽어 확인합니다.</p>`,
     traps: `<ul>
 <li><strong>지문 단어를 많이 포함한 선지를 정답으로 보기.</strong> 명사가 겹쳐도 동사나 관계가 반대이면 오답입니다. 겹침은 힌트가 아니라 함정인 경우가 많습니다.</li>
 <li><strong>예시 한 문장으로 일반 진술을 채우기.</strong> 사례의 장소·숫자·사물은 그 사례 안에만 있습니다. 빈칸이 일반 문장이면 공통점으로 올라가야 합니다.</li>
@@ -400,6 +449,8 @@ ${tbl(
 <li><strong>예측 없이 선지 번역부터 하기.</strong> 오답의 표현이 기억에 남으면 지문에 없는 관계를 있는 것처럼 읽게 됩니다. 한국어 한 줄을 먼저 적습니다.</li>
 <li><strong>문법 틀이 다른 선지를 뜻이 비슷하다는 이유로 남기기.</strong> because 뒤에 명사구만 있는 선지, 동사 자리에 형용사만 있는 선지는 방향이 맞아 보여도 들어가지 않습니다.</li>
 <li><strong>(A)(B)에서 한 칸만 보기.</strong> 한 칸은 맞고 한 칸은 반대인 짝이 가장 흔히 남는 오답입니다. 칸마다 방향이 맞는지 따로 확인합니다.</li>
+<li><strong>부정어 빈칸에 결론을 그대로 넣기.</strong> does not mean ______ 의 빈칸은 필자가 부정하는 쪽입니다. 결론과 같은 말을 넣으면 문장 전체가 글과 반대가 됩니다.</li>
+<li><strong>연결사 빈칸에서 선지를 하나씩 넣어 읽기.</strong> 다섯 개가 모두 그럴듯하게 들립니다. 앞뒤 문장의 관계(반대 · 새 사례 · 결론)를 먼저 적고 이름을 고릅니다.</li>
 </ul>`,
     examples: [
       ex(
@@ -427,12 +478,28 @@ ${tbl(
 <p>4. ③은 가격이 지문에 없습니다. ⑤는 favorite bread와 반대입니다. 빵이라는 소재가 보여도 관계가 반대이면 오답입니다. ④의 new products는 every week의 진열 변경과 같은 방향이라 대조의 반대편입니다.</p>`,
       ),
       ex(
-        "다음 빈칸에 들어갈 말로 가장 적절한 것은?<br><br>Some wild plants protect themselves with a bitter taste. A goat that bites one leaf often refuses the next leaf from the same bush. The plant does not need to be deadly. ______, a mild bitter taste is enough to keep the animal away.<br><br>① However<br>② For example<br>③ Therefore<br>④ In contrast<br>⑤ Similarly",
-        `<p><strong>정답: ③</strong></p>
-<p>1. 빈칸은 내용이 아니라 넷째 문장을 앞 논증에 잇는 연결어입니다. 첫째 문장은 일반 진술(쓴맛으로 자신을 지킨다)이고, 둘째 문장은 염소의 예시이며, 셋째 문장은 그 방어가 치명적일 필요는 없다는 한정입니다.</p>
-<p>2. 넷째 문장 a mild bitter taste is enough는 둘째·셋째 문장에서 따라 나오는 결론입니다. 한 번 먹고 다음 잎을 거부할 정도면, 죽을 만큼 강하지 않은 쓴맛으로도 충분합니다. 결론을 잇는 말은 Therefore입니다.</p>
-<p>3. ① However와 ④ In contrast는 앞과 반대여야 합니다. ‘치명적일 필요 없다’와 ‘약한 쓴맛으로 충분하다’는 반대가 아니라 같은 방향입니다. ② For example이면 넷째 문장이 새 사례여야 하는데, 사례는 이미 둘째 문장의 염소입니다. 넷째 문장은 사례가 아니라 일반화입니다. ⑤ Similarly는 또 다른 비슷한 사례를 더할 때 씁니다. 같은 식물의 결론을 반복하는 자리와는 다릅니다.</p>
-<p>4. 연결사 빈칸은 바로 앞 문장 한 줄만이 아니라, 그 문장이 받치고 있는 논증 전체를 받습니다. 예시(염소)와 한정(치명적이어야 하는 것은 아님)이 함께 결론으로 모이므로 ③이 맞습니다.</p>`,
+        "다음 빈칸에 들어갈 말로 가장 적절한 것은?<br><br>Many people believe that rest means doing nothing at all. Some researchers describe it differently. Rest can also be an activity that uses a different part of the mind from the one that is tired. ______, a programmer who spends the whole morning at a screen may feel refreshed after an hour of gardening.<br><br>① However<br>② For example<br>③ Therefore<br>④ In contrast<br>⑤ In other words",
+        `<p><strong>정답: ②</strong></p>
+<p>1. 빈칸은 넷째 문장을 앞 문장에 잇는 연결어입니다. 역할부터 적습니다. 첫째 문장은 통념(쉼 = 아무것도 안 함), 둘째·셋째 문장은 필자의 일반 진술(쉼은 지친 쪽과 다른 마음을 쓰는 활동일 수도 있다), 넷째 문장은 프로그래머 한 사람의 장면입니다.</p>
+<p>2. 세 질문을 차례로 묻습니다. 넷째 문장이 셋째와 반대인가? 아닙니다. 화면 앞에서 지친 사람이 정원 일로 회복한다는 것은 셋째 문장을 그대로 보여 줍니다. 그래서 ① However와 ④ In contrast는 지웁니다.</p>
+<p>3. 넷째 문장이 셋째 문장의 새 사례인가? 그렇습니다. a programmer라는 특정 인물, the whole morning과 an hour of gardening이라는 구체적 장면이 나옵니다. 일반 진술 뒤에 구체적 장면이 오면 For example입니다.</p>
+<p>4. ③ Therefore는 앞의 근거에서 새 판단으로 나아갈 때 씁니다. 프로그래머 이야기는 셋째 문장에서 따라 나온 결론이 아니라 그 예입니다. ⑤ In other words는 같은 내용을 다른 말로 다시 말할 때인데, 넷째 문장은 일반 진술을 바꿔 말한 것이 아니라 한 사람의 경우로 내려간 것입니다.</p>`,
+      ),
+      ex(
+        "다음 글의 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?<br><br>A new phone app sends a reminder every hour to drink water. In the first week, most users follow the reminders closely. After a month, however, many of them swipe the message away without reading it. The reminder that once felt (A)______ has become (B)______, so the app's designers now let users choose fewer alerts.<br><br>① helpful / annoying<br>② helpful / useful<br>③ annoying / helpful<br>④ boring / annoying<br>⑤ annoying / necessary",
+        `<p><strong>정답: ①</strong></p>
+<p>1. (A)부터 정합니다. once와 In the first week가 처음 시기를 가리키고, 그때 사용자들은 알림을 closely 따랐습니다. 잘 따른 알림이므로 (A)는 긍정(+)입니다. helpful이 맞고, annoying이나 boring은 반대입니다.</p>
+<p>2. (B)는 however 뒤입니다. 한 달 뒤에는 읽지도 않고 밀어 버립니다. 그래서 (B)는 부정(−)입니다. so 뒤의 ‘알림 수를 줄이게 했다’가 이 부정을 한 번 더 확인합니다.</p>
+<p>3. 짝을 대조합니다. ② helpful / useful은 (A)만 맞고 (B)가 반대입니다. ③은 두 칸이 자리를 바꾼 짝입니다. ④는 (B)는 맞지만 (A) boring이 첫 주의 closely와 반대입니다. ⑤는 두 칸이 모두 반대입니다.</p>
+<p>4. 두 칸이 모두 맞는 짝은 ①뿐입니다. has become이 변화를 말하므로 (A)와 (B)가 반대여야 한다는 점도 ①과 맞습니다.</p>`,
+      ),
+      ex(
+        "다음 빈칸에 들어갈 말로 가장 적절한 것은?<br><br>Experienced hikers ______. During a long climb, one hiker checks the sky at every rest stop and turns back when clouds gather. Another counts her water bottles each hour instead of waiting until she feels thirsty. Neither of them trusts the plan made at the bottom of the mountain for the whole day.<br><br>① avoid mountains with bad weather<br>② keep checking their situation along the way<br>③ always carry more water than they need<br>④ make one perfect plan before they start<br>⑤ hike alone to move faster",
+        `<p><strong>정답: ②</strong></p>
+<p>1. 빈칸이 첫 문장에 있으므로 근거는 뒤의 사례 전체입니다. 사례는 둘입니다. 쉴 때마다 하늘을 보고 구름이 끼면 돌아서는 사람, 목마르기 전에 매시간 물병을 세는 사람입니다.</p>
+<p>2. 사다리를 한 칸 올립니다. 두 사람의 공통점은 ‘가는 도중에 상황을 계속 확인한다’입니다. 마지막 문장이 이를 재진술합니다. 산 아래에서 세운 계획을 하루 내내 믿지 않습니다.</p>
+<p>3. ②가 두 사례를 모두 담는 상위어입니다. ①은 날씨 사례 하나에만 걸리고, 피한다는 동작도 글과 다릅니다. 글의 사람은 산을 피하지 않고 오르다가 상황을 봅니다. ③은 always와 물이라는 한 사례의 낱말로 범위를 키웠습니다.</p>
+<p>4. ④는 마지막 문장과 정반대입니다. 처음 세운 계획 하나를 믿는 쪽이기 때문입니다. ⑤는 글에 없습니다.</p>`,
       ),
     ].join(""),
     easy: `<h3>한 줄</h3>
@@ -491,6 +558,9 @@ ${tbl(
     lead: `<p>35번부터 40번까지는 간접 쓰기입니다. 글을 직접 쓰지 않고, 흐름에서 벗어난 문장을 빼거나, 단락의 순서를 맞추거나, 한 문장을 끼우거나, 요약의 두 칸을 채웁니다. 공통 단서는 대명사, 정관사, 연결어, 시간의 흐름입니다. 소재 단어가 같다는 이유만으로 문장을 남기면 35번에서 틀리고, 지시어가 가리키는 대상을 확인하지 않으면 36번부터 39번까지 흔들립니다.</p>`,
     body: `<h2>1. 네 유형이 묻는 것</h2>
 <p>빈칸 다음이 간접 쓰기입니다. 설명이나 논증 글이 많고, 시간 순서가 있으면 그 표지도 단서가 됩니다. 네 유형은 묻는 형식만 다르고, 글이 한 화제를 유지한 채 이미 나온 정보를 다시 받는지 보는 점은 같습니다. 처음 나온 대상은 a나 무관사로 소개되고, 다시 나올 때는 the, this, such, 대명사로 받습니다. 이 사슬이 끊긴 곳을 찾는 방식이 문항마다 다를 뿐입니다.</p>
+<p><strong>간접 쓰기는 ‘이미 나온 것을 받는 말’의 사슬을 따라가는 문항입니다.</strong> 왜 이 사슬이 답을 정하는지 보면 이렇습니다. 글쓴이는 새 대상을 a로 소개합니다 → 다시 말할 때는 the, this, 대명사로 받습니다 → 받는 말은 받을 대상이 앞에 있어야만 뜻이 섭니다 → 그래서 받는 말의 위치가 문장과 단락의 앞뒤를 정합니다.</p>
+<p>내용을 다 이해하지 못해도, 받는 말과 받을 대상의 짝만 맞으면 순서와 자리가 나옵니다. 반대로 내용을 다 이해해도 이 짝을 확인하지 않으면 ‘비슷한 내용끼리 붙이는’ 오답으로 갑니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 네 유형 모두 정답 근거가 문장 첫머리의 작은 말(This, They, the, However, also)에 있는 일이 많습니다. 오답은 소재가 같은 문장끼리 붙여 놓아 ‘내용이 비슷하니 이어진다’는 느낌을 이용합니다. 비슷함이 아니라 받는 말의 짝으로 판정합니다.</p>
 ${tbl(
   ["문항", "묻는 것", "지문 구조", "정답의 모습", "먼저 표시할 단서"],
   [
@@ -514,6 +584,19 @@ ${f("화제 = 이 글이 밀고 가는 주장 한 줄<br>소재 = 그 안에 등
 <li>①이 버스를 소개하고 ②가 결과를 말합니다. ④의 this loop는 ①의 순환 버스를 다시 받습니다. ③을 빼도 ①②④가 이어집니다.</li>
 <li>③은 bus라는 소재를 유지합니다. 그러나 주체가 다른 도시이고, 하는 일이 공항 야간 운행입니다. 병원 순환이라는 화제가 끊깁니다. ④는 ③의 공항 버스를 this loop로 받지 않습니다.</li>
 </ul>
+<div data-motion="무관한 문장 — 소재는 남고 화제가 바뀐다"></div>
+<p>왜 무관 문장에 소재 단어가 남아 있는지도 사슬로 보면 분명해집니다. 소재까지 다른 문장을 넣으면 누구나 바로 찾습니다 → 그래서 무관 문장은 글의 핵심 낱말을 일부러 품습니다 → 낱말로 찾으면 그 문장이 오히려 가장 유관해 보입니다 → 주체와 주장으로 찾아야 드러납니다. 낱말의 겹침은 무관 문장을 숨기는 장치입니다.</p>
+<h3>무관 문장이 화제를 벗어나는 세 가지 방식</h3>
+${tbl(
+  ["벗어나는 방식", "예(병원 순환 버스 글에 끼운 문장)", "알아보는 단서"],
+  [
+    ["주체가 바뀜", "Other cities run night buses for airport workers.", "주어가 글의 주인공과 다른 집단"],
+    ["측면이 바뀜", "The first buses in the town were pulled by horses.", "효과를 말하던 글에 역사·가격·종류가 끼어듦"],
+    ["범위가 바뀜", "Public transport makes every city cleaner.", "이 마을 이야기가 모든 도시의 일반론으로 커짐"],
+  ],
+)}
+<p>세 문장 모두 버스라는 소재는 남아 있습니다. 바뀐 것은 누가(주체), 무엇에 대해(측면), 어디까지(범위)입니다. 그래서 후보 문장마다 주어와 말하는 측면을 화제 한 줄과 나란히 놓고 비교합니다. 표의 영어 문장은 이 노트에서 만든 예시이며 사실 진술이 아닙니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 35번 지문은 첫 문장이 화제를 세우고 그 뒤 ①~⑤가 이어지는 꼴이 보통입니다. 무관 문장은 앞뒤 문장 사이에 끼어 있으므로, 빼 보고 앞뒤가 바로 붙는지로 확인합니다.</p>
 <p>판별은 다섯 단계입니다.</p>
 <ol>
 <li>첫 문장으로 화제를 한국어 한 줄로 적습니다. 첫 문장이 예시이면 그 예시가 받치는 일반 문장을 화제로 적습니다.</li>
@@ -537,6 +620,17 @@ ${warn("also가 있으면 앞 문장과 같은 화제의 추가 사례인지 확
 </ul>
 ${f("1. 주어진 글이 새로 소개한 명사를 표시<br>2. 블록 첫 문장의 지시어가 그 명사를 받는지 확인<br>3. 앞 블록의 끝이 다음 블록의 첫 지시어를 만드는지 연결<br>4. 시간·연결어로 검산")}
 <p>풀이 순서는 위 공식과 같습니다. 첫 블록 후보가 둘이면, 각 후보의 마지막 문장이 무엇을 새로 만드는지 적습니다. 다음 블록의 첫 단어가 그 새 정보를 받지 못하면 그 배열을 지웁니다. 오답 배열의 전형은 소재 단어는 모두 나오는데 This, the, Each처럼 앞을 요구하는 말이 아직 없는 정보를 받는 배열입니다. 정답 배열은 화살표가 앞에서 뒤로만 갑니다. 뒤로 가야 받을 대상이 생기는 배열은 지웁니다.</p>
+<div data-motion="글의 순서 — a로 소개하고 the · This로 받는다"></div>
+<h3>시간 표지와 받는 말을 같이 쓰는 예</h3>
+<p><strong>시간 표지로 먼저 놓고, 받는 말로 검산하면 배열이 하나로 좁혀집니다.</strong> 사슬로 보면, 시간 표지만 쓰면 Then이나 Later가 여러 자리에 붙을 수 있습니다 → 받는 말만 쓰면 비슷한 명사가 여럿일 때 헷갈립니다 → 두 단서가 같은 배열을 가리킬 때 확정합니다.</p>
+<p>예문입니다. 주어진 글: <em>Jisu planted tomato seeds in small cups on her windowsill.</em> (A) <em>Then she moved them to the garden, where they grew taller than the fence.</em> (B) <em>Within a week, tiny green leaves pushed through the soil.</em> (C) <em>These seedlings, however, leaned toward the glass and grew thin.</em></p>
+<ul>
+<li>첫 자리: (C)의 These seedlings는 싹이 난 뒤에만 쓸 수 있습니다. 주어진 글에는 씨앗만 있습니다. (A)도 첫 자리가 되기 어렵습니다. (A) 뒤에 무엇을 놓아도 (C)의 the glass(창유리)가 정원에서는 받을 대상이 없기 때문입니다. (B)는 씨앗에서 싹이 나는 장면이라 주어진 글을 바로 받습니다.</li>
+<li>둘째 자리: (B)가 싹(leaves)을 만들었으므로 (C)의 These seedlings가 받습니다. however는 싹이 잘 났다는 좋은 소식과 가늘게 웃자랐다는 문제를 대조합니다. the glass는 주어진 글의 windowsill을 받습니다.</li>
+<li>셋째 자리: (A)의 Then은 문제를 푸는 다음 행동입니다. 창가에서 웃자란 모종을 정원으로 옮기자 울타리보다 크게 자랐습니다. 순서는 (B)-(C)-(A)입니다.</li>
+</ul>
+<p>이 글은 상황 → 좋은 시작 → 문제(however) → 해결(Then)의 흐름입니다. 설명문도 이야기도 ‘문제가 생긴 뒤에 해결이 온다’는 순서를 자주 따릅니다. 그래서 However로 시작하는 블록은 문제를, Then · So로 시작하는 블록은 해결을 담는지 함께 봅니다.</p>
+${warn("시간 표지가 같은 블록이 둘이거나 아예 없을 수도 있습니다. 그때는 받는 말(These, the + 명사, 대명사)만으로 배열을 정하고, 시간은 마지막 검산에만 씁니다.")}
 ${tip("블록 전체를 읽기 전에 첫 문장의 첫 두 단어만 보아도 후보가 줄어듭니다. This, They, The, Each, However, At first가 대표입니다.")}
 
 <h2>4. 문장 삽입: 삽입문의 단서와 앞뒤 논리</h2>
@@ -550,6 +644,17 @@ ${tip("블록 전체를 읽기 전에 첫 문장의 첫 두 단어만 보아도 
 </ul>
 <p>자리는 앞만 맞아서는 부족합니다. 삽입문 다음 문장이 삽입문을 받아 주는지도 봅니다. 다음 문장의 this나 the + 명사가 삽입문의 내용을 가리키면 그 자리입니다. 반대로, 삽입문을 넣었을 때 원래 이어지던 두 문장 사이의 지시어가 깨지면 그 자리는 아닙니다. 다섯 자리 옆에 ‘대명사 없음’, ‘대조 없음’, ‘정관사의 선행 없음’, ‘뒤 문장이 안 받음’처럼 탈락 이유를 한 단어로 적습니다. 이유가 안 적히는 자리가 답입니다.</p>
 <p>짧은 세 문장으로 앞뒤만 연습합니다. <em>The guide printed a one-page map. Visitors kept stopping at the same statue. They also asked where the exit was.</em> They는 Visitors이고, also는 ‘같은 상에서 멈추는 일’에 더해진 질문입니다. They also asked를 첫 문장 앞에 넣으면 Visitors가 아직 없습니다. 출구 질문을 지도 문장과 statue 문장 사이로 넣으면, also가 받을 앞선 동작이 방문객에게 없습니다. 셋째 자리, 곧 statue 문장 뒤가 맞습니다.</p>
+<div data-motion="문장 삽입 — 탈락 이유가 안 적히는 자리"></div>
+<p>왜 ‘탈락 이유’를 적는 방식이 통하는지 사슬로 보면 이렇습니다. 본문은 삽입문 없이도 거의 이어지게 쓰여 있습니다 → 그런데 정답 자리 한 곳에서만 흐름이 끊깁니다. 지시어가 받을 대상이 없거나, 평가가 갑자기 뒤집히거나, 이유 없이 결과가 나옵니다 → 삽입문이 그 끊긴 틈을 메웁니다. 그래서 ‘어디가 끊겼는가’를 찾는 일이 곧 자리를 찾는 일입니다.</p>
+<h3>However로 시작하는 삽입문</h3>
+<p><strong>However 삽입문은 평가가 뒤집히는데 전환어가 없는 자리에 들어갑니다.</strong> 본문에서 평가가 +에서 −로 바뀌는 곳이 있습니다 → 그 사이에 전환어가 없으면 글이 갑자기 꺾여 어색합니다 → However 문장이 들어가면 꺾임이 설명됩니다.</p>
+<p>예문으로 적용합니다. 주어진 문장: <em>However, the paint began to peel within a year.</em> 본문: <em>The school painted its old wall with bright colors. ① Students liked the new look and took photos in front of it. ② Visitors also praised the cheerful entrance. ③ So the staff repainted the wall the following summer. ④ This time they chose a paint made for outdoor use. ⑤</em></p>
+<ul>
+<li>① · ②: 앞뒤가 모두 칭찬(+)입니다. 여기에 벗겨짐을 넣으면 바로 뒤의 칭찬과 어긋납니다. 탈락 이유는 ‘대조 뒤에 다시 칭찬’.</li>
+<li>③: 앞은 방문객의 칭찬(+), 뒤는 So로 시작하는 다시 칠하기입니다. So는 바로 앞에 원인이 있어야 합니다. 칭찬은 다시 칠할 원인이 아니므로 이 자리가 끊겨 있습니다. 벗겨짐이 그 원인을 채웁니다.</li>
+<li>④ · ⑤: 이미 다시 칠한 뒤라 문제가 해결 뒤에 옵니다. 또 ③ 뒤의 So가 원인 없이 남습니다. 탈락 이유는 ‘순서 뒤집힘’. 답은 ③입니다.</li>
+</ul>
+<p><strong>수능은 이렇게 묻는다</strong> 정답 자리 바로 뒤 문장에는 삽입문 없이는 설명이 안 되는 말(So, This, the + 명사, 갑작스러운 평가 변화)이 있는 일이 많습니다. 삽입문의 첫 단어만 보지 말고, 각 자리 바로 뒤 문장의 첫 단어도 같이 봅니다.</p>
 ${warn("가장 비슷한 소재 옆에 넣는 것이 삽입의 방법이 아닙니다. 삽입문의 첫 단어가 요구하는 선행 정보가 그 자리 바로 앞에 있는지를 먼저 봅니다.")}
 <p>정답 자리의 전형은 삽입문의 대명사·the·연결어가 바로 앞을 받고, 뒤 문장이 그 내용을 이어서 진행하는 곳입니다. 오답 자리의 전형은 소재만 같거나, However가 들어갈 대조가 없거나, They가 가리킬 복수 명사가 아직 없는 곳입니다. 필수 표현은 삽입문 첫머리의 They / This / However / the / also 다섯 개입니다. 이 다섯 개 중 무엇이 쓰였는지 주어진 문장에 먼저 동그라미를 칩니다.</p>
 
@@ -565,6 +670,20 @@ ${warn("가장 비슷한 소재 옆에 넣는 것이 삽입의 방법이 아닙�
 </ul>
 ${f("(A)(B) 절차<br>1. 전환 표지로 글을 두 덩어리로 나눈다<br>2. 각 덩어리를 사례 이름 없이 한 줄로 적는다<br>3. 요약문의 but, and, from–to가 두 줄의 관계와 같은지 본다<br>4. 한 칸이라도 반대이거나 사례에만 머무는 짝을 지운다")}
 <p>정답 짝은 두 덩어리를 각각 추상화하고, 요약문 안의 연결어와 방향이 같습니다. from A to B, not A but B이면 두 칸이 대비됩니다. 오답 짝의 전형은 셋입니다. 한 칸은 맞고 한 칸은 반대인 쌍, 앞뒤를 뒤바꾼 쌍, 본문의 사물 이름만 가져온 쌍입니다. 한 칸이 맞아 보여도 짝을 통째로 답으로 고르지 않습니다. 40번은 31~34번의 두 칸 빈칸과 같은 검산을 글 전체 단위로 하는 문항입니다.</p>
+<div data-motion="요약문 — 두 덩어리를 한 단계 위의 말로"></div>
+<h3>요약문의 연결 말로 두 칸의 관계를 먼저 정하기</h3>
+<p><strong>요약문 안의 연결 말이 (A)와 (B)의 관계를 미리 알려 줍니다.</strong> 요약문은 본문의 구조를 한 문장으로 줄인 것입니다 → 그래서 요약문의 but, and, by, because가 본문의 전환·첨가·수단·원인과 짝을 이룹니다 → 본문을 읽기 전에 그 관계를 적어 두면 짝의 절반이 지워집니다.</p>
+${tbl(
+  ["요약문의 연결 말", "(A)와 (B)의 관계", "먼저 지울 짝"],
+  [
+    ["but, while, whereas", "대비 — 평가가 반대", "두 칸이 같은 방향인 짝"],
+    ["and", "같은 방향의 두 특징", "두 칸이 반대인 짝"],
+    ["by + V-ing, because, so", "수단·원인 → 결과", "원인과 결과가 어긋난 짝"],
+    ["used to A … now B, from A to B", "변화 — 옛 상태 → 새 상태", "옛 상태와 새 상태가 바뀐 짝"],
+  ],
+)}
+<p>예문입니다. <em>Students in one class wrote a short note about each mistake on their tests. They also wrote how they would avoid it next time. By the end of the term, their scores had risen more than those of a class that only checked the right answers.</em> 요약: <em>By (A)______ their errors, the students (B)______ their results.</em></p>
+<p>By는 수단 → 결과입니다. (A)는 실수마다 메모를 적은 행동이라 reflecting on(돌아보다)입니다. (B)는 점수가 더 올랐으니 improved입니다. ignoring / improved는 (A)가 반대이고, reflecting on / lowered는 (B)가 반대입니다. 비교 대상 반(정답만 확인)과의 차이가 바로 (A)의 행동이라는 점도 확인합니다.</p>
 ${tip("요약문에 먼저 (A)와 (B)의 관계를 표시합니다. but이면 두 칸의 평가가 반대인지, and이면 같은 방향인지를 본문을 읽기 전에 적어 두면 짝을 빨리 지웁니다.")}
 
 <h2>6. 오답 패턴과 풀이 순서</h2>
@@ -589,6 +708,8 @@ ${tbl(
 <li><strong>They를 글 전체에서 가장 익숙한 명사에 연결하기.</strong> 삽입문의 대명사는 바로 앞의 수·성이 맞는 명사를 받습니다. 멀리 있는 주인공을 습관으로 고르지 않습니다.</li>
 <li><strong>요약에서 한 칸만 보고 짝을 고르기.</strong> 한 칸은 맞고 한 칸은 반대인 쌍이 가장 오래 남습니다. but이면 두 칸의 방향이 둘 다 글과 같은지 확인합니다.</li>
 <li><strong>사례의 사물 이름을 요약의 상위어로 쓰기.</strong> 카드, 빵, 버스 같은 구체어는 두 덩어리를 포괄하지 못합니다. 제한, 추적, 접근처럼 한 단계 위의 말을 찾습니다.</li>
+<li><strong>시간 표지만으로 순서를 확정하기.</strong> Then, Later는 여러 블록에 붙을 수 있습니다. These · the + 명사가 받을 대상이 앞에 있는지로 검산합니다.</li>
+<li><strong>삽입문의 첫 단어만 보고 자리 뒤 문장을 안 보기.</strong> 정답 자리 바로 뒤의 So · This는 삽입문이 있어야 설명됩니다. 자리 앞뒤를 함께 확인합니다.</li>
 </ul>`,
     examples: [
       ex(
@@ -622,6 +743,22 @@ ${tbl(
 <p>2. 요약문의 but은 두 칸의 대비를 요구합니다. (A)는 앞 덩어리의 상위어 limited, (B)는 뒤 덩어리의 상위어 open입니다. closed rooms와 scholars라는 사례 이름을 벗긴 말입니다.</p>
 <p>3. ②는 (A)만 맞고 (B) useless가 students can study와 반대입니다. ④는 두 칸이 모두 반대 방향입니다. ③의 expensive와 silent는 닫힌 방의 소재를 가격과 소음으로 바꾼 것이고 지문에 없습니다. ⑤는 마지막 문장의 only way를 의무(required)로 오독한 부분적 사실입니다. 글은 방문이 의무인지가 아니라 접근의 폭을 말합니다.</p>
 <p>4. ①의 open은 ‘온라인만 남는다’가 아닙니다. more open이고, 본문의 no longer the only way와 같습니다. 한 칸만 본 ②를 지우면 ①이 남습니다.</p>`,
+      ),
+      ex(
+        "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?<br><br>주어진 문장: However, the noise from the street made it hard for anyone to focus.<br><br>A small café opened next to a busy bus stop. ① Its large windows let in plenty of sunlight, and the coffee was cheap. ② Many students came in the first week with their books. ③ Soon most of them took their coffee to go. ④ The owner later added thick curtains and soft music. ⑤ After that, the tables filled up again in the afternoon.",
+        `<p><strong>정답: ③</strong></p>
+<p>1. 삽입문은 However로 시작하고 내용은 소음이라는 문제(−)입니다. 그러니 바로 앞은 좋은 점(+)이어야 하고, 바로 뒤는 그 문제의 결과여야 합니다.</p>
+<p>2. ②의 앞뒤: 햇빛과 싼 커피(+) 다음에 학생들이 책을 들고 왔다(+)입니다. 소음을 넣으면 바로 뒤에 학생이 몰려오는 장면과 어긋납니다. ①도 가게가 문을 연 직후라 좋은 점이 아직 나오지 않았습니다.</p>
+<p>3. ③의 앞뒤: 책을 들고 온 학생들(+) 뒤에 Soon most of them took their coffee to go가 옵니다. 공부하러 왔던 학생들이 왜 떠나는지 이유가 빠져 있습니다. 소음이 집중을 막았다는 삽입문이 그 이유를 채웁니다.</p>
+<p>4. ④는 떠난 뒤라 원인이 결과보다 늦고, 앞 문장도 이미 부정이라 However가 뒤집을 것이 없습니다. ⑤는 커튼과 음악으로 해결된 뒤라 순서가 뒤집힙니다. 두꺼운 커튼과 부드러운 음악이 소음에 대한 해결이라는 점도 ③을 확인해 줍니다.</p>`,
+      ),
+      ex(
+        "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?<br><br>Minho bought an old bicycle at a yard sale for his younger sister.<br><br>(A) When she finally rode it to school, her friends asked where she had found such a beautiful bike.<br>(B) Its chain was rusty, and one of the tires was flat.<br>(C) So he spent the weekend cleaning the chain and fixing the tire, and he painted the frame blue.<br><br>① (A)-(C)-(B) &nbsp; ② (B)-(A)-(C) &nbsp; ③ (B)-(C)-(A) &nbsp; ④ (C)-(A)-(B) &nbsp; ⑤ (C)-(B)-(A)",
+        `<p><strong>정답: ③ (B)-(C)-(A)</strong></p>
+<p>1. 주어진 글이 소개한 것은 an old bicycle과 동생입니다. (B)의 Its는 그 자전거를 받고, 낡은 자전거의 문제(녹슨 체인, 바람 빠진 타이어)를 말합니다. 앞 사건이 필요 없으므로 첫 자리입니다.</p>
+<p>2. (C)의 So는 바로 앞에 원인이 있어야 합니다. 체인을 닦고 타이어를 고친 이유가 (B)의 녹과 바람 빠진 타이어입니다. (C)가 첫 자리이면 So가 받을 원인이 없습니다.</p>
+<p>3. (A)의 finally와 such a beautiful bike는 수리와 칠이 끝난 뒤에만 쓸 수 있습니다. 그래서 (A)는 마지막입니다. (A)가 (B)보다 앞서면 아름다운 자전거가 다시 녹슨 꼴이 됩니다.</p>
+<p>4. 흐름은 상황 → 문제 → 해결 → 결과입니다. 받는 말(Its, So, finally)과 시간이 같은 배열 (B)-(C)-(A)를 가리킵니다.</p>`,
       ),
     ].join(""),
     easy: `<h3>한 줄</h3>
@@ -680,6 +817,8 @@ ${tbl(
     lead: `<p>41·42번은 한 지문으로 제목과 어휘를 묻고, 43~45번은 또 다른 한 지문으로 순서, 지칭, 내용 일치를 묻습니다. 부제의 ‘1지문 2문항’은 41·42번, ‘2지문 3문항’은 두 번째 장문인 43~45번을 가리키며, 두 번째 장문도 지문은 하나이고 문항만 셋입니다. 43~45번은 인물이 있는 이야기인 경우가 많고, 설명문이면 문단의 논리 순서로 같은 단서를 씁니다. 한 번 읽으며 인물과 사건 순서를 남겨 두면 문항마다 처음부터 다시 읽지 않아도 됩니다.</p>`,
     body: `<h2>1. 장문 두 세트가 묻는 것</h2>
 <p>장문은 독해의 맨 끝입니다. 짧은 독해에서 쓰던 제목, 어휘, 순서, 지칭, 내용 일치를 더 긴 글에 모은 것입니다. 새 과목이 아니라 같은 기술의 연장입니다. 지문이 길어서 어려워 보일 뿐, 한 문장의 단서는 앞 문항과 같습니다.</p>
+<p><strong>장문은 한 번 읽으며 남긴 표시를 여러 문항이 나눠 쓰는 구조입니다.</strong> 사슬로 보면 이렇습니다. 한 지문에 문항이 둘 또는 셋 붙습니다 → 문항마다 처음부터 읽으면 같은 글을 두세 번 읽게 됩니다 → 그 시간이 시험 끝에서 모자랍니다 → 그래서 첫 읽기에서 인물 메모, 문단 한 줄, 부정어 표시를 남기고, 다음 문항은 그 표시로 근거 문장만 찾습니다.</p>
+${warn("장문 1을 ‘설명문 문항’, 장문 2를 ‘이야기 문항’으로만 외우지 않습니다. 대개 그렇지만 해마다 같지는 않습니다. 글의 종류가 바뀌어도 제목은 글 전체 한 줄, 순서는 받는 말, 지칭은 동작으로 판정합니다.")}
 ${tbl(
   ["세트", "문항", "묻는 것", "지문", "선지의 모습"],
   [
@@ -712,7 +851,20 @@ ${tbl(
 <li>넷째 문장이 원인을 한정합니다. because the music was passed on, not because the room was larger. ‘더 큰 방이 합창을 살렸다’는 제목은 not 뒤를 가져와 반대입니다.</li>
 <li>글 전체를 한 각도로 모으면 ‘음악을 물려주자 합창이 단단해졌다’입니다. 제목에 passed on, shared, stronger가 이 각도를 담으면 정답 후보입니다.</li>
 </ul>
+<div data-motion="41번 제목 — not 뒤의 원인은 버린다"></div>
+<p>왜 마지막 문장과 not 뒤가 제목을 가르는지 사슬로 보면 이렇습니다. 설명문 장문은 사례를 먼저 늘어놓고 끝에서 원인을 정리하는 일이 많습니다 → 원인을 정리할 때 필자는 흔한 오해(방이 커서)를 not으로 함께 지웁니다 → 지운 원인도 지문에 인쇄되어 있어 선지로 만들기 좋습니다 → 그래서 not 뒤를 담은 제목이 가장 그럴듯한 반대 오답이 됩니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 41번 제목 선지는 영어 구나 문장이고, 비유나 물음 꼴로 쓰이기도 합니다(Is Bigger Always Better? 같은 꼴). 꼴이 낯설어도 판정은 같습니다. 그 제목을 우리말로 풀어 글 전체 한 줄과 범위·방향이 같은지만 봅니다.</p>
 <p>42번은 같은 글을 다시 번역하지 않습니다. 30번과 같이, 밑줄 낱말의 긍정·부정이 앞뒤와 같은지만 봅니다. 제목을 정하려고 문단마다 한 줄을 적을 때, 밑줄 옆에도 화살표를 같이 긋습니다. 재진술이나 글의 결말이 긍정인데 밑줄만 weaken, reduce, hinder이면 그 밑줄이 42번의 답입니다. 어려운 밑줄과 부적절한 밑줄을 구분합니다. 품사가 맞는지는 29번의 일이고, 42번은 뜻의 방향입니다.</p>
+<h3>42번 — 제목 한 줄을 기준으로 밑줄 검산하기</h3>
+<p><strong>42번의 답은 글 전체 한 줄과 방향이 반대인 밑줄입니다.</strong> 41번 제목을 정하며 글 전체의 방향(+/−)을 이미 알았습니다 → 밑줄 다섯 개는 대부분 그 방향을 받칩니다 → 혼자 거꾸로 가는 밑줄이 답입니다. 그래서 41번을 먼저 정하면 42번은 새로 읽지 않고 대조만 합니다.</p>
+<p>합창 글에 밑줄을 넣어 적용해 보겠습니다. <em>The choir sounded (a) thin when only the older students knew the harmony. The director paired each new singer with an older one, which made the new singers (b) confident. After a month the sound (c) weakened and filled the hall. The choir grew stronger because the music was (d) passed on, not because the room was (e) larger.</em></p>
+<ul>
+<li>글 전체 한 줄은 ‘음악을 물려주자 합창이 단단해졌다’입니다. 방향은 약함 → 강함입니다.</li>
+<li>(a) thin은 처음 상태라 약함이 맞습니다. (b) confident는 짝 활동의 결과라 강함 쪽으로 맞습니다.</li>
+<li>(c) weakened는 같은 문장의 filled the hall, 다음 문장의 grew stronger와 반대입니다. strengthened 쪽이어야 합니다. 답은 (c)입니다.</li>
+<li>(d) passed on은 제목의 각도 그 자체입니다. (e) larger는 not 뒤의 버린 원인을 정확히 적은 말이라 그 자리에서 맞습니다.</li>
+</ul>
+${warn("not 뒤에 있는 밑줄을 습관처럼 답으로 고르지 않습니다. not because the room was larger의 larger는 버린 원인을 정확히 적은 말이라 맞는 밑줄입니다. 그 자리에 smaller가 오면 오히려 글의 논리가 어긋납니다.")}
 ${f("41·42 한 번의 읽기<br>문단마다 한국어 한 줄 → 그 줄들로 제목의 각도 확정<br>밑줄마다 긍정·부정 화살표 → 결말·재진술과 다른 화살표가 42번의 답")}
 <p>제목의 필수 표현은 각도를 담는 동사·명사입니다. share, pass on, trade-off, limit, shift처럼 사례를 포괄하는 말입니다. 어휘의 필수 기술은 30번의 전환 표지입니다. however 뒤의 밑줄은 앞과 반대 방향이어야 하고, in other words 앞뒤의 밑줄은 같은 방향이어야 합니다. 장문이라 표지가 멀어 보여도 기준은 같습니다.</p>
 ${tip("제목 선지를 먼저 읽으면 글에 없는 각도가 기억에 남습니다. 글을 읽고 한국어 한 줄을 적은 뒤에 선지를 대조합니다. 그 한 줄에 없는 every나 반대 원인은 지웁니다.")}
@@ -728,6 +880,15 @@ ${tbl(
     ["결과", "감사, 귀가, 변화", "finally, then. 일치 문항의 결말 근거"],
   ],
 )}
+<p><strong>43번은 네 칸의 시간 순서와 받는 말이 같은 배열을 가리킬 때 확정합니다.</strong> 사슬로 보면, 이야기의 각 문단은 앞 문단의 사건을 전제로 씁니다 → 그래서 still, him, finally, arrived처럼 앞 사건이 있어야 쓸 수 있는 말이 문단 첫머리 근처에 남습니다 → 그 말이 요구하는 사건이 바로 앞 문단에 있으면 그 배열이 맞습니다.</p>
+<p>짧은 이야기로 적용해 봅니다. 주어진 글 (A): <em>Mr. Park asked Dana to watch his nephew Ali at the pond.</em> (B) <em>The boy was still crying when Mr. Park arrived.</em> (C) <em>Ali chased a duck and slipped on the wet stones.</em> (D) <em>Dana pulled him back to the grass and called his uncle.</em></p>
+<ul>
+<li>첫 자리: (B)의 still crying은 울게 된 사건이, Mr. Park arrived는 부르는 사건이 먼저 있어야 합니다. (D)의 him은 끌어올릴 사람, 곧 미끄러진 사람이 먼저 있어야 합니다. (C)는 (A)의 Ali와 pond를 받고 앞 사건이 필요 없습니다.</li>
+<li>둘째 자리: (C)에서 Ali가 미끄러졌으므로 (D)의 him이 Ali를 받습니다. 네 칸으로는 문제(C) 다음의 행동(D)입니다.</li>
+<li>셋째 자리: (D)에서 삼촌을 불렀으므로 (B)의 Mr. Park arrived가 이어집니다. 결과 칸입니다. 순서는 (C)-(D)-(B)입니다.</li>
+</ul>
+<div data-motion="43번 순서 — 상황 · 문제 · 행동 · 결과"></div>
+${warn("시간 표지(then, later)만으로 확정하지 않습니다. 이야기 문단에는 시간 표지가 없거나 여러 문단에 같은 표지가 올 수 있습니다. 대명사와 still · again · finally처럼 앞 사건을 전제하는 말로 검산합니다.")}
 <p>인물은 이름 옆에 역할, 성별, 관계를 적습니다. 대명사가 나오면 화살표를 이름까지 긋습니다. 다음 네 문장이 그 메모의 모델입니다. <em>Ms. Han lent her camera to Jun before she left for the office. Jun dropped it, and his sister Nari picked it up. Nari wiped the lens. When Ms. Han returned, she thanked Nari and checked the camera.</em></p>
 <ul>
 <li>Ms. Han은 카메라를 빌려 준 사람, 여성, 사무실에 갔다가 돌아옴. Jun은 빌린 사람, 남성. Nari는 Jun의 누나 또는 여동생, 여성, 렌즈를 닦음.</li>
@@ -735,6 +896,7 @@ ${tbl(
 <li>his sister는 Jun의 누이입니다. Jun이 남성이므로 his가 맞고, Ms. Han이면 her sister가 되어야 합니다.</li>
 <li>넷째 문장 she thanked Nari의 she는 Nari가 아닙니다. Nari가 목적어로 다시 적혀 있으므로 주어는 돌아온 Ms. Han입니다. 이름을 목적어로 반복하면 주어와 그 이름은 다른 사람입니다.</li>
 </ul>
+<div data-motion="대명사 추적 — 이름 · 성별 · 관계 메모로"></div>
 <p>같은 성별의 인물이 둘이면 가장 가까운 이름만으로 확정하지 않습니다. 그 문장의 동작을 할 수 있는 사람만 남깁니다. 코트 안에 들어가는 사람과 코트를 입혀 주는 사람은 다를 수 있습니다. 성별이 갈리면 he와 she로 절반이 먼저 사라집니다. 수가 갈리면 they와 he/she가 갈립니다. 성별과 수로 지운 뒤에 동작을 보면, 가까운 이름에 이끌리지 않습니다.</p>
 ${warn("the boy, the man처럼 돌려 말한 표현도 대명사와 같이 추적합니다. 바로 앞에 나온 이름과 같은 사람인지, 그 별칭이 앞에서 정의되어 있는지 확인합니다. the boy가 Ali로 이미 풀렸으면 다음 he를 the boy로 자동 연결하지 않습니다.")}
 
@@ -742,6 +904,7 @@ ${warn("the boy, the man처럼 돌려 말한 표현도 대명사와 같이 추�
 <p>영어 영역은 70분입니다. 듣기는 1~17번 방송에 맞추어 풀고, 독해 18~45번은 방송이 끝난 뒤의 시간으로 풉니다. 장문은 41번부터라, 빈칸과 간접 쓰기에서 한 문항에 오래 머물면 이야기를 읽기 전에 시험이 끝납니다. 방송이 끝난 뒤 남은 분을 고정된 숫자로 외우지는 않습니다. 대신 읽기 횟수를 고정합니다.</p>
 ${f("41·42: 통독 1회. 문단 한 줄 + 밑줄 화살표. 제목 확정 후 방향이 다른 밑줄만 확인<br>43: 문단 첫 문장의 지시어로 순서 확정<br>44: 확정된 순서로 대명사 추적. 밑줄 문장만 다시 읽음<br>45: 선지마다 근거 문장 번호를 적음. 전문을 다시 통독하지 않음")}
 <p>43~45번의 시간 배분은 문항 번호 순서를 따릅니다. 문단이 (A)(B)(C)로 나뉘어 있으면 순서를 먼저 맞춥니다. 순서가 틀린 채 대명사를 추적하면 인물의 위치가 섞입니다. 이야기가 이미 이어진 전문으로 44·45가 보이면 그 전문으로 근거를 찾고, 43번은 지시어만 따로 잇습니다. 어느 쪽이든 한 지문을 세 번 처음부터 읽지 않습니다. 두 번째 이후에는 밑줄 문장과 선지가 가리키는 문장만 봅니다.</p>
+<p>왜 순서를 먼저 맞추는지 사슬로 보면 이렇습니다. 문단이 섞여 있으면 he, she가 엉뚱한 사람 옆에 놓입니다 → 그 상태로 44번을 풀면 ‘가장 가까운 이름’이 실제 이야기와 다릅니다 → 45번의 근거 문장도 사건 순서가 뒤바뀐 채 찾게 됩니다 → 순서가 확정되면 두 문제가 함께 사라집니다. 43번 한 문항의 답이 44·45번의 바탕이 되는 셈입니다.</p>
 <p>대명사 추적은 다섯 단계입니다.</p>
 <ol>
 <li>밑줄 문장의 동작을 한국어로 적습니다. ‘누구에게 코트를 입혔다’, ‘누구에게 감사했다’처럼 동작의 대상도 같이 적습니다.</li>
@@ -751,6 +914,15 @@ ${f("41·42: 통독 1회. 문단 한 줄 + 밑줄 화살표. 제목 확정 후 �
 <li>앞 문장에서 그 사람의 상태(울고 있음, 방금 도착함, 자리를 비움)와 밑줄의 동작이 맞는지 검산합니다.</li>
 </ol>
 <p>밑줄이 여러 개이고 발문이 ‘나머지와 다른 대상’이면, 각 밑줄의 화살표를 이름 옆에 모읍니다. 이름이 같은 밑줄이 넷이고 하나만 다른 이름으로 가면 그 다른 밑줄이 답입니다. 넷을 하나씩 번역하는 대신, 이름별로 묶으면 다른 하나가 드러납니다.</p>
+<p>예문으로 묶어 보겠습니다. <em>Grandma Lee taught Sora to bake bread. (a) She showed the girl how to fold the dough. When Sora's loaf came out flat, (b) she almost cried. Grandma Lee smiled and said (c) her own first loaf had been even flatter. (d) She then let Sora try again with warmer water. This time the loaf rose high, and (e) she clapped for her young student.</em></p>
+<ul>
+<li>(a) 반죽 접는 법을 보여 준 사람: 목적어 the girl이 Sora이므로 주어는 가르치는 Grandma Lee입니다.</li>
+<li>(b) 빵이 납작하게 나와 울 뻔한 사람: 빵을 구운 Sora입니다. When절의 Sora's loaf가 그 상태의 원인입니다.</li>
+<li>(c) 자기 첫 빵이 더 납작했다고 말한 사람: smiled and said의 주어가 Grandma Lee이므로 her own도 Grandma Lee입니다.</li>
+<li>(d) Sora에게 다시 해 보게 한 사람: let Sora의 목적어가 Sora이므로 주어는 Grandma Lee입니다.</li>
+<li>(e) 손뼉을 친 사람: 목적어 her young student가 Sora이므로 주어는 Grandma Lee입니다.</li>
+</ul>
+<p>이름별로 묶으면 Grandma Lee가 (a)(c)(d)(e) 넷, Sora가 (b) 하나입니다. 다른 하나는 (b)입니다. 실제 문항은 넷과 하나로 갈리도록 만들어집니다. 그러니 묶었을 때 셋과 둘로 갈리면 어느 하나를 잘못 판정한 것이므로, 그 밑줄들의 동작과 목적어를 다시 봅니다.</p>
 ${tip("여백에 이름을 세 줄만 적습니다. 이름, 성별, 관계. 이야기 도중에 새 이름이 나와도 줄을 추가하면 되고, 대명사마다 긴 번역을 쓰지 않습니다.")}
 
 <h2>5. 세부 내용 일치, 근거 문장과 대조하기</h2>
@@ -775,6 +947,17 @@ ${tbl(
 <li>근거 없음은 글이 말해 주지 않은 진술입니다. 불일치 문항에서는 답이 될 수 있고, 일치 문항에서는 오답입니다. 느낌이 아니라 문장 번호가 없는 것으로 판정합니다.</li>
 </ol>
 ${f("선지 한 줄 = 주체 + 동작 + 수·때 + 긍정·부정<br>네 칸이 한 문장(또는 인접한 두 문장)과 모두 같으면 일치")}
+<div data-motion="45번 — 네 칸 중 한 칸만 비틀린다"></div>
+<p>왜 한 칸만 비트는지 사슬로 보면 이렇습니다. 선지가 글과 통째로 다르면 쉽게 지워집니다 → 그래서 선지는 네 칸 중 셋을 글 그대로 두고 한 칸만 바꾸는 꼴이 됩니다 → 소재가 같아 읽는 느낌으로는 일치처럼 보입니다 → 칸을 나누어 비교해야만 드러납니다.</p>
+<p>예문으로 적용합니다. <em>Hana entered a drawing contest at her town library in June. She drew the old bridge near her house. The judges gave her second prize, and her drawing was hung in the library hall for two weeks.</em></p>
+<ul>
+<li>‘Hana는 6월에 도서관 대회에 참가했다’: 주체 Hana, 동작 참가, 때 6월이 첫 문장과 같습니다. 일치.</li>
+<li>‘Hana는 집 근처의 오래된 다리를 그렸다’: 둘째 문장과 같습니다. 일치.</li>
+<li>‘Hana는 대회에서 1등을 했다’: 수 칸이 second prize와 다릅니다. 불일치.</li>
+<li>‘Hana의 그림은 2주 동안 도서관 홀에 걸렸다’: 장소와 기간이 셋째 문장과 같습니다. 일치.</li>
+<li>‘Hana는 미술 학원에 다닌다’: 글에 없습니다. 근거 없음.</li>
+</ul>
+<p>연습에서는 선지마다 ‘같음 / 다름(어느 칸) / 근거 없음’ 셋 중 하나를 적습니다. 불일치 문항이면 ‘다름’과 ‘근거 없음’이 답 후보이고, 일치 문항이면 ‘같음’만 답입니다. 실제 문항은 답이 하나만 남도록 만들어지므로, 후보가 둘 남으면 칸 비교를 다시 합니다.</p>
 <p>정답 선지의 전형은 맞는 문장처럼 보이되 주체나 부정이나 숫자 하나만 바뀐 진술입니다. 오답 선지, 곧 불일치 문항에서 답이 아닌 선지는 문장과 네 칸이 같습니다. 단어가 한국어로 바뀌었을 뿐 관계가 같습니다. 영어 단어가 선지에 그대로 나왔다고 해서 일치가 아니고, 한국어로 풀어 썼다고 해서 불일치가 아닙니다. 관계만 봅니다.</p>
 ${warn("not, no, without이 있는 영어 문장은 부정 칸에 따로 적습니다. 선지가 그 not을 빼면 소재는 같아도 불일치입니다. 가스레인지를 배웠다는 말과 가스레인지를 다루지 않았다는 말은 소재가 같아도 답이 갈립니다.")}
 
@@ -792,6 +975,8 @@ ${tbl(
 )}
 <p>학습은 장문을 별종으로 모으지 않고 앞 기술에 붙입니다. 제목은 짧은 24번과 같은 날 풀고, 어휘는 30번과 같은 날 풉니다. 순서는 36·37번의 지시어 연습 뒤에 이야기 한 편을 붙입니다. 지칭은 짧은 이야기에서 이름 세 줄을 적는 연습으로 충분합니다. 일치는 틀린 선지의 네 칸 중 어느 칸이 바뀌었는지 한 단어로 오답 노트에 적습니다. 정답 번호만 적으면 다음 글에서 같은 주체 바꿈을 다시 합니다.</p>
 <p>주 1회는 41번부터 45번까지를 한 세트로 읽고, 통독이 두 번을 넘는지 스스로 확인합니다. 세 번 읽고 있다면 표시가 없는 것입니다. 시간을 재되, 남은 분의 마법 같은 숫자에 맞추기보다 ‘한 번 읽고 근거 문장만 다시 보기’가 지켜졌는지를 봅니다. 막힌 제목은 한국어 한 줄로 돌아오고, 막힌 지칭은 동작 문장으로 돌아옵니다. 장문은 길어서가 아니라 표시 없이 길이를 다시 걸어서 시간을 잃습니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 장문 2의 세 문항은 서로 다른 기술을 묻지만, 오답은 모두 ‘가까움’과 ‘비슷함’을 노립니다. 43번은 비슷한 사건끼리 붙이게, 44번은 가까운 이름을 고르게, 45번은 소재가 같은 선지를 일치로 보게 만듭니다. 세 문항 모두 받는 말 · 동작 · 네 칸이라는 구체적인 표시로 되돌아오면 같은 함정을 함께 피합니다.</p>
+<p>오답 노트도 이 구조로 적습니다. 틀린 문항마다 ‘끌린 것(가까운 이름, 비슷한 사건, 같은 소재)’과 ‘봤어야 할 표시(목적어로 다시 나온 이름, still · finally, 부정 칸)’를 한 줄씩 나란히 적습니다. 두 줄을 비교하면 다음 세트에서 무엇을 먼저 표시할지가 정해집니다.</p>
 ${tip("오답 노트에는 문항 번호 옆에 ‘놓친 단서’만 적습니다. not을 못 봄, the boy를 다음 he와 합침, 제목에 수단만 넣음. 다음 세트 전에 그 한 줄을 읽고 시작합니다.")}`,
     traps: `<ul>
 <li><strong>제목을 첫 문장 소재로 정하기.</strong> 첫 문장이 통념이거나 실패한 시도일 수 있습니다. 글 전체 한 줄과 not 뒤에 버린 원인을 확인한 뒤에 고릅니다.</li>
@@ -802,6 +987,8 @@ ${tip("오답 노트에는 문항 번호 옆에 ‘놓친 단서’만 적습니
 <li><strong>같은 성별이라 동작을 안 보기.</strong> 울고 있는 아이와 방금 도착해 코트를 입히는 어른은 둘 다 남성일 수 있습니다. 앞 문장의 상태가 동작을 가릅니다.</li>
 <li><strong>일치 선지에서 바뀐 한 칸을 지나치기.</strong> 소재가 같아도 주체, 부정, 횟수, 전후가 하나라도 다르면 불일치입니다. 선지 옆에 문장 번호를 적습니다.</li>
 <li><strong>문항마다 전문을 다시 통독하기.</strong> 두 번째부터는 밑줄 문장과 선지의 근거만 봅니다. 통독이 세 번이면 인물 메모가 없는 것입니다.</li>
+<li><strong>42번에서 not 뒤 밑줄을 습관처럼 고르기.</strong> not because the room was larger의 larger는 버린 원인을 정확히 적은 맞는 밑줄입니다. 글 전체 한 줄과 방향이 반대인 밑줄을 찾습니다.</li>
+<li><strong>45번에서 근거 없는 선지를 일치로 보기.</strong> 그럴듯해도 글에 문장 번호가 없으면 일치가 아닙니다. 일치 문항에서는 오답, 불일치 문항에서는 답 후보입니다.</li>
 </ul>`,
     examples: [
       ex(
@@ -836,6 +1023,23 @@ ${tip("오답 노트에는 문항 번호 옆에 ‘놓친 단서’만 적습니
 <p>2. ①은 첫째 문장 joined in March와 주체·때가 같습니다. ③은 셋째 문장 met twice, in May와 수가 같습니다. ④는 같은 문장의 Lina brought her own small screwdriver와 주체가 같습니다. Mr. Choi가 가져왔다고 바꾸면 오답이 되지만, 이 선지는 주체를 바꾸지 않았습니다.</p>
 <p>3. ⑤는 넷째 문장입니다. 주체는 Mr. Choi, 동작은 checked, 순서는 before the owner took the item home입니다. ‘가져간 뒤’로 바뀌지 않았습니다.</p>
 <p>4. ②만 둘째 문장과 부정 칸이 다릅니다. did not work on gas stoves인데 선지는 수리도 맡았다고 합니다. lamp switches라는 맞는 세부 옆에 부정을 빼 둔 전형입니다. 소재가 보여도 부정 칸이 다르면 불일치 문항의 답입니다.</p>`,
+      ),
+      ex(
+        "주어진 글 (A)에 이어질 내용을 순서에 맞게 배열한 것으로 가장 적절한 것은?<br><br>(A) Yuri promised to bring a cake to her friend Mina's birthday party.<br>(B) When Mina opened the door, she laughed at the strange shape and said it was the best cake she had ever seen.<br>(C) On the way, however, Yuri tripped on the stairs, and the top of the cake slid to one side.<br>(D) She wanted to buy a new one, but there was no time, so she fixed the cream with a spoon as well as she could.<br><br>① (B)-(D)-(C) &nbsp; ② (C)-(B)-(D) &nbsp; ③ (C)-(D)-(B) &nbsp; ④ (D)-(B)-(C) &nbsp; ⑤ (D)-(C)-(B)",
+        `<p><strong>정답: ③ (C)-(D)-(B)</strong></p>
+<p>1. 네 칸으로 나눕니다. (A)는 상황(케이크를 가져가기로 약속)입니다. 남은 블록에서 문제, 행동, 결과를 찾습니다. (C)는 넘어져 케이크가 기운 문제, (D)는 숟가락으로 고친 행동, (B)는 친구의 반응이라는 결과입니다.</p>
+<p>2. 받는 말로 검산합니다. (C)의 On the way, however는 약속한 길을 가는 중이고, 순조로운 계획과 사고를 대조합니다. 앞 사건이 필요 없어 (A) 바로 뒤에 옵니다. (D)의 a new one은 케이크가 망가진 뒤에만 쓸 수 있으므로 (C) 뒤입니다.</p>
+<p>3. (B)의 the strange shape는 고친 뒤의 모양을 가리킵니다. 그래서 (D) 뒤, 맨 끝입니다. (B)가 앞에 오면 이상한 모양이 생기기 전에 그 모양을 보고 웃는 꼴이 됩니다.</p>
+<p>4. (D)가 첫 자리인 ④·⑤는 새 케이크를 사려는 이유가 없고, (B)가 첫 자리인 ①은 the strange shape가 받을 대상이 없습니다. ②는 고치기 전에 친구가 문을 엽니다.</p>`,
+      ),
+      ex(
+        "밑줄 친 (a)~(e) 중에서 가리키는 대상이 나머지 넷과 다른 것은?<br><br>Mr. Kim, a bus driver, noticed a boy sitting alone at the last stop. (a) He asked the boy where his parents were. The boy, Tae, said that (b) he had lost his mother at the market. Mr. Kim called the station, and (c) he waited with Tae until a woman ran toward the bus. Tae jumped up, and Mr. Kim smiled as (d) he watched the boy hug his mother. Later, the woman wrote to the station that (e) he had been very kind to her son.<br><br>① (a) &nbsp; ② (b) &nbsp; ③ (c) &nbsp; ④ (d) &nbsp; ⑤ (e)",
+        `<p><strong>정답: ② (b)</strong></p>
+<p>1. 메모는 두 줄입니다. Mr. Kim은 버스 기사, 남성. Tae는 혼자 앉아 있던 소년, 남성. 둘 다 he라서 성별로는 지울 수 없고, 동작과 목적어로 가릅니다.</p>
+<p>2. (a) 부모가 어디 있는지 물은 사람: 목적어가 the boy이므로 주어는 Mr. Kim입니다. (b) 시장에서 엄마를 잃어버린 사람: The boy, Tae, said that he …의 he는 말하는 Tae 자신입니다.</p>
+<p>3. (c) Tae와 함께 기다린 사람: with Tae라고 이름이 다시 나오므로 주어는 Mr. Kim입니다. (d) 소년이 엄마를 안는 것을 지켜본 사람: 목적어가 the boy이므로 Mr. Kim입니다.</p>
+<p>4. (e) 엄마가 고마워하며 친절했다고 말한 사람: kind to her son의 her son이 Tae이므로, 친절을 베푼 he는 Tae가 아니라 Mr. Kim입니다.</p>
+<p>5. 이름별로 묶으면 Mr. Kim이 (a)(c)(d)(e) 넷, Tae가 (b) 하나입니다. 같은 성별의 두 인물이 섞여 있어도 목적어로 다시 나온 이름(the boy, Tae, her son)이 주어 후보를 지워 줍니다.</p>`,
       ),
     ].join(""),
     easy: `<h3>한 줄</h3>

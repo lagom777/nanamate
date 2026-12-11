@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -137,14 +138,14 @@ channel.consume('order-events', (msg) => {
   <p>Cache Hit과 Miss를 번갈아 클릭하면서 응답 경로와 속도 차이를 관찰하세요. 실제 서비스에서 캐시 적중률 95%만 달성해도 DB 부하가 크게 줄어듭니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🤔 이게 뭐냐면?</h3><p>캐싱은 "자주 쓰는 걸 가까운 곳에 미리 놓아두기"예요! 🗄️ 메시지 큐는 "지금 당장 안 해도 되는 일을 줄 세워두기"고요. 🧍🧍🧍</p>
   <h3>👀 왜 중요할까?</h3><p>네이버 검색이 0.2초 만에 결과를 보여주고, 쿠팡 주문 알림이 몇 초 뒤 오고, 인스타 좋아요 숫자가 실시간으로 보이는 게 다 이 둘 덕분이에요! ⚡ 캐싱은 속도를, 큐는 안정성과 확장을 담당해요. 💪</p>
   <div class="info-card"><h4>🌱 이 말은 꼭 알아두자</h4><ul><li><strong>Cache Hit/Miss</strong>: 캐시에 있음(Hit)/없음(Miss) 🎯</li><li><strong>TTL</strong>: 캐시가 살아있는 시간 ⏳</li><li><strong>Redis</strong>: 가장 많이 쓰는 초고속 캐시·큐 🚀</li><li><strong>큐(Queue)</strong>: 먼저 온 것이 먼저 처리 (줄 서기) 🚶</li><li><strong>Pub/Sub</strong>: 발행-구독으로 소식 전하기 📢</li></ul></div>
@@ -154,7 +155,7 @@ channel.consume('order-events', (msg) => {
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>캐시 적용 위치는 브라우저, CDN, 리버스 프록시(Varnish, Nginx), 애플리케이션 메모리, 분산 캐시(Redis), DB 결과 캐시까지 여러 층입니다. 데이터 일관성 측면에서 Cache-aside, Read-through, Write-through, Write-behind 패턴이 있고 각자 트레이드오프가 다릅니다. TTL이 짧으면 데이터 정합성이 좋지만 적중률이 떨어지고, 길면 반대입니다. 캐시 무효화는 정확한 키 삭제, 태그 기반 무효화, 버전 키 회전 등 여러 전략이 있습니다. 메시지 큐는 메시지 순서 보장(FIFO), 정확히 한 번/최소 한 번 처리, DLQ(Dead Letter Queue), 가시성 타임아웃 같은 의미를 정확히 이해해야 합니다.</p>
   <h3>핵심 코드 패턴</h3>
   <pre><code>// Cache-aside 패턴
@@ -180,12 +181,8 @@ async function getUser(id) {
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 캐싱·메시지 큐 용어 상황 판단</h2>
-<p>각 용어를 올바른 설명과 연결해보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#00ff88","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"Cache Hit","def":"캐시에 데이터가 있어 즉시 응답"},{"term":"TTL","def":"캐시 유효 시간"},{"term":"Cache-Aside","def":"없으면 DB 조회 후 캐시에 저장"},{"term":"Producer","def":"메시지를 큐에 넣는 주체"},{"term":"RabbitMQ","def":"AMQP 기반 메시지 브로커"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00ff88","questions":[{"q":"캐시에 데이터가 있어 바로 응답하는 경우는?","choices":["Cache Miss","Cache Hit","TTL","DLQ"],"answer":1},{"q":"캐시 유효 시간을 뜻하는 용어는?","choices":["TTL","ACK","TCP","SLA"],"answer":0},{"q":"메시지를 큐에 넣는 주체는?","choices":["Consumer","Broker","Producer","Worker"],"answer":2},{"q":"캐시와 DB에 동시에 쓰는 전략은?","choices":["Cache-Aside","Write-Back","Lazy Loading","Write-Through"],"answer":3},{"q":"AMQP 기반 메시지 브로커는?","choices":["Kafka","RabbitMQ","Redis","Nginx"],"answer":1}]};</script>
 </main>

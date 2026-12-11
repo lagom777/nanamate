@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -39,15 +40,15 @@
 <p>생성형 AI는 사람이 쓴 방대한 글을 학습해, 다음에 올 말을 확률적으로 이어 붙이며 자연스러운 문장을 만들어 낸다. 덕분에 초안 작성·요약·문체 변환 같은 일이 빠르고 쉬워졌다. 그러나 AI는 '무엇이 사실인지'를 이해하는 것이 아니라 그럴듯한 표현을 만들 뿐이어서, 글쓰기에서 사람의 역할은 사라지지 않고 '판단하고 검증하고 책임지는' 쪽으로 옮겨 간다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>생성형 AI는 학습한 글의 패턴을 바탕으로 그럴듯한 문장을 생성하는 도구이며, 사실관계를 보장하지 못해 틀린 내용을 자신 있게 지어내기도 한다(환각). 그래서 AI는 초안·아이디어·다듬기에는 유용하지만, 무엇을 쓸지 정하고 사실을 확인하며 최종 책임을 지는 일은 사람의 몫이다. 명확한 지시(프롬프트), 비판적 검증, 표절·저작권에 대한 주의가 AI 시대 글쓰기의 핵심 역량이다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🎯 한 문장으로!</h3>
 <p>AI 시대의 글쓰기는 AI를 똑똑한 도우미로 쓰되, 무엇을 말할지 정하고 사실을 확인하고 최종 책임을 지는 사람의 역할은 절대 놓지 않는 거예요! 🤖✍️</p>
 <h3>🤔 왜 알아야 해?</h3>
@@ -73,7 +74,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>오늘날 글쓰기에 쓰이는 생성형 AI의 대부분은 대규모 언어 모델(LLM)이다. 이 모델은 인터넷과 책 등에서 모은 방대한 텍스트로 학습하면서, '앞의 말 다음에 어떤 말이 올 확률이 높은가'를 익힌다. 그래서 문장을 만들 때도 의미를 이해해서 쓰는 것이 아니라, 통계적으로 가장 그럴듯한 다음 말을 한 토막씩 이어 붙인다. 이 점이 AI 글쓰기의 강점과 약점을 동시에 설명한다. 강점은 문법적으로 매끄럽고 흔한 형식의 글을 매우 빠르게 만들어 낸다는 것이다. 약점은 '그럴듯함'과 '사실'을 구별하지 못한다는 것이다. 그래서 존재하지 않는 논문이나 인용을 자신 있게 지어내는 환각이 구조적으로 발생한다. 결과의 품질은 지시문, 곧 프롬프트에 크게 좌우된다. 막연히 "글 써 줘"라고 하면 평범한 결과가 나오지만, 독자·목적·분량·어조·포함할 내용을 구체적으로 지정하면 훨씬 쓸 만한 초안이 나온다. 그래서 'AI에게 무엇을 어떻게 시킬지' 설계하는 능력 자체가 새로운 기술이 되었다.</p>
 <h3>핵심 메커니즘</h3>
@@ -105,12 +106,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>각 세트에서 성격이 다른 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#38bdf8","prompt":"넷 중 성격이 다른 하나를 고르세요","rounds":[{"items":["생성형 AI","프롬프트","검증","환각"],"odd":2,"why":"'검증'은 사람의 역할, 나머지는 AI 관련 개념"},{"items":["사실 확인","책임지기","무엇을 쓸지 정하기","그럴듯한 문장 생성"],"odd":3,"why":"문장 생성은 AI의 일, 나머지는 사람의 몫"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#38bdf8","questions":[{"q":"AI가 거짓을 지어내는 현상은?","choices":["환각","검증","표절","요약"],"answer":0},{"q":"AI에게 주는 지시문은?","choices":["검증","출처","프롬프트","초안"],"answer":2},{"q":"AI 출력을 다루는 올바른 태도는?","choices":["완성본","객관적 사실","광고 문구","검토가 필요한 초안"],"answer":3},{"q":"AI 글의 최종 책임자는?","choices":["AI 자신","사용자","개발사","독자"],"answer":1},{"q":"검색 보강 생성의 약칭은?","choices":["RAG","LLM","API","URL"],"answer":0}]};</script>
 </main></div>

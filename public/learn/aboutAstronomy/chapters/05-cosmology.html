@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -83,14 +84,14 @@
   <p>시뮬레이터에서 시간을 진행시키며 은하들의 색 변화를 관찰하세요. 멀리 후퇴하는 은하일수록 적색이동이 커져 붉어집니다. 이것이 허블이 발견한 우주 팽창의 직접적 증거입니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄로 말하면?</h3>
   <p>우주는 약 <strong>138억 년 전 빅뱅</strong>으로 시작해서, 지금도 점점 <em>더 빠르게</em> 커지고 있어요. 왜 그런지는… 아직 아무도 몰라요! 🎈</p>
   <h3>🤔 왜 흥미로울까?</h3>
@@ -119,7 +120,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>우주론의 수학적 기반은 일반상대성이론의 <strong>프리드만 방정식</strong>입니다. 균질하고 등방한 우주를 가정하면 스케일 팩터 a(t)의 진화를 기술할 수 있습니다. 현재 a=1로 놓으면, 과거에는 a < 1(우주가 작았음), 미래에는 a > 1(우주가 커짐)입니다. 적색이동과의 관계는 1+z = 1/a입니다.</p>
   <p>허블상수의 정밀 측정은 현대 우주론의 뜨거운 주제입니다. CMB 기반 측정(Planck: ~67.4 km/s/Mpc)과 국소 세페이드/초신성 측정(SH0ES: ~73 km/s/Mpc) 사이의 약 9%의 불일치를 <strong>허블 텐션(Hubble tension)</strong>이라 하며, 새로운 물리의 단서일 수 있습니다.</p>
@@ -155,12 +156,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 우주의 역사 순서</h2>
-<p>빅뱅 이후 일어난 사건을 시간 순서대로 놓아 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#7b9fff","prompt":"빅뱅 이후 우주의 사건을 시간 순서로 놓으세요","steps":["빅뱅","쿼크-글루온 플라즈마","양성자·중성자 형성","원자 형성·우주배경복사","은하 형성"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7b9fff","questions":[{"q":"우주의 나이는 약 몇 년인가?","choices":["46억 년","100억 년","138억 년","200억 년"],"answer":2},{"q":"빅뱅의 잔열로 관측되는 것은?","choices":["태양풍","우주배경복사","오로라","X선 제트"],"answer":1},{"q":"우주 팽창을 가속시키는 미지의 에너지는?","choices":["암흑에너지","암흑물질","중력","자기장"],"answer":0},{"q":"허블의 법칙을 나타내는 식은?","choices":["E = mc²","F = ma","v = H₀d","T² ∝ a³"],"answer":2},{"q":"우주 에너지 중 암흑에너지의 비율은 약?","choices":["5%","27%","50%","68%"],"answer":3}]};</script>
 </main>

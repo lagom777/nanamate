@@ -15,22 +15,26 @@
 <script defer src="../../shared/sections.js"></script>
 <link rel="stylesheet" href="../../shared/study-style.css">
 <script defer src="../../shared/study-style.js"></script>
+<script>try{document.documentElement.classList.add(localStorage.getItem('nm:view')==='sum'?'vw-sum':'vw-full')}catch(e){document.documentElement.classList.add('vw-full')}</script>
+<link rel="stylesheet" href="../../shared/views.css">
+<script defer src="../../shared/views.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><a href="../../my-style.html" class="hub-back-link my-style-link">🙋 내 성향</a><h3>수학 목차</h3><ol>
 <li><a href="../index.html">표지 · 범위와 로드맵</a></li>
-<li class="grp">수학Ⅰ</li>
+<li class="grp">대수</li>
 <li><a href="01-exp-log.html">1. 지수와 로그</a></li>
 <li><a href="02-trig.html">2. 삼각함수</a></li>
 <li><a href="03-sequence.html">3. 수열</a></li>
-<li class="grp">수학Ⅱ</li>
+<li class="grp">미적분Ⅰ</li>
 <li><a href="04-limit.html" style="color:var(--accent);font-weight:600;">4. 함수의 극한과 연속</a></li>
 <li><a href="05-diff.html">5. 미분</a></li>
 <li><a href="06-integral.html">6. 적분</a></li>
-<li class="grp">미적분</li>
-<li><a href="07-seq-limit.html">7. 수열의 극한</a></li>
-<li><a href="08-diff-methods.html">8. 여러 가지 미분법</a></li>
-<li><a href="09-int-methods.html">9. 여러 가지 적분법</a></li>
+<li class="grp">확률과 통계</li>
+<li><a href="07-counting.html">7. 경우의 수</a></li>
+<li><a href="08-probability.html">8. 확률</a></li>
+<li><a href="09-statistics.html">9. 통계</a></li>
 <li class="grp">전략</li>
 <li><a href="10-strategy.html">10. 수능 수학 실전 전략</a></li>
 <li><a href="../motion.html">🎬 모션 노트</a></li>
@@ -40,8 +44,8 @@
 </ol></aside>
 <main>
 <header class="paper-header"><h1>함수의 극한과 연속</h1><p class="authors">Part 4 · 수학Ⅱ</p><p class="affiliation">극한값·좌우극한·극한의 성질·연속과 불연속·사잇값 정리</p></header>
-
-<div class="nms-stepband"><b>① 틀 잡기</b><span>30초 — ‘짧게 보기’만 먼저. 더 필요할 때 아래를 펼치기</span></div>
+<div class="vw-bar" role="tablist" aria-label="보기 방식"><button type="button" role="tab" data-vw-go="sum">⚡ 요약 보기</button><button type="button" role="tab" data-vw-go="full">📖 전체 보기</button><span class="vw-hint">요약은 핵심만 · 전체는 절마다 설명과 움직이는 그림</span></div>
+<div class="vw-s">
 <section class="nmq" aria-label="짧게 보기">
 <div class="nmq-h"><b>⚡ 짧게 보기</b><span>30초</span></div>
 <p class="nmq-one">극한은 다가가며 읽은 높이, 함숫값은 찍힌 점의 높이. 둘이 같아야 연속.</p>
@@ -84,8 +88,9 @@
 <p class="nms-first">문제부터 부딪치고 싶다면 <a href="#examples">대표 예제</a>를 먼저 풀고, 막힌 고리만 사슬에서 찾아 채우세요.</p></div></div>
 </div>
 </section></details>
-<details class="mg-wrap"><summary>📌 이 파트 한눈에 요약 맵</summary><div class="mg">
-<div class="mg-top"><span class="mg-chip">📌 한눈에 요약</span><span class="mg-tag">극한은 ‘구멍의 높이’, 함숫값은 ‘찍힌 점의 높이’ — 세 칸을 따로 읽는다</span><span class="mg-stat">회당 평균 2.0문항 · 6.7점</span></div>
+<p><a class="cta sm" href="../summary.html#p4">📌 이 파트 한눈에 요약 →</a></p>
+<details class="mg-wrap" open><summary>📌 이 파트 한눈에 요약 맵</summary><div class="mg">
+<div class="mg-top"><span class="mg-chip">📌 한눈에 요약</span><span class="mg-tag">극한은 ‘구멍의 높이’, 함숫값은 ‘찍힌 점의 높이’ — 세 칸을 따로 읽는다</span><span class="mg-stat">회당 평균 2.1문항 · 6.9점</span></div>
 <div class="mg-grid"><section class="mg-card c1 wide"><h3><i>🕳️</i>극한 vs 함숫값</h3><figure class="mg-fig"><svg viewBox="0 0 300 164" role="img" aria-label="극한값과 함숫값" preserveAspectRatio="xMidYMid meet"><line class="ln" x1="40" y1="118" x2="292" y2="118"/><line class="ln" x1="40" y1="118" x2="40" y2="8"/><polygon class="ah" points="292,118 286,115 286,121"/><polygon class="ah" points="40,8 37,14 43,14"/><text x="292" y="132" text-anchor="end" class="t-m">x</text><text x="46" y="12" class="t-m">y</text><path class="a" d="M40 88 L93 61.5"/><path class="a" d="M107 54.5 L190 13"/><circle class="box" cx="100" cy="58" r="4.5"/><circle class="ptb" cx="100" cy="28" r="4"/><line class="dash" x1="40" y1="58" x2="96" y2="58"/><line class="dash" x1="100" y1="118" x2="100" y2="62"/><text x="36" y="62" text-anchor="end" class="t-a">2</text><text x="100" y="132" text-anchor="middle" class="t-m">1</text><text x="112" y="74" class="t-a">극한 = 2</text><text x="108" y="28" class="t-b">f(1) = 3</text><text x="150" y="148" text-anchor="middle" class="t-a">구멍의 높이 = 극한</text><text x="150" y="162" text-anchor="middle" class="t-b">찍힌 점의 높이 = 함숫값</text></svg><figcaption>x = 1에서 극한은 2, 함숫값은 3 → 극한 ≠ 함숫값이라 불연속</figcaption></figure><div class="mg-tbl"><table><thead><tr><th>상황</th><th>극한값</th><th>읽는 말</th></tr></thead><tbody><tr><th scope="row">좌극한 = 우극한 = L</th><td data-l="극한값">L</td><td data-l="읽는 말">수렴</td></tr><tr><th scope="row">좌극한 ≠ 우극한</th><td data-l="극한값">없다</td><td data-l="읽는 말">발산</td></tr><tr><th scope="row">양쪽 모두 +∞</th><td data-l="극한값">없다</td><td data-l="읽는 말">양의 무한대로 발산</td></tr><tr><th scope="row">한쪽 +∞, 다른 쪽 −∞</th><td data-l="극한값">없다</td><td data-l="읽는 말">발산</td></tr></tbody></table></div><p class="mg-note tip"><span>💡</span>극한은 그 점의 함숫값(정의 여부까지)을 보지 않습니다. 그래프 문항은 x = a에 세로선을 긋고 왼쪽 높이 · 오른쪽 높이 · 찍힌 점 높이를 세 칸에 적습니다.</p></section>
 <section class="mg-card c2"><h3><i>🧮</i>극한 계산: 0/0, ∞/∞</h3><div class="mg-tbl"><table><thead><tr><th>꼴</th><th>방법</th><th>예</th></tr></thead><tbody><tr><th scope="row">0/0</th><td data-l="방법">인수분해</td><td data-l="예">(x²−3x+2)/(x−1) → x−2 → −1</td></tr><tr><th scope="row">0/0 (근호)</th><td data-l="방법">유리화</td><td data-l="예">(√(1+x)−1)/x → 1/(√(1+x)+1) → 1/2</td></tr><tr><th scope="row">∞/∞</th><td data-l="방법">최고차항 비교</td><td data-l="예">차수 같음 → 계수비, 분모가 크면 0, 분자가 크면 발산</td></tr></tbody></table></div><p class="mg-note warn"><span>⚠</span>0/0은 ‘답이 0’이 아니라 ‘식을 바꿔야 한다’는 신호. x → −∞는 차수 차가 홀수면 부호가 반대.</p></section>
 <section class="mg-card c3"><h3><i>🔗</i>연속의 세 조건</h3><ol class="mg-flow"><li><b>① f(a) 정의</b><span></span></li><li><b>② 극한이 실수로 존재</b><span>좌극한 = 우극한</span></li><li><b>③ 극한 = 함숫값</b><span>lim f = f(a)</span></li></ol><div class="mg-tbl"><table><thead><tr><th>함수</th><th>연속인 점</th></tr></thead><tbody><tr><th scope="row">다항함수</th><td data-l="연속인 점">모든 실수</td></tr><tr><th scope="row">유리함수</th><td data-l="연속인 점">분모 ≠ 0인 모든 점</td></tr><tr><th scope="row">|f(x)|</th><td data-l="연속인 점">f가 연속인 점</td></tr><tr><th scope="row">f/g</th><td data-l="연속인 점">g ≠ 0인 점</td></tr></tbody></table></div></section>
@@ -94,22 +99,50 @@
 <div class="mg-traps"><h3>⚠ 이 파트 함정 — 이렇게 속입니다</h3><ul><li><s>극한값 = 함숫값</s><b>→</b><em>구멍의 높이가 극한, 찍힌 점이 함숫값</em></li><li><s>분모 0이면 극한이 항상 없다</s><b>→</b><em>분자도 0이면 약분 뒤 극한이 나오는 경우가 많음</em></li><li><s>0/0의 답을 0으로</s><b>→</b><em>0/0은 식을 바꿔야 한다는 신호</em></li><li><s>∞/∞에서 차수를 무시</s><b>→</b><em>같으면 계수비, 분모가 크면 0, 분자가 크면 발산</em></li><li><s>x → −∞도 x → ∞와 부호 같음</s><b>→</b><em>차수 차가 홀수면 반대</em></li><li><s>극한만 확인하고 연속이라 함</s><b>→</b><em>함숫값이 없거나 다르면 불연속</em></li><li><s>사잇값 정리가 근이 하나뿐임을 보장</s><b>→</b><em>‘적어도 하나’</em></li><li><s>f(g)가 연속이면 f도 연속</s><b>→</b><em>합성만 연속일 수 있음</em></li></ul></div>
 <p class="mg-ask"><b>수능은 이렇게 묻는다</b>그래프에서 좌·우극한과 함숫값 읽기 → 0/0·∞/∞ 극한값(미지수 결정) → 불연속점의 개수와 f(g(x))의 연속</p>
 </div></details>
-<p><a class="cta sm" href="../summary.html#p4">📌 이 파트 한눈에 요약 →</a></p>
-<div class="nms-stepband"><b>② 이해하기</b><span>본문은 절 제목만 보입니다 — 지금 필요한 절만 펼쳐 ‘왜’를 두 번 물으며 읽기</span></div>
-<div class="stat-row"><div class="stat"><b>2.0</b><span>회당 문항 수</span></div><div class="stat"><b>6.7점</b><span>회당 배점</span></div><div class="stat"><b>1~3</b><span>회차별 범위</span></div><div class="stat"><b>36</b><span>최근 18회 누적</span></div></div>
-<p class="stat-note">수능 2022~2027학년도 + 6·9월 모의평가 18회(540문항) 기준. 문항 본문 키워드로 분류한 값이라 ±1문항 오차가 있을 수 있습니다.</p>
+<h2>한 줄 정리</h2>
+<div class="vw-easy"><h3>한 줄</h3>
+<p>극한은 “그 점 바로 옆에서 읽은 높이”이고, 함숫값은 “그 점에 찍힌 높이”입니다. 둘과 좌우가 모두 같으면 연속입니다.</p>
+<ul>
+<li>0/0이면 인수분해하거나 유리화한 뒤 대입합니다.</li>
+<li>∞/∞이면 최고차항의 차수와 계수만 비교합니다.</li>
+<li>사잇값 정리는 “사이 높이를 적어도 한 번은 지난다”, 최대·최소 정리는 “닫힌 구간에서는 가장 큰 값과 가장 작은 값이 있다”입니다.</li>
+</ul></div>
+<h3>풀이 순서 · 한 걸음 더</h3>
+<div class="vw-hard"><p>조건이 (가), (나)로 나뉜 연속 문제는 후보 점을 먼저 고정합니다. 분모가 0인 점과 조각의 경계만 후보입니다. 각 점에서 ‘분자도 0인가 → 약분 → 좌극한·우극한·함숫값’의 세 칸을 채웁니다. 미정 계수는 분자=0에서 한 식, 극한=함숫값에서 한 식이 나옵니다.</p>
+<p>합성함수 f(g(x))는 f의 불연속점 집합을 S라 할 때, g(x)가 S에 들어가는 x만 다시 검사합니다. S를 지나지 않으면 그 구간에서 합성은 연속입니다. 사잇값 정리로 근의 존재를 보인 뒤에는, 근의 개수를 ‘삼차면 최대 3개’ 같은 다항식의 성질이나 다음 단원의 증감으로 확정합니다. 정리만으로는 유일성이 나오지 않습니다.</p></div>
+<h2>자주 나오는 함정</h2><div class="trap-list"><ul>
+<li><strong>극한값과 함숫값을 같은 것으로 보기.</strong> 구멍의 높이가 극한이고, 칠해진 점의 높이가 함숫값입니다. 둘은 따로 읽습니다.</li>
+<li><strong>분모가 0이면 극한이 항상 없다.</strong> 분자도 함께 0이면 약분 뒤에 실수 극한이 나오는 경우가 많습니다.</li>
+<li><strong>0/0의 답을 0으로 쓰기.</strong> 0/0은 아직 정해지지 않은 꼴입니다. 식을 바꾼 뒤에야 값이 나옵니다.</li>
+<li><strong>∞/∞에서 차수를 무시하기.</strong> 차수가 같으면 최고차 계수의 비, 분모 차수가 더 크면 0, 분자 차수가 더 크면 발산입니다.</li>
+<li><strong>x→−∞에서도 x→∞와 부호가 같다고 생각하기.</strong> 분자와 분모의 차수 차가 홀수이면 부호가 반대입니다.</li>
+<li><strong>연속의 세 조건 중 극한만 확인하기.</strong> 극한이 있어도 함숫값이 없거나 다르면 불연속입니다.</li>
+<li><strong>사잇값 정리가 근이 하나뿐임을 보장한다고 생각하기.</strong> 보장은 ‘적어도 하나’입니다. 유일은 다른 근거가 필요합니다.</li>
+<li><strong>f(g(x))가 연속이면 f도 연속이라고 생각하기.</strong> 안쪽 함수가 바깥 함수의 불연속점을 피하면 합성만 연속일 수 있습니다.</li>
+<li><strong>합성함수의 극한에서 안쪽이 다가가는 방향을 무시하기.</strong> g(x)=x²처럼 한쪽에서만 다가오면 바깥 함수의 한쪽 극한만 씁니다.</li>
+<li><strong>극한값이 주어진 분수에서 분자=0 조건만 쓰기.</strong> 약분한 식의 값이 극한값과 같다는 두 번째 식까지 세워야 계수가 모두 정해집니다.</li>
+<li><strong>불연속 함수끼리 곱하면 반드시 불연속이라고 생각하기.</strong> 끊긴 점에서 0이 되는 식을 곱하거나, 같은 점프를 서로 상쇄하면 곱은 연속일 수 있습니다.</li>
+</ul></div>
+<h2>모션으로 한 번에</h2><p>이 파트의 움직이는 그림 4개를 이어서 봅니다. 절마다 자세한 설명과 함께 보려면 위의 <b>📖 전체 보기</b>로 바꾸세요.</p>
+<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=14,15,16,17" loading="lazy" allowfullscreen title="함수의 극한과 연속 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
+<p class="vw-next"><button type="button" class="cta" data-vw-go="full">📖 전체 보기로 자세히 공부하기 →</button></p>
+</div>
+<div class="vw-f">
+<div class="stat-row"><div class="stat"><b>2.1</b><span>회당 문항 수</span></div><div class="stat"><b>6.9점</b><span>회당 배점</span></div><div class="stat"><b>1~3</b><span>회차별 범위</span></div></div>
 <p>수학Ⅱ의 첫 관문입니다. 수능에서는 식을 정리해 <strong>극한값을 구하는 계산</strong>, 그래프에서 <strong>극한과 함숫값을 구별</strong>하는 읽기, 그리고 <strong>연속이 되도록 계수를 정하는 조건</strong>이 한 세트로 나옵니다. 사잇값 정리는 “근이 있다”를 보장하고, 최대·최소 정리는 “닫힌 구간에서 가장 큰 값과 가장 작은 값이 있다”를 보장합니다. 둘 다 연속이 전제입니다.</p>
-<h2>모션으로 보기</h2>
-<p>이 파트의 개념을 움직이는 그림으로 먼저 봅니다. 그림을 누르면 멈추고, 아래 막대로 원하는 시간으로 이동하거나 <b>½×</b>(느리게)·<b>🔁</b>(반복)·<b>⛶</b>(전체화면)로 볼 수 있습니다.</p>
-<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=6" loading="lazy" allowfullscreen title="함수의 극한과 연속 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
-<p><a class="cta sm" href="../motion.html#s6">🎬 극한과 연속 — 세 칸 체크</a></p>
-<div class="sec-bar"><span>본문 5절 · 제목을 누르면 펼쳐집니다</span><button type="button" class="sec-all" data-sec-all aria-pressed="false">모두 펼치기</button></div>
-<details class="sec"><summary><h2>1. 함수의 극한과 좌우극한</h2></summary>
+<nav class="vw-toc" aria-label="이 파트 차례"><b>이 파트 차례</b><ol><li><a href="#sec-1">1. 함수의 극한과 좌우극한</a></li><li><a href="#sec-2">2. 극한의 성질과 0/0 꼴, ∞/∞ 꼴</a></li><li><a href="#sec-3">3. 그래프로 극한 읽기</a></li><li><a href="#sec-4">4. 함수의 연속</a></li><li><a href="#sec-5">5. 사잇값 정리와 최대·최소 정리</a></li><li><a href="#sec-6">6. 수능에서 조건이 나오는 방식</a></li></ol><span class="vw-toc-n">🎬 움직이는 그림 4개가 본문 곳곳에 있습니다</span></nav>
+
+<div class="vw-body">
+<h2 id="sec-1">1. 함수의 극한과 좌우극한</h2>
 <p>x가 a는 아니면서 a에 한없이 가까워질 때 f(x)가 실수 L에 한없이 가까워지면, x가 a에 가까워질 때의 극한값을 L이라 하고 다음과 같이 씁니다.</p>
 <div class="formula">lim<sub>x→a</sub> f(x) = L</div>
 <p>a에 ‘가까워지는’ 방향이 둘입니다. a보다 작은 쪽에서 다가가면 <strong>좌극한</strong>, 큰 쪽에서 다가가면 <strong>우극한</strong>입니다.</p>
 <div class="formula">좌극한 lim<sub>x→a<sup>−</sup></sub> f(x), &nbsp; 우극한 lim<sub>x→a<sup>+</sup></sub> f(x)</div>
 <p>극한값이 L이라는 것은 좌극한과 우극한이 <strong>둘 다 존재하고 그 값이 L로 같은 것</strong>입니다. 한쪽만 있거나 둘이 다르면 극한값은 없습니다.</p>
+<p><strong>극한은 ‘그 점에 다가갈 때 함숫값이 어디로 모이는가’입니다.</strong> 왜 a 자체를 빼고 보는지 사슬로 보면 이렇습니다. f(a)가 없는 함수도 많습니다 → 그래도 a 근처의 모양은 알고 싶습니다 → 그래서 a는 빼고 a 바로 옆의 값만 봅니다 → 그 값들이 한 수 L로 모이면 극한값이 L입니다.</p>
+<p><strong>자료로 보면</strong> f(x)=(x²−1)/(x−1)은 x=1에서 분모가 0이라 f(1)이 없습니다. 그래도 1 옆의 값을 표로 적으면 모이는 곳이 보입니다.</p>
+<div class="tbl-wrap"><table><thead><tr><th>x</th><th>0.9</th><th>0.99</th><th>0.999</th><th>1</th><th>1.001</th><th>1.01</th><th>1.1</th></tr></thead><tbody><tr><td data-l="x">f(x)</td><td data-l="0.9">1.9</td><td data-l="0.99">1.99</td><td data-l="0.999">1.999</td><td data-l="1">없음</td><td data-l="1.001">2.001</td><td data-l="1.01">2.01</td><td data-l="1.1">2.1</td></tr></tbody></table></div>
+<p>왼쪽에서도 오른쪽에서도 2에 모입니다. x≠1이면 f(x)=x+1이기 때문입니다. 그래서 lim<sub>x→1</sub> f(x)=2이고, f(1)이 없어도 극한값은 있습니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>상황</th><th>극한값</th><th>말</th></tr></thead><tbody><tr><td data-l="상황">좌극한 = 우극한 = L (실수)</td><td data-l="극한값">L</td><td data-l="말">수렴</td></tr><tr><td data-l="상황">좌극한 ≠ 우극한</td><td data-l="극한값">없다</td><td data-l="말">발산</td></tr><tr><td data-l="상황">양쪽 다 +∞</td><td data-l="극한값">없다 (실수 극한값은 아님)</td><td data-l="말">양의 무한대로 발산</td></tr><tr><td data-l="상황">양쪽 다 −∞</td><td data-l="극한값">없다</td><td data-l="말">음의 무한대로 발산</td></tr><tr><td data-l="상황">한쪽은 +∞, 다른 쪽은 −∞</td><td data-l="극한값">없다</td><td data-l="말">발산</td></tr></tbody></table></div>
 <div class="info-card"><h4>극한은 그 점의 함숫값을 보지 않습니다</h4><p>lim<sub>x→a</sub> f(x)를 구할 때 f(a)가 얼마인지는, 심지어 f(a)가 정의되어 있는지도 쓰지 않습니다. 구멍 난 그래프에서 구멍의 y좌표가 극한값이고, 칠해진 점의 y좌표는 함숫값입니다.</p></div>
 <h3>바로 대입되는 경우</h3>
@@ -118,24 +151,47 @@
 <p>예를 들어 lim<sub>x→1</sub> (x²+1) = 2입니다. lim<sub>x→2</sub> (x+1)/(x+3) = 3/5입니다. 분모 2+3=5≠0이므로 대입이 맞습니다.</p>
 <h3>좌우가 갈라지는 보기</h3>
 <p>f(x) = |x|/x 를 x=0 근처에서 보면, x&gt;0일 때 f(x)=1, x&lt;0일 때 f(x)=−1입니다. 우극한은 1, 좌극한은 −1이므로 x→0에서의 극한값은 없습니다. 반면 lim<sub>x→0</sub> |x| = 0입니다. 절댓값은 0의 양쪽에서 모두 0으로 다가갑니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 조각으로 된 그래프를 주고 lim<sub>x→1−</sub> f(x) + lim<sub>x→1+</sub> f(x)의 값을 묻습니다. 좌극한과 우극한을 각각 읽어 더하는 문제라, 극한값이 없는 점에서도 답이 나옵니다.</p>
+<div class="warning-box"><strong>함정:</strong> 좌극한과 우극한이 각각 있어도 서로 다르면 극한값은 없습니다. ‘극한값이 없다’와 ‘극한값이 0이다’는 다른 말입니다. 없는 것을 0으로 적으면 틀립니다.</div>
 <h3>무한대로 발산</h3>
 <p>분모가 0에 다가가고 분자가 0이 아닌 수로 다가가면 함숫값의 절댓값은 한없이 커집니다. 부호는 분모의 부호를 좌우에서 따로 봅니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>함수</th><th>x→1<sup>−</sup></th><th>x→1<sup>+</sup></th><th>x→1</th></tr></thead><tbody><tr><td data-l="함수">1/(x−1)</td><td data-l="x→1−">−∞</td><td data-l="x→1+">+∞</td><td data-l="x→1">극한 없음</td></tr><tr><td data-l="함수">1/(x−1)²</td><td data-l="x→1−">+∞</td><td data-l="x→1+">+∞</td><td data-l="x→1">양의 무한대로 발산</td></tr></tbody></table></div>
 <p>1/(x−1)²은 분모가 제곱이라 0 근처에서 항상 양수입니다. 그래서 양쪽이 모두 +∞입니다. 이때도 실수인 극한값은 없고, “양의 무한대로 발산한다”고 말합니다.</p>
+<h3>x가 한없이 커질 때의 극한</h3>
+<p><strong>x→∞의 극한은 x가 끝없이 커질 때 f(x)가 모이는 값입니다.</strong> 가장 기본은 lim<sub>x→∞</sub> 1/x = 0입니다. x가 10, 100, 1000으로 커지면 1/x는 0.1, 0.01, 0.001로 0에 붙습니다. 그래도 0이 되지는 않습니다. 그래프 y=1/x는 x축에 닿지 않고 다가갑니다.</p>
+<p>이 극한이 중요한 까닭은 이렇습니다. 분수 꼴의 식은 ‘사라지는 조각’과 ‘남는 조각’으로 나뉩니다 → 1/x, 1/x² 같은 조각은 x가 커지면 0으로 사라집니다 → 남는 조각만 보면 극한값이 나옵니다. 다음 절의 ∞/∞ 계산이 모두 이 원리입니다.</p>
+<div class="warning-box"><strong>함정:</strong> ‘한없이 가까워진다’는 ‘같아진다’가 아닙니다. 1/x는 x가 아무리 커져도 0이 되지 않지만 극한값은 0입니다. 극한값과 함숫값을 따로 보는 습관이 여기서 시작됩니다.</div>
 
-</details><details class="sec"><summary><h2>2. 극한의 성질과 0/0 꼴, ∞/∞ 꼴</h2></summary>
+<h2 id="sec-2">2. 극한의 성질과 0/0 꼴, ∞/∞ 꼴</h2>
 <p>lim f(x)와 lim g(x)가 모두 실수로 존재할 때만 아래를 쓸 수 있습니다.</p>
 <div class="formula">lim (f+g) = lim f + lim g<br>lim (f−g) = lim f − lim g<br>lim (cf) = c·lim f<br>lim (fg) = (lim f)·(lim g)<br>lim (f/g) = (lim f)/(lim g) &nbsp; (lim g ≠ 0)</div>
 <p>lim g(x) = L이고 함수 h가 x=L에서 연속이면 lim h(g(x)) = h(L)입니다. 극한이 무한대이거나, ∞−∞, 0/0, ∞/∞처럼 정해지지 않은 꼴이면 이 성질을 그대로 적용하지 않습니다. 식을 먼저 바꿉니다.</p>
+<p><strong>극한의 성질은 ‘각 극한이 실수로 있을 때만’ 쓰는 계산 규칙입니다.</strong> 왜 이 조건이 붙는지는 반례로 보면 분명합니다. f(x)=1/x, g(x)=−1/x이면 x→0에서 둘 다 극한이 없습니다 → 그런데 f(x)+g(x)=0이라 합의 극한은 0입니다 → ‘lim(f+g)=lim f+lim g’에 넣으면 없는 값끼리 더하는 꼴이 됩니다. 그래서 규칙을 쓰기 전에 각 극한이 실수인지부터 확인합니다.</p>
 <h3>0/0 꼴 — 인수분해</h3>
 <p>x→a일 때 분자·분모가 모두 0에 다가가면, a가 분자와 분모의 공통 인수인 경우가 많습니다. 공통 인수를 약분한 뒤, 약분된 식에 a를 대입합니다. 약분은 x≠a에서만 성립하지만, 극한은 x=a를 대입하지 않으므로 극한값은 약분된 식의 극한값과 같습니다.</p>
 <div class="formula">lim<sub>x→1</sub> (x²−3x+2)/(x−1) = lim<sub>x→1</sub> (x−2) = −1</div>
 <p>확인: x²−3x+2 = (x−1)(x−2)입니다. x≠1이면 분수는 x−2이고, x→1이면 −1입니다. 원래 식은 x=1에서 정의되지 않습니다. 극한값은 −1이지만 함숫값은 없습니다.</p>
+<p>왜 약분해도 되는가를 사슬로 적으면 이렇습니다. 분자·분모가 x=a에서 함께 0입니다 → 둘 다 (x−a)를 인수로 가집니다 → 극한은 x≠a인 값만 보므로 x−a≠0입니다 → 0이 아닌 수로 나누는 약분은 언제나 허용됩니다 → 약분된 식은 a에서 0/0이 아니므로 바로 대입됩니다. 그래프로는 원래 식이 약분된 식의 그래프에서 점 하나만 빠진 모양, 곧 구멍입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 0/0 꼴 — 약분하면 구멍이 보인다</b><a href="../motion.html#s15">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=15" loading="lazy" allowfullscreen title="0/0 꼴 — 약분하면 구멍이 보인다 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
 <h3>0/0 꼴 — 유리화</h3>
 <p>제곱근이 있으면 켤레식을 곱해 제곱 차로 바꿉니다. √A − √B 의 켤레는 √A + √B 이고, (√A − √B)(√A + √B) = A − B 입니다.</p>
 <div class="formula">lim<sub>x→0</sub> (√(1+x) − 1)/x = lim<sub>x→0</sub> 1/(√(1+x)+1) = 1/2</div>
 <p>계산: 분자에 √(1+x)+1을 곱하면 (1+x)−1 = x가 됩니다. 분모는 x(√(1+x)+1)이므로 x≠0에서 1/(√(1+x)+1)입니다. x→0이면 1/(1+1)=1/2입니다.</p>
 <div class="study-tip"><strong>TIP:</strong> 0/0은 답이 0이라는 뜻이 아닙니다. ‘지금 식으로는 안 보인다’는 신호이니, 인수분해나 유리화로 공통 요인을 걷어 낸 뒤에 다시 극한을 구합니다.</div>
+<h3>극한값이 주어지면 계수가 정해진다</h3>
+<p><strong>분모가 0으로 가는데 극한값이 실수이면, 분자도 0으로 가야 합니다.</strong> 이유는 이렇습니다. 분모 → 0이고 분자 → 0이 아닌 수이면 → 분수의 절댓값이 한없이 커집니다 → ±∞로 발산합니다 → ‘극한값이 실수’라는 조건과 어긋납니다. 그래서 ‘분자 → 0’이 첫 번째 식이 됩니다.</p>
+<div class="formula">lim<sub>x→a</sub> g(x)/h(x) = L (실수)이고 lim h(x) = 0 &nbsp; → &nbsp; lim g(x) = 0<br>lim<sub>x→a</sub> g(x)/h(x) = L ≠ 0이고 lim g(x) = 0 &nbsp; → &nbsp; lim h(x) = 0</div>
+<p>둘째 줄은 거꾸로입니다. 분자가 0으로 가는데 극한값이 0이 아닌 수이면 분모도 0으로 가야 합니다. 분모가 0이 아닌 수로 가면 분수 전체가 0으로 가 버리기 때문입니다.</p>
+<p><strong>자료로 보면</strong> lim<sub>x→2</sub> (x²+ax+b)/(x−2) = 5인 a, b를 구해 봅니다.</p>
+<ul>
+<li>분모 → 0이므로 분자 → 0입니다. 4+2a+b=0, 즉 b=−2a−4.</li>
+<li>분자를 인수분해하면 x²+ax−2a−4 = (x−2)(x+a+2)입니다.</li>
+<li>약분하면 극한은 2+a+2 = a+4이고, 이것이 5이므로 a=1, b=−6입니다.</li>
+<li>검산: (x²+x−6)/(x−2) = (x−2)(x+3)/(x−2) = x+3 → 5.</li>
+</ul>
+<p>둘째 줄의 예입니다. lim<sub>x→1</sub> (x²−1)/(x²+ax+b) = 2/3이면 분자가 0으로 가므로 분모도 0으로 갑니다. 1+a+b=0이고 분모는 (x−1)(x+a+1)입니다. 약분 뒤 극한은 2/(a+2)이고 이것이 2/3이므로 a=1, b=−2입니다. 실제로 (x+1)/(x+2)에 x=1을 넣으면 2/3입니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 다항함수 f(x)를 감추고 lim<sub>x→∞</sub> f(x)/x² = 2, lim<sub>x→1</sub> f(x)/(x−1) = 3처럼 두 극한을 줍니다. 첫 조건으로 차수와 최고차항의 계수를, 둘째 조건으로 f(1)=0과 약분 뒤의 값을 얻습니다.</p>
+<div class="warning-box"><strong>함정:</strong> 분자=0 조건 하나만 쓰고 멈추면 계수가 하나 남습니다. 분자=0으로 인수 (x−a)를 만든 뒤, 약분한 식의 값을 극한값과 같게 놓는 두 번째 식까지 써야 합니다.</div>
 <h3>∞/∞ 꼴 — 최고차항 비교</h3>
 <p>x→∞ 또는 x→−∞인 유리식은 분자·분모를 분모의 최고차항으로 나누거나, 최고차항끼리만 비교합니다. 차수를 각각 n, m이라 하고 최고차항 계수를 a, b라 하면 다음과 같습니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>차수</th><th>x→∞</th><th>x→−∞에서 덧붙일 점</th></tr></thead><tbody><tr><td data-l="차수">n = m</td><td data-l="x→∞">a/b</td><td data-l="x→−∞에서 덧붙일 점">같음 (x의 거듭제곱 차가 0)</td></tr><tr><td data-l="차수">n &lt; m</td><td data-l="x→∞">0</td><td data-l="x→−∞에서 덧붙일 점">같음</td></tr><tr><td data-l="차수">n &gt; m</td><td data-l="x→∞">부호는 a/b의 부호인 채 ∞</td><td data-l="x→−∞에서 덧붙일 점">k=n−m이 홀수이면 부호가 반대</td></tr></tbody></table></div>
@@ -146,18 +202,33 @@
 <li>lim<sub>x→∞</sub> (2x²+1)/(3x+4) 는 +∞로 발산합니다. x→−∞이면 차수 차가 1(홀수)이라 −∞로 발산합니다. x=−100을 넣으면 약 −67.6으로, 절댓값이 커지며 음수입니다.</li>
 </ul>
 <div class="warning-box"><strong>함정:</strong> 최고차가 아닌 항까지 남겨 두고 ‘무한대 나누기 무한대’로 멈추면 계수의 비를 놓칩니다. 차수가 같으면 최고차항의 계수 비만 남습니다.</div>
+<p>왜 최고차항만 남는지 사슬로 보면 이렇습니다. 분자·분모를 x²으로 나눕니다 → (3x²−x+1)/(6x²+5)는 (3 − 1/x + 1/x²)/(6 + 5/x²)가 됩니다 → x→∞이면 1/x, 1/x²은 0으로 사라집니다 → 3/6만 남습니다. 낮은 차수의 항은 x가 커질수록 최고차항에 비해 몫이 0에 가까워지는 조각입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 ∞/∞ — 최고차항만 남는다</b><a href="../motion.html#s16">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=16" loading="lazy" allowfullscreen title="∞/∞ — 최고차항만 남는다 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<h3>∞ − ∞ 꼴</h3>
+<p><strong>∞−∞도 정해지지 않은 꼴입니다.</strong> 두 수가 모두 커질 때 어느 쪽이 얼마나 빨리 커지는지에 따라, 차가 0도, 실수도, ∞도 될 수 있기 때문입니다. 다항식이면 최고차항으로 묶고, 제곱근이 있으면 유리화해서 분수로 바꿉니다.</p>
+<p>lim<sub>x→∞</sub> (√(x²+x) − x)를 보겠습니다. 켤레 √(x²+x)+x를 위아래에 곱하면 분자는 (x²+x)−x² = x가 됩니다. 식은 x/(√(x²+x)+x)이고, 위아래를 x로 나누면 1/(√(1+1/x)+1)입니다. 1/x → 0이므로 극한값은 1/(1+1) = 1/2입니다.</p>
+<div class="warning-box"><strong>함정:</strong> √(x²+x)와 x가 둘 다 커지니 차는 0이라고 짐작하면 틀립니다. 차는 1/2 가까이에 머뭅니다. x=100이면 √10100 − 100 ≈ 0.4988입니다.</div>
 
-</details><details class="sec"><summary><h2>3. 그래프로 극한 읽기</h2></summary>
+<h2 id="sec-3">3. 그래프로 극한 읽기</h2>
 <p>그래프에서 극한은 <strong>점을 따라 곡선을 읽어 가는 값</strong>이고, 함숫값은 <strong>그 x에 찍힌 점의 높이</strong>입니다. 빈 동그라미(구멍)는 ‘여기에는 값이 없거나, 값이 따로 있다’는 표시이고, 극한을 읽을 때는 빈 동그라미의 높이를 따라갑니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>그래프의 모습</th><th>극한</th><th>함숫값</th><th>x=a에서</th></tr></thead><tbody><tr><td data-l="그래프의 모습">y=x+1 직선인데 (1, 2)만 구멍</td><td data-l="극한">2</td><td data-l="함숫값">없음</td><td data-l="x=a에서">정의되지 않음. 극한은 있음</td></tr><tr><td data-l="그래프의 모습">구멍 (1, 2)와 따로 찍힌 점 (1, 5)</td><td data-l="극한">2</td><td data-l="함숫값">5</td><td data-l="x=a에서">불연속 (극한 ≠ 함숫값)</td></tr><tr><td data-l="그래프의 모습">x=0 왼쪽 높이 0, 오른쪽 높이 1, 점은 1</td><td data-l="극한">없음</td><td data-l="함숫값">1</td><td data-l="x=a에서">점프 불연속</td></tr><tr><td data-l="그래프의 모습">x=1 양쪽에서 위로 치솟음</td><td data-l="극한">없음 (+∞로 발산)</td><td data-l="함숫값">없음</td><td data-l="x=a에서">무한 불연속</td></tr><tr><td data-l="그래프의 모습">끊기지 않고 점이 곡선 위에 있음</td><td data-l="극한">f(a)</td><td data-l="함숫값">f(a)</td><td data-l="x=a에서">연속</td></tr></tbody></table></div>
 <p>첫 줄의 식은 f(x)=(x²−1)/(x−1)입니다. x≠1이면 (x−1)(x+1)/(x−1)=x+1이므로 그래프는 직선 y=x+1에서 (1, 2)만 빠진 모양입니다. 극한은 2, 함숫값은 없습니다.</p>
 <p>둘째 줄처럼 f(1)=5로 정해 두면 극한은 여전히 2입니다. 점을 (1, 5)로 옮겨도 다가가는 높이는 바뀌지 않습니다. 연속이 되려면 점을 구멍의 높이 2에 놓아야 합니다.</p>
 <p>셋째 줄은 f(x)=0 (x&lt;0), f(x)=1 (x≥0)입니다. 왼쪽에서 읽으면 0, 오른쪽에서 읽으면 1입니다. 함숫값은 1이지만 좌극한과 다릅니다.</p>
 <div class="study-tip"><strong>TIP:</strong> 그래프 문항은 세로선 x=a를 그어 보고, 왼쪽 곡선의 높이, 오른쪽 곡선의 높이, 칠해진 점의 높이를 세 칸으로 적습니다. 앞의 둘이 같아야 극한, 셋이 모두 같아야 연속입니다.</div>
+<figure class="vw-mo"><figcaption><b>🎬 극한과 연속 — 세 칸 체크</b><a href="../motion.html#s14">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=14" loading="lazy" allowfullscreen title="극한과 연속 — 세 칸 체크 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p><strong>수능은 이렇게 묻는다</strong> 그래프 하나에 구멍, 따로 찍힌 점, 점프를 섞어 두고 ‘ㄱ. lim<sub>x→1</sub> f(x)가 존재한다’, ‘ㄴ. f는 x=1에서 연속이다’를 따로 묻습니다. ㄱ은 세 칸 중 앞의 둘만, ㄴ은 세 칸 모두를 봅니다. 그래서 ㄱ은 참이고 ㄴ은 거짓인 경우가 자주 나옵니다.</p>
+<h3>합성함수의 극한은 ‘안쪽이 어느 쪽에서 오는가’</h3>
+<p><strong>lim f(g(x))는 안쪽 g(x)가 다가가는 값과 방향을 먼저 읽고, 그 방향으로 f를 읽습니다.</strong> 사슬로 보면 이렇습니다. x → a입니다 → 이때 g(x) → b인데, b보다 큰 쪽에서 오는지 작은 쪽에서 오는지 봅니다 → 큰 쪽에서 오면 f의 우극한, 작은 쪽에서 오면 f의 좌극한을 씁니다.</p>
+<p><strong>자료로 보면</strong> f(t)=−1 (t&lt;0), f(t)=1 (t≥0)이고 g(x)=x²이라 합시다. x→0이면 g(x)=x²은 0에 다가가는데, x≠0에서는 항상 양수입니다. 그래서 g(x)는 0보다 큰 쪽에서 0으로 옵니다. 따라서 lim<sub>x→0</sub> f(g(x)) = lim<sub>t→0+</sub> f(t) = 1입니다. f는 t=0에서 극한이 없는데도 합성의 극한은 있습니다.</p>
+<p>g(x)=−x²이면 반대로 0보다 작은 쪽에서 오므로 극한은 −1입니다. g(x)=x이면 x의 방향에 따라 좌우가 갈려 극한이 없습니다. 같은 f라도 안쪽이 다가가는 방향이 답을 바꿉니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 두 함수의 그래프를 주고 lim<sub>x→1+</sub> f(g(x))나 lim<sub>x→0−</sub> g(f(x))를 묻습니다. 안쪽 그래프에서 ‘높이가 어느 값에, 위아래 어느 쪽에서 다가가는가’를 화살표로 적어 두면, 바깥 그래프에서 읽을 쪽이 정해집니다.</p>
+<div class="warning-box"><strong>함정:</strong> 안쪽 함수가 a 근처에서 값 b에 그대로 머물면(g(x)=b) 다가오는 방향이 없습니다. 이때 f(g(x))는 계속 f(b)이므로 극한은 f(b)입니다. ‘다가오는가, 머무는가’를 먼저 구별합니다.</div>
 
-</details><details class="sec"><summary><h2>4. 함수의 연속</h2></summary>
+<h2 id="sec-4">4. 함수의 연속</h2>
 <p>함수 f가 x=a에서 연속이라는 것은 다음 세 조건이 모두 성립하는 것입니다.</p>
 <div class="formula">(1) f(a)가 정의되어 있다<br>(2) lim<sub>x→a</sub> f(x)가 실수로 존재한다 (좌극한 = 우극한)<br>(3) lim<sub>x→a</sub> f(x) = f(a)</div>
+<p><strong>연속은 ‘그 점에서 그래프가 끊기지 않는다’를 식으로 쓴 것입니다.</strong> 왜 조건이 셋인지 보면 이렇습니다. 점이 없으면 끊깁니다(①) → 왼쪽과 오른쪽이 다른 높이로 오면 건너뜁니다(②) → 둘이 같은 높이로 와도 점이 다른 곳에 찍혀 있으면 튑니다(③). 세 가지 끊김을 하나씩 막는 조건입니다.</p>
 <p>하나라도 빠지면 x=a에서 불연속입니다. 닫힌 구간 [a, b]에서 연속이라는 것은, 열린 구간 (a, b)의 모든 점에서 연속이고, x=a에서는 우극한만, x=b에서는 좌극한만 함숫값과 같으면 됩니다. 구간 밖은 정의되지 않을 수 있기 때문입니다.</p>
 <h3>연속함수의 성질</h3>
 <div class="tbl-wrap"><table><thead><tr><th>함수</th><th>연속인 점</th></tr></thead><tbody><tr><td data-l="함수">다항함수</td><td data-l="연속인 점">모든 실수</td></tr><tr><td data-l="함수">유리함수 (분자·분모가 다항식)</td><td data-l="연속인 점">분모가 0이 아닌 모든 점</td></tr><tr><td data-l="함수">|f(x)|</td><td data-l="연속인 점">f가 연속인 점. 절댓값은 연속을 깨지 않음</td></tr><tr><td data-l="함수">연속함수의 합·차·실수배·곱</td><td data-l="연속인 점">두 함수가 모두 연속인 점</td></tr><tr><td data-l="함수">연속함수의 몫</td><td data-l="연속인 점">분모가 0이 아닌 점</td></tr></tbody></table></div>
@@ -168,6 +239,15 @@
 </ul>
 <p>따라서 불연속점은 2개입니다. 문제에 “실수 전체에서 정의되고 f(1)=−2”라는 문장이 있으면 불연속점은 x=2뿐입니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>불연속의 종류</th><th>극한</th><th>연속으로 만들 수 있나</th></tr></thead><tbody><tr><td data-l="불연속의 종류">제거 가능</td><td data-l="극한">실수 극한이 있음</td><td data-l="연속으로 만들 수 있나">함숫값을 극한값으로 정하면 됨</td></tr><tr><td data-l="불연속의 종류">점프</td><td data-l="극한">좌극한 ≠ 우극한</td><td data-l="연속으로 만들 수 있나">점 하나의 함숫값으로는 불가</td></tr><tr><td data-l="불연속의 종류">무한</td><td data-l="극한">±∞로 발산</td><td data-l="연속으로 만들 수 있나">불가</td></tr></tbody></table></div>
+<h3>조각함수가 이어지는 조건</h3>
+<p><strong>조각함수는 경계에서 왼쪽 식의 끝 높이와 오른쪽 식의 시작 높이가 같아야 연속입니다.</strong> 사슬로 보면 이렇습니다. 각 조각이 다항식이면 조각 안쪽은 이미 연속입니다 → 끊길 수 있는 곳은 경계뿐입니다 → 경계의 x를 두 식에 넣은 값을 같게 놓으면 됩니다.</p>
+<p>예시: f(x)=x²+a (x&lt;1), f(x)=2x+3 (x≥1)이 실수 전체에서 연속이려면, 왼쪽 끝 높이 1+a와 오른쪽 시작 높이 2·1+3=5가 같아야 합니다. 그래서 a=4입니다. 함숫값 f(1)=5는 오른쪽 식에서 나오므로 따로 맞출 것이 없습니다.</p>
+<h3>곱해서 끊김을 메우기</h3>
+<p><strong>끊긴 함수에 그 점에서 0이 되는 식을 곱하면 연속이 될 수 있습니다.</strong> 이유는 이렇습니다. 좌우 높이가 L, R로 다르면 끊겨 있습니다 → 식 h(x)를 곱하면 높이는 h(a)L, h(a)R이 됩니다 → h(a)=0이면 둘 다 0이 되어 차이가 사라집니다.</p>
+<p><strong>자료로 보면</strong> f(x)=x+1 (x&lt;1), f(x)=x−3 (x≥1)은 x=1에서 좌극한 2, 우극한 −2로 끊겨 있습니다. g(x)=(x−k)f(x)를 x=1에서 보면 좌극한은 (1−k)·2, 우극한과 함숫값은 (1−k)·(−2)입니다. 둘이 같으려면 1−k=0, 즉 k=1이어야 합니다.</p>
+<p>불연속 함수끼리 곱해도 연속이 될 수 있습니다. f(x)=−1 (x&lt;0), f(x)=1 (x≥0)이면 f(x)·f(x)=1이라 모든 점에서 연속입니다. ‘불연속 × 불연속 = 불연속’은 성립하지 않습니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> “함수 (x²+ax+b)f(x)가 실수 전체에서 연속일 때”처럼 다항식을 곱해 놓습니다. f가 끊긴 점마다 그 다항식이 0이 되어야 하므로, 끊긴 점이 두 개이면 두 근이 정해져 이차식이 결정됩니다.</p>
+<div class="warning-box"><strong>함정:</strong> 조건이 생기는 곳은 f가 끊긴 점뿐입니다. f가 이미 이어진 점에서는 곱한 식이 0이 아니어도 됩니다. 끊긴 점을 먼저 모두 찾고, 그 개수만큼 식을 세웁니다.</div>
 <h3>합성함수의 연속</h3>
 <p>g가 x=a에서 연속이고, f가 x=g(a)에서 연속이면 합성함수 (f∘g)(x)=f(g(x))는 x=a에서 연속입니다. 바깥 함수가 연속인 ‘높이’에 안쪽 함수의 함숫값이 들어가기 때문입니다.</p>
 <p>역은 성립하지 않습니다. f가 연속이 아니어도 f(g(x))는 연속일 수 있습니다. g(x)가 f의 불연속점을 피해 가기 때문입니다.</p>
@@ -175,16 +255,28 @@
 <p>반대로 g(x)=x−1처럼 f의 불연속점을 그대로 지나면, 합성도 그 점에서 불연속입니다. f(g(x))가 연속인지 볼 때는 <strong>g(x)가 f의 불연속점에 닿는 x</strong>만 후보로 잡고, 그 점에서 좌극한·우극한·함숫값을 비교합니다.</p>
 <div class="warning-box"><strong>함정:</strong> f(g(x))가 연속이라고 해서 f와 g가 각각 연속인 것은 아닙니다. 위 예시처럼 바깥 함수가 한 점에서 끊겨 있어도, 안쪽 함수가 그 점을 함숫값으로 가지지 않으면 합성은 이어집니다.</div>
 
-</details><details class="sec"><summary><h2>5. 사잇값 정리, 최대·최소 정리, 수능에서 묻는 방식</h2></summary>
+<h2 id="sec-5">5. 사잇값 정리와 최대·최소 정리</h2>
 <h3>사잇값 정리</h3>
+<p><strong>닫힌 구간에서 연속인 함수는 양 끝 높이 사이의 모든 높이를 적어도 한 번 지납니다.</strong></p>
 <p>함수 f가 닫힌 구간 [a, b]에서 연속이고 f(a)≠f(b)이면, f(a)와 f(b) 사이에 있는 어떤 수 k에 대해서도 f(c)=k인 c가 열린 구간 (a, b)에 적어도 하나 있습니다. 연속인 곡선은 높이 f(a)에서 높이 f(b)로 가려면 그 사이의 모든 높이를 지나고, 중간을 건너뛰려면 곡선이 끊어져 있어야 합니다.</p>
 <p>정리는 ‘적어도 하나’만 말해 줍니다. 근이 하나뿐인지는 말해주지 않습니다. 또 f(a)와 f(b)의 부호가 같으면 이 정리로는 아무것도 말할 수 없습니다. 그 사이에 근이 있을 수도, 없을 수도 있습니다.</p>
 <p>불연속이면 성립하지 않습니다. f(x)=−1 (x&lt;0), f(x)=1 (x≥0)은 f(−1)=−1, f(1)=1이지만 f(x)=0인 점이 없습니다. x=0에서 건너뛰었기 때문입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 사잇값 정리 — 끊기지 않으면 사이 높이를 지난다</b><a href="../motion.html#s17">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=17" loading="lazy" allowfullscreen title="사잇값 정리 — 끊기지 않으면 사이 높이를 지난다 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>근의 존재로 쓰면 이렇습니다. f가 [a, b]에서 연속입니다 → f(a)와 f(b)의 부호가 다릅니다(f(a)f(b)&lt;0) → 0은 두 값 사이의 높이입니다 → f(c)=0인 c가 (a, b)에 적어도 하나 있습니다.</p>
+<p><strong>자료로 보면</strong> f(x)=x³+x−3의 근을 찾아 봅니다. f(1)=−1&lt;0, f(2)=7&gt;0이므로 (1, 2)에 근이 있습니다. 가운데 1.5를 넣으면 f(1.5)=3.375+1.5−3=1.875&gt;0이라 근은 (1, 1.5)로 좁혀집니다. 한 번 더 1.25를 넣으면 f(1.25)=1.953125+1.25−3=0.203125&gt;0이라 (1, 1.25)입니다. 부호가 바뀌는 쪽 절반만 남기며 근을 가둡니다.</p>
+<p>두 곡선의 교점도 같은 방법입니다. x³=1−x의 실근은 h(x)=x³+x−1의 근입니다. h(0)=−1, h(1)=1이므로 (0, 1)에 적어도 하나 있습니다. 교점 문제는 ‘차를 한 함수로 만든 뒤 부호 보기’로 바꿉니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> ‘ㄱ. f(0)f(1)&lt;0이면 방정식 f(x)=0은 (0, 1)에서 실근을 가진다’처럼 연속 조건이 붙은 보기는 참입니다. ‘…정확히 하나 가진다’나, 연속이라는 말이 빠진 보기는 거짓을 노립니다.</p>
+<div class="warning-box"><strong>함정:</strong> f(a)f(b)&gt;0이라고 해서 (a, b)에 근이 없는 것은 아닙니다. f(x)=x²−1은 f(−2)=f(2)=3으로 부호가 같지만 (−2, 2) 안에 근 ±1이 있습니다. 사잇값 정리는 ‘있다’만 말하고 ‘없다’는 말하지 않습니다.</div>
 <div class="study-tip"><strong>TIP:</strong> 방정식 f(x)=0의 근의 존재를 물을 때는, 연속인 구간에서 f의 부호가 바뀌는 두 끝만 보여 주면 됩니다. 유일은 나중에 도함수의 부호로 판단합니다. 삼차식은 실근이 최대 3개라는 다항식의 성질과 겹쳐 쓰면, 서로 다른 세 구간에서 부호가 바뀔 때 각 구간에 정확히 하나씩입니다.</div>
 <h3>최대·최소 정리</h3>
 <p>함수 f가 닫힌 구간 [a, b]에서 연속이면, 그 구간에서 최댓값과 최솟값을 가집니다. 즉 f(c)가 구간 전체에서 가장 크고, f(d)가 가장 작은 c, d가 [a, b] 안에 있습니다.</p>
 <p>구간이 열려 있으면 보장되지 않습니다. f(x)=x는 (0, 1)에서 연속이지만 1에 닿지 않으므로 최댓값이 없고, 0에 닿지 않으므로 최솟값도 없습니다. 불연속이어도 보장되지 않습니다.</p>
 <p>정리는 존재만 말해 줍니다. 최댓값·최솟값이 어디서 나오는지는 미분에서, 끝점과 극값을 비교해 찾습니다.</p>
+<p>두 조건이 모두 필요한 까닭을 사슬로 보면 이렇습니다. 끝점이 빠진 구간이면 → 함숫값이 끝을 향해 계속 커지기만 하고 끝값에는 닿지 않을 수 있습니다 → 가장 큰 값이 없습니다. 불연속이면 → 끊긴 자리 바로 옆까지 올라가다 그 점에서 다른 값으로 떨어질 수 있습니다 → 역시 가장 큰 값이 없습니다. 닫힌 구간과 연속, 둘이 함께 있어야 막힙니다.</p>
+<p><strong>자료로 보면</strong> f(x)=x² (0≤x&lt;1)은 0부터 시작해 1에 다가가지만 닿지 않습니다. 최솟값 0은 있지만 최댓값은 없습니다. 같은 식을 [0, 1]에서 보면 최댓값 1이 생깁니다. 끝점 하나가 결론을 바꿉니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 최대·최소 정리 자체를 묻기보다, ‘닫힌 구간에서 최댓값을 구하라’는 문제의 전제로 씁니다. 존재는 이 정리가 보장하고, 값은 미분 단원의 ‘극값과 끝값 비교’로 구합니다.</p>
+
+<h2 id="sec-6">6. 수능에서 조건이 나오는 방식</h2>
 <h3>수능형 — 조건 (가), (나)로 함수 정하기</h3>
 <p>분모가 x−a인 유리식을 주고, x=a에서의 함숫값이나 극한을 조건으로 거는 문제가 반복됩니다. 순서는 고정입니다.</p>
 <ol>
@@ -194,11 +286,19 @@
 <li>약분된 식에 x=a를 대입한 값이 조건의 극한값, 연속이면 함숫값과 같게 놓아 남은 계수를 정합니다.</li>
 </ol>
 <p>짧은 예시입니다. x≠1일 때 f(x)=(x²−3x+2)/(x−1)이고 f(1)=k일 때 x=1에서 연속이려면, 약분 결과가 x−2이므로 k=1−2=−1입니다.</p>
+<h3>수능형 — 두 극한으로 다항함수 정하기</h3>
+<p>x→∞의 극한은 <strong>차수와 최고차항</strong>을, x→a의 극한은 <strong>a에서의 값과 인수</strong>를 정합니다. 역할이 다르므로 순서대로 씁니다.</p>
+<ol>
+<li>lim<sub>x→∞</sub> f(x)/xⁿ = c (c≠0)이면 f는 n차이고 최고차항의 계수는 c입니다. 극한이 0이면 f의 차수가 n보다 작습니다.</li>
+<li>lim<sub>x→a</sub> f(x)/(x−a) = d이면 분모 → 0이므로 f(a)=0입니다. 그래서 f(x)=(x−a)Q(x)로 쓰고, 극한은 Q(a)=d입니다.</li>
+<li>남은 미지수를 Q(a)=d로 정한 뒤, 처음 두 조건을 다시 넣어 검산합니다.</li>
+</ol>
+<p>예시: lim<sub>x→∞</sub> f(x)/x² = 2, lim<sub>x→1</sub> f(x)/(x−1) = 3이면 f(x)=(x−1)(2x+k)로 둘 수 있습니다. 극한은 2+k=3이므로 k=1, f(x)=(x−1)(2x+1)=2x²−x−1입니다.</p>
 <h3>수능형 — 불연속점의 개수</h3>
 <p>후보는 다음뿐입니다. 분모가 0이 되는 점, 조각이 바뀌는 경계, 그리고 문제에서 따로 정의한 점. 각 후보에서 좌극한, 우극한, 함숫값을 표로 적습니다. 셋이 같으면 연속이라 개수에서 뺍니다. 절댓값은 연속을 깨지 않으므로, |x| 자체는 불연속점 후보가 아닙니다. 절댓값은 미분 단원에서 ‘꺾임’으로 다시 봅니다.</p>
 <h3>수능형 — f(g(x))의 연속</h3>
-<p>f의 불연속점 전체를 먼저 적습니다. 그다음 g(x)가 그 불연속점과 같아지는 x를 풉니다. 그 x에서만 f(g(x))의 좌우 극한을 계산합니다. g가 불연속점을 함숫값으로 갖지 않으면, f가 끊어져 있어도 합성은 연속일 수 있습니다. 조건 (가) ‘f는 연속’, (나) ‘g는 이 점에서만 불연속’처럼 역할이 나뉘어 있으면, (가)의 연속점을 (나)의 함숫값이 지나가는지만 보면 됩니다.</p></details>
-<div class="nms-stepband"><b>③ 확인하기</b><span>조건이 바뀐 문제로 확인 — 막히면 가장 쉬운 문제부터</span></div>
+<p>f의 불연속점 전체를 먼저 적습니다. 그다음 g(x)가 그 불연속점과 같아지는 x를 풉니다. 그 x에서만 f(g(x))의 좌우 극한을 계산합니다. g가 불연속점을 함숫값으로 갖지 않으면, f가 끊어져 있어도 합성은 연속일 수 있습니다. 조건 (가) ‘f는 연속’, (나) ‘g는 이 점에서만 불연속’처럼 역할이 나뉘어 있으면, (가)의 연속점을 (나)의 함숫값이 지나가는지만 보면 됩니다.</p>
+</div>
 <h2>자주 나오는 함정</h2><div class="trap-list"><ul>
 <li><strong>극한값과 함숫값을 같은 것으로 보기.</strong> 구멍의 높이가 극한이고, 칠해진 점의 높이가 함숫값입니다. 둘은 따로 읽습니다.</li>
 <li><strong>분모가 0이면 극한이 항상 없다.</strong> 분자도 함께 0이면 약분 뒤에 실수 극한이 나오는 경우가 많습니다.</li>
@@ -208,6 +308,9 @@
 <li><strong>연속의 세 조건 중 극한만 확인하기.</strong> 극한이 있어도 함숫값이 없거나 다르면 불연속입니다.</li>
 <li><strong>사잇값 정리가 근이 하나뿐임을 보장한다고 생각하기.</strong> 보장은 ‘적어도 하나’입니다. 유일은 다른 근거가 필요합니다.</li>
 <li><strong>f(g(x))가 연속이면 f도 연속이라고 생각하기.</strong> 안쪽 함수가 바깥 함수의 불연속점을 피하면 합성만 연속일 수 있습니다.</li>
+<li><strong>합성함수의 극한에서 안쪽이 다가가는 방향을 무시하기.</strong> g(x)=x²처럼 한쪽에서만 다가오면 바깥 함수의 한쪽 극한만 씁니다.</li>
+<li><strong>극한값이 주어진 분수에서 분자=0 조건만 쓰기.</strong> 약분한 식의 값이 극한값과 같다는 두 번째 식까지 세워야 계수가 모두 정해집니다.</li>
+<li><strong>불연속 함수끼리 곱하면 반드시 불연속이라고 생각하기.</strong> 끊긴 점에서 0이 되는 식을 곱하거나, 같은 점프를 서로 상쇄하면 곱은 연속일 수 있습니다.</li>
 </ul></div>
 <h2 id="examples">대표 예제</h2><p>눌러서 풀이를 펼치세요.</p><details class="example"><summary>lim<sub>x→2</sub> (x²−5x+6)/(x²−4) 를 구하시오.</summary><div class="example-sol"><p>x=2를 대입하면 분자 4−10+6=0, 분모 4−4=0이므로 0/0 꼴입니다. 인수분해합니다.</p>
 <p>x²−5x+6=(x−2)(x−3), x²−4=(x−2)(x+2).</p>
@@ -224,26 +327,15 @@
 <p>f(−2)=−8+6+1=−1&lt;0, f(−1)=−1+3+1=3&gt;0. 부호가 바뀌므로 사잇값 정리에 의해 (−2,−1)에 근이 적어도 하나 있습니다.</p>
 <p>f(0)=1&gt;0, f(1)=1−3+1=−1&lt;0. (0,1)에 적어도 하나.</p>
 <p>f(2)=8−6+1=3&gt;0. (1,2)에 적어도 하나.</p>
-<p>삼차방정식의 실근은 최대 3개입니다. 서로 다른 세 구간에 각각 적어도 하나가 있으므로, 각 구간에 <strong>정확히 하나</strong>입니다.</p></div></details>
-<h2>난이도별 한 줄 정리</h2>
-<div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">쉬움</button>
-  <button class="difficulty-tab" data-target="hard">고급</button>
-</div>
-<div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">쉬움</span>
-<h3>한 줄</h3>
-<p>극한은 “그 점 바로 옆에서 읽은 높이”이고, 함숫값은 “그 점에 찍힌 높이”입니다. 둘과 좌우가 모두 같으면 연속입니다.</p>
-<ul>
-<li>0/0이면 인수분해하거나 유리화한 뒤 대입합니다.</li>
-<li>∞/∞이면 최고차항의 차수와 계수만 비교합니다.</li>
-<li>사잇값 정리는 “사이 높이를 적어도 한 번은 지난다”, 최대·최소 정리는 “닫힌 구간에서는 가장 큰 값과 가장 작은 값이 있다”입니다.</li>
-</ul>
-</div>
-<div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">고급</span>
-<p>조건이 (가), (나)로 나뉜 연속 문제는 후보 점을 먼저 고정합니다. 분모가 0인 점과 조각의 경계만 후보입니다. 각 점에서 ‘분자도 0인가 → 약분 → 좌극한·우극한·함숫값’의 세 칸을 채웁니다. 미정 계수는 분자=0에서 한 식, 극한=함숫값에서 한 식이 나옵니다.</p>
-<p>합성함수 f(g(x))는 f의 불연속점 집합을 S라 할 때, g(x)가 S에 들어가는 x만 다시 검사합니다. S를 지나지 않으면 그 구간에서 합성은 연속입니다. 사잇값 정리로 근의 존재를 보인 뒤에는, 근의 개수를 ‘삼차면 최대 3개’ 같은 다항식의 성질이나 다음 단원의 증감으로 확정합니다. 정리만으로는 유일성이 나오지 않습니다.</p>
+<p>삼차방정식의 실근은 최대 3개입니다. 서로 다른 세 구간에 각각 적어도 하나가 있으므로, 각 구간에 <strong>정확히 하나</strong>입니다.</p></div></details><details class="example"><summary>다항함수 f(x)가 lim<sub>x→∞</sub> f(x)/x² = 2, lim<sub>x→1</sub> f(x)/(x−1) = 3을 만족할 때 f(2)를 구하시오.</summary><div class="example-sol"><p>첫 조건에서 f는 이차함수이고 최고차항의 계수는 2입니다. 삼차 이상이면 극한이 발산하고, 일차 이하이면 극한이 0이기 때문입니다.</p>
+<p>둘째 조건에서 분모 x−1 → 0이고 극한이 실수이므로 분자도 0으로 갑니다. f는 다항함수라 연속이므로 f(1)=0입니다.</p>
+<p>그래서 f(x)=(x−1)(2x+k)로 둘 수 있습니다. 약분하면 lim<sub>x→1</sub> (2x+k) = 2+k = 3이므로 k=1입니다.</p>
+<p>f(x)=(x−1)(2x+1)=2x²−x−1, f(2)=8−2−1=<strong>5</strong>.</p>
+<p>검산: f(x)/x² = 2 − 1/x − 1/x² → 2, f(x)/(x−1) = 2x+1 → 3.</p></div></details><details class="example"><summary>f(x)=x+1 (x&lt;1), f(x)=x−3 (x≥1)이다. 함수 g(x)=(x+k)f(x)가 실수 전체에서 연속일 때 상수 k와 g(2)를 구하시오.</summary><div class="example-sol"><p>f는 x=1을 뺀 곳에서 다항식이라 연속입니다. g가 끊길 수 있는 곳은 x=1뿐입니다.</p>
+<p>x=1에서 f의 좌극한은 1+1=2, 우극한과 함숫값은 1−3=−2입니다.</p>
+<p>g의 좌극한은 (1+k)·2, 우극한과 함숫값은 (1+k)·(−2)입니다. 같으려면 2(1+k) = −2(1+k), 즉 4(1+k)=0이므로 k=<strong>−1</strong>입니다.</p>
+<p>이때 g는 x=1에서 좌극한·우극한·함숫값이 모두 0입니다.</p>
+<p>g(2)=(2−1)·f(2)=1·(2−3)=<strong>−1</strong>.</p></div></details>
 </div>
 <h2>직접 해보기</h2>
 <p>극한·연속의 개념을 짝지으세요.</p>
@@ -253,8 +345,8 @@
 <p>이 파트 핵심만 고르세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7c3aed","questions":[{"q":"x가 2에 가까워질 때 (x²−4)/(x−2)의 극한값은?","choices":["0","2","존재하지 않는다","4"],"answer":3},{"q":"함수가 x=a에서 연속이기 위한 조건으로 옳은 것은?","choices":["극한값만 존재하면 된다","함숫값만 존재하면 된다","극한값과 함숫값이 있고 서로 같다","미분가능하면 극한은 확인하지 않아도 된다"],"answer":2},{"q":"닫힌 구간에서 연속인 함수에 대해 사잇값 정리가 보장하는 것은?","choices":["방정식의 실근이 정확히 1개이다","두 함숫값 사이의 값을 적어도 한 번 가진다","최댓값이 생기는 점의 위치","그 구간에서 도함수가 양수이다"],"answer":1},{"q":"x가 한없이 커질 때 (2x²+1)/(x²−3)의 극한값은?","choices":["2","0","1","양의 무한대"],"answer":0},{"q":"y=|x|에 대한 설명으로 옳은 것은?","choices":["x=0에서 극한값이 없다","x=0에서 함숫값이 정의되지 않는다","x=0에서 좌극한과 우극한이 다르다","x=0에서 연속이다"],"answer":3}]};</script>
-<h2>이 파트 기출 풀어보기</h2>
-<p>수능 수학 전 시험지에서 이 파트로 분류된 <strong>36문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
+<h2>이 파트 문제 풀어보기</h2>
+<p>수능 수학 시험지에서 이 파트로 분류된 <strong>39문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
 <p><a class="cta" href="../practice.html#part:b1">📝 함수의 극한과 연속 모아 풀기 →</a></p>
 <div class="nms-stepband"><b>④ 마무리</b><span>공부 끝 5분 — 말로 설명하고, 오답 한 줄을 남기고, 끝내기 체크</span></div>
 <section class="nms nms-end" data-nms>

@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="01-principles.html" style="text-decoration:none;">← 1. 영어 학습의 원리</a><a href="03-grammar.html" style="text-decoration:none;">3. 기초 문법 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 문장으로!</h3>
   <p>발음이랑 듣기는 쌍둥이예요. 👯 내가 정확히 소리 낼 수 없는 건 귀로도 안 들려요! 그리고 원어민이 빨라서 안 들리는 게 아니라, 단어들이 착 붙고 줄고 변하기 때문이에요. 그 규칙만 알면 귀가 뻥 뚫려요.</p>
   <h3>🎵 랩에 비유하면?</h3>
@@ -103,7 +104,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>음성학(phonetics)과 음운론(phonology)은 발음 학습의 두 기둥입니다. 음성학은 실제 소리 산출(조음 위치·방법, 유성/무성)을 다루고, 음운론은 그 소리가 한 언어 안에서 어떻게 변별 기능을 하는가를 다룹니다. IPA(국제음성기호)는 이를 표기하는 표준으로, 사전의 [θɪŋk] 같은 표기를 정확히 읽을 수 있어야 자기 발음을 객관화할 수 있습니다.</p>
   <p>영어의 <strong>강세-약화 사이클</strong>은 청해의 결정적 요인입니다. 내용어(noun, verb, adjective, adverb)는 강세를 받고, 기능어(article, preposition, auxiliary)는 약화됩니다. "He <em>can</em> swim"(긍정문, can=/kən/)과 "He <em>can</em>'t swim"(부정문, can't=/kænt/)에서 강약 위치가 바뀌고, 약화된 can은 ~/큰/처럼 흘려져 거의 들리지 않습니다. 이 규칙을 모르면 평생 헷갈립니다.</p>
@@ -164,12 +165,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 60일 발음 프로젝트: ① 미국식 또는 영국식 한 모델 선택, ② IPA로 자기 이름·자기 소개 1분 스크립트 전사, ③ 매일 ELSA Speak 또는 Speechling으로 5분 + Praat로 자기 모음(/iː/, /ɪ/, /æ/, /ɑː/) 포먼트 측정, ④ 주 1회 미드 1분 섀도잉 비디오 녹화, ⑤ 30일/60일 시점에 원본과 자기 발화 비교 영상 제작. 발음과 청해가 동시에 변하는 경험을 직접 측정할 수 있습니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 발음 용어 상황 판단</h2>
-<p>발음·청해의 핵심 용어와 설명을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#3b82f6","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"음소(phoneme)","def":"의미를 구분하는 최소 소리 단위"},{"term":"최소 대립쌍","def":"한 음소만 다른 단어쌍"},{"term":"연음(linking)","def":"단어 끝과 다음 시작이 붙는 현상"},{"term":"플랩 T","def":"모음 사이 T가 ㄹ 같은 소리로"},{"term":"스와(schwa)","def":"가장 흔한 약화 모음 /ə/"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#3b82f6","questions":[{"q":"영어의 음소는 약 몇 개인가?","choices":["24개","34개","44개","54개"],"answer":2},{"q":"영어는 어떤 박자의 언어인가?","choices":["음절 박자","강세 박자","모라 박자","단어 박자"],"answer":1},{"q":"\"going to\"의 축약 형태는?","choices":["gonna","wanna","gotta","kinda"],"answer":0},{"q":"미국식 모음 사이 T의 소리는?","choices":["s 소리","무음","th 소리","ㄹ 같은 d 소리"],"answer":3},{"q":"정밀 듣기와 다독 듣기 권장 비율은?","choices":["1:1","3:1","1:3","2:1"],"answer":2}]};</script>
 </main>

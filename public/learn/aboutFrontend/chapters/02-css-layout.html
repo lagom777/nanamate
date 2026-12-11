@@ -495,8 +495,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
     <div class="container">
@@ -756,14 +757,14 @@ li:first-child { font-weight: bold; }
   <div id="fe3d-02-cap" style="padding:12px 16px;font-size:0.92em;line-height:1.55;color:#2b3242;border-top:1px solid #edf0f5;background:#fafbfd;min-height:1.5em;">박스 모델 분해와 justify-content의 4가지 값.</div>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-            <p>본인 수준에 맞춰 탭 선택. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+            <p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
             <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
             <div class="difficulty-content" data-level="easy">
-              <span class="difficulty-badge easy">🟢 쉬움</span>
+              <span class="difficulty-badge easy">⚡ 요약</span>
               <h3>🎯 딱 한 줄!</h3>
               <p>CSS는 HTML을 <strong>예쁘게 꾸미는</strong> 말이에요. 색깔·크기·위치를 전부 정해줘요! 🎨</p>
               <h3>😎 왜 배워요?</h3>
@@ -797,7 +798,7 @@ li:first-child { font-weight: bold; }
             </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
                 <p>CSS의 핵심은 "캐스케이드(Cascade) + 명시도(Specificity) + 상속(Inheritance)" 세 축입니다. 동일 속성에 여러 규칙이 겹치면 (1) 출처(작성자/사용자/브라우저), (2) <code>!important</code>, (3) 명시도 점수(인라인=1000, ID=100, 클래스=10, 태그=1), (4) 작성 순서 순으로 결정됩니다. <code>box-sizing: border-box</code>를 전역으로 설정하면 padding이 width를 침범하지 않아 레이아웃 계산이 직관적이 됩니다. Flexbox는 <code>justify-content</code>(주축)와 <code>align-items</code>(교차축)의 조합이 핵심이고, Grid는 <code>grid-template-areas</code>로 영역을 ASCII 아트처럼 정의하는 방식이 가독성이 가장 좋습니다. 애니메이션은 transform과 opacity 위주로 작성해 GPU 합성 단계에서 처리되도록 해야 60fps를 유지할 수 있습니다.</p>
                 <h3>핵심 코드 패턴</h3>
@@ -869,12 +870,8 @@ li:first-child { font-weight: bold; }
                 </div>
 </div>
         
-<h2>🕹️ 직접 해보기 — 박스 모델 순서 맞추기</h2>
-<p>박스 모델의 네 영역을 안쪽부터 바깥쪽 순서로 배열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#0ea5e9","prompt":"박스 모델을 안쪽부터 바깥쪽 순서로 배열하세요","steps":["content","padding","border","margin"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0ea5e9","questions":[{"q":"ID 선택자의 특이성 점수는?","choices":["1점","10점","100점","1000점"],"answer":2},{"q":"1차원 레이아웃에 알맞은 것은?","choices":["Grid","Flexbox","Table","Float"],"answer":1},{"q":"박스 모델의 가장 안쪽은?","choices":["margin","border","padding","content"],"answer":3},{"q":"주축 정렬을 담당하는 속성은?","choices":["justify-content","align-items","flex-wrap","gap"],"answer":0},{"q":"60fps 애니메이션에 유리한 속성은?","choices":["width","top","transform","margin"],"answer":2}]};</script>
 </main>

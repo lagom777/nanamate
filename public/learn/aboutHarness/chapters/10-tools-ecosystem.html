@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">🛠️ 표지</a></li>
@@ -25,14 +26,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">🧰 모델 → 코딩 에이전트 → 하네스 → 오케스트레이션</span>
 <h2>실제 도구로 보는 하네스</h2><p>지금까지 하네스의 <strong>원리</strong>(루프·툴·컨텍스트·검증·오케스트레이션)를 배웠습니다. 이번 장에서는 그 원리를 실제로 구현한 <strong>도구·프레임워크·제품</strong>들을 둘러봅니다. 직접 하네스를 짜지 않아도, 잘 만들어진 도구를 골라 쓰는 것 또한 하네스 엔지니어링입니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>도구는 크게 세 층으로 나뉩니다 — <strong>① 코딩 에이전트</strong>(CLI/IDE), <strong>② 그 위에 얹는 하네스·오케스트레이션 레이어</strong>, <strong>③ 직접 만들 때 쓰는 멀티에이전트 프레임워크</strong>.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>에이전트 도구 생태계는 '모델을 진짜로 일하게 만드는' <strong>완성품 도구들의 모음</strong>이에요. 직접 안 만들어도 골라 쓸 수 있어요! 🧰</p>
   <h3>😮 왜 재밌을까?</h3><p>같은 모델이라도 어떤 도구로 감싸느냐에 따라 실력이 갈려요. 터미널에서 코드를 짜 주는 Claude Code·Codex, 코드 에디터형 Cursor, 그리고 그 코딩 에이전트 <strong>위에 얹어</strong> 여러 에이전트를 팀처럼 굴리는 oh-my-openagent 같은 하네스까지 — 지금 이 분야가 가장 빠르게 자라는 곳이에요! 🚀</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>코딩 에이전트</strong>: 코드를 직접 읽고 쓰고 실행하는 에이전트(CLI/IDE)</li><li><strong>하네스/오케스트레이션 레이어</strong>: 코딩 에이전트 위에 얹어 여러 에이전트를 조율</li><li><strong>멀티에이전트 프레임워크</strong>: 직접 에이전트를 만들 때 쓰는 도구상자</li><li><strong>MCP</strong>: 도구·데이터를 표준 방식으로 연결(Model Context Protocol)</li><li><strong>OpenCode</strong>: 오픈소스 터미널 코딩 에이전트(여러 하네스의 바탕)</li></ul></div>
@@ -42,7 +43,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>카테고리 깊이</h3><p><strong>코딩 에이전트</strong>는 터미널/에디터에서 파일을 읽고 쓰고 명령을 실행하는 단일 에이전트입니다(Claude Code, Codex CLI, OpenCode, Aider, Cursor). <strong>하네스/오케스트레이션 레이어</strong>는 그 위에 얹혀 여러 에이전트·훅·MCP·루프를 더해 '팀'으로 만듭니다. <strong>멀티에이전트 프레임워크</strong>(LangGraph·CrewAI·AutoGen)는 라이브러리로, 내가 직접 에이전트 그래프/크루/대화를 코드로 조립할 때 씁니다.</p>
   <div class="info-card"><h4>🛠️ 사례 1 — oh-my-openagent (omo)</h4><p>code-yeongyu(Sisyphus Labs)의 omo는 OpenCode/Codex 위에 얹는 <strong>멀티모델 오케스트레이션 하네스</strong>입니다. 11개 전문 에이전트(오케스트레이터 Sisyphus, 딥워커 Hephaestus, 플래너 Prometheus, 아키텍트 Oracle 등), Team Mode(리드 + 최대 8명 병렬), Ralph Loop(완료까지 자기참조 반복), <code>ultrawork</code> 한 명령 실행, hashline 안정 편집, 54+ 라이프사이클 훅, 기본 MCP(웹검색 Exa·문서 Context7·코드검색 Grep.app)를 제공합니다. 이 과목에서 배운 루프·툴·컨텍스트·오케스트레이션을 한 제품에 집약한 예입니다.</p></div>
   <div class="info-card"><h4>🛠️ 사례 2 — Pi</h4><p>Pi(pi.dev)는 터미널 기반 코딩 에이전트로, 통합 LLM API + 에이전트 루프 + TUI를 갖추고 '코어는 최소, 기능은 확장/스킬/패키지로'라는 철학으로 설계됐습니다. 멀티 프로바이더(Anthropic·OpenAI·Google·xAI 등)를 지원하며, 터미널·IDE·디버거를 잇는 oh-my-pi 같은 확장도 있습니다.</p></div>
@@ -56,12 +57,8 @@
   <h3>관련 분야</h3><ul><li>MCP·도구 상호운용성</li><li>멀티에이전트 오케스트레이션(6장)</li><li>에이전트 평가·벤치마크</li></ul>
   <div class="success-box"><strong>🎓 사고 실험:</strong> OpenCode 위에 당신만의 하네스를 만든다면, 어떤 전문 에이전트 역할들을 두고(1~9장 종합) 어떤 검증 게이트를 넣겠습니까?</div>
 </div>
-<h2>🕹️ 직접 해보기 — 도구와 정체 상황 판단</h2>
-<p>주요 에이전트 도구와 그 정체를 떠올리며 생태계를 정리해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#14b8a6","prompt":"에이전트 도구와 정체를 짝지으세요","pairs":[{"term":"oh-my-openagent(omo)","def":"OpenCode/Codex용 멀티에이전트 하네스"},{"term":"Pi","def":"확장형 터미널 코딩 에이전트"},{"term":"Claude Code","def":"Anthropic 터미널 코딩 에이전트"},{"term":"Cursor","def":"AI 우선 코드 에디터(IDE)"},{"term":"LangGraph","def":"그래프 기반 에이전트 오케스트레이션 프레임워크"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#14b8a6","questions":[{"q":"oh-my-openagent(omo)의 정체는?","choices":["코드 에디터","멀티에이전트 오케스트레이션 하네스","데이터베이스","브라우저"],"answer":1},{"q":"omo가 주로 얹히는 베이스 코딩 에이전트는?","choices":["OpenCode/Codex","Excel","Photoshop","Slack"],"answer":0},{"q":"LangGraph·CrewAI·AutoGen은 어떤 분류인가?","choices":["코딩 에이전트","멀티에이전트 프레임워크","IDE","운영체제"],"answer":1},{"q":"MCP가 하는 일은?","choices":["도구·데이터 소스를 표준 방식으로 연결","파일 압축","영상 편집","결제 처리"],"answer":0},{"q":"에이전트의 자율도가 높을수록 더 중요해지는 것은?","choices":["폰트","검증·권한 게이트","배경색","아이콘"],"answer":1}]};</script>
 </main></div>

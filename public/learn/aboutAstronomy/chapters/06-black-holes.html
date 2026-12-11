@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -88,14 +89,14 @@
   <p>시뮬레이터에서 질량을 증가시키면 블랙홀(사건의 지평선)이 커지고, 강착 원반도 더 넓어집니다. 배경 별들의 왜곡도 더 심해지는 것을 관찰하세요.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄로 말하면?</h3>
   <p>블랙홀은 중력이 너무너무 세서 <strong>빛조차 못 빠져나오는</strong> 천체예요. 무거운 별이 죽으면서 만들어지죠! 🕳️</p>
   <h3>🤔 왜 흥미로울까?</h3>
@@ -124,7 +125,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>슈바르츠실트 메트릭은 비회전, 비하전 블랙홀의 시공간을 기술합니다. 실제 천체물리학적 블랙홀은 대부분 회전하며, 이는 <strong>커 메트릭(Kerr metric)</strong>으로 기술됩니다. 회전하는 블랙홀은 주변 시공간을 함께 끌고 도는 <strong>프레임 드래깅(frame dragging)</strong> 효과를 일으키며, 사건의 지평선 바깥에 <strong>에르고스피어(ergosphere)</strong>라는 영역이 생깁니다. 에르고스피어에서는 <strong>펜로즈 과정</strong>을 통해 블랙홀의 회전 에너지를 추출할 수 있습니다.</p>
   <p>블랙홀 주변의 빛의 궤적은 측지선 방정식으로 계산됩니다. 빛이 r = 1.5r_s(광자구)에서 블랙홀을 원형으로 돌 수 있으며, 이보다 안쪽으로 들어오면 블랙홀로 떨어집니다. 이 광자구의 그림자가 EHT가 촬영한 "블랙홀 이미지"의 어두운 원입니다.</p>
@@ -160,12 +161,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 블랙홀 용어 상황 판단</h2>
-<p>블랙홀 핵심 용어와 설명을 연결해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#7b9fff","prompt":"블랙홀 용어와 설명을 짝지으세요","pairs":[{"term":"사건의 지평선","def":"빛조차 빠져나올 수 없는 경계"},{"term":"특이점","def":"밀도가 무한대인 블랙홀 중심"},{"term":"강착 원반","def":"떨어지는 물질이 X선을 내는 뜨거운 원반"},{"term":"호킹 복사","def":"양자 효과로 블랙홀이 내는 미약한 복사"},{"term":"중력 렌즈","def":"강한 중력이 빛의 경로를 휘게 함"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7b9fff","questions":[{"q":"빛도 빠져나올 수 없는 블랙홀의 경계는?","choices":["광자구","특이점","에르고스피어","사건의 지평선"],"answer":3},{"q":"태양질량 블랙홀의 슈바르츠실트 반지름은?","choices":["약 3 km","약 3 m","약 300 km","약 9 mm"],"answer":0},{"q":"2019년 블랙홀 그림자를 최초 촬영한 것은?","choices":["허블","JWST","EHT","LIGO"],"answer":2},{"q":"호킹 복사가 제안된 해는?","choices":["1916년","1974년","1999년","2019년"],"answer":1},{"q":"강착 원반이 주로 방출하는 전자기파는?","choices":["전파","적외선","가시광선","X선"],"answer":3}]};</script>
 </main>

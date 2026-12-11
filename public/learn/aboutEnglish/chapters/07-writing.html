@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="06-reading.html" style="text-decoration:none;">← 6. 독해</a><a href="08-business.html" style="text-decoration:none;">8. 비즈니스 영어 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 문장으로!</h3>
   <p>좋은 영어 글은 "멋진 단어로 길게"가 아니라 "짧고 또렷하게"예요! ✏️ 능동태 + 쉬운 단어 + 짧은 문장, 그리고 단락마다 첫 문장에 하고 싶은 말을 딱 박기. 이 두 가지만 지켜도 글이 확 좋아져요.</p>
   <h3>🍳 요리에 비유하면?</h3>
@@ -103,7 +104,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>영작문 교수법은 ① <strong>Product approach</strong>(완성된 글 모방), ② <strong>Process approach</strong>(brainstorm→draft→revise→edit의 과정), ③ <strong>Genre approach</strong>(장르별 관습 학습)의 3흐름이 있습니다. 1990년대 이후 Process approach가 우세이며, 특히 <strong>multiple drafts</strong>(여러 초고)와 <strong>peer review</strong>(동료 첨삭)가 핵심입니다. AI 시대에는 ChatGPT가 무제한 peer reviewer 역할을 하므로 이 사이클을 혼자도 돌릴 수 있습니다.</p>
   <p>학술 영작의 표준은 <strong>APA·MLA·Chicago</strong> 스타일이며, ① 능동태 권장(APA 7판부터), ② 1인칭 "I/we" 허용(과거 금기 풀림), ③ 정확한 인용·참고문헌, ④ hedging(완곡 표현 — may, might, could, suggest) 사용입니다. 학술 글쓰기에서 "X causes Y"보다 "X may contribute to Y" 같은 hedging이 학자적 신중함의 신호입니다.</p>
@@ -171,12 +172,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 90일 영작 프로젝트: ① 매일 영어 일기 1단락 (Process 5단계 적용), ② 주 1회 1,000단어 에세이 (TOEFL·IELTS 주제 또는 자기 관심사), ③ ChatGPT/Claude로 첨삭 + Hemingway로 통계 측정, ④ Type-Token Ratio·평균 문장 길이·Flesch 점수를 매월 비교, ⑤ 90일 후 처음 일기와 마지막 일기 비교. AI를 첨삭 코치로 쓰되 자기 표현력의 자율적 성장을 확인하는 경험이 됩니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 어색한 표현 골라내기</h2>
-<p>네 개 중 영어 글쓰기 원칙(간결·평행구조)을 어긴 하나를 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#3b82f6","prompt":"원칙을 어긴 표현 하나를 고르세요","rounds":[{"items":["to","because","now","in order to"],"odd":3,"why":"'in order to'는 'to'로 줄이는 게 간결"},{"items":["reading","hiking","to swim","writing"],"odd":2,"why":"평행구조: 동명사로 통일해 swimming"},{"items":["John wrote the report","fix the bug","The report was written by John","She wrote it"],"odd":2,"why":"능동태 우선 — 수동태는 피함"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#3b82f6","questions":[{"q":"영어 글쓰기의 최고 미덕은?","choices":["화려함","명확성","길이","격식"],"answer":1},{"q":"에세이 전체의 핵심 주장 문장은?","choices":["topic sentence","hook","thesis statement","filler"],"answer":2},{"q":"\"in order to\"의 간결한 대체는?","choices":["to","for","so","at"],"answer":0},{"q":"표준 5단락 에세이의 본문 단락 수는?","choices":["4개","2개","5개","3개"],"answer":3},{"q":"\"may, suggest\" 같은 완곡 표현은?","choices":["hedging","parallelism","BLUF","chunk"],"answer":0}]};</script>
 </main>

@@ -179,7 +179,7 @@
 #practice-root .pr-kakao { background: #FEE500 !important; color: #191919 !important; border: 0 !important; font-weight: 700; border-radius: 8px; padding: 7px 12px; cursor: pointer; }
 #practice-root .pr-auth-out { background: transparent !important; color: var(--text) !important; border: 0 !important; padding: 0; cursor: pointer; font: inherit; text-decoration: underline; }
 
-.pr-trap { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--pr-bad, #e5484d); background: rgba(229, 72, 77, 0.08); border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.65; color: var(--text); }
+.pr-trap { margin: 8px 0; padding: 8px 12px; border: 1px solid color-mix(in srgb, var(--pr-bad, #e5484d) 30%, transparent); background: rgba(229, 72, 77, 0.08); border-radius: 8px; font-size: 14px; line-height: 1.65; color: var(--text); }
 .pr-trap b { color: var(--pr-bad, #e5484d); margin-right: 4px; }
 
 /* AI 해설·분석 (내 API 키) */
@@ -193,18 +193,18 @@
 /* AI 답변 읽기 쉽게: 제목 줄 · 형광펜 굵은 글씨 · 이름표 · 핵심 상자 · ①~⑤ 색 · 목록 · 표 */
 .pr-ai-body { font-size: 15px; line-height: 1.8; }
 /* AI가 알려 준 내용은 한눈에 구분: 색 테두리 상자 + '🤖 AI' 머리표, 목록은 ✔, 결론 문장은 진하게 */
-.pr-ai-body { margin: 6px 0 4px; padding: 10px 14px 4px; border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--pr-line)); border-left: 4px solid var(--accent); border-radius: 12px; background: color-mix(in srgb, var(--accent) 4%, var(--pr-card)); }
+.pr-ai-body { margin: 6px 0 4px; padding: 10px 14px 4px; border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--pr-line));  border-radius: 12px; background: color-mix(in srgb, var(--accent) 4%, var(--pr-card)); }
 .pr-ai-body::before { content: '🤖 AI'; display: inline-block; margin: 0 0 8px; padding: 1px 9px; border-radius: 999px; font: 700 11.5px var(--font-mono, monospace); line-height: 1.7; color: #fff; background: var(--accent); }
 .pr-ai-body .pr-ai-ks { font-weight: 700; color: var(--text); }
 .pr-ai-body ul { list-style: none; padding-left: 2px; }
 .pr-ai-body ul > li { position: relative; padding-left: 24px; }
 .pr-ai-body ul > li::before { content: '✔'; position: absolute; left: 2px; top: 0; font-weight: 800; color: var(--accent); }
 .pr-ai-body p { margin: 0 0 10px; }
-.pr-ai-body .pr-ai-h { margin: 16px 0 6px; padding-left: 10px; border-left: 3px solid var(--accent); font-size: 15.5px; font-weight: 800; line-height: 1.5; color: var(--text); }
+.pr-ai-body .pr-ai-h { margin: 16px 0 6px; padding-left: 10px;  font-size: 15.5px; font-weight: 800; line-height: 1.5; color: var(--text); }
 .pr-ai-body .pr-ai-h:first-child { margin-top: 2px; }
 .pr-ai-body strong { font-weight: 700; color: var(--text); background: linear-gradient(transparent 58%, color-mix(in srgb, var(--accent) 28%, transparent) 0); padding: 0 1px; }
 .pr-ai-body .pr-ai-lab { display: inline-block; margin-right: 4px; padding: 0 7px; border-radius: 6px; font-size: 12.5px; font-weight: 700; line-height: 1.75; color: var(--accent); background: color-mix(in srgb, var(--accent) 13%, transparent); }
-.pr-ai-body .pr-ai-call { margin: 6px 0 12px; padding: 9px 12px; border-left: 3px solid var(--accent); border-radius: 8px; background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.pr-ai-body .pr-ai-call { margin: 6px 0 12px; padding: 9px 12px; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); border-radius: 8px; background: color-mix(in srgb, var(--accent) 8%, transparent); }
 .pr-ai-body .pr-ai-n { font-weight: 800; color: var(--accent); }
 .pr-ai-body .pr-ai-qt { font-weight: 600; color: var(--text); }
 .pr-ai-body .pr-ai-tie { font-weight: 700; color: var(--accent); }
@@ -271,7 +271,7 @@
 .pr-vis-tl li { position: relative; display: grid; grid-template-columns: minmax(58px, auto) 1fr; gap: 10px; margin: 0; padding: 6px 0 6px 18px; border-left: 2px solid color-mix(in srgb, var(--accent) 35%, var(--pr-line)); }
 .pr-vis-tl li::before { content: ''; position: absolute; left: -7px; top: 11px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; background: var(--pr-card); border: 2.5px solid var(--accent); }
 .pr-vis-tl li.hot::before { background: var(--pr-ans, #dc2626); border-color: var(--pr-ans, #dc2626); }
-.pr-vis-tl li.hot { background: color-mix(in srgb, var(--pr-ans, #dc2626) 7%, transparent); border-radius: 0 8px 8px 0; }
+.pr-vis-tl li.hot { background: color-mix(in srgb, var(--pr-ans, #dc2626) 7%, transparent); border-radius: 8px; }
 .pr-vis-tl li.hot span { font-weight: 700; }
 .pr-ai-body .pr-vt-y { font: 800 13px var(--font-mono, monospace); color: var(--text); }
 .pr-vis-graph svg { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; font-family: var(--font-body, sans-serif); overflow: visible; }
@@ -703,18 +703,16 @@ body.pr-wide-page main.wide { max-width: none; padding-left: 24px; padding-right
 .pr-exp-body:not(.pr-ai-body) .pr-fig-pic { max-width: min(100%, 470px) !important; }   /* 저장된 해설의 그림은 글 사이에 끼는 크기로 */
 .pr-exp-body li .pr-vis-fig { margin-left: -6px; }
 
-/* 📖 정답 보기(공부 모드): 정답이 빨간 칠로 체크되고 해설이 펼쳐진다. 답은 고를 수 없어 선지는 눌리지 않지만 흐리게 하지 않는다 */
+/* 📖 정답 보기(공부 모드): 채점 뒤와 같은 칠 — 내 답은 검은 칠 그대로, 정답은 빨간 칠(맞힌 내 답은 검은 칠 + 빨간 테두리). 답은 고를 수 없어 선지는 눌리지 않지만 흐리게 하지 않는다 */
 #practice-root .pr-study-btn.on { color: #fff !important; background: var(--pr-ans) !important; border-color: var(--pr-ans) !important; }
 #practice-root.pr-studying .pr-ch:disabled { opacity: 1; cursor: default; }
-#practice-root.pr-studying .pr-ch.sel.right { background: var(--pr-ans) !important; border-color: var(--pr-ans) !important; color: #fff !important; box-shadow: none; }
 #practice-root.pr-studying .pr-ch:hover { border-color: var(--pr-line) !important; }
-#practice-root.pr-studying .pr-num:disabled, #practice-root.pr-studying .pr-numo:disabled { opacity: 1; color: var(--pr-ans); font-weight: 700; }
+#practice-root.pr-studying .pr-num:disabled, #practice-root.pr-studying .pr-numo:disabled { opacity: 1; color: var(--text); font-weight: 700; }
 #practice-root .pr-card.study { border-left-color: var(--pr-ans); }
-#practice-root.pr-studying .pr-b.sel.right { background: var(--pr-ans) !important; border-color: var(--pr-ans) !important; color: #fff !important; }
-#practice-root.pr-studying .pr-hot.sel.right { box-shadow: 0 0 0 3px var(--pr-ans); background: color-mix(in srgb, var(--pr-ans) 16%, transparent) !important; }
 
 /* 국어·영어 해설모드: 지문 근거 형광펜(.pr-ev) · 문항 옆 💡 단추(.pr-exq) · 아래 해설 창(.pr-exq-dock) */
-.pr-ev-note { margin: 0 0 10px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #facc15 16%, var(--pr-card, #fff)); border: 1px solid color-mix(in srgb, #ca8a04 40%, transparent); font-size: 14px; line-height: 1.55; }
+.pr-ev-note { margin: 0 0 10px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, #facc15 16%, var(--pr-card, #fff)); border: 1px solid color-mix(in srgb, #ca8a04 40%, transparent); font-size: 14px; line-height: 1.55; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.pr-ev-note > span { flex: 1 1 240px; }
 #practice-root .pr-ev { position: absolute; z-index: 3; padding: 0; margin: 0; border: 0; border-radius: 3px; background: rgba(250, 204, 21, .26) !important; mix-blend-mode: multiply; cursor: pointer; box-shadow: none; transition: background .15s, opacity .15s; }
 #practice-root .pr-ev.ans { background: rgba(250, 204, 21, .4) !important; }
 #practice-root .pr-ev:hover { background: rgba(250, 180, 21, .55) !important; }
@@ -745,6 +743,11 @@ body.pr-wide-page main.wide { max-width: none; padding-left: 24px; padding-right
 .pr-exq-x { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
 .pr-exq-x li { padding: 5px 10px; border-radius: 8px; font-size: 14.5px; line-height: 1.55; background: var(--pr-el, #f6f6f6); }
 .pr-exq-x li.ans { background: color-mix(in srgb, var(--pr-ans, #e11d48) 12%, var(--pr-card, #fff)); outline: 1px solid color-mix(in srgb, var(--pr-ans, #e11d48) 45%, transparent); }
+.pr-exq-x li.mine { outline: 2px solid var(--text, #111); }   /* 내가 고른 오답: 검은 테두리(정답은 빨강) */
+.pr-exq-me { margin-left: 6px; padding: 0 7px; border-radius: 999px; background: var(--text, #111); color: var(--pr-card, #fff); font-size: 12px; font-weight: 700; }
+.pr-exq-mine { padding: 2px 9px; border-radius: 999px; background: var(--text, #111); color: var(--pr-card, #fff); font-weight: 700; font-size: 13.5px; }
+.pr-exq-mine.ok { box-shadow: 0 0 0 2px var(--pr-ans, #e11d48); }
+.pr-numrow .pr-numans { color: var(--pr-ans); font-weight: 700; }
 @media (max-width: 700px) { .pr-exq-dock { bottom: 0; border-radius: 16px 16px 0 0; width: 100vw; max-height: 55vh; } #practice-root .pr-exq { font-size: 11px; padding: 0 7px; line-height: 15px; } }
 .pr-ev-arrow { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 55; overflow: visible; }
 /* 수학·과탐 해설모드: 문항 그림 위 근거(.pr-qev)·판정하는 보기 줄(.pr-ev-to)·해설 칸 근거 목록 */
@@ -757,3 +760,10 @@ body.pr-wide-page main.wide { max-width: none; padding-left: 24px; padding-right
 .pr-qev-chip { border: 1px solid #ca8a04; background: #fef9c3; color: #713f12; border-radius: 12px; padding: 4px 11px; font-size: 13.5px; line-height: 1.45; text-align: left; cursor: pointer; }
 .pr-qev-chip b { display: inline-block; min-width: 18px; height: 18px; line-height: 18px; text-align: center; border-radius: 9px; background: #ca8a04; color: #fff; font-size: 11.5px; margin-right: 2px; }
 #practice-root .pr-qev .pr-ev-tag { display: inline-block; }
+#practice-root.pr-ev-hide .pr-ev, #practice-root .pr-card.pr-ev-hide .pr-ev, #practice-root .pr-card.pr-ev-hide .pr-ev-to { display: none !important; }
+#practice-root .pr-ev-toggle { border: 1px solid #ca8a04 !important; background: var(--pr-card, #fff) !important; color: #854d0e !important; border-radius: 999px; padding: 3px 10px; font-size: 12.5px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+#practice-root .pr-ev-toggle[aria-pressed="true"] { background: #fef9c3 !important; }
+.pr-ai-eff { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 6px 0 8px; }
+.pr-ai-eff-l { font-size: 12.5px; color: var(--text-dim); font-weight: 600; }
+#practice-root .pr-ai-eff-b { border: 1px solid var(--pr-line, #cbd5e1) !important; background: var(--pr-el, #f8fafc) !important; color: var(--text, #111) !important; border-radius: 999px; padding: 3px 10px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+#practice-root .pr-ai-eff-b.on { border-color: var(--accent, #2563eb) !important; background: var(--accent, #2563eb) !important; color: #fff !important; }

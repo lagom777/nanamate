@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -49,15 +50,15 @@
   <p>단량체가 첨가 중합과 축합 중합을 거쳐 거대 분자를 형성하는 원리를 배우고, 합성 고분자(플라스틱, 합성섬유)와 천연 고분자의 물성 및 친환경 소재를 살펴봅니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🚂 고분자가 뭐예요?</h3>
   <p>작은 알갱이(<strong>단량체</strong>)를 <strong>기차처럼</strong> 길게 쭉 이어 붙인 거대한 분자예요! 🚂 객차 한 량이 단량체이고, 길게 연결된 기차 전체가 <strong>고분자</strong>랍니다.</p>
   <p>플라스틱, 옷(폴리에스터·나일론), 고무, 그리고 우리 몸의 DNA·단백질까지 전부 고분자예요. 우리 주변에 정말 많죠?</p>
@@ -91,7 +92,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>중합은 부가(연쇄) 중합과 축합(단계) 중합으로 나뉩니다. 부가 중합은 라디칼·양이온·음이온·배위(지글러-나타) 메커니즘이 있으며, 단량체가 한 번에 연쇄적으로 연결됩니다. 축합 중합은 다이올과 다이산처럼 두 작용기를 가진 단량체가 물·HCl 등을 잃으며 결합하고, 분자량은 시간이 지나며 천천히 증가합니다. 분자량은 수평균(Mn)과 중량평균(Mw)으로 정의되며, 둘의 비 PDI=Mw/Mn은 사슬 길이의 균일성을 보여줍니다. 살아있는 중합(living polymerization)은 PDI가 1에 가깝게 좁고, ATRP, RAFT, NMP 같은 제어 라디칼 중합법은 정밀한 분자 설계를 가능하게 합니다. 결정성 고분자는 결정 영역과 비결정 영역이 공존하며, X-선 회절·DSC로 분석합니다. 가공에는 사출, 압출, 블로우, 캘린더링 등이 있고, 가소제·안정제·충전제로 물성을 조절합니다.</p>
   <h3>핵심 공식과 반응식</h3>
@@ -155,12 +156,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 고분자 용어 상황 판단</h2>
-<p>고분자 용어와 그 설명을 알맞게 연결하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#00e896","prompt":"고분자 용어와 설명을 짝지으세요","pairs":[{"term":"단량체","def":"고분자를 이루는 반복 단위"},{"term":"중합","def":"단량체를 길게 연결하는 반응"},{"term":"유리전이온도(Tg)","def":"단단함과 유연함의 경계 온도"},{"term":"공중합체","def":"다른 단량체를 번갈아 연결한 고분자"},{"term":"분자량 분포","def":"사슬 길이의 통계 분포"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e896","questions":[{"q":"고분자를 이루는 반복 단위는?","choices":["모노머","원자","이온","전자"],"answer":0},{"q":"첨가 중합의 부산물은?","choices":["물","이산화탄소","없음","산소"],"answer":2},{"q":"폴리에틸렌은 무엇의 중합인가?","choices":["벤젠","메테인","에탄올","에틸렌"],"answer":3},{"q":"가열하면 녹아 재성형 가능한 것은?","choices":["열경화성","열가소성","결정성","비결정성"],"answer":1},{"q":"축합 중합으로 만드는 것은?","choices":["폴리에틸렌","나일론","PVC","폴리스타이렌"],"answer":1}]};</script>
 </main>

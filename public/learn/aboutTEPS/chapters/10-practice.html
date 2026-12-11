@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -64,14 +65,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="09-score-compare.html" style="text-decoration:none;">← 9. 점수·비교</a><a href="../index.html" style="text-decoration:none;">표지 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>진단 → 약점 훈련 → 모의 → 실전. 오답 노트가 점수를 올려 줘요. 🔥</p>
@@ -80,7 +81,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>주간 템플릿</h3>
   <pre><code>월: 청해 유형 + 어휘 20
 화: 독해 2지문 + 문법 오답
@@ -94,12 +95,8 @@
   <p>450→500 구간은 지식보다 <strong>실수율·시간 손실</strong>이 병목인 경우가 많습니다. 모의마다 미기재 수, 마킹 실수, 집중 저하 구간(시험 30분 지점)을 기록해 제거하세요.</p>
   <div class="success-box"><strong>🎓 도전:</strong> 12주 후 총점 +50 이상. 주간 모의 점수를 표로 남기고, 원인 태그 Top3를 줄이는 것이 KPI입니다.</div>
 </div>
-<h2>🕹️ 직접 해보기</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "sequence", "color": "#7c3aed", "prompt": "12주 준비 단계 순서", "steps": ["진단 모의", "기반 어휘·청해", "유형 공략", "풀 모의·시간 고정", "약점 압축·실전"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "12주 로드맵의 첫 단계는?", "choices": ["실전만 보기", "진단 모의", "교재 10권 구매", "문법만 1년"], "answer": 1}, {"q": "오답 노트에 꼭 넣을 것으로 맞는 것은?", "choices": ["원인 태그", "친구 점수만", "날씨", "점심 메뉴"], "answer": 0}, {"q": "500+ 구간에서 특히 중요한 것은?", "choices": ["새 교재 수집", "실수·시간 관리", "시험 당일 올나잇", "청해 포기"], "answer": 1}, {"q": "주당 최소 학습 시간으로 본문이 제시한 선은?", "choices": ["1시간", "10~12시간", "40시간", "0시간"], "answer": 1}, {"q": "나나메이트에서 학술 4기능을 이어 볼 과목은?", "choices": ["토플", "화학", "사주", "풍수"], "answer": 0}]};</script>
 </main>

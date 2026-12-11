@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
 <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -97,14 +98,14 @@
   <p>철보다 무거운 원소(금, 은, 우라늄 등)는 초신성 폭발이나 중성자별 병합의 극한 환경에서 만들어집니다. 우리 몸의 원소는 문자 그대로 별의 잔해입니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄로 말하면?</h3><p>별은 스스로 반짝반짝 빛을 내는 <strong>거대한 가스 덩어리</strong>예요. 중심에서 핵융합으로 에너지를 뿜어내죠! ⭐</p>
   <h3>🤔 왜 중요할까?</h3><p>우리 태양도 사실 별 하나예요. 별이 없었다면 지구도, 우리도 없었을 거예요. 별이 만든 원소(탄소·산소·철)가 지금 우리 몸을 이루고 있고, 별이 죽으면 그 재료로 새 별과 행성이 태어나요. "우리는 별의 부스러기"라는 말, 시가 아니라 진짜 과학이랍니다! ✨</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말들</h4><ul><li><strong>주계열</strong> — 별이 수소를 태우며 안정적으로 사는 시기</li><li><strong>HR 도표</strong> — 별의 밝기(광도)와 온도를 한눈에 보는 지도 🗺️</li><li><strong>적색거성</strong> — 수소를 다 쓰고 뚱뚱하게 부푼 별</li><li><strong>초신성</strong> — 무거운 별이 펑! 터지는 화려한 죽음 💥</li><li><strong>광년</strong> — 빛이 1년 동안 달려간 거리 (9.46 × 10¹² km!)</li></ul></div>
@@ -114,7 +115,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>주계열별의 광도는 질량의 3.5제곱에 비례합니다(L ∝ M^3.5). 따라서 질량이 2배 늘면 광도는 약 11배가 됩니다. 수명은 M⁻²·⁵에 비례해 무거운 별일수록 빠르게 연료를 소진합니다. 태양은 약 100억 년, O형 별은 수백만 년 산다. 슈테판-볼츠만 법칙 L = 4πR²σT⁴로 별의 광도·반지름·온도가 묶입니다. 빈의 변위법칙은 표면 온도와 최대 방사 파장을 연결합니다(λ_max T = 2.898 × 10⁻³ m·K).</p>
   <h3>핵심 공식과 의미</h3><div class="formula">L ∝ M³·⁵ &nbsp;&nbsp; τ ∝ M⁻²·⁵ &nbsp;&nbsp; L = 4πR²σT⁴</div>
   <h3>대표 예제</h3>
@@ -131,12 +132,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 별의 일생 순서</h2>
-<p>태양 정도 질량 별이 거치는 단계를 순서대로 놓아 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#7b9fff","prompt":"태양 정도 질량 별의 일생을 순서대로 놓으세요","steps":["분자 구름","원시별","주계열","적색거성","행성상 성운","백색왜성"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7b9fff","questions":[{"q":"별 일생의 약 90%를 차지하는 단계는?","choices":["원시별","적색거성","주계열","백색왜성"],"answer":2},{"q":"분광형 중 가장 뜨거운 별의 형은?","choices":["M형","G형","K형","O형"],"answer":3},{"q":"태양의 분광형은?","choices":["G2V","O5","M1","A0"],"answer":0},{"q":"백색왜성 핵의 찬드라세카르 한계는?","choices":["0.5M☉","1.4M☉","3M☉","8M☉"],"answer":1},{"q":"철보다 무거운 원소가 만들어지는 곳은?","choices":["행성 대기","주계열성 중심","초신성 폭발","성간 먼지"],"answer":2}]};</script>
 </main>

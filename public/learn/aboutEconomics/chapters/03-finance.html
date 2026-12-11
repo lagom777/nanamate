@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">📊 표지</a></li><li><a href="01-micro.html">1. 미시경제학</a></li><li><a href="02-macro.html">2. 거시경제학</a></li><li><a href="03-finance.html">3. 금융과 투자</a></li><li><a href="04-trade.html">4. 국제무역</a></li><li><a href="05-behavioral.html">5. 행동경제학</a></li><li><a href="06-development.html">6. 경제발전</a></li><li><a href="07-labor.html">7. 노동경제학</a></li><li><a href="08-public-finance.html">8. 재정학</a></li><li><a href="09-crypto-fintech.html">9. 크립토/핀테크</a></li></ol></aside>
@@ -15,15 +16,15 @@
 <h2>금융과 투자 개요</h2><p>Financial Markets & Investment의 핵심 원리를 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>주식·채권·파생상품 시장의 작동 원리와 포트폴리오 분산투자, 리스크-수익률 트레이드오프를 탐구합니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한마디로!</h3>
   <p>금융과 투자는 "지금의 돈"과 "미래의 돈"을 바꾸는 시간 여행이에요. ⏳</p>
   <h3>🤔 왜 중요할까?</h3>
@@ -52,7 +53,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>현대 투자이론의 출발점은 마코위츠(Markowitz)의 평균-분산 최적화 모형입니다. 위험과 수익을 분산-기댓값으로 정량화하고 효율적 프론티어 위의 포트폴리오를 선택하면 동일 위험에서 최고 수익을 얻을 수 있습니다. 여기에 무위험자산을 추가하면 토빈의 분리정리에 따라 모든 투자자는 시장포트폴리오와 무위험자산의 조합으로 표현됩니다. 이로부터 자본자산가격결정모형(CAPM)이 도출되며, 개별자산의 기대수익률은 무위험금리에 시장위험프리미엄에 베타를 곱한 값이 더해진 형태로 결정됩니다. 효율적 시장가설(EMH)은 가격이 모든 공개정보를 반영한다고 주장하며, 약형·준강형·강형으로 구분됩니다. 채권가격은 만기·쿠폰·수익률곡선에 따라 결정되며 듀레이션은 금리변동에 대한 가격 민감도를 측정합니다. 옵션가격은 블랙-숄즈 모형으로 평가합니다.</p>
   <h3>핵심 모델/공식</h3>
@@ -91,12 +92,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> KOSPI 200 종목으로 Fama-French 5요인 회귀를 직접 추정하고 한국 시장 특유의 요인(대주주 프리미엄 등)을 추가해 설명력을 비교해 보세요.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 금융 용어 상황 판단</h2>
-<p>투자의 핵심 용어와 설명을 알맞게을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#0891b2","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"분산투자","def":"여러 자산에 나눠 위험을 줄이는 전략"},{"term":"복리","def":"이자가 원금이 되어 이자를 낳는 효과"},{"term":"유동성","def":"자산을 현금으로 빠르게 바꾸는 정도"},{"term":"듀레이션","def":"금리변동에 대한 채권가격 민감도"},{"term":"리스크","def":"미래 수익이 변동할 가능성"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0891b2","questions":[{"q":"여러 자산에 나눠 위험을 줄이는 전략은?","choices":["복리","분산투자","유동성","수익률"],"answer":1},{"q":"이자가 원금이 되어 이자를 낳는 효과는?","choices":["단리","환율","복리","듀레이션"],"answer":2},{"q":"복리를 8대 불가사의라 한 인물은?","choices":["케인즈","마코위츠","카너먼","워렌 버핏"],"answer":3},{"q":"금리변동에 대한 채권가격 민감도는?","choices":["듀레이션","베타","샤프비율","쿠폰"],"answer":0},{"q":"버핏 내기에서 인덱스펀드 연 수익률은?","choices":["2.2%","7.1%","10.5%","15.0%"],"answer":1}]};</script>
 </main></div>

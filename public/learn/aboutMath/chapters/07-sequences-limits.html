@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="06-exponential-log.html" style="text-decoration:none;">← 6. 지수와 로그</a><a href="08-differentiation.html" style="text-decoration:none;">8. 미분 — 변화율의 수학 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄 요약</h3>
   <p>수열은 "번호가 붙은 수의 줄", 극한은 "그 줄이 결국 도착하는 곳"이에요. 1/2, 1/3, 1/4, …는 0에 딱 닿지는 않아도 "0으로 간다"는 건 누구나 알죠? 그 느낌을 정확한 약속으로 만든 게 극한이에요.</p>
   <h3>🤔 이걸 왜 배워요?</h3>
@@ -101,7 +102,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>ε-N 정의로 실제 증명을 한번 써 보면 안개가 걷힙니다. aₙ = (2n+1)/(n+3) → 2의 증명: |aₙ−2| = |(2n+1−2n−6)/(n+3)| = 5/(n+3). ε이 주어지면 5/(n+3) &lt; ε ⟺ n &gt; 5/ε − 3이므로 N = ⌈5/ε⌉로 잡으면 충분합니다. 패턴은 항상 같습니다: |aₙ−L|을 n의 식으로 정리 → ε보다 작아지는 N 찾기.</p>
   <p>점화식 수열의 극한 구하기 2단계: ① 극한 L이 존재한다고 가정하면 L = f(L)에서 후보를 구함(예: aₙ₊₁ = ½aₙ + 3 → L = ½L+3 → L = 6), ② 존재 자체는 단조수렴정리 등으로 별도 증명. ②를 건너뛰면 함정에 빠집니다 — aₙ₊₁ = 2aₙ에서 L = 2L → L = 0이라고 답하면 틀리는 이유(발산하므로 가정 자체가 거짓).</p>
@@ -137,12 +138,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> ① aₙ = n/(n²+1) → 0을 ε-N 정의로 직접 증명하기. ② (1+1/n)ⁿ의 단조증가를 이항정리 또는 AM-GM으로 증명하기. ③ 조화급수의 발산을 묶음 비교법으로 쓰고, Σ1/n²은 수렴함을 1/n² &lt; 1/(n(n−1)) = 1/(n−1) − 1/n 망원합으로 증명하기 — 발산과 수렴의 경계를 손으로 만져보는 경험입니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 수렴과 발산 분류</h2>
-<p>각 급수·수열이 수렴하는지 발산하는지 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#f43f5e","prompt":"수렴인지 발산인지 분류하세요","groups":[{"name":"수렴","items":["½+¼+⅛+…","|r|<1 등비급수","증가+위로 막힌 수열"]},{"name":"발산","items":["조화급수 1+½+⅓+…","등차수열 합","|r|≥1 등비급수"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f43f5e","questions":[{"q":"같은 수를 곱해 가는 수열은?","choices":["등차수열","피보나치 수열","등비수열","조화수열"],"answer":2},{"q":"½+¼+⅛+… 무한합의 값은?","choices":["2","1","½","∞"],"answer":1},{"q":"조화급수 1+½+⅓+…는?","choices":["1로 수렴","0으로 수렴","e로 수렴","발산"],"answer":3},{"q":"단조수렴정리의 조건은?","choices":["증가＋위로 유계","감소＋발산","진동＋유계","증가＋무한"],"answer":0},{"q":"등비급수가 수렴하는 조건은?","choices":["r>1","r=1","|r|<1","r<0"],"answer":2}]};</script>
 </main>

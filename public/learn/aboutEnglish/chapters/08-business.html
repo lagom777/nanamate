@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="07-writing.html" style="text-decoration:none;">← 7. 영작문</a><a href="09-media.html" style="text-decoration:none;">9. 미디어로 익히는 살아있는 영어 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 문장으로!</h3>
   <p>비즈니스 영어는 따로 있는 특별한 언어가 아니에요! 💼 그냥 일반 영어 위에 ① 정중함 단계, ② 이메일·회의·발표 같은 상황 패턴, ③ 분야 단어, ④ 문화 예절이 얹힌 거예요. 자주 쓰는 표현 100개만 외우면 회사 영어 80% 끝!</p>
   <h3>⛳ 골프에 비유하면?</h3>
@@ -103,7 +104,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>비즈니스 영어는 응용언어학에서 <strong>ESP(English for Specific Purposes)</strong>의 한 분야입니다. Dudley-Evans &amp; St John(1998)의 분류에 따르면 EBP(English for Business Purposes)는 ① <strong>EOP(Occupational)</strong> — 직무 영어, ② <strong>EAP(Academic)</strong> — 비즈니스 학술과 구분됩니다. 핵심은 분야별 <em>장르(genre)</em>의 정형성이며, 이메일·보고서·미팅 노트·계약서 등 각 장르는 강한 관습을 가집니다.</p>
   <p>문화 차원에서 Hofstede의 <strong>6 cultural dimensions</strong> 중 ① <strong>Power Distance</strong>(권력 거리), ② <strong>Individualism vs Collectivism</strong>, ③ <strong>Indulgence vs Restraint</strong>이 비즈니스 소통에 큰 영향을 줍니다. 한국(높은 권력 거리·집단주의)과 미국(낮은 권력 거리·개인주의)의 차이는 의사결정 속도, 의견 표현, 갈등 처리 방식에 직접 반영됩니다. 한국 직장인이 미국 동료와 일할 때 "왜 저렇게 직설적이지?"라고 느끼는 것은 문법 문제가 아닌 문화 차원입니다.</p>
@@ -204,12 +205,8 @@ Best,
   <div class="success-box"><strong>🎓 도전 과제:</strong> 90일 비즈니스 영어 프로젝트: ① 자기 직무의 영어 이메일 30개 분석 + 패턴 카탈로그화, ② Cambridge BEC 또는 LinguaSkill Business로 자가 진단, ③ 주 1회 모의 미팅(ChatGPT 역할극) + 녹음 + 자가 평가, ④ 월 1회 STAR 형식 자기 성과 발표 영상 제작, ⑤ 90일 후 첫 영상과 마지막 영상 비교. AI 시대에 비즈니스 영어는 더 이상 학원이 필요하지 않으며, 자기 직무 맞춤형으로 짧게 누적하는 것이 답입니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 비즈니스 용어 상황 판단</h2>
-<p>비즈니스 영어의 핵심 약어·용어와 설명을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#3b82f6","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"BLUF","def":"결론·요청을 첫 문장에 배치"},{"term":"STAR","def":"상황-과제-행동-결과 스토리 구조"},{"term":"Register","def":"격식·비격식 등 언어 수준"},{"term":"Agenda","def":"회의 안건"},{"term":"EOD","def":"당일 업무 종료까지"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#3b82f6","questions":[{"q":"결론을 첫 문장에 두는 원칙은?","choices":["STAR","PEEL","TEEL","BLUF"],"answer":3},{"q":"STAR 구조에서 R의 의미는?","choices":["Reason","Result","Reply","Review"],"answer":1},{"q":"영어권 회의에서 침묵의 해석은?","choices":["반대","질문","동의","겸손"],"answer":2},{"q":"\"EOD\"의 의미는?","choices":["당일 업무 종료","월말까지","주말까지","즉시"],"answer":0},{"q":"비즈니스 영어가 속한 분야는?","choices":["EFL","ESL","ESP","EMI"],"answer":2}]};</script>
 </main>

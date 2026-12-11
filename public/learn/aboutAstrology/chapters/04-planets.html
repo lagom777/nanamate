@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -39,15 +40,15 @@
 <p>점성술에서 행성은 차트를 움직이는 '배우'에 해당한다. 별자리가 행성의 '성격(어떻게)'을, 하우스가 행성이 활동하는 '무대(어디서)'를 결정한다면, 행성 자체는 무엇이 작동하는가, 곧 자아·감정·소통·욕망 같은 심리적 기능을 가리킨다. 이 챕터는 전통 점성술이 다루는 10개의 천체와 그 상징적 의미, 그리고 행성을 개인·사회·세대로 나누어 읽는 방식을 살펴본다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>점성술은 태양·달과 8개의 행성을 합한 10천체를 사용한다. 태양은 자아와 생명력, 달은 감정과 내면, 수성은 소통과 사고, 금성은 사랑과 미, 화성은 욕망과 행동을 상징한다. 목성(확장)·토성(제약)은 사회행성, 천왕성·해왕성·명왕성은 세대행성으로 분류된다. 각 행성은 들어간 별자리와 하우스, 그리고 자신이 지배하는 별자리(룰러)와의 관계 속에서 의미를 형성한다고 본다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🌟 한 줄로 이해하기</h3>
 <p>행성은 차트 속 '배우들'이에요! 🎬 태양·달·수성·금성·화성처럼 각자 자아·감정·사랑·욕망 같은 우리 마음의 한 부분을 맡는다고 봐요.</p>
 
@@ -77,7 +78,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>점성술의 행성 상징 체계는 고대 메소포타미아와 그리스·로마의 천문·신화 전통에서 자라났다. 맨눈으로 관측 가능한 천체는 태양·달과 수성·금성·화성·목성·토성까지였고, 전통 점성술은 이 7개의 '고전 행성'만을 사용했다. 각 행성은 같은 이름을 가진 신의 성격과 결부되었다. 화성은 전쟁의 신 마르스에서 욕망·공격성을, 금성은 사랑의 여신 베누스에서 사랑·아름다움을 가져왔다고 본다. 1781년 천왕성, 1846년 해왕성, 1930년 명왕성이 차례로 발견되면서 현대 점성술은 10천체 체계로 확장되었다. 점성술에서는 행성을 움직이는 속도에 따라 세 묶음으로 나눈다. 약 한 달이면 한 별자리를 지나는 달부터 빠르게 도는 개인행성, 수년 단위로 도는 목성·토성의 사회행성, 그리고 한 별자리에만 7년에서 수십 년을 머무는 천왕성·해왕성·명왕성의 세대행성이다. 속도가 느릴수록 개인차보다는 시대·세대의 공통된 흐름을 나타낸다고 해석한다.</p>
 
@@ -115,12 +116,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 행성을 속도별로 분류하기</h2>
-<p>각 천체를 개인·사회·세대 행성 묶음으로 나눠 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#c084fc","prompt":"천체를 속도에 따른 세 묶음으로 분류하세요","groups":[{"name":"개인행성","items":["태양","달","수성"]},{"name":"사회행성","items":["목성","토성"]},{"name":"세대행성","items":["천왕성","해왕성"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#c084fc","questions":[{"q":"점성술이 쓰는 천체의 수는?","choices":["7개","9개","10개","12개"],"answer":2},{"q":"감정과 내면을 상징하는 천체는?","choices":["태양","달","수성","화성"],"answer":1},{"q":"사랑과 미를 상징하는 행성은?","choices":["금성","토성","목성","천왕성"],"answer":0},{"q":"사회행성에 해당하는 짝은?","choices":["태양·달","수성·금성","천왕성·해왕성","목성·토성"],"answer":3},{"q":"새턴 리턴의 주기는 약 몇 년인가?","choices":["12년","29년","7년","50년"],"answer":1}]};</script>
 </main></div>

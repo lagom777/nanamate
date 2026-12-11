@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">📊 표지</a></li>
@@ -24,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 모집단 구름에서 표본을 뽑아 표본평균의 종곡선을 만든다</span>
 <h2>표본추출과 표본분포</h2><p>모집단 전체를 조사하기 어려울 때 우리는 <strong>표본(sample)</strong>을 뽑습니다. 그런데 어떻게 뽑느냐가 결론의 질을 좌우합니다. 이 장에서는 대표적인 <strong>표본추출 방법</strong>(단순무작위·계통·층화·군집)을 살펴 보고, 표본에서 계산한 통계량 — 특히 <strong>표본평균</strong> — 이 표본마다 어떻게 달라지는지를 나타내는 <strong>표본분포(sampling distribution)</strong>를 공부합니다. 그리고 추론통계 전체의 기둥인 <strong>중심극한정리</strong>를 만납니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>표본평균 X̄도 뽑을 때마다 달라지는 <strong>확률변수</strong>입니다. 그 분포(표본분포)는 모집단이 어떤 모양이든 n이 크면 근사적으로 정규분포 N(μ, σ²/n)이 되고, 그 퍼짐 σ/√n을 <strong>표준오차(SE)</strong>라 부릅니다. 이 사실이 신뢰구간과 가설검정의 출발점입니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>전체를 다 조사하기 힘드니까, 국물을 휘휘 저어 <strong>한 숟가락</strong>만 떠 보고(표본) 전체 간을 알아내요. 그리고 여러 번 떠 볼수록 그 맛(평균)이 비슷해진다는 사실이 통계의 마법이에요.</p>
   <h3>😮 왜 재밌을까?</h3><p>간 볼 때 국물을 <strong>휘휘 저어서</strong> 한 숟가락 먹어 볼 거예요? 그냥 위에만 떠 먹을 거예요? 🥄 저어야 골고루 섞여서 한 숟가락이 냄비 전체를 대표하죠 — 이게 <strong>무작위 추출</strong>이에요. 그냥 위에만 떠 먹으면 "이 국은 기름지다" 같은 엉뚱한 결론이 나와요. 그리고 한 숟가락을 여러 번 떠 볼수록 그 맛의 평균이 점점 비슷해져요. 이 "평균이 비슷해지는 마법"이 바로 <strong>중심극한정리</strong>예요!</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>모집단(Population)</strong>: 알고 싶은 대상 전체(냄비 속 국 전부)</li><li><strong>표본(Sample)</strong>: 실제로 맛보는 일부(한 숟가락)</li><li><strong>표본평균(Sample mean)</strong>: 표본으로 계산한 평균(한 숟가락의 맛)</li><li><strong>표본분포(Sampling distribution)</strong>: 표본평균을 여러 번 모아 그린 분포</li><li><strong>중심극한정리(CLT)</strong>: 표본이 크면 표본평균은 종 모양(정규분포)을 따라요</li><li><strong>표준오차(SE)</strong>: 표본평균들이 얼마나 흩어져 있는지 나타내는 값</li></ul></div>
@@ -41,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>표본추출 방법 4가지</h3><p>좋은 추론은 좋은 추출에서 시작됩니다. <strong>확률표본추출(probability sampling)</strong>은 모든 개체에 알려진 추출 확률을 부여해 편향을 통계적으로 통제하는 방법으로, 대표적으로 다음 네 가지가 쓰입니다.</p>
   <div class="info-card"><h4>📋 대표적인 확률추출 방법</h4><ul><li><strong>단순무작위추출(simple random sampling)</strong>: 모든 개체가 동일한 확률로 뽑힘. 난수표·난수 생성기 사용. 가장 기본적인 방법.</li><li><strong>계통추출(systematic sampling)</strong>: 명부에서 시작점만 무작위로 정하고 일정 간격(k=N/n)마다 추출. 간편하지만 명부에 주기성이 있으면 위험.</li><li><strong>층화추출(stratified sampling)</strong>: 모집단을 남김없이 동질적인 층(strata: 학년·지역·직급)으로 나눈 뒤 각 층에서 무작위 추출. 층 간 차이를 반영해 정밀도가 높아짐.</li><li><strong>군집추출(cluster sampling)</strong>: 모집단을 군집(cluster: 학교·지역·지점)으로 나누고 군집을 통째로 무작위 선택해 조사. 비용은 절감되지만 정밀도는 층화추출보다 낮은 편.</li></ul></div>
   <h3>표본오차와 비표본오차</h3><p><strong>표본오차(sampling error)</strong>는 전체가 아닌 일부만 조사해서 우연히 발생하는 오차로, 표본 크기를 키우면 √n에 반비례하여 줄어듭니다. 반면 <strong>비표본오차(nonsampling error)</strong>는 무응답, 거짓 응답, 모호한 문항, 조사원 실수, 부정확한 표본틀(sampling frame)에서 오는 오차로, 표본을 아무리 키워도 줄지 않습니다. 잘못된 표본틀로 200만 명을 조사한 1936년 Literary Digest 여론조사가 대선 결과를 틀린 것이 대표 사례입니다.</p>
@@ -56,12 +57,8 @@
   <h3>관련 개념</h3><ul><li>몬테카를로 시뮬레이션(CLT를 눈으로 확인하는 컴퓨터 실험)</li><li>부트스트랩(재표본화로 표본분포를 근사하는 현대적 방법)</li><li>조사방법론(표본설계의 실무)</li></ul>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 주사위는 1~6이 모두 같은 확률인 균등분포 — 정규분포와 전혀 닮지 않았습니다. 그런데 주사위를 30개씩 던져 평균을 내는 실험을 1,000번 반복하고, 그 평균 1,000개로 히스토그램을 그리면 어떤 모양이 될까요? (힌트: 기댓값 3.5를 중심으로 한 종 모양. 모집단이 균등분포여도 표본평균은 정규에 가까워집니다)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 표본조사 순서 배열하기</h2>
-<p>올바른 표본조사의 진행 순서를 배열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#7c3aed","prompt":"표본조사의 단계를 올바른 순서로 배열하세요","steps":["모집단 정의","표본설계(추출방법 선택)","무작위 추출","자료 수집","통계량 계산","모수 추론"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7c3aed","questions":[{"q":"중심극한정리(CLT)의 내용으로 옳은 것은?","choices":["모집단이 정규분포일 때만 표본평균이 정규분포를 따른다","표본 크기 n이 크면 모집단 분포와 무관하게 표본평균의 분포가 근사적으로 정규분포를 따른다","n이 커지면 모집단 자체가 정규분포로 바뀐다","표본평균의 분산은 표본 크기와 무관하다"],"answer":1},{"q":"모표준편차 σ인 모집단에서 크기 n의 표본을 뽑을 때, 표본평균의 표준오차(SE)는?","choices":["σ/n","σ²/√n","σ/√n","σ·√n"],"answer":2},{"q":"모집단을 특성이 비슷한 층(strata)으로 나눈 뒤 각 층에서 무작위로 뽑는 추출 방법은?","choices":["층화추출","군집추출","계통추출","편의추출"],"answer":0},{"q":"표본오차(sampling error)에 대한 설명으로 옳은 것은?","choices":["응답자의 거짓 응답으로 생기는 오차","조사 문항이 모호해서 생기는 오차","전수조사를 해도 남는 오차","전체가 아닌 일부만 조사해서 우연히 생기는 오차"],"answer":3},{"q":"표본 크기 n이 커지면 표준오차 SE는 어떻게 되는가?","choices":["커진다","작아진다","변하지 않는다","n과 무관하게 일정하다"],"answer":1}]};</script>
 </main></div>

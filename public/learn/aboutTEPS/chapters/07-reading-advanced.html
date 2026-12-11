@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -58,14 +59,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="06-reading-basics.html" style="text-decoration:none;">← 6. 독해 기본</a><a href="08-time-2026.html" style="text-decoration:none;">8. 시간 관리 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>빈칸은 <strong>앞뒤 2문장</strong>만 보면 반이 풀려요. 앞에서 방향을, 뒤에서 힌트를 얻는 거예요. 🧩</p>
@@ -79,19 +80,15 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>담화 구조로 읽기</h3>
   <p>고득점 독해는 문장 단위가 아니라 수사 구조(문제-해결, 주장-근거, 비교-대조)를 읽습니다. 빈칸은 종종 담화 표지 자리에 오므로, 연결어 세트가 곧 점수입니다. 문장 삽입은 this·these 같은 지시어가 가리키는 대상을 앞 문장에서 찾는 훈련이 핵심입니다.</p>
 
 <h3>만점을 가르는 디테일</h3>
   <p>만점권에서는 ① 선택지의 강도 조절(some/most/all, may/must) ② 부정 이중 구조(not uncommon = 흔함) ③ 지문의 시제·모달 일관성이 변별 요소입니다. 오답을 고를 때도 "어느 한 단어가 틀렸는지"까지 찾는 습관을 들이면 함정에 걸리지 않습니다.</p>
 </div>
-<h2>🕹️ 직접 해보기</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "matching", "color": "#7c3aed", "prompt": "연결어와 역할을 짝맞추세요", "pairs": [{"term": "however", "def": "반전 — 앞과 반대"}, {"term": "therefore", "def": "결론 — 그래서"}, {"term": "for example", "def": "예시 — 실례 제시"}, {"term": "in addition", "def": "추가 — 같은 방향"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "빈칸 추론에서 가장 먼저 확인할 것은?", "choices": ["지문 전체 번역", "앞 문장의 논리 방향", "선택지 길이", "지문의 단어 수"], "answer": 1}, {"q": "문장 삽입의 핵심 단서는?", "choices": ["this·these 같은 지시어", "단어의 알파벳 순", "문장의 길이", "쉼표의 개수"], "answer": 0}, {"q": "however가 알려주는 것은?", "choices": ["예시", "추가", "반전", "원인"], "answer": 2}, {"q": "함정 선택지의 패턴이 아닌 것은?", "choices": ["부분 일치", "과장(always/never)", "반대 정보", "지문 근거가 있는 답"], "answer": 3}, {"q": "순서 배열 문제의 돌파구는?", "choices": ["첫 글자 크기 비교", "담화 표지(연결어)와 수사 구조", "모르는 단어 세기", "보기를 통째로 암기"], "answer": 1}]};</script>
 </main>

@@ -206,7 +206,7 @@
       border-radius: 6px;
       font-family: 'Courier New', monospace;
       font-weight: bold;
-      border-left: 4px solid #7b5cff;
+      border: 1px solid color-mix(in srgb, #7b5cff 30%, transparent);
       word-break: break-all;
     }
 
@@ -267,7 +267,7 @@
 
     .tip-box {
       background: #fef3c7;
-      border-left: 4px solid #f59e0b;
+      border: 1px solid color-mix(in srgb, #f59e0b 30%, transparent);
       padding: 15px;
       border-radius: 6px;
       margin: 20px 0;
@@ -279,7 +279,7 @@
 
     .note-box {
       background: #e0e7ff;
-      border-left: 4px solid #7b5cff;
+      border: 1px solid color-mix(in srgb, #7b5cff 30%, transparent);
       padding: 15px;
       border-radius: 6px;
       margin: 20px 0;
@@ -331,8 +331,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
   <div class="layout-wrapper">
@@ -639,14 +640,14 @@ img {
         <a href="08-performance.html" class="nav-button next">다음: 성능 최적화 →</a>
       </div>
 
-      <h2>📚 난이도별 학습</h2>
-      <p>본인 수준에 맞춰 탭 선택. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+      <h2>📚 요약 / 상세</h2>
+      <p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
       <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
       <div class="difficulty-content" data-level="easy">
-        <span class="difficulty-badge easy">🟢 쉬움</span>
+        <span class="difficulty-badge easy">⚡ 요약</span>
         <h3>🎯 딱 한 줄!</h3>
         <p>반응형 디자인은 <strong>코드 한 벌</strong>로 폰·태블릿·컴퓨터 모두에서 예쁘게 보이게 만드는 기술이에요! 📱💻</p>
         <h3>😎 왜 배워요?</h3>
@@ -682,7 +683,7 @@ img {
       </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
         <p>모던 반응형은 미디어 쿼리만으로는 부족하고, 컴포넌트 자체가 자기 크기에 적응해야 합니다. 이를 위해 <code>@container</code> 컨테이너 쿼리가 도입되어 카드가 사이드바에 있을 때와 메인에 있을 때 다른 모양이 되도록 자율 결정을 할 수 있습니다. 글자 크기는 <code>font-size: clamp(1rem, 0.5rem + 1.5vw, 1.5rem)</code>처럼 최소·이상·최대 값을 한 줄로 지정하면 미디어 쿼리 없이 부드럽게 스케일됩니다. 이미지 최적화는 <code>srcset</code>·<code>sizes</code>로 해상도와 너비를 브라우저에 맡기고, <code>picture</code> + <code>source media</code>로 아트 디렉션(모바일에선 세로 사진, 데스크톱에선 가로 사진)을 분리합니다. 접근성 측면에선 <code>prefers-reduced-motion</code>으로 모션을 줄이고, <code>prefers-color-scheme</code>으로 다크 모드를 자동 적용해야 합니다.</p>
         <h3>핵심 코드 패턴</h3>
@@ -753,12 +754,8 @@ h1 { font-size: clamp(1.5rem, 1rem + 2vw, 3rem); }
         </div>
 </div>
     
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>각 묶음에서 성격이 다른 하나를 골라 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#0ea5e9","prompt":"각 묶음에서 성격이 다른 하나를 고르세요","rounds":[{"items":["rem","em","%","px"],"odd":3,"why":"px만 절대 단위, 나머지는 상대 단위"},{"items":["뷰포트","미디어 쿼리","중단점","Babel"],"odd":3,"why":"Babel은 빌드 도구, 나머지는 반응형 개념"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0ea5e9","questions":[{"q":"조건부로 CSS를 적용하는 기능은?","choices":["키프레임","미디어 쿼리","변수","트랜지션"],"answer":1},{"q":"모바일 퍼스트 전략이란?","choices":["모바일부터 디자인","PC부터 디자인","태블릿 전용 개발","앱 전용 개발"],"answer":0},{"q":"뷰포트 높이 100%를 뜻하는 값은?","choices":["100vw","100px","100vh","100em"],"answer":2},{"q":"최소·권장·최대를 한 번에 쓰는 함수는?","choices":["min()","max()","calc()","clamp()"],"answer":3},{"q":"해상도별 이미지를 지정하는 속성은?","choices":["srcset","alt","loading","object-fit"],"answer":0}]};</script>
 </main>

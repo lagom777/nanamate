@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -61,14 +62,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="03-listening-talk.html" style="text-decoration:none;">← 3. 청해 담화</a><a href="05-grammar.html" style="text-decoration:none;">5. 문법 공략 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>어휘는 30문제, 60점이에요. 점수는 작아 보여도 듣기·읽기의 기초예요. 단어 뜻만 외우지 말고, 어떤 말과 같이 쓰이는지(연어)를 보세요! 📚</p>
@@ -82,7 +83,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>출제 포인트</h3>
   <p>빈칸 앞뒤의 문법 단서(전치사·관사·수일치)와 의미 단서를 동시에 봅니다. 오답은 ① 유사 형태 ② 반의에 가까운 함정 ③ 문맥 톤 불일치. 구어 파트는 관용구 데이터베이스가 곧 점수입니다.</p>
   <pre><code>학습 카드 예시
@@ -92,12 +93,8 @@
 <h3>코퍼스 관점</h3>
   <p>고득점 어휘는 Zipf 상위 + 학술 AWL + TEPS 기출 연어의 교집합입니다. 희귀 단어만 외우는 전략은 한계 비용이 큽니다. 오답 노트를 "단어 → 왜 틀렸는지(형태/의미/연어)" 3분류로 유지하세요.</p>
 </div>
-<h2>🕹️ 직접 해보기</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "matching", "color": "#7c3aed", "prompt": "어휘 개념 상황 판단", "pairs": [{"term": "구어 파트", "def": "대화 빈칸 · 관용·구동사"}, {"term": "문어 파트", "def": "평서문 빈칸 · 학술·신문체"}, {"term": "연어", "def": "자주 같이 쓰이는 단어 조합"}, {"term": "영역 만점", "def": "60점 (30문항)"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "TEPS 어휘 영역 만점은?", "choices": ["30점", "60점", "100점", "240점"], "answer": 1}, {"q": "어휘 문항 수는?", "choices": ["20", "25", "30", "40"], "answer": 2}, {"q": "구어 파트에서 특히 중요한 것은?", "choices": ["화학 용어", "관용 표현·구동사", "한자 독음", "시 운율"], "answer": 1}, {"q": "효과적인 어휘 학습 단위는?", "choices": ["알파벳 순 사전", "연어·예문 단위", "랜덤 앱만", "한글 뜻 1:1만"], "answer": 1}, {"q": "어휘가 총점에서 차지하는 대략 비율은?", "choices": ["40%", "25%", "10%", "50%"], "answer": 2}]};</script>
 </main>

@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">💼 표지</a></li>
@@ -24,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 증권시장선(SML)과 베타 지점을 드래그해 살펴 보세요</span>
 <h2>위험과 수익률</h2><p>투자의 세계에는 바꿀 수 없는 약속이 하나 있습니다. <strong>높은 수익을 원하면 더 큰 위험을 감수해야 한다</strong>는 것입니다. 재무관리에서 위험(risk)은 '수익률이 기대에서 벗어날 가능성', 즉 수익률의 <strong>변동성</strong>을 뜻합니다. 이 챕터에서는 기대수익률과 위험을 숫자로 측정하고, 여러 자산을 섞어 위험을 낮추는 <strong>분산투자</strong>의 원리, 그리고 위험에 걸맞은 요구수익률을 알려 주는 <strong>CAPM</strong>까지 살펴 봅니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>위험은 나쁜 일이 아니라 <strong>가격이 매겨지는 대상</strong>입니다. 시장은 '맡길 수 없는 위험(체계적 위험)'에만 보상을 주고, '스스로 없앨 수 있는 위험(비체계적 위험)'에는 보상을 주지 않습니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>위험은 수익률이 <strong>들쭉날쭉한 정도</strong>예요. 많이 흔들릴수록 위험한 투자, 대신 기대하는 수익도 커져요.</p>
   <h3>🥚 계란을 한 바구니에 담지 말라</h3><p>계란 10개를 한 바구니에 담아 들고 가다가 넘어지면? 전부 깨져요. 😱 그런데 바구니 두 개에 5개씩 나눠 담으면, 하나를 떨어뜨려도 5개는 살아요. 이게 <strong>분산투자</strong>예요. 돈을 한 회사 주식에 몰빵하지 않고 여러 자산에 나눠 담으면, 한 곳이 망해도 전체가 망하진 않아요.</p>
   <h3>🎢 위험 = 들쭉날쭉한 정도</h3><p>두 친구의 시험 점수를 비교해 봐요. 철수는 매번 80점 근처(78, 82, 80), 영희는 왔다 갔다(100, 55, 85). 평균은 둘 다 80점쯤이지만, 영희가 더 '위험한' 학생이에요. 📊 주식도 마찬가지! 수익률이 얼마나 출렁이는지를 <strong>표준편차</strong>라는 숫자로 재요. 표준편차가 크면 클수록 위험한 투자예요.</p>
@@ -41,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>기대수익률과 위험의 측정</h3><p>미래 수익률은 확률변수이므로, 가능한 시나리오별 수익률에 발생 확률을 곱해 더한 <strong>기대수익률 E(r) = Σ pᵢ·rᵢ</strong>로 요약합니다. 위험은 기대수익률 주변으로 흩어진 정도, 즉 <strong>분산 σ² = Σ pᵢ·(rᵢ − E(r))²</strong>과 그 제곱근인 <strong>표준편차 σ</strong>로 측정합니다. 예: 호황(확률 40%, +20%)·보통(40%, +10%)·불황(20%, −10%)이라면 E(r) = 0.4×20 + 0.4×10 + 0.2×(−10) = <strong>10%</strong>, 분산 = 0.4×(20−10)² + 0.4×(10−10)² + 0.2×(−10−10)² = 120, 표준편차 ≈ <strong>10.95%</strong>입니다.</p>
   <h3>포트폴리오의 분산효과</h3><p>두 자산을 섞으면 포트폴리오의 기대수익률은 가중평균이 되지만, 위험은 가중평균보다 <strong>작아질 수</strong> 있습니다. 열쇠는 두 자산이 함께 움직이는 정도인 <strong>상관계수 ρ</strong>입니다. ρ = +1이면 분산효과가 없고, ρ가 낮을수록(특히 음수면) 한쪽이 떨어질 때 다른 쪽이 버텨 주어 포트폴리오 전체 변동성이 크게 줄어듭니다. 서로 반대로 움직이는 자산끼리 담을수록 '계란 바구니' 효과가 커지는 것입니다.</p>
   <h3>체계적 위험 vs 비체계적 위험</h3><p>분산투자로 아무리 종목을 늘려도 없어지지 않는 위험이 있습니다. 금리 변동, 경기 침체, 인플레이션처럼 <strong>시장 전체를 흔드는 위험</strong>을 체계적 위험(systematic risk)이라 하며 분산으로 제거할 수 없습니다. 반면 CEO 리스크, 제품 리콜, 파업처럼 <strong>개별 기업 고유의 위험</strong>은 비체계적 위험(unsystematic risk)이라 하며, 여러 종목에 분산하면 서로 상쇄되어 사실상 제거됩니다. 시장이 보상해 주는 것은 피할 수 없는 체계적 위험뿐입니다.</p>
@@ -57,12 +58,8 @@
   <p>CAPM은 ① 모든 투자자가 평균–분산 기준으로 합리적 의사결정을 하고, ② 동일한 기대(동질적 기대)와 동일한 투자기간을 가지며, ③ 거래비용·세금이 없고, ④ 무위험이자율로 무제한 대출·차입이 가능하다고 가정합니다. 현실에선 이 가정들이 성립하지 않아 Fama–French의 다요인 모형(규모·가치 요인) 등으로 확장되었고, β만으로 수익률을 설명하는 능력이 약하다는 실증 비판이 있습니다. 그럼에도 자본비용 추정과 투자 평가에서 기준점(benchmark)으로 널리 쓰입니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 어떤 신생 바이오 기업의 표준편차가 60%로 매우 큽니다. 그런데 CAPM으로 계산한 요구수익률은 β = 0.8로 시장보다 낮게 나왔습니다. 왜 이런 일이 가능할까요? (힌트: 표준편차에 포함된 위험 중 시장이 보상하는 부분은 무엇일까요? 이 기업의 변동성 대부분이 분산으로 제거되는 종류라면?)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 체계적 vs 비체계적 위험 분류하기</h2>
-<p>각 위험 요인을 체계적 위험과 비체계적 위험으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#0f766e","prompt":"각 항목을 체계적 위험과 비체계적 위험으로 분류하세요","groups":[{"name":"체계적 위험 (분산 불가)","items":["금리 변동","경기 침체","인플레이션","환율 변동"]},{"name":"비체계적 위험 (분산 가능)","items":["CEO 리스크","제품 리콜","파업","소송"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0f766e","questions":[{"q":"무위험이자율 3%, 베타 1.5, 시장위험프리미엄 6%일 때 CAPM 요구수익률은?","choices":["9%","10.5%","12%","15%"],"answer":2},{"q":"분산투자로 제거할 수 있는 위험은?","choices":["체계적 위험","비체계적 위험","시장 위험","금리 위험"],"answer":1},{"q":"베타가 1이라는 것의 의미는?","choices":["시장과 무관하게 움직인다","시장보다 2배 민감하다","위험이 전혀 없다","시장과 동일한 민감도로 움직인다"],"answer":3},{"q":"표준편차와 위험의 관계로 옳은 것은?","choices":["표준편차가 클수록 위험이 크다","표준편차가 클수록 위험이 작다","표준편차와 위험은 무관하다","표준편차는 수익률의 평균값이다"],"answer":0},{"q":"다음 중 체계적 위험의 예시는?","choices":["제품 리콜","CEO 리스크","경기 침체","공장 파업"],"answer":2}]};</script>
 </main></div>

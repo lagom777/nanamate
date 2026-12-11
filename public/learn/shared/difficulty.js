@@ -1,6 +1,8 @@
 /* ============================================================
-   nanamate · 난이도 탭 (쉬움 / 고급 2단계)
-   .difficulty-tabs 와 .difficulty-content 요소 자동 바인딩
+   nanamate · ⚡ 요약 / 📖 상세 탭 (옛 쉬움 / 고급 자리)
+   .difficulty-tabs 와 .difficulty-content 요소 자동 바인딩.
+   요약(data-target="easy") = 핵심만, 상세(data-target="hard") = 요약 + 깊은 내용 전부.
+   고른 보기는 localStorage 'nm:view'(sum/full)에 기억 — 수능 장 노트 · 심리학과 같은 열쇠.
    ============================================================ */
 
 (function() {
@@ -29,7 +31,7 @@
         tabs.dataset.sidebarBound = 'true';
         const wrap = document.createElement('div');
         wrap.className = 'sidebar-difficulty';
-        wrap.innerHTML = '<div class="toggle-label">📊 난이도</div>';
+        wrap.innerHTML = '<div class="toggle-label">📊 보기</div>';
         // 원본 위치에 placeholder를 두고 그 콘텐츠를 사이드바에 동일 인스턴스로 옮긴다.
         // 다만 컨텐츠 매칭은 tabs.parentElement 기준이라 옮기면 안 된다.
         // 대신 사이드바에는 동일 버튼들을 가진 미러를 만들고, 클릭시 원래 탭을 트리거.
@@ -63,19 +65,26 @@
           tabs.querySelectorAll('.difficulty-tab').forEach(b => b.classList.remove('active'));
           container.querySelectorAll('.difficulty-content').forEach(c => c.classList.remove('active'));
 
-          // 선택된 탭 활성화
+          // 선택된 탭 활성화 — 상세는 요약까지 함께 보인다
           btn.classList.add('active');
-          const content = container.querySelector(`.difficulty-content[data-level="${target}"]`);
-          if (content) content.classList.add('active');
+          container.querySelectorAll('.difficulty-content').forEach(c => {
+            if (c.dataset.level === target || target === 'hard') c.classList.add('active');
+          });
+          if (!init.quiet) { try { localStorage.setItem('nm:view', target === 'easy' ? 'sum' : 'full'); } catch (e) {} }
         });
       });
 
-      // 첫 번째 탭(쉬움)을 기본 활성화 + 사이드바 미러 동기화
+      // 기억한 보기(없으면 상세)로 시작 + 사이드바 미러 동기화
       if (buttons.length > 0 && !tabs.querySelector('.difficulty-tab.active')) {
-        buttons[0].click();
-        const firstTarget = buttons[0].dataset.target;
-        const mirrorBtn = sidebar && sidebar.querySelector(`.difficulty-tabs.in-sidebar .difficulty-tab[data-target="${firstTarget}"]`);
-        if (mirrorBtn) mirrorBtn.classList.add('active');
+        let pref = 'full';
+        try { pref = localStorage.getItem('nm:view') || 'full'; } catch (e) {}
+        const start = tabs.querySelector(`.difficulty-tab[data-target="${pref === 'sum' ? 'easy' : 'hard'}"]`) || buttons[0];
+        init.quiet = true; start.click(); init.quiet = false;
+        const mirrorBtn = sidebar && sidebar.querySelector(`.difficulty-tabs.in-sidebar .difficulty-tab[data-target="${start.dataset.target}"]`);
+        if (mirrorBtn) {
+          mirrorBtn.parentElement.querySelectorAll('.difficulty-tab').forEach(b => b.classList.remove('active'));
+          mirrorBtn.classList.add('active');
+        }
       }
     });
   }

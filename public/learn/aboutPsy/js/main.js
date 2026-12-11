@@ -1,8 +1,26 @@
 // ===== 챕터 순서 정의 (한 곳에서 관리) =====
 const CHAPTER_ORDER = [
   'index.html',
-  'ch01.html', 'ch02.html', 'ch03.html', 'ch04.html', 'ch05.html',
-  'ch06.html', 'ch07.html', 'ch08.html', 'ch09.html', 'ch10.html',
+  'ch01.html',
+  'ch02.html',
+  'ch03.html',
+  'ch04.html',
+  'ch05.html',
+  'ch06.html',
+  'ch07.html',
+  'ch08.html',
+  'ch09.html',
+  'ch10.html',
+  'ch11.html',
+  'ch12.html',
+  'ch13.html',
+  'ch14.html',
+  'ch15.html',
+  'ch16.html',
+  'ch17.html',
+  'ch18.html',
+  'ch19.html',
+  'ch20.html',
   'quiz.html'
 ];
 
@@ -41,20 +59,45 @@ function highlightActiveLink() {
   });
 }
 
-// ===== 퀴즈 =====
-function mark(btn, isCorrect) {
-  const parent = btn.parentElement;
-  parent.querySelectorAll('button').forEach(b => {
-    b.disabled = true;
-    b.style.cursor = 'default';
+// ===== 확인 문제: 보기를 누르면 채점 + 해설 =====
+function bindQuiz(root) {
+  (root || document).querySelectorAll('[data-quiz]').forEach(item => {
+    if (item.dataset.bound) return;
+    item.dataset.bound = '1';
+    const btns = item.querySelectorAll('.qz-opts button');
+    btns.forEach(b => b.addEventListener('click', () => {
+      btns.forEach(x => { x.disabled = true; if (x.dataset.ok) x.classList.add('correct'); });
+      if (!b.dataset.ok) b.classList.add('wrong');
+      item.classList.add(b.dataset.ok ? 'ok' : 'ng');
+      const why = item.querySelector('.qz-why');
+      if (why) why.hidden = false;
+      updateScore();
+    }));
   });
-  btn.classList.add(isCorrect ? 'correct' : 'wrong');
-  if (!isCorrect) {
-    parent.querySelectorAll('button').forEach(b => {
-      const onclickAttr = b.getAttribute('onclick') || '';
-      if (onclickAttr.includes('true')) b.classList.add('correct');
-    });
-  }
+}
+
+// ===== 전 범위 퀴즈(quiz.html): 장마다 문제를 모아 무작위 20문항 =====
+function updateScore() {
+  const el = document.getElementById('qz-score');
+  if (!el) return;
+  const done = document.querySelectorAll('#qz-box [data-quiz].ok, #qz-box [data-quiz].ng').length;
+  const ok = document.querySelectorAll('#qz-box [data-quiz].ok').length;
+  el.textContent = done ? `${done}문항 중 ${ok}개 정답` : '';
+}
+
+function drawQuiz() {
+  const box = document.getElementById('qz-box');
+  if (!box || !window.PSY_QUIZ) return;
+  const pool = [];
+  window.PSY_QUIZ.forEach(ch => ch.q.forEach(q => pool.push({ ch, q })));
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  box.innerHTML = pool.slice(0, 20).map(({ ch, q }, i) => `<div class="quiz-item" data-quiz>
+  <div class="q"><a class="qz-tag" href="${ch.f}">${ch.n}장 ${ch.t}</a> Q${i + 1}. ${q.q}</div>
+  <div class="qz-opts">${q.c.map((o, j) => `<button type="button"${j === q.a ? ' data-ok="1"' : ''}>${o}</button>`).join('')}</div>
+  <div class="qz-why" hidden>${q.why}</div>
+</div>`).join('');
+  bindQuiz(box);
+  updateScore();
 }
 
 // ===== 모바일 사이드바 토글 =====
@@ -140,4 +183,8 @@ document.addEventListener('DOMContentLoaded', () => {
   injectSidebarToggle();
   injectProgressBar();
   initKeyboardNav();
+  bindQuiz();
+  drawQuiz();
+  const nb = document.getElementById('qz-new');
+  if (nb) nb.addEventListener('click', drawQuiz);
 });

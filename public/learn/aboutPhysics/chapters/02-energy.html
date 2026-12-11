@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -89,14 +90,14 @@ v₂' = ((m₂-m₁)v₂ + 2m₁v₁) / (m₁+m₂)
 <p>물체에 한 일은 운동 에너지의 변화량과 같습니다:</p>
 <div class="formula">W = ΔKE = ½mv₂² − ½mv₁²</div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 마디로!</h3><p>에너지는 "무언가를 할 수 있는 힘"이고, 운동량은 "움직임의 양"이에요. 둘 다 사라지지 않고 모습만 바뀐답니다!</p>
   <h3>🤔 왜 알아야 할까?</h3><p>롤러코스터가 높은 곳에서 쌩~ 빨리 내려오는 것(높이→속도), 자동차가 부딪힐 때 에어백이 펑! 하고 몸을 지켜 주는 것(운동량), 햇빛을 받은 식물이 쑥쑥 자라는 것(빛→양분) 모두 에너지가 변신하는 순간이에요. 🌱</p>
   <div class="info-card"><h4>🌱 이 말만 알면 돼요</h4><ul><li>운동에너지: 움직이는 물건이 가진 힘</li><li>위치에너지: 높이 올라가거나 눌린 상태에 저장된 힘</li><li>역학적 에너지: 운동에너지 + 위치에너지</li><li>운동량: 질량 × 속도 (얼마나 세게 움직이나)</li><li>충격량: 힘 × 시간 = 운동량이 바뀐 양</li></ul></div>
@@ -107,7 +108,7 @@ v₂' = ((m₂-m₁)v₂ + 2m₁v₁) / (m₁+m₂)
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>일은 힘이 변위에 작용한 결과입니다. W = F·s cosθ로, 힘과 변위의 내적입니다. 보존력(중력, 탄성력)은 경로에 무관하게 일이 결정되며 위치에너지를 정의할 수 있습니다. 비보존력(마찰력)은 경로에 따라 일이 다르며, 역학적 에너지의 손실로 나타납니다. 운동량 보존은 외력이 0이거나 충돌처럼 외력의 충격량이 무시될 때 성립합니다. 충돌은 탄성, 비탄성, 완전비탄성으로 나뉘며 반발계수 e로 분류됩니다. 1차원 탄성충돌의 결과는 두 질량의 비로 결정되며, 같은 질량의 정면 탄성충돌은 속도 교환이라는 흥미로운 결과를 줍니다.</p>
   <h3>핵심 공식과 의미</h3><div class="formula">P = dW/dt = F·v &nbsp;&nbsp; e = -(v₁'-v₂')/(v₁-v₂)</div>
   <h3>대표 예제</h3>
@@ -143,12 +144,8 @@ v₂' = ((m₂-m₁)v₂ + 2m₁v₁) / (m₁+m₂)
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 에너지 용어 상황 판단</h2>
-<p>에너지·운동량 용어와 설명을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#00d4ff","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"운동 에너지","def":"움직이는 물체가 가진 에너지"},{"term":"위치 에너지","def":"높이나 변형에 저장된 에너지"},{"term":"운동량","def":"질량 × 속도"},{"term":"충격량","def":"힘 × 작용시간 = 운동량 변화"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00d4ff","questions":[{"q":"운동 에너지의 공식은?","choices":["mgh","½kx²","½mv²","mv"],"answer":2},{"q":"운동량 p의 정의는?","choices":["mv","ma","½mv²","mgh"],"answer":0},{"q":"충격량은 무엇과 같은가?","choices":["에너지 변화","운동량 변화","속도 변화","질량 변화"],"answer":1},{"q":"질량 같은 두 공의 탄성충돌 결과는?","choices":["합체","정지","감속","속도 교환"],"answer":3},{"q":"비탄성 충돌에서 보존되는 것은?","choices":["운동 에너지","위치 에너지","운동량","온도"],"answer":2}]};</script>
 </main>

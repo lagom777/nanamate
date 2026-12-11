@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">📊 표지</a></li>
@@ -24,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ A/B 두 버전의 전환율 비교와 공정 감시 관리도</span>
 <h2>통계적 의사결정</h2><p>통계적 의사결정(statistical decision making)은 불확실한 상황에서 <strong>데이터와 확률 모형을 근거로 최선의 행동을 고르는 과정</strong>입니다. 7장의 가설검정을 확장해 세 집단 이상의 평균을 비교하는 <strong>분산분석(ANOVA)</strong>, 범주형 자료를 다루는 <strong>카이제곱 검정</strong>, 두 버전을 실험으로 비교하는 <strong>A/B 테스트</strong>, 공정의 이상을 감시하는 <strong>관리도(control chart)</strong>가 실무의 대표 도구입니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>통계적 의사결정 프로세스: <strong>문제 정의 → 자료 수집 → 분석 → 결정 → 평가</strong>. 분석 기술보다 중요한 것은 "무엇을 결정할 것인가"를 먼저 명확히 정의하고, 결정 후에 그 결과를 다시 데이터로 평가해 다음 결정에 반영하는 순환 구조입니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>통계적 의사결정은 <strong>"느낌"이 아니라 숫자로 어느 쪽이 나은지 정하는 기술</strong>이에요. 신메뉴를 고를 때도, 공장 불량을 잡을 때도 숫자가 판사예요. ⚖️</p>
   <h3>🍔 신메뉴 A안 vs B안</h3><p>햄버거 가게 사장님이 신메뉴를 골라요. A안(매콤 버거)과 B안(치즈 버거) 중 뭘 낼까요? 🍔 한쪽 손님들에게는 A안을, 다른 쪽 손님들에게는 B안을 보여주고 <strong>몇 %가 주문했는지</strong> 세어 봐요. A안을 본 손님이 <strong>대조군</strong>, B안을 본 손님이 <strong>실험군</strong>이에요. 주문한 비율을 <strong>전환율</strong>이라고 해요. 이걸 <strong>A/B 테스트</strong>라고 불러요. "100명 중 10명 vs 15명? 진짜 B안이 나은 걸까, 우연일까?"를 통계가 판별해 줘요.</p>
   <h3>🚨 감시선을 넘으면 알람!</h3><p>공장에서는 과자 봉지 무게를 계속 재요. 🏭 종이에 선을 세 개 그어요: 가운데 <strong>중심선(CL)</strong>, 위에 <strong>관리상한(UCL)</strong>, 아래에 <strong>관리하한(LCL)</strong>. 잰 무게를 점으로 찍는데, 점이 감시선(UCL·LCL)을 넘어가면 "삐익! 기계가 이상해요!" 하고 알람이 울려요. 이 그림을 <strong>관리도</strong>라고 해요. 점이 선 안에서 왔다 갔다 하는 건 자연스러운 흔들림이라 괜찮아요.</p>
@@ -41,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>분산분석(ANOVA): 3집단 이상의 평균 비교</h3><p>세 가지 판촉 방식의 평균 매출이 같은지, 네 공장의 평균 불량률이 같은지처럼 <strong>3집단 이상의 평균을 한 번에 비교</strong>할 때 <strong>분산분석(Analysis of Variance, ANOVA)</strong>을 씁니다. 귀무가설은 "모든 집단의 모평균이 같다(μ₁ = μ₂ = … = μₖ)"이고, 집단 간 변동이 집단 내 변동에 비해 충분히 큰지를 <strong>F검정</strong>으로 판단합니다. 이름은 '분산'분석이지만 실제로 비교하는 대상은 평균입니다 — 평균 차이가 분산의 차이를 만들어내는지를 보는 것이죠.</p>
   <h3>카이제곱 검정: 범주형 자료의 검정</h3><p>성별×선호 브랜드처럼 <strong>범주형 자료</strong>에는 평균을 계산할 수 없으므로 t검정·ANOVA를 쓸 수 없습니다. 이때 쓰는 것이 <strong>카이제곱(χ²) 검정</strong>입니다. 두 범주형 변수가 서로 독립인지 보는 <strong>독립성 검정</strong>과, 관측 비율이 기대 비율과 맞는지 보는 <strong>적합도 검정</strong>이 있으며, 둘 다 '관측빈도와 기대빈도의 차이'를 제곱해서 합산한 통계량을 씁니다.</p>
   <div class="info-card"><h4>🧮 예: A/B 테스트의 카이제곱 검정</h4><p>방문자 500명씩에게 A안(기존)과 B안(신규)을 무작위로 보여줬더니 전환(구매)이 A안 50명(10%), B안 75명(15%)이었다고 합시다. 2×2 분할표의 기대빈도는 각 칸 62.5명·437.5명이고, χ² = 2×(12.5²/62.5) + 2×(12.5²/437.5) ≈ 5.71입니다. 자유도 1에서 기준값 3.84보다 크므로 "두 안의 전환율은 같다"는 귀무가설을 기각합니다 — B안의 우세가 우연이 아니라고 볼 근거가 됩니다.</p></div>
@@ -58,12 +59,8 @@
   <p>예: 신제품 출시 여부, 수요 강할 확률 0.6·약할 확률 0.4. 수요가 강하면 출시가 +5억·보류가 0, 약하면 출시가 −3억·보류가 0이라 하면 기회손실은 출시 (0, 3), 보류 (5, 0)입니다. 기대손실은 출시 0×0.6 + 3×0.4 = 1.2억, 보류 5×0.6 + 0×0.4 = 3억이므로 기대손실 최소화 원칙에 따라 <strong>출시</strong>를 선택합니다. 가설검정의 1종·2종 오류 손실을 가중하는 문제도 이 틀의 특수한 경우입니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 어떤 쇼핑몰이 "전체 전환율은 B안이 압도적으로 높다"며 B안으로 전면 교체하려 합니다. 그런데 도시별로 쪼개 보니 모든 도시에서 A안이 우세라면 — 위 심슨의 역설 예시처럼 — 전면 교체 결정은 옳을까요? 어떤 추가 자료를 수집해 결정을 다시 평가해야 할까요? (힌트: 노출이 무작위 배정이었는지, 도시별 노출 비중이 어땠는지)</div>
 </div>
-<h2>🕹️ 직접 핵심 용어 — 다른 하나 찾기</h2>
-<p>네 가지 보기 중 성격이 다른 하나를 골라 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#7c3aed","prompt":"네 가지 중 성격이 다른 하나를 고르세요","rounds":[{"items":["t검정","ANOVA","z검정","카이제곱 검정"],"odd":3,"why":"나머지는 평균(양적 변수)을 비교하는 검정이고, 카이제곱 검정은 범주형 자료를 다룹니다."},{"items":["관리상한","중심선","관리하한","회귀직선"],"odd":3,"why":"관리상한·중심선·관리하한은 관리도의 구성요소이고, 회귀직선은 관리도와 무관합니다."},{"items":["실험군","대조군","전환율","재고회전율"],"odd":3,"why":"실험군·대조군·전환율은 A/B 테스트의 용어이고, 재고회전율은 A/B 테스트와 무관합니다."}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해 보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7c3aed","questions":[{"q":"분산분석(ANOVA)은 언제 사용하는가?","choices":["두 집단의 평균을 비교할 때","3집단 이상의 평균을 비교할 때","두 범주형 변수의 관계를 볼 때","자료의 분산을 계산할 때만"],"answer":1},{"q":"카이제곱 검정의 주된 용도는?","choices":["연속형 자료의 평균 비교","모수의 신뢰구간 추정","범주형 자료의 독립성·적합도 검정","시계열 자료의 추세 분석"],"answer":2},{"q":"A/B 테스트에서 실험군(treatment group)은?","choices":["새 버전(B안)을 보여주는 집단","기존 버전만 보는 집단","실험에서 제외된 집단","전환율이 가장 낮은 집단"],"answer":0},{"q":"관리도에서 점이 관리상한(UCL)을 벗어났다는 것의 의미는?","choices":["공정이 정상이므로 무시한다","측정 오류일 뿐 조치가 불필요하다","표본 크기를 늘려야 한다","공정에 이상 원인이 발생했을 가능성이 있다"],"answer":3},{"q":"심슨의 역설이란?","choices":["부분집단별 경향이 전체를 합치면 뒤집히는 현상","표본이 클수록 p값이 작아지는 현상","평균이 중앙값보다 항상 큰 현상","관측된 집단만 분석해서 생기는 오류"],"answer":0}]};</script>
 </main></div>

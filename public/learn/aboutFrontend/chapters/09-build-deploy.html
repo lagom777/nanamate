@@ -323,7 +323,7 @@
     /* Tip and Note boxes */
     .tip-box {
       background: #fef3c7;
-      border-left: 4px solid #f59e0b;
+      border: 1px solid color-mix(in srgb, #f59e0b 30%, transparent);
       padding: 15px;
       border-radius: 6px;
       margin: 20px 0;
@@ -335,7 +335,7 @@
 
     .note-box {
       background: #e0e7ff;
-      border-left: 4px solid #7b5cff;
+      border: 1px solid color-mix(in srgb, #7b5cff 30%, transparent);
       padding: 15px;
       border-radius: 6px;
       margin: 20px 0;
@@ -402,8 +402,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
   <div class="layout-wrapper">
@@ -967,14 +968,14 @@ REACT_APP_VERSION=1.0.0
         <a href="../index.html" class="nav-button next">표지로 돌아가기 →</a>
       </div>
 
-      <h2>📚 난이도별 학습</h2>
-      <p>본인 수준에 맞춰 탭 선택. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+      <h2>📚 요약 / 상세</h2>
+      <p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
       <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
       <div class="difficulty-content" data-level="easy">
-        <span class="difficulty-badge easy">🟢 쉬움</span>
+        <span class="difficulty-badge easy">⚡ 요약</span>
         <h3>🎯 딱 한 줄!</h3>
         <p>빌드는 내가 짠 코드를 브라우저가 <strong>빠르게 실행하게 묶고 압축</strong>하는 일, 배포는 그걸 <strong>사용자에게 배달</strong>하는 일이에요! 📦🚚</p>
         <h3>😎 왜 배워요?</h3>
@@ -1011,7 +1012,7 @@ REACT_APP_VERSION=1.0.0
       </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
         <p>모던 번들러는 모듈 그래프를 만들고, 진입점부터 의존성을 따라가며 최종 산출물을 생성합니다. 이때 트리 셰이킹은 ESM의 정적 분석성을 활용해 사용되지 않는 export를 제거합니다. 코드 스플리팅은 동적 <code>import()</code>·라우트 단위로 청크를 분리해 초기 로드를 줄이고, 청크는 콘텐츠 해시 파일명으로 장기 캐싱이 가능합니다. CSS는 PostCSS 파이프라인으로 자동 prefix·중첩 처리를 거쳐 산출되며, 사용 안 된 클래스는 PurgeCSS로 제거합니다. CI/CD는 (1) 의존성 설치 캐싱, (2) 병렬 테스트, (3) 산출물 캐시, (4) 환경별 배포(스테이징·프로덕션) 단계로 구성되며, GitHub Actions·CircleCI·GitLab CI가 표준입니다. 배포 전략으로는 Blue-Green, Canary, Feature Flag(LaunchDarkly·Unleash)가 안전망 역할을 합니다.</p>
         <h3>핵심 코드 패턴</h3>
@@ -1102,12 +1103,8 @@ export default defineConfig({
         </div>
 </div>
     
-<h2>🕹️ 직접 해보기 — 빌드·배포 순서 맞추기</h2>
-<p>프론트엔드 빌드부터 배포까지의 단계를 순서대로 배열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#0ea5e9","prompt":"프론트엔드 빌드·배포 단계를 순서대로 배열하세요","steps":["번들링","트랜스파일링","최적화","배포"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0ea5e9","questions":[{"q":"여러 파일을 하나로 묶는 작업은?","choices":["번들링","트랜스파일링","린팅","디버깅"],"answer":0},{"q":"2020년 출시된 빠른 번들러는?","choices":["Webpack","Vite","Grunt","Gulp"],"answer":1},{"q":"JS에 정적 타입을 더한 언어는?","choices":["Babel","CoffeeScript","TypeScript","Dart"],"answer":2},{"q":"pnpm의 Lock 파일은?","choices":["package-lock.json","yarn.lock","lockfile.js","pnpm-lock.yaml"],"answer":3},{"q":"코드 자동 테스트·빌드를 뜻하는 말은?","choices":["CD","CI","HMR","SSR"],"answer":1}]};</script>
 </main>

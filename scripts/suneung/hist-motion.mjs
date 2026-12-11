@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { LEARN } from "./lib.mjs";
+import { LEARN, BEACON } from "./lib.mjs";
 import { UNITS, scenes, TERR, TERR_ORDER } from "./hist-scenes.mjs";
 import { IMAGES } from "./hist-images.mjs";
 
@@ -17,6 +17,7 @@ export const partFile = (u) => UNITS[u].file;
 const EXTRA_CSS = `
 .pl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-4px 0 0}
 .pll{font-family:var(--fm);font-size:12px;color:var(--dim);margin-right:2px}
+.embed .pl{display:none}
 .pl a{font-family:var(--fm);font-size:12px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;color:var(--muted);text-decoration:none;transition:all .25s}
 .pl a:hover{border-color:var(--c,var(--acc));color:var(--c,var(--acc))}
 .pl a[aria-current="page"]{background:var(--c,var(--acc));border-color:var(--c,var(--acc));color:var(--bg)}
@@ -173,7 +174,7 @@ export function motionPages() {
     src, title: "한국사 모션 노트", h1: `한국사 <span>모션 노트</span>`, base: "",
     backs: `<a class="back" href="index.html">← 수능 한국사 노트</a> · ${scenes.length}개 장면을 움직이는 그림으로 · 파트만 골라 보려면 아래 바로가기`,
     unitsHere: allUnits, list: scenes, linkNav: nav("", "all"),
-    footer: "2015 개정 교육과정 한국사 범위 기준 · 지도는 개념 설명용 약도이며 위치는 대략적입니다",
+    footer: "수능 한국사 범위 기준 · 지도는 개념 설명용 약도이며 위치는 대략적입니다",
   });
   UNITS.forEach((u, k) => {
     const list = scenes.filter((s) => s.u === k);
@@ -181,7 +182,7 @@ export function motionPages() {
       src, title: `${u.name} 모션 노트 — 한국사`, h1: `${u.name} <span>모션 노트</span>`, base: "../",
       backs: `<a class="back" href="../index.html">← 수능 한국사 노트</a> · <a class="back" href="../chapters/${u.file}">📖 ${u.name} 파트 노트</a> · <a class="back" href="../motion.html">🎬 전체 합본</a> · 장면 ${list.length}개`,
       unitsHere: [k], list, linkNav: nav("../", k),
-      footer: "2015 개정 교육과정 한국사 범위 기준 · 지도는 개념 설명용 약도이며 위치는 대략적입니다",
+      footer: "수능 한국사 범위 기준 · 지도는 개념 설명용 약도이며 위치는 대략적입니다",
     });
   });
   return out;
@@ -245,6 +246,7 @@ input[type=range]{flex:1;accent-color:var(--acc);height:28px;min-width:0}
 @media (max-width:900px){.board{grid-template-columns:minmax(0,1fr)}.board>*{min-width:0}.info{border-left:0;border-top:1px solid var(--line);padding:18px 16px}
   .tick{flex-basis:96px}}
 </style>
+${BEACON}
 </head>
 <body>
 <div class="wrap">
@@ -274,7 +276,7 @@ input[type=range]{flex:1;accent-color:var(--acc);height:28px;min-width:0}
       <div class="ticks" id="ticks">${ticks}</div>
     </div>
   </section>
-  <p class="note">경계는 교과서 지도를 단순화한 약도입니다. 정확한 경계는 시기와 학설에 따라 다릅니다. · 2015 개정 교육과정 한국사 범위</p>
+  <p class="note">경계는 교과서 지도를 단순화한 약도입니다. 정확한 경계는 시기와 학설에 따라 다릅니다.</p>
 </div>
 <script>
 ${tools}

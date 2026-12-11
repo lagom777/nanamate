@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -53,15 +54,15 @@
 
 <div class="formula">Zn → Zn²⁺ + 2e⁻ (산화) &nbsp;&nbsp;|&nbsp;&nbsp; Cu²⁺ + 2e⁻ → Cu (환원)</div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔋 산화·환원이 뭐예요?</h3>
   <p>전자를 주고받는 게임이에요! ⚡ 전자를 <strong>잃으면 산화</strong>, 전자를 <strong>얻으면 환원</strong>이에요. 재밌는 건 이 둘은 <strong>항상 같이</strong> 일어나요. 누군가 전자를 버리면 반드시 그걸 줍는 친구가 있어야 하니까요! 🤲</p>
   <h3>🔑 외우는 마법 주문: "OIL RIG"</h3>
@@ -94,7 +95,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>산화·환원 반응은 두 개의 반쪽반응(half-reaction)으로 나눠 분석합니다. 산화 반쪽반응은 전자를 잃는 쪽, 환원 반쪽반응은 전자를 얻는 쪽이며, 두 반쪽반응에서 주고받는 전자 수가 같아야 전체 반응식이 균형을 이룹니다. 갈바니(볼타) 전지에서는 산화가 일어나는 전극이 음극(anode), 환원이 일어나는 전극이 양극(cathode)입니다. 전자는 도선을 따라 음극에서 양극으로 흐르고, 염다리(salt bridge)는 이온을 이동시켜 두 용액의 전기적 중성을 유지합니다. 각 반쪽반응이 얼마나 환원되기 쉬운지는 표준 환원 전위(E°)로 나타내며, 표준 수소 전극(SHE)을 0 V로 잡고 측정합니다. 전지의 표준 기전력은 E°_cell = E°(양극, 환원) − E°(음극, 환원)로 계산하고, 이 값이 양수면 그 반응은 자발적입니다. 자유에너지와의 관계는 ΔG° = −nFE°_cell이며, E°가 양수일 때 ΔG°가 음수가 되어 자발성을 확인할 수 있습니다.</p>
   <h3>핵심 공식과 반응식</h3>
@@ -184,12 +185,8 @@
 <div class="formula">패러데이 법칙: m = (M × I × t) / (n × F) &nbsp;&nbsp;|&nbsp;&nbsp; F = 96,485 C/mol</div>
 
 
-<h2>🕹️ 직접 해보기 — 다른 하나 고르기</h2>
-<p>각 줄에서 나머지와 성격이 다른 하나를 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#00e896","prompt":"성격이 다른 하나를 고르세요","rounds":[{"items":["전자를 잃음","산화수 증가","산화","전자를 얻음"],"odd":3,"why":"전자를 얻는 것은 환원입니다."},{"items":["건전지","연소","부식","증류"],"odd":3,"why":"증류는 산화·환원 반응이 아닙니다."},{"items":["갈바니 전지","자발적 반응","전기 생산","외부 전기로 강제 진행"],"odd":3,"why":"외부 전기로 강제하는 것은 전기분해입니다."}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e896","questions":[{"q":"산화 과정에서 전자는?","choices":["얻음","잃음","공유","고정"],"answer":1},{"q":"환원 과정에서 산화수는?","choices":["증가","불변","감소","2배"],"answer":2},{"q":"홑원소물질(단체)의 산화수는?","choices":["0","+1","-1","+2"],"answer":0},{"q":"자발적 반응으로 전기를 만드는 것은?","choices":["전기분해","전해조","갈바니 전지","축전기"],"answer":2},{"q":"패러데이 상수 F의 값은?","choices":["6.02×10²³","1.6×10⁻¹⁹","9.8 m/s²","96,485 C/mol"],"answer":3}]};</script>
 </main>

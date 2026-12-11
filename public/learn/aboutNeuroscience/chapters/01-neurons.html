@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">🧠 표지</a></li><li><a href="01-neurons.html">1. 뉴런과 시냅스</a></li><li><a href="02-brain-anatomy.html">2. 뇌 해부학</a></li><li><a href="03-sensory.html">3. 감각과 지각</a></li><li><a href="04-memory.html">4. 기억과 학습</a></li><li><a href="05-emotion.html">5. 정서와 동기</a></li><li><a href="06-consciousness.html">6. 의식과 수면</a></li><li><a href="07-neuroplasticity.html">7. 신경가소성</a></li><li><a href="08-disorders.html">8. 뇌질환과 장애</a></li><li><a href="09-neurotech.html">9. 뇌공학과 AI</a></li></ol></aside>
@@ -14,14 +15,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 두 뉴런이 시냅스 간극을 사이에 두고 신호 펄스를 주고받습니다</span>
 <h2>뉴런과 시냅스 개요</h2><p>Neurons, Synapses & Signal Transmission의 핵심 메커니즘을 3D 시뮬레이션과 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>뉴런의 구조(축삭·수상돌기), 막전위와 활동전위의 발생 원리, 신경전달물질을 통한 시냅스 신호 전달 메커니즘을 다룹니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🧠 한 줄로 이해하기</h3><p>뉴런은 뇌 속 작은 <strong>전기 배달부</strong>예요! 시냅스는 배달부끼리 메시지를 건네는 <strong>다리</strong>고요. 🌉</p>
   <h3>😲 왜 재밌을까?</h3><p>아침에 알람을 손으로 탁 끄는 것도 뉴런들이 힘을 합친 거예요. 친구 얼굴을 보고 이름이 딱 떠오를 때, 시냅스 수천 개가 동시에 불을 켜요. ✨ 매운 걸 먹고 땀이 삐질 나는 것도 신호가 전달된 증거! 우리 생각과 기분은 전부 뉴런들의 수다에서 시작돼요. 🗣️</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말</h4><ul><li><strong>뉴런(Neuron)</strong>: 뇌를 이루는 기본 세포 🧩</li><li><strong>시냅스(Synapse)</strong>: 뉴런과 뉴런을 잇는 연결 다리 🌉</li><li><strong>도파민(Dopamine)</strong>: "좋았어, 또 하고 싶어!"를 만드는 물질 🎉</li><li><strong>수상돌기(Dendrite)</strong>: 신호를 받는 안테나 가지 📡</li><li><strong>축삭(Axon)</strong>: 신호를 멀리 보내는 긴 전선 🔌</li></ul></div>
@@ -31,7 +32,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>메커니즘 깊이</h3><p>뉴런의 휴지전위는 약 -70mV로, 세포 내부가 외부보다 음전하 상태입니다. 자극이 역치(약 -55mV)를 넘으면 나트륨 채널이 열리며 +30mV까지 급격히 탈분극되는 활동전위가 발생합니다. 이후 칼륨 채널이 열려 재분극되고, 잠시 과분극 상태를 거쳐 다시 휴지전위로 돌아옵니다. 이 모든 과정은 약 1~2밀리초 내에 일어납니다. 활동전위는 축삭을 따라 미엘린 수초가 있는 부위에서 도약 전도하며 100m/s 이상의 속도로 전달됩니다. 축삭 말단에 도달하면 칼슘 유입에 의해 시냅스 소포가 막과 융합하고, 신경전달물질이 시냅스 간극으로 방출됩니다. 수용체는 이온성과 대사성으로 나뉘며, 흥분성(글루타메이트)과 억제성(GABA)이 균형을 이루어 신경 회로의 출력이 결정됩니다.</p>
   <h3>대표 실험/사례</h3>
   <div class="info-card"><h4>🧠 사례 1</h4><p>호지킨과 헉슬리는 1952년 오징어 거대 축삭을 사용해 활동전위의 이온 메커니즘을 정량화했고, 노벨상을 수상했습니다.</p></div>
@@ -47,13 +48,8 @@
   <div class="success-box"><strong>🎓 사고 실험:</strong> 만약 모든 시냅스의 가소성을 영구히 잠근다면, 우리는 더 이상 새로운 것을 배울 수 없을까요? 단기 기억과 장기 기억 중 어느 쪽이 먼저 사라질지 추론해 봅시다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 신호 전달 순서</h2>
-<p>뉴런이 신호를 전달하는 순서를 직접 맞춰보며 구조를 익혀보세요. 용어 칩을 올바른 순서대로 누르면 3D 경로가 채워지고 신호 펄스가 이동합니다.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#818cf8","prompt":"뉴런이 신호를 전달하는 순서대로 용어를 클릭하세요","steps":["수상돌기","세포체","축삭","축삭 말단","신경전달물질","다음 뉴런"]};</script>
-
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#818cf8","questions":[{"q":"다른 뉴런의 신호를 받는 가지는?","choices":["축삭","수상돌기","시냅스","세포체"],"answer":1},{"q":"뉴런과 뉴런 사이의 연결 지점은?","choices":["시냅스","축삭","수상돌기","핵"],"answer":0},{"q":"보상과 동기를 만드는 신경전달물질은?","choices":["GABA","세로토닌","도파민","글루타메이트"],"answer":2},{"q":"뉴런의 휴지전위는 약 얼마인가?","choices":["-90mV","-55mV","0mV","-70mV"],"answer":3},{"q":"대표적인 억제성 신경전달물질은?","choices":["글루타메이트","GABA","도파민","아세틸콜린"],"answer":1}]};</script>
 </main></div>

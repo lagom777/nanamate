@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">📊 표지</a></li><li><a href="01-micro.html">1. 미시경제학</a></li><li><a href="02-macro.html">2. 거시경제학</a></li><li><a href="03-finance.html">3. 금융과 투자</a></li><li><a href="04-trade.html">4. 국제무역</a></li><li><a href="05-behavioral.html">5. 행동경제학</a></li><li><a href="06-development.html">6. 경제발전</a></li><li><a href="07-labor.html">7. 노동경제학</a></li><li><a href="08-public-finance.html">8. 재정학</a></li><li><a href="09-crypto-fintech.html">9. 크립토/핀테크</a></li></ol></aside>
@@ -15,15 +16,15 @@
 <h2>경제발전 개요</h2><p>Development Economics & Growth의 핵심 원리를 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>국가 간 빈부 격차의 원인, 솔로우 성장 모형, 인적 자본과 제도가 경제 발전에 미치는 결정적 영향을 탐구합니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한마디로!</h3>
   <p>경제발전론은 "가난한 나라가 어떻게 부자 나라가 되는가"를 연구하는 학문이에요. 🌱</p>
   <h3>🤔 왜 중요할까?</h3>
@@ -52,7 +53,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>장기 경제성장의 출발점은 솔로우(Solow) 성장모형입니다. 자본·노동·기술 3요소로 성장이 결정되며, 자본의 한계생산성 체감으로 동일 기술 수준에서는 정상상태(Steady State)로 수렴합니다. 따라서 지속적 성장은 외생적 기술진보에 의존하며, 이는 후속 내생성장이론(Romer, Lucas)에서 R&D와 인적자본 축적으로 내생화됩니다. 발전경제학은 빈곤의 함정과 다중균형, 산업화 빅푸시(Rosenstein-Rodan), 이중경제(Lewis) 모형을 다룹니다. 신제도경제학(North, Acemoglu, Robinson)은 포용적 제도와 착취적 제도의 차이가 장기 발전의 결정적 요인임을 주장합니다. 빈곤퇴치 정책의 효과 측정에는 무작위통제실험(RCT)이 표준 방법으로 자리잡았으며(Banerjee, Duflo, Kremer 2019 노벨상), 마이크로파이낸스·교육보조금·건강개입의 효과가 정량 검증됩니다.</p>
   <h3>핵심 모델/공식</h3>
@@ -91,12 +92,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 한국의 1960~2020년 성장회계를 자본·노동·TFP로 분해하고 시기별 성장원천의 변화를 분석해 보세요.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 경제 발전 사다리</h2>
-<p>한 나라가 가난에서 부유함으로 올라가는 단계를 순서대로 맞춰 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#0891b2","prompt":"경제 발전 단계를 낮은 소득에서 높은 소득 순으로 클릭하세요","steps":["빈곤의 함정","저소득국","개발도상국","중진국 함정","신흥공업국","선진국"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0891b2","questions":[{"q":"1960년대 한국의 1인당 소득 수준은?","choices":["100달러","1천 달러","5천 달러","1만 달러"],"answer":0},{"q":"자원이 많아도 발전이 더딘 현상은?","choices":["빈곤의 함정","중진국 함정","자원의 저주","경기순환"],"answer":2},{"q":"교육·건강으로 축적된 능력은?","choices":["물적자본","제도","기술","인적자본"],"answer":3},{"q":"솔로우 모형의 성장 3요소는?","choices":["토지·노동·돈","자본·노동·기술","수출·수입·환율","교육·건강·제도"],"answer":1},{"q":"석유를 국부펀드로 관리해 성장한 나라는?","choices":["베네수엘라","싱가포르","노르웨이","베트남"],"answer":2}]};</script>
 </main></div>

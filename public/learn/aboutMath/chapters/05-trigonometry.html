@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="04-geometry.html" style="text-decoration:none;">← 4. 기하 — 도형과 피타고라스</a><a href="06-exponential-log.html" style="text-decoration:none;">6. 지수와 로그 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄 요약</h3>
   <p>관람차를 옆에서 보면 한 칸이 빙글빙글 돌죠. 그 칸의 "높이"만 시간에 따라 기록하면 부드러운 물결이 돼요. 그게 sin! "옆으로의 위치"를 기록하면 cos이에요. 삼각함수 = 회전의 그림자!</p>
   <h3>🤔 이걸 왜 배워요?</h3>
@@ -101,7 +102,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>덧셈정리의 가장 깨끗한 증명은 단위원 위 두 점 (cos α, sin α), (cos β, sin β) 사이 거리를 두 방법으로 계산하는 것입니다(거리 공식 vs 코사인법칙). 정리하면 cos(α−β) = cos α cos β + sin α sin β가 나오고, 나머지 공식 전부가 이 한 줄에서 파생됩니다 — β → −β 치환, α → π/2−α 치환의 기계적 작업입니다. "공식 7개"가 아니라 "정리 1개 + 치환 규칙"으로 기억하세요.</p>
   <p>삼각방정식 풀이의 핵심은 <strong>일반해</strong>입니다. sin x = ½의 해는 x = π/6 하나가 아니라 x = π/6 + 2nπ 또는 x = 5π/6 + 2nπ (n∈ℤ) — 단위원에서 높이가 ½인 점이 두 개 있고, 회전은 무한히 반복되기 때문입니다. 방정식을 풀 때 항상 단위원을 그려 "몇 개의 기본해가 있는가"부터 확인하는 것이 정석입니다.</p>
@@ -137,12 +138,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> ① 단위원 거리 계산으로 cos(α−β) 공식을 직접 유도하기. ② sin x &lt; x &lt; tan x 끼워넣기로 sin x/x → 1을 증명하기. ③ 오일러 공식을 이용해 sin 3θ를 sin θ의 다항식으로 전개하기((cosθ+isinθ)³의 허수부). 세 과제 모두 "그림 → 부등식 → 대수"라는 삼각함수의 세 얼굴을 체험하게 합니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>네 개 중 성격이 다른 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#f43f5e","prompt":"성격이 다른 하나를 고르세요","rounds":[{"items":["주기","진폭","위상","단위원"],"odd":3,"why":"앞 셋은 파동의 성질, 단위원은 도형"},{"items":["sin","cos","tan","라디안"],"odd":3,"why":"sin·cos·tan은 삼각비, 라디안은 각의 단위"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f43f5e","questions":[{"q":"180°는 몇 라디안인가?","choices":["π/2","π","2π","π/4"],"answer":1},{"q":"sin 함수의 주기는?","choices":["2π","π","π/2","4π"],"answer":0},{"q":"단위원 위 점의 좌표는?","choices":["(sinθ, cosθ)","(tanθ, sinθ)","(cosθ, sinθ)","(θ, sinθ)"],"answer":2},{"q":"sin²θ + cos²θ의 값은?","choices":["0","2","θ","1"],"answer":3},{"q":"a sinθ + b cosθ의 최댓값은?","choices":["a+b","√(a²+b²)","ab","a−b"],"answer":1}]};</script>
 </main>

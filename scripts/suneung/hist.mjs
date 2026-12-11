@@ -19,11 +19,11 @@ UNITS.forEach((u, k) => {
 });
 
 export const spec = {
-  sub: "hist", styles, quick, folder: "aboutSuneungHistory", label: "수능 한국사", short: "한국사", color: "#be123c",
+  sub: "hist", views: true, styles, quick, folder: "aboutSuneungHistory", label: "수능 한국사", short: "한국사", color: "#be123c",
   glow: "rgba(190,18,60,0.12)", border: "rgba(190,18,60,0.16)",
   asideSub: "수능 한국사 — 시대별 9파트 + 암기법 + 전략",
   h1: "수능 한국사,<br><em>시대별</em>로<br>흐름 잡기",
-  authors: "2015 개정 교육과정 · 2027학년도 수능까지 · 필수 영역 · 절대평가",
+  authors: "20문항 · 30분 · 필수 영역 · 절대평가",
   affiliation: "고대 · 중세·근세 · 근대·현대 · 9파트 · 암기법 · 전략 · 한눈에 요약",
   summary: true, summaryBlurb: "파트별 연표·표·함정을 카드 한 장씩에 — 시험 직전 훑어보기용",
   motion: true, motionBlurb: "‘왜?’ 인과 사슬·유물 따져 보기·연표·지도·퀴즈로 이유부터 이해하기 — 전체 합본과 파트별 재생", extra: { ...motionPages(), "map.html": mapPage() },

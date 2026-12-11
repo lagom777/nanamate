@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -40,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>혐오는 본능과 학습의 합작품이다. 핵심 회로는 진화적으로 준비돼 있지만, 무엇을 혐오할지의 목록은 양육·문화·또래를 통해 채워진다. 본인 혐오의 상당 부분이 학습된 결과라는 사실을 인식하는 것이 혐오 다루기의 출발점이다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>👶 한 줄로 이해하기</h3><p>혐오는 자라면서 부모님과 주변에서 조금씩 배우는 감정이야!</p>
   <h3>🤔 왜 중요할까?</h3><p>놀랍게도 내가 싫어하는 것들의 절반쯤은 원래부터 싫었던 게 아니라 자라면서 배운 거야. 이걸 알면 "난 원래 이게 싫어!"라는 생각이 살짝 흔들리지. 흔들린 만큼 다시 생각해볼 틈이 생겨. 또 어른이 짓는 "으웩" 표정은 아이한테 그대로 옮겨가. 그래서 한 사람의 편견이 표정과 말로 다음 세대에 전해지기도 해. 😮</p>
   <div class="info-card"><h4>🌱 꼭 알아둘 말</h4><ul><li><strong>distaste</strong>: 갓난아기도 가진 쓴맛 뱉기 반응이야.</li><li><strong>core 혐오</strong>: 4~5살쯤 생기는 "더러운 거 싫어" 감정이야.</li><li><strong>도덕 혐오</strong>: 8살쯤 생기는 "나쁜 행동 역겨워" 감정이야.</li><li><strong>관찰 학습</strong>: 어른 표정을 보고 따라 배우는 거야. 👀</li></ul></div>
@@ -58,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Rozin의 발달 연구는 혐오 발달을 4단계로 정리한다. 0~2세는 distaste만, 2~4세는 음식 선택의 보수성 증가, 4~7세는 core 혐오 본격화(시체·체액·곤충), 7세 이후에 도덕·대인 혐오 분화. 핵심 매개는 양육자의 face contagion — 부모가 짓는 혐오 표정을 아이가 거울처럼 따라 형성한다. 또래 영향은 사춘기 직전부터 급격히 강해지며, 음식·청결·외모에 대한 혐오 규범이 또래 집단을 통해 표준화된다. Haidt의 도덕기반이론은 청소년기에 purity 기반 도덕이 정치적 신념과 결합되기 시작한다는 점을 강조한다. 이 시기의 혐오 학습이 성인의 정치 성향에까지 영향을 미친다는 연구가 누적되고 있다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 혐오 발달 4단계</h4><p>0~2세 distaste → 2~4세 음식 보수성 → 4~7세 core 혐오 → 7세+ 도덕·대인 혐오. 각 단계에서 양육자 표정과 또래 어휘가 결정적 매개로 작동한다.</p></div>
   <h3>대표 예제</h3>
@@ -75,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 혐오 발달 4단계 순서</h2>
-<p>Rozin의 혐오 발달 단계를 어린 나이부터 순서대로 나열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#84cc16","prompt":"혐오가 발달하는 순서를 맞춰보세요","steps":["distaste(0~2세)","음식 보수성(2~4세)","core 혐오(4~7세)","도덕·대인 혐오(7세+)"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#84cc16","questions":[{"q":"신생아가 가진 혐오 반응은?","choices":["도덕 혐오","대인 혐오","core 혐오","distaste"],"answer":3},{"q":"core 혐오가 발달하는 나이는?","choices":["만 4~5세","생후 1개월","만 15세","만 30세"],"answer":0},{"q":"혐오 학습의 가장 강력한 매개는?","choices":["날씨","부모 표정","유전자만","수면"],"answer":1},{"q":"도덕 혐오가 분화하는 나이는?","choices":["만 1세","만 3세","만 8세 전후","만 20세"],"answer":2},{"q":"DS-R 척도가 측정하는 것은?","choices":["지능","혐오 민감성","수면 질","근력"],"answer":1}]};</script>
 </main></div>

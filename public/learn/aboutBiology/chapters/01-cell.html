@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
 <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -78,14 +79,14 @@
   C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP (세포 호흡)
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔍 한 줄로 이해하기</h3><p>세포는 생명을 이루는 가장 작은 "레고 블록"이에요! 나도, 강아지도, 나무도, 눈에 안 보이는 박테리아까지 전부 세포로 만들어졌답니다. 🧱</p>
   <h3>🤔 왜 중요할까?</h3><p>몸이 아픈 건 대부분 세포가 말썽을 부려서 생겨요. 암은 세포가 브레이크 없이 마구 늘어난 것, 당뇨는 세포가 인슐린 신호를 잘 못 알아듣는 것, 코로나19는 바이러스가 세포 안으로 몰래 쳐들어온 거예요. 그래서 세포를 알면 우리 몸과 병을 이해하는 첫걸음을 뗄 수 있어요!</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>원핵세포</strong>: 핵막이 없는 아주 단순한 세포 (예: 세균)</li><li><strong>진핵세포</strong>: 핵과 여러 소기관을 갖춘 복잡한 세포</li><li><strong>세포막</strong>: 세포 안과 밖을 나누는 울타리</li><li><strong>미토콘드리아</strong>: ATP(에너지)를 만드는 발전소 ⚡</li><li><strong>리보솜</strong>: 단백질을 조립하는 작은 기계 🔧</li></ul></div>
@@ -96,7 +97,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>세포 호흡은 해당과정(세포질) → TCA 회로(미토콘드리아 기질) → 전자전달계와 산화적 인산화(내막)의 3단계로 일어나며, 포도당 1분자에서 약 30-32 ATP가 생성됩니다. 세포 분열은 세포 주기(G1·S·G2·M)에 따라 진행되며 체크포인트가 DNA 복제·손상·방추체 부착을 검증합니다. 세포막은 인지질 이중층 + 막단백질의 유동 모자이크 구조이며, 능동 수송·수동 수송·내포·외포 작용으로 물질을 옮깁니다. 세포 신호 전달은 수용체(GPCR, RTK 등) → 2차 전령(cAMP, Ca²⁺) → 전사인자 순으로 일어납니다.</p>
   <h3>핵심 공식과 원리</h3><div class="formula">총 ATP ≈ 2(해당) + 2(TCA) + 28(산화적 인산화) ≈ 32</div>
   <h3>대표 예제</h3>
@@ -131,12 +132,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 원핵 vs 진핵 분류</h2>
-<p>각 생물을 핵막의 유무에 따라 알맞은 세포 종류로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#00e676","prompt":"각 생물을 알맞은 세포 종류로 분류하세요","groups":[{"name":"원핵세포","items":["세균","고세균"]},{"name":"진핵세포","items":["동물","식물","곰팡이","원생생물"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e676","questions":[{"q":"모든 생명체의 기본 단위는?","choices":["세포","조직","기관","계통"],"answer":0},{"q":"ATP를 만드는 에너지 공장 소기관은?","choices":["핵","미토콘드리아","골지체","액포"],"answer":1},{"q":"핵막이 없는 세포는?","choices":["진핵세포","식물세포","원핵세포","동물세포"],"answer":2},{"q":"단백질을 합성하는 소기관은?","choices":["골지체","핵","소포체","리보솜"],"answer":3},{"q":"미토콘드리아 내부공생설의 증거는?","choices":["자체 DNA","세포벽","엽록소","편모"],"answer":0}]};</script>
 </main>

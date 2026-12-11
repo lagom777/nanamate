@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -82,14 +83,14 @@
   <p>수성의 근일점 이동, 빛의 중력 편향, 중력 적색편이, 중력파 검출(2015, LIGO), GPS 보정</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 마디로!</h3><p>상대성이론은 "엄청 빠르게 움직이거나 중력이 아주 셀 때는, 시간과 공간이 늘어나고 줄어든다"고 말해요. 빛의 속도는 누가 봐도 똑같고요!</p>
   <h3>🤔 왜 알아야 할까?</h3><p>GPS가 내 위치를 정확히 알려주는 것(시간 보정), 우주에서 별빛이 휘어져 보이는 것(중력 렌즈), 아주 작은 물질에서 어마어마한 핵에너지가 나오는 것(E=mc²) 모두 상대성이론 덕분이에요. 🛰️</p>
   <div class="info-card"><h4>🌱 이 말만 알면 돼요</h4><ul><li>광속 c: 우주에서 가장 빠른 한계 속도, 약 3·10⁸ m/s</li><li>관성계: 빨라지지 않는(가속 없는) 상태</li><li>고유시간: 나와 함께 움직이는 내 시계의 시간</li><li>등가원리: 중력과 가속은 구별할 수 없어요</li><li>시공간: 시간과 공간을 하나로 묶은 4차원 무대</li></ul></div>
@@ -100,7 +101,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>특수상대성의 수학적 도구는 로런츠 변환입니다. 두 관성계 사이에서 (t, x) → (γ(t - vx/c²), γ(x - vt))로 변환되며, 이는 시공간 간격 s² = -c²t² + x²을 보존합니다. 4-벡터로 정리하면 모든 식이 깔끔해지며, 4-운동량 (E/c, p)에서 E² = (pc)² + (mc²)²가 자연스럽게 나옵니다. 일반상대성은 등가원리에서 시작합니다. 자유낙하하는 관측자는 무중력을 느끼므로 관성계와 동등합니다. 이로부터 시공간이 휘어진다는 결론과 아인슈타인 장방정식이 나옵니다. 슈바르츠실트 해는 정지 비회전 블랙홀의 시공간을 기술합니다.</p>
   <h3>핵심 공식과 의미</h3><div class="formula">γ = 1/√(1-v²/c²) &nbsp;&nbsp; E² = (pc)² + (mc²)²</div>
   <h3>대표 예제</h3>
@@ -136,12 +137,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 상대성 효과 분류</h2>
-<p>각 효과를 특수상대성과 일반상대성으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#00d4ff","prompt":"특수상대성과 일반상대성으로 분류하세요","groups":[{"name":"특수 상대성","items":["시간 팽창","길이 수축","E=mc²"]},{"name":"일반 상대성","items":["시공간 곡률","중력파","수성 근일점 이동"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00d4ff","questions":[{"q":"움직이는 시계는 어떻게 되는가?","choices":["빨라진다","느리게 간다","멈춘다","변화 없다"],"answer":1},{"q":"질량-에너지 등가 공식은?","choices":["F=ma","PV=nRT","E=mc²","v=fλ"],"answer":2},{"q":"일반상대성에서 중력의 정체는?","choices":["힘","자기장","입자 교환","시공간 곡률"],"answer":3},{"q":"v=0.6c일 때 γ 값은?","choices":["1.25","0.8","2.0","1.5"],"answer":0},{"q":"LIGO 중력파 검출 연도는?","choices":["2005년","2010년","2015년","2020년"],"answer":2}]};</script>
 </main>

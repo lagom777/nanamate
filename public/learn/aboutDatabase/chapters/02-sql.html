@@ -96,7 +96,7 @@
     background: #f9f9f9;
     padding: 20px;
     border-radius: 12px;
-    border-left: 4px solid #00d4ff;
+    border: 1px solid color-mix(in srgb, #00d4ff 30%, transparent);
     margin: 20px 0;
   }
 </style>
@@ -105,8 +105,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -141,7 +142,7 @@
 마치 우리가 한국어로 대화하듯이, SQL로 데이터베이스에게 명령을 내릴 수 있어요.
 </p>
 <p style="margin-top:15px;"><strong>예시:</strong></p>
-<p style="background:#f0f7ff; padding:12px; border-left:4px solid #1976d2; border-radius:4px; font-family:monospace;">
+<p style="background:#f0f7ff; padding:12px; border: 1px solid color-mix(in srgb, #1976d2 30%, transparent); border-radius:4px; font-family:monospace;">
 SELECT name FROM students WHERE grade = 2;
 </p>
 <p style="margin-top:10px;">위 명령은 "students 테이블에서 grade가 2인 학생의 name을 보여줘"라는 뜻입니다.</p>
@@ -588,15 +589,15 @@ function evaluateCondition(row, condition) {
   <a href="03-normalization.html" style="text-decoration:none;">정규화 →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎮 한 줄로 말하면?</h3>
   <p>SQL은 데이터베이스한테 <strong>"이거 보여줘!", "이렇게 바꿔줘!"라고 부탁하는 말</strong>이에요. 영어랑 비슷하게 생겼답니다! 🗣️</p>
 
@@ -640,7 +641,7 @@ function evaluateCondition(row, condition) {
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>SQL은 선언적 언어입니다. "어떻게" 가져올지가 아니라 "무엇을" 가져올지를 기술하면, 옵티마이저가 가장 효율적인 실행계획을 만들어 냅니다. 따라서 같은 결과를 만드는 쿼리도 작성 방식에 따라 성능이 천차만별입니다. SQL 표준은 ANSI SQL로 정의되며 ISO에서도 관리하지만, 각 RDBMS는 자체 방언을 갖습니다. SQL의 큰 줄기는 DDL(Data Definition Language: CREATE, ALTER, DROP), DML(Data Manipulation Language: SELECT, INSERT, UPDATE, DELETE), DCL(Data Control Language: GRANT, REVOKE), TCL(Transaction Control: COMMIT, ROLLBACK)로 나뉩니다. 조인은 INNER, LEFT, RIGHT, FULL 네 가지가 표준이며, 자기 자신을 조인하는 셀프 조인은 조직도나 카테고리 트리 같은 계층 구조 표현에 쓰입니다. 그룹화는 GROUP BY와 HAVING이 핵심이고, 윈도우 함수(OVER 절)는 그룹화하지 않고도 누적·순위·이동평균을 계산하게 해 줍니다.</p>
 
@@ -736,12 +737,8 @@ CROSS  JOIN LATERAL (
 </div>
 
 
-<h2>🕹️ 직접 해보기 — SELECT 처리 순서</h2>
-<p>SELECT 쿼리가 실제로 처리되는 순서대로 절을 배치해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#0d6efd","prompt":"SELECT 쿼리 처리 순서대로 놓으세요","steps":["FROM","WHERE","GROUP BY","HAVING","SELECT","ORDER BY"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0d6efd","questions":[{"q":"데이터를 조회하는 SQL 명령은?","choices":["INSERT","DELETE","SELECT","DROP"],"answer":2},{"q":"CREATE, ALTER, DROP이 속한 언어는?","choices":["DDL","DML","DCL","TCL"],"answer":0},{"q":"행을 필터링하는 조건절은?","choices":["ORDER BY","GROUP BY","HAVING","WHERE"],"answer":3},{"q":"SELECT 문 실행 시 가장 먼저 처리되는 절은?","choices":["SELECT","FROM","WHERE","ORDER BY"],"answer":1},{"q":"GRANT, REVOKE가 속한 언어는?","choices":["DDL","DML","DCL","CRUD"],"answer":2}]};</script>
 </main>

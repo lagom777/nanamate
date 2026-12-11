@@ -10,11 +10,12 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-graph.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -69,16 +70,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="02-algebra.html" style="text-decoration:none;">← 2. 대수 — 방정식과 다항식</a><a href="04-geometry.html" style="text-decoration:none;">4. 기하 — 도형과 피타고라스 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄 요약</h3>
   <p>함수는 "넣으면 딱 하나가 나오는 기계", 그래프는 그 기계의 기록을 한 장의 그림으로 그린 거예요. 그림 모양만 봐도 기계 성격(늘어나? 줄어? 최고점?)을 알 수 있어요!</p>
   <h3>🤔 이걸 왜 배워요?</h3>
@@ -104,7 +105,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>함수의 엄밀한 정의는 집합론적입니다: f ⊂ X×Y인 순서쌍의 집합으로, 각 x∈X에 대해 (x, y)∈f인 y가 유일하게 존재하는 것. "규칙"이라는 직관을 집합으로 번역한 이 정의 덕분에, 공식으로 표현 안 되는 함수(디리클레 함수: 유리수에서 1, 무리수에서 0)도 당당한 함수가 됩니다.</p>
   <p>단사(injective)·전사(surjective)·전단사(bijective)의 구분이 역함수 이론의 전부입니다. 단사 = 수평선 판정(어떤 수평선도 그래프와 많아야 한 번 교차), 전사 = 치역이 공역 전체, 전단사 = 둘 다 = 역함수 존재. y = x²은 ℝ→ℝ로는 단사도 전사도 아니지만, 정의역을 [0,∞)로, 공역을 [0,∞)로 제한하면 전단사가 되어 √x가 탄생합니다 — <strong>역함수는 종종 "제한"의 산물</strong>입니다(5장의 arcsin도 같은 방식).</p>
@@ -144,12 +145,8 @@
 <p>45초 안에 이차함수 <strong>y = a(x − h)² + k</strong>의 파란 <strong>꼭짓점을 끌고</strong>(h, k), <strong>곡률 a</strong>를 바꿔 떠 있는 코인을 모두 통과시키세요. 완성한 곡선을 직접 제출하면 통과한 코인 수와 다음 조정 방향을 즉시 알려줍니다. 세 번의 제출 기회, 시간 보너스, 단계별 점수와 재도전이 있는 포물선 복원 미션입니다.</p>
 <div id="nm-graph"></div>
 
-<h2>🕹️ 직접 해보기 — 함수 용어 상황 판단</h2>
-<p>함수의 핵심 용어와 그 뜻을 연결해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#f43f5e","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"정의역","def":"넣을 수 있는 입력의 집합"},{"term":"치역","def":"실제로 나오는 출력의 집합"},{"term":"그래프","def":"점 (입력, 출력)을 찍은 그림"},{"term":"합성 g∘f","def":"f의 출력을 g의 입력에 연결"},{"term":"역함수 f⁻¹","def":"출력에서 입력을 되찾는 함수"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f43f5e","questions":[{"q":"함수의 핵심 조건은?","choices":["출력이 항상 양수","입력 하나에 출력 하나","입력이 자연수","그래프가 직선"],"answer":1},{"q":"실제로 나온 출력들의 집합은?","choices":["정의역","치역","공역","여집합"],"answer":1},{"q":"역함수 그래프의 대칭축은?","choices":["y = x","x축","y축","원점"],"answer":0},{"q":"f(x−p)+q의 그래프 이동은?","choices":["x로 −p, y로 q","x로 q, y로 p","x로 p, y로 q","이동 없음"],"answer":2},{"q":"f(x,y)=x²−y²의 곡면은?","choices":["평면","포물면","구면","안장면"],"answer":3}]};</script>
 </main>

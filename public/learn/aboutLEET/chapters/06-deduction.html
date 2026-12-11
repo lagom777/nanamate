@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">⚖️ 표지</a></li>
@@ -24,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 벤다이어그램(겹친 원 3개)과 도미노 추론 사슬</span>
 <h2>연역논증이란 무엇인가</h2><p>연역논증은 <strong>전제가 모두 참이라면 결론이 반드시 참일 수밖에 없는 논증</strong>입니다. 귀납논증이 "아마 참일 것"이라는 강도의 문제라면, 연역논증은 <strong>필연성</strong>의 문제입니다 — 전제를 인정하면서 결론을 부정하는 것은 논리적으로 불가능합니다. LEET 추리논증의 핵심은 이 필연성을 형식만 보고 판별하는 능력, 즉 <strong>타당성(validity) 판단</strong>입니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>연역논증은 두 단계로 평가합니다. ① <strong>타당성</strong>: 형식이 올바른가 — 전제가 참이라는 가정하에 결론이 거짓일 수 없는가. ② <strong>건전성(soundness)</strong>: 타당한 데다 전제가 실제로 참인가. 시험에서 묻는 것은 대부분 ①이며, 타당성은 내용이 아니라 <strong>형식</strong>만으로 결정됩니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>연역논증은 <strong>규칙대로만 움직이는 퍼즐</strong>이에요. 수학 방정식처럼, 주어진 규칙(전제)을 따라가기만 하면 답(결론)이 반드시 나와요. 재주나 운이 아니라 규칙의 힘이에요. 🧩</p>
   <h3>😮 도미노로 이해해요</h3><p>도미노를 일렬로 세워 두고 첫 번째를 톡 넘기면 어떻게 되죠? 마지막 것까지 <strong>반드시</strong> 넘어져요. 연역논증도 똑같아요. "비가 오면 → 땅이 젖는다"(규칙)와 "비가 왔다"(첫 도미노)가 있으면 "땅이 젖었다"(마지막 도미노)는 꼬리물기처럼 자동으로 따라와요. 이걸 <strong>전건긍정</strong>이라고 해요. 그런데 거꾸로 "땅이 젖었다, 그러니 비가 왔다!"라고 하면? 스프링클로러가 젖게 했을 수도 있잖아요. 이건 규칙을 거꾸로 탄 실수, <strong>후건긍정 오류</strong>예요. 🚫</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>전제</strong>: 논증의 출발점이 되는 문장(도미노의 앞쪽)</li><li><strong>결론</strong>: 전제에서 따라 나오는 문장(도미노의 끝쪽)</li><li><strong>타당성</strong>: 전제가 참이면 결론이 반드시 참인 성질</li><li><strong>전건긍정</strong>: P→Q, P ∴ Q (앞 도미노를 넘기기)</li><li><strong>후건부정</strong>: P→Q, ¬Q ∴ ¬P (뒤가 안 넘어졌으니 앞도 안 넘긴 것)</li><li><strong>대우</strong>: P→Q를 ¬Q→¬P로 바꾼 것 — 원래 명제와 똑같은 내용!</li></ul></div>
@@ -41,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>타당성과 건전성</h3><p>연역논증을 평가하는 두 기준을 구분해야 합니다. <strong>타당성(validity)</strong>은 형식의 성질입니다: 전제가 모두 참이라고 <em>가정</em>할 때 결론이 거짓인 경우가 논리적으로 불가능하면 타당합니다. 전제의 실제 참·거짓은 묻지 않습니다. <strong>건전성(soundness)</strong>은 여기에 한 조건을 더합니다 — 타당한 논증이면서 전제가 실제로 모두 참인 경우, 그 논증은 건전하며 결론도 실제로 참입니다. LEET에서 "이 추론이 타당한가"라고 물을 때는 내용의 사실 여부가 아니라 <strong>형식의 필연성</strong>만 판단해야 합니다.</p>
   <div class="info-card"><h4>⚖️ 핵심 추론 형식 정리</h4><ul><li><strong>전건긍정(modus ponens)</strong>: P→Q, P ∴ Q — 타당</li><li><strong>후건부정(modus tollens)</strong>: P→Q, ¬Q ∴ ¬P — 타당</li><li><strong>정언삼단논법</strong>: 모든 M은 P, 모든 S는 M ∴ 모든 S는 P — 타당</li><li><strong>후건긍정 오류</strong>: P→Q, Q ∴ P — 부당</li><li><strong>전건부정 오류</strong>: P→Q, ¬P ∴ ¬Q — 부당</li></ul></div>
   <h3>정언삼단논법</h3><p>정언삼단논법은 정언명제("모든 ~는 ~이다" 류) 세 개로 이뤄진 논증입니다. 표준형: "모든 M은 P이다. 모든 S는 M이다. 그러므로 모든 S는 P이다." 여기서 M(매개념)이 두 전제를 연결하는 다리 역할을 합니다. 벤다이어그램으로 그리면 S의 원이 M의 원 안에, M의 원이 P의 원 안에 포함되므로, S는 자동으로 P 안에 들어갑니다 — 이것이 타당성의 시각적 확인입니다. 반면 "모든 P는 M, 모든 S는 M ∴ 모든 S는 P"처럼 매개념이 양쪽 전제의 술어 자리에만 있으면 다리가 놓이지 않아 부당합니다.</p>
@@ -56,12 +57,8 @@
   <h3>복합 명제의 추론 연습</h3><p>복합 명제에서는 기본 형식을 조합합니다. 예: "(P∨Q)→R, ¬R ∴ ?" — 후건부정을 적용하면 ¬(P∨Q), 드모르간 법칙으로 ¬P∧¬Q를 얻습니다. "(P→Q)∧(R→S), P∨R ∴ ?" — 양도논법(constructive dilemma)으로 Q∨S를 얻습니다. 풀이 순서는 ① 조건·선언·연언으로 기호화, ② 타당한 형식(전건긍정·후건부정·선언삼단논법·가언삼단논법)만 적용, ③ 결론을 선택지와 대조입니다. 중간 단계를 생략하고 직관으로 건너뛰는 순간 후건긍정 오류로 빠지기 쉽습니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 타당하지만 건전하지 않은 논증과, 건전한 논증을 각각 하나씩 직접 만들어 보세요. 그다음 "결론이 참인데 부당한 논증"도 만들어 보세요. (힌트: 건전성에는 전제의 참이 필요하고, 부당한 형식으로도 우연히 참인 결론에 닿을 수 있습니다.)</div>
 </div>
-<h2>🕹️ 직접 해보기 — 타당한 형식 vs 오류 형식 분류</h2>
-<p>각 추론 형식을 타당한 논증과 오류 논증으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#b91c1c","prompt":"추론 형식을 타당/오류로 분류하세요","groups":[{"name":"타당한 논증 형식","items":["전건긍정(modus ponens)","후건부정(modus tollens)","정언삼단논법"]},{"name":"오류 논증 형식","items":["후건긍정 오류","전건부정 오류","역 명제 전이"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해 보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b91c1c","questions":[{"q":"전건긍정(modus ponens)의 형식으로 옳은 것은?","choices":["P→Q, P ∴ Q","P→Q, Q ∴ P","P→Q, ¬P ∴ ¬Q","P∨Q, P ∴ ¬Q"],"answer":0},{"q":"다음 중 후건긍정 오류에 해당하는 것은?","choices":["P→Q, P ∴ Q","P→Q, ¬Q ∴ ¬P","P→Q, Q ∴ P","모든 M은 P, 모든 S는 M ∴ 모든 S는 P"],"answer":2},{"q":"논증의 타당성(validity)이란?","choices":["전제가 실제로 참인 성질","전제가 모두 참일 때 결론이 거짓일 수 없는 성질","결론이 다수에게 받아들여지는 성질","전제와 결론의 내용이 같은 성질"],"answer":1},{"q":"모든 M은 P이다. 모든 S는 M이다. 타당하게 도출되는 결론은?","choices":["모든 P는 S이다","어떤 S는 P가 아니다","모든 M은 S이다","모든 S는 P이다"],"answer":3},{"q":"P→Q이고 ¬Q일 때 타당하게 도출되는 결론은?","choices":["P","¬P","Q","P∧Q"],"answer":1}]};</script>
 </main></div>

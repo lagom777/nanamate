@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">📊 표지</a></li><li><a href="01-micro.html">1. 미시경제학</a></li><li><a href="02-macro.html">2. 거시경제학</a></li><li><a href="03-finance.html">3. 금융과 투자</a></li><li><a href="04-trade.html">4. 국제무역</a></li><li><a href="05-behavioral.html">5. 행동경제학</a></li><li><a href="06-development.html">6. 경제발전</a></li><li><a href="07-labor.html">7. 노동경제학</a></li><li><a href="08-public-finance.html">8. 재정학</a></li><li><a href="09-crypto-fintech.html">9. 크립토/핀테크</a></li></ol></aside>
@@ -15,15 +16,15 @@
 <h2>국제무역 개요</h2><p>International Trade & Globalization의 핵심 원리를 3D 시각화와 함께 학습합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>비교우위론과 절대우위론을 바탕으로 국제무역의 이익, 관세 및 보호무역주의, 환율 변동의 경제적 영향을 분석합니다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭 선택. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습 가능.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한마디로!</h3>
   <p>국제무역은 나라들이 서로 잘하는 걸 만들어 바꿔 쓰는 "세계 물물교환"이에요. 🌍</p>
   <h3>🤔 왜 중요할까?</h3>
@@ -52,7 +53,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>고전무역이론은 리카도의 비교우위론에서 시작합니다. 두 나라가 절대생산성에서 모두 열위라도 상대적 생산성이 더 높은 재화에 특화하면 양국 모두 후생이 증가합니다. 헥셔-올린 모형은 무역 패턴이 요소부존비율에 의해 결정된다고 설명하며, 자본풍부국은 자본집약재를, 노동풍부국은 노동집약재를 수출합니다. 스톨퍼-새뮤얼슨 정리는 무역이 풍부 요소의 실질소득을 올리고 희소 요소의 소득을 떨어뜨림을 보여 무역에 따른 분배 갈등을 설명합니다. 신무역이론(Krugman)은 규모의 경제와 제품차별로 산업내무역을 설명하며, 신신무역이론(Melitz)은 기업의 이질성과 고정수출비용으로 일부 생산성 높은 기업만 수출함을 보입니다. 환율은 무역수지·자본수지·구매력평가를 통해 장단기 결정 요인이 다릅니다.</p>
   <h3>핵심 모델/공식</h3>
@@ -91,12 +92,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 한국 반도체 수출의 부가가치 분해를 TiVA 데이터로 수행해 실제 한국 부가가치 비중과 대중국 의존도를 정량적으로 분석해 보세요.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 수출 vs 수입 분류</h2>
-<p>무역의 방향과 장벽 개념을 두 그룹으로 나눠 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#0891b2","prompt":"항목을 알맞은 그룹으로 분류하세요","groups":[{"name":"수출(파는 것)","items":["반도체","자동차"]},{"name":"수입(들여오는 것)","items":["원유","식량","베트남 커피"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0891b2","questions":[{"q":"수입품에 붙이는 세금은?","choices":["부가세","소득세","관세","취득세"],"answer":2},{"q":"비교우위 원리를 발견한 학자는?","choices":["리카도","케인즈","크루그먼","프리드먼"],"answer":0},{"q":"두 나라 화폐의 교환 비율은?","choices":["관세","FTA","금리","환율"],"answer":3},{"q":"요소부존비율로 무역을 설명하는 모형은?","choices":["멜리츠","헥셔-올린","중력모형","리카도"],"answer":1},{"q":"한-EU FTA가 발효된 해는?","choices":["2007년","2009년","2011년","2015년"],"answer":2}]};</script>
 </main></div>

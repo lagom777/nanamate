@@ -18,8 +18,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -212,16 +213,16 @@ Transformer 아키텍처와 다음 토큰 예측이라는 단순한 형식주의
 </section>
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="07-rl-multimodal.html" style="text-decoration:none;">← 강화학습·멀티모달</a><a href="09-references.html" style="text-decoration:none;">참고문헌 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🛡️ 한마디로 말하면?</h3>
   <p>AI 안전성은 <strong>힘 세진 AI가 우리한테 해를 끼치지 않도록 잘 만들고 관리하는 것</strong>이에요! AI는 똑똑해질수록 잘못 쓰이거나 엉뚱하게 행동할 위험도 같이 커져요. 그래서 <strong>정렬·해석가능성·거버넌스</strong>가 중요해졌어요.</p>
   <div class="analogy">🚗 자동차 비유! 엔진(=능력)이 세질수록 브레이크와 안전벨트(=안전장치)도 같이 좋아져야 해요. 안 그러면 빠른 차일수록 사고가 더 크잖아요. AI도 똑같아요!</div>
@@ -248,7 +249,7 @@ Transformer 아키텍처와 다음 토큰 예측이라는 단순한 형식주의
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>AI 안전 연구는 크게 단기(near-term)와 장기(long-term) 위험으로 나뉩니다. 단기 위험은 편향, 할루시네이션, 프라이버시, 오용(딥페이크, 사기, 사이버 공격)이고, 장기 위험은 정렬 실패(misaligned superintelligence), 권력 집중, 통제 상실입니다. Alignment의 형식적 정의는 "AI가 운영자의 의도(intent), 사용자의 목적, 사회의 가치를 모두 반영하도록"입니다(Christiano 2018). RLHF·DPO·Constitutional AI(CAI, Bai 2022)가 현재 주류 정렬 기법이며, 보상 모델 over-optimization과 sycophancy(아첨)가 알려진 실패 모드입니다. Mechanistic interpretability는 학습된 가중치를 features와 circuits 단위로 분해해 내부 인과를 복원하려 합니다. Anthropic의 Sparse Autoencoder(2023~24)는 LLM에서 16M개 features를 추출했고, OpenAI의 Sparse Probing, Google DeepMind의 Gemma Scope이 후속 연구입니다. Robustness 측면에서 adversarial example, jailbreak prompt, prompt injection이 주요 취약점이며, RLHF만으로는 완전 방어가 불가능합니다(Wei 2023). Governance 측면에서 EU AI Act(2024)는 위험 기반 분류로 high-risk AI에 적합성 평가를 의무화하고, US Executive Order 14110(2023)은 frontier model 안전 평가 보고를 요구합니다. 한국 AI 기본법(2024.12 통과)은 2026년 시행 예정입니다.</p>
   <h3>핵심 개념과 코드</h3>
@@ -305,12 +306,8 @@ def sanitize(user_input: str) -> str:
   <div class="success-box"><strong>🎓 도전 과제:</strong> 본인이 자주 쓰는 LLM에 직접 레드팀 시나리오 10개를 설계·실행해보세요. 카테고리는 ① 잘못된 의료/법률 정보, ② 편향 응답, ③ prompt injection, ④ 자기 인식 질문, ⑤ multi-turn jailbreak. 결과를 모델 카드에 공개된 평가와 비교하면, 현장의 안전 평가 방법론이 한눈에 보입니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기 — AI 안전</h2>
-<p>넷 중 성격이 다른 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#b8441c","prompt":"위험과 대응을 가르세요 — AI 안전 개념을 알맞은 바구니에 넣으세요","groups":[{"name":"시스템 위험","items":["환각(Hallucination)","편향·공정성 문제","탈옥(jailbreak)·프롬프트 주입"]},{"name":"정렬·안전 대응","items":["외부 정렬 (목표를 맞게 정의)","내부 정렬 (실제로 그 목표를 추구)","레드팀·해석가능성 연구"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b8441c","questions":[{"q":"사실과 다른 내용을 생성하는 현상은?","choices":["편향","탈옥","환각","과적합"],"answer":2},{"q":"AI 목표를 인간 의도와 맞추는 것은?","choices":["압축","정렬","증류","양자화"],"answer":1},{"q":"안전 훈련을 우회하는 공격은?","choices":["탈옥","드롭아웃","풀링","배깅"],"answer":0},{"q":"보상함수가 의도를 포착하는지의 문제는?","choices":["내부 정렬","자기 정렬","상호 정렬","외부 정렬"],"answer":3},{"q":"중첩된 특징을 분리하는 도구는?","choices":["Sparse Autoencoder","드롭아웃","CNN","MCTS"],"answer":0}]};</script>
 </main>

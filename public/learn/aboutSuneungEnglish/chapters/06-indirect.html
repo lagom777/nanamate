@@ -15,6 +15,10 @@
 <script defer src="../../shared/sections.js"></script>
 <link rel="stylesheet" href="../../shared/study-style.css">
 <script defer src="../../shared/study-style.js"></script>
+<script>try{document.documentElement.classList.add(localStorage.getItem('nm:view')==='sum'?'vw-sum':'vw-full')}catch(e){document.documentElement.classList.add('vw-full')}</script>
+<link rel="stylesheet" href="../../shared/views.css">
+<script defer src="../../shared/views.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><a href="../../my-style.html" class="hub-back-link my-style-link">🙋 내 성향</a><h3>영어 목차</h3><ol>
@@ -34,12 +38,11 @@
 <li><a href="../summary.html">📌 한눈에 요약</a></li>
 <li><a href="../practice.html">📝 수능 풀어보기</a></li>
 <li><a href="../study-style.html">🧭 논리형 공부법</a></li>
-<li><a href="../../aboutMyVocab/index.html">🔊 나만의 영단어장</a></li>
 </ol></aside>
 <main>
 <header class="paper-header"><h1>무관한 문장·순서·삽입·요약 (35~40번)</h1><p class="authors">Part 6 · 독해</p><p class="affiliation">간접 쓰기 유형</p></header>
-
-<div class="nms-stepband"><b>① 틀 잡기</b><span>30초 — ‘짧게 보기’만 먼저. 더 필요할 때 아래를 펼치기</span></div>
+<div class="vw-bar" role="tablist" aria-label="보기 방식"><button type="button" role="tab" data-vw-go="sum">⚡ 요약 보기</button><button type="button" role="tab" data-vw-go="full">📖 전체 보기</button><span class="vw-hint">요약은 핵심만 · 전체는 절마다 설명과 움직이는 그림</span></div>
+<div class="vw-s">
 <section class="nmq" aria-label="짧게 보기">
 <div class="nmq-h"><b>⚡ 짧게 보기</b><span>30초</span></div>
 <p class="nmq-one">This · The · They는 앞에 나온 걸 가리킨다. 그게 먼저 나와야 맞다.</p>
@@ -81,7 +84,8 @@
 <p class="nms-first">문제부터 부딪치고 싶다면 <a href="#examples">대표 예제</a>를 먼저 풀고, 막힌 고리만 사슬에서 찾아 채우세요.</p></div></div>
 </div>
 </section></details>
-<details class="mg-wrap"><summary>📌 이 파트 한눈에 요약 맵</summary><div class="mg">
+<p><a class="cta sm" href="../summary.html#p6">📌 이 파트 한눈에 요약 →</a></p>
+<details class="mg-wrap" open><summary>📌 이 파트 한눈에 요약 맵</summary><div class="mg">
 <div class="mg-top"><span class="mg-chip">📌 한눈에 요약</span><span class="mg-tag">지시어(This·The·They)가 받는 대상이 이미 나왔는지 — 화살표가 뒤로 돌아가지 않는 배열</span></div>
 <div class="mg-grid"><section class="mg-card c1 wide"><h3><i>🗂️</i>네 유형</h3><div class="mg-tbl"><table><thead><tr><th>문항</th><th>묻는 것</th><th>정답의 모습</th><th>먼저 표시할 단서</th></tr></thead><tbody><tr><th scope="row">35 무관한 문장</th><td data-l="묻는 것">흐름과 관계없는 문장 하나</td><td data-l="정답의 모습">빼도 앞뒤가 이어지고 화제만 벗어남</td><td data-l="먼저 표시할 단서">첫 문장의 화제, 지시어</td></tr><tr><th scope="row">36~37 순서</th><td data-l="묻는 것">(A)(B)(C) 배열</td><td data-l="정답의 모습">지시어가 앞에서 뒤로만 이어짐</td><td data-l="먼저 표시할 단서">블록 첫 문장의 대명사·the·연결어</td></tr><tr><th scope="row">38~39 삽입</th><td data-l="묻는 것">주어진 문장이 들어갈 자리</td><td data-l="정답의 모습">대명사·연결어·the가 바로 앞을 받음</td><td data-l="먼저 표시할 단서">삽입문 첫머리와 자리 앞뒤 문장</td></tr><tr><th scope="row">40 요약</th><td data-l="묻는 것">(A)(B)의 짝</td><td data-l="정답의 모습">두 덩어리를 각각 추상화한 짝</td><td data-l="먼저 표시할 단서">글의 전환점, 두 칸의 관계(but)</td></tr></tbody></table></div></section>
 <section class="mg-card c2"><h3><i>✂️</i>35번 무관한 문장</h3><div class="mg-f">화제 = 글이 밀고 가는 주장 한 줄<br>소재 = 그 안에 등장하는 대상의 이름<br>무관 문장 = 소재는 남고 화제가 바뀌는 문장</div><p class="mg-note tip"><span>💡</span>빼 보았을 때 뒤 문장의 this/the가 받을 대상을 잃으면 그 문장은 유관. also가 있어도 주체·상황이 바뀌면 함정.</p></section>
@@ -91,22 +95,49 @@
 <div class="mg-traps"><h3>⚠ 이 파트 함정 — 이렇게 속입니다</h3><ul><li><s>소재가 같으면 유관</s><b>→</b><em>주체·주장이 바뀌면 35번의 답</em></li><li><s>무관 후보를 뺄 때 뒤 문장을 안 봄</s><b>→</b><em>뒤 문장의 this/the가 대상을 잃으면 유관</em></li><li><s>내용이 비슷해 보이는 순서</s><b>→</b><em>지시어가 받는 대상이 이미 나왔는지가 우선</em></li><li><s>정관사 the를 새 정보로</s><b>→</b><em>the + 명사는 앞에서 소개된 것</em></li><li><s>However 삽입문을 같은 방향 자리에</s><b>→</b><em>바로 앞과 평가가 반대인 자리</em></li><li><s>They를 가장 익숙한 명사에</s><b>→</b><em>바로 앞의 수·성이 맞는 명사</em></li><li><s>요약에서 한 칸만 보고 짝 선택</s><b>→</b><em>두 칸 모두 글과 방향이 같은지</em></li><li><s>사례의 사물 이름을 상위어로</s><b>→</b><em>한 단계 위의 말을 찾기</em></li></ul></div>
 <p class="mg-ask"><b>수능은 이렇게 묻는다</b>35: 화제 이탈 문장 / 36~37: 첫 문장 지시어로 배열 / 38~39: 삽입문 첫 단어가 요구하는 앞 정보 / 40: 전환점으로 두 덩어리를 추상화한 짝</p>
 </div></details>
-<p><a class="cta sm" href="../summary.html#p6">📌 이 파트 한눈에 요약 →</a></p>
-<div class="nms-stepband"><b>② 이해하기</b><span>본문은 절 제목만 보입니다 — 지금 필요한 절만 펼쳐 ‘왜’를 두 번 물으며 읽기</span></div>
+<h2>한 줄 정리</h2>
+<div class="vw-easy"><h3>한 줄</h3>
+<p>간접 쓰기는 새 정보를 a로, 이미 나온 정보를 the·this·대명사로 받는지 보는 문항입니다. 같은 단어가 있어도 화제가 바뀌면 35번의 답입니다.</p>
+<ul>
+<li>순서는 블록 첫 문장의 This, They, The, At first만 먼저 잇습니다.</li>
+<li>삽입은 주어진 문장의 첫 단어가 요구하는 정보가 바로 앞에 있는 자리를 고릅니다.</li>
+<li>요약은 글을 두 덩어리로 나누어 각각 한 단계 위로 올립니다.</li>
+</ul></div>
+<h3>풀이 순서 · 한 걸음 더</h3>
+<div class="vw-hard"><p>35번은 후보를 뺀 뒤 다음 문장의 지시어가 살아 있는지까지 확인합니다. 36·37번은 블록 본문을 반복하지 않고, 앞 블록의 끝이 만든 새 정보와 다음 블록의 첫 지시어만 연결합니다. 배열이 둘 남으면 시간 표지와 However의 방향만 검산합니다.</p>
+<p>38·39번은 다섯 자리 옆에 탈락 이유를 한 단어로 적고, 이유가 없는 자리를 고릅니다. 40번은 (A)만 맞는 짝을 마지막에 한 번 더 지웁니다. 요약문 안의 but, from–to가 두 칸의 관계와 같은지가 그 기준입니다. 막힌 문항은 표시하고 장문으로 넘어갑니다.</p></div>
+<h2>자주 나오는 함정</h2><div class="trap-list"><ul>
+<li><strong>소재가 같으면 유관하다고 보기.</strong> 같은 명사가 있어도 주체와 주장이 바뀌면 35번의 답입니다. also가 붙어 있어도 화제를 다시 확인합니다.</li>
+<li><strong>무관 후보를 뺄 때 뒤 문장을 안 보기.</strong> 뺐더니 뒤 문장의 this나 the가 받을 대상을 잃으면 그 문장은 유관입니다. 빼도 화살표가 남는 문장만 답입니다.</li>
+<li><strong>내용이 비슷해 보이는 순서로 블록을 배열하기.</strong> 지시어가 없는 유사성은 오답 배열을 만듭니다. This, the, Each가 받는 대상이 이미 나왔는지가 우선입니다.</li>
+<li><strong>정관사 the를 새 정보로 읽기.</strong> the + 명사는 그 명사가 앞에 소개되었다는 표시입니다. a로 소개되기 전에 the 블록을 앞에 두지 않습니다.</li>
+<li><strong>However 삽입문을 같은 방향의 자리에 넣기.</strong> 바로 앞 문장과 평가가 반대인 자리만 However가 성립합니다. 예시나 첨가 사이에 넣지 않습니다.</li>
+<li><strong>They를 글 전체에서 가장 익숙한 명사에 연결하기.</strong> 삽입문의 대명사는 바로 앞의 수·성이 맞는 명사를 받습니다. 멀리 있는 주인공을 습관으로 고르지 않습니다.</li>
+<li><strong>요약에서 한 칸만 보고 짝을 고르기.</strong> 한 칸은 맞고 한 칸은 반대인 쌍이 가장 오래 남습니다. but이면 두 칸의 방향이 둘 다 글과 같은지 확인합니다.</li>
+<li><strong>사례의 사물 이름을 요약의 상위어로 쓰기.</strong> 카드, 빵, 버스 같은 구체어는 두 덩어리를 포괄하지 못합니다. 제한, 추적, 접근처럼 한 단계 위의 말을 찾습니다.</li>
+<li><strong>시간 표지만으로 순서를 확정하기.</strong> Then, Later는 여러 블록에 붙을 수 있습니다. These · the + 명사가 받을 대상이 앞에 있는지로 검산합니다.</li>
+<li><strong>삽입문의 첫 단어만 보고 자리 뒤 문장을 안 보기.</strong> 정답 자리 바로 뒤의 So · This는 삽입문이 있어야 설명됩니다. 자리 앞뒤를 함께 확인합니다.</li>
+</ul></div>
+<h2>모션으로 한 번에</h2><p>이 파트의 움직이는 그림 4개를 이어서 봅니다. 절마다 자세한 설명과 함께 보려면 위의 <b>📖 전체 보기</b>로 바꾸세요.</p>
+<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=22,23,24,25" loading="lazy" allowfullscreen title="무관한 문장·순서·삽입·요약 (35~40번) — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
+<p class="vw-next"><button type="button" class="cta" data-vw-go="full">📖 전체 보기로 자세히 공부하기 →</button></p>
+</div>
+<div class="vw-f">
 
 <p>35번부터 40번까지는 간접 쓰기입니다. 글을 직접 쓰지 않고, 흐름에서 벗어난 문장을 빼거나, 단락의 순서를 맞추거나, 한 문장을 끼우거나, 요약의 두 칸을 채웁니다. 공통 단서는 대명사, 정관사, 연결어, 시간의 흐름입니다. 소재 단어가 같다는 이유만으로 문장을 남기면 35번에서 틀리고, 지시어가 가리키는 대상을 확인하지 않으면 36번부터 39번까지 흔들립니다.</p>
-<h2>모션으로 보기</h2>
-<p>이 파트의 개념을 움직이는 그림으로 먼저 봅니다. 그림을 누르면 멈추고, 아래 막대로 원하는 시간으로 이동하거나 <b>½×</b>(느리게)·<b>🔁</b>(반복)·<b>⛶</b>(전체화면)로 볼 수 있습니다.</p>
-<div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=12,13,14" loading="lazy" allowfullscreen title="무관한 문장·순서·삽입·요약 (35~40번) — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
-<p><a class="cta sm" href="../motion.html#s12">🎬 글의 순서 — a로 소개하고 the · This로 받는다</a> <a class="cta sm" href="../motion.html#s13">🎬 문장 삽입 — 탈락 이유가 안 적히는 자리</a> <a class="cta sm" href="../motion.html#s14">🎬 요약문 — 두 덩어리를 한 단계 위의 말로</a></p>
-<div class="sec-bar"><span>본문 6절 · 제목을 누르면 펼쳐집니다</span><button type="button" class="sec-all" data-sec-all aria-pressed="false">모두 펼치기</button></div>
-<details class="sec"><summary><h2>1. 네 유형이 묻는 것</h2></summary>
+<nav class="vw-toc" aria-label="이 파트 차례"><b>이 파트 차례</b><ol><li><a href="#sec-1">1. 네 유형이 묻는 것</a></li><li><a href="#sec-2">2. 무관한 문장: 화제 이탈과 소재 유지</a></li><li><a href="#sec-3">3. 글의 순서: 지시어·연결어·시간</a></li><li><a href="#sec-4">4. 문장 삽입: 삽입문의 단서와 앞뒤 논리</a></li><li><a href="#sec-5">5. 요약문: 핵심을 추상화하고 (A)(B)를 가르기</a></li><li><a href="#sec-6">6. 오답 패턴과 풀이 순서</a></li></ol><span class="vw-toc-n">🎬 움직이는 그림 4개가 본문 곳곳에 있습니다</span></nav>
+
+<div class="vw-body">
+<h2 id="sec-1">1. 네 유형이 묻는 것</h2>
 <p>빈칸 다음이 간접 쓰기입니다. 설명이나 논증 글이 많고, 시간 순서가 있으면 그 표지도 단서가 됩니다. 네 유형은 묻는 형식만 다르고, 글이 한 화제를 유지한 채 이미 나온 정보를 다시 받는지 보는 점은 같습니다. 처음 나온 대상은 a나 무관사로 소개되고, 다시 나올 때는 the, this, such, 대명사로 받습니다. 이 사슬이 끊긴 곳을 찾는 방식이 문항마다 다를 뿐입니다.</p>
+<p><strong>간접 쓰기는 ‘이미 나온 것을 받는 말’의 사슬을 따라가는 문항입니다.</strong> 왜 이 사슬이 답을 정하는지 보면 이렇습니다. 글쓴이는 새 대상을 a로 소개합니다 → 다시 말할 때는 the, this, 대명사로 받습니다 → 받는 말은 받을 대상이 앞에 있어야만 뜻이 섭니다 → 그래서 받는 말의 위치가 문장과 단락의 앞뒤를 정합니다.</p>
+<p>내용을 다 이해하지 못해도, 받는 말과 받을 대상의 짝만 맞으면 순서와 자리가 나옵니다. 반대로 내용을 다 이해해도 이 짝을 확인하지 않으면 ‘비슷한 내용끼리 붙이는’ 오답으로 갑니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 네 유형 모두 정답 근거가 문장 첫머리의 작은 말(This, They, the, However, also)에 있는 일이 많습니다. 오답은 소재가 같은 문장끼리 붙여 놓아 ‘내용이 비슷하니 이어진다’는 느낌을 이용합니다. 비슷함이 아니라 받는 말의 짝으로 판정합니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>문항</th><th>묻는 것</th><th>지문 구조</th><th>정답의 모습</th><th>먼저 표시할 단서</th></tr></thead><tbody><tr><td data-l="문항">35 무관한 문장</td><td data-l="묻는 것">전체 흐름과 관계 없는 문장 하나</td><td data-l="지문 구조">①~⑤가 붙은 한 단락</td><td data-l="정답의 모습">빼도 앞뒤가 이어지고, 화제만 벗어난 문장</td><td data-l="먼저 표시할 단서">첫 문장의 화제, 각 문장의 지시어</td></tr><tr><td data-l="문항">36~37 순서</td><td data-l="묻는 것">주어진 글 다음에 올 (A)(B)(C)의 배열</td><td data-l="지문 구조">도입 글 + 블록 셋</td><td data-l="정답의 모습">지시어가 앞에서 뒤로만 이어지는 배열</td><td data-l="먼저 표시할 단서">블록 첫 문장의 대명사·the·연결어</td></tr><tr><td data-l="문항">38~39 삽입</td><td data-l="묻는 것">주어진 문장이 들어갈 자리</td><td data-l="지문 구조">본문 속 ①~⑤ 다섯 자리</td><td data-l="정답의 모습">대명사·연결어·the가 바로 앞을 받는 자리</td><td data-l="먼저 표시할 단서">삽입문 첫머리, 그 자리 앞뒤 문장</td></tr><tr><td data-l="문항">40 요약</td><td data-l="묻는 것">요약문 (A)(B)의 짝</td><td data-l="지문 구조">본문 + 요약 한 문장</td><td data-l="정답의 모습">두 덩어리를 각각 추상화한 짝</td><td data-l="먼저 표시할 단서">글의 전환점, 두 칸의 관계(but 등)</td></tr></tbody></table></div>
 <p>각 유형은 (1) 무엇을 고르는지 (2) 구조와 단서 (3) 풀이 순서 (4) 정답과 오답의 전형 (5) 그 단서에 쓰이는 표현으로 익힙니다. 아래 네 절이 그 다섯 가지를 유형별로 펼칩니다. 순서를 풀 때 익힌 정관사와 대명사는 삽입에서 그대로 쓰고, 빈칸에서 익힌 추상화는 40번 요약에서 그대로 씁니다.</p>
 <div class="info-card"><h4>선지의 형태</h4><p>35번은 문장 번호, 36·37번은 (B)-(C)-(A) 같은 배열, 38·39번은 들어갈 자리 번호, 40번은 영어 단어 짝입니다. 내용을 한국어로 고르는 문항이 아니므로, 표시는 영어 단서 위에 합니다.</p></div>
 
-</details><details class="sec"><summary><h2>2. 무관한 문장: 화제 이탈과 소재 유지</h2></summary>
+<h2 id="sec-2">2. 무관한 문장: 화제 이탈과 소재 유지</h2>
 <p>35번은 글의 흐름과 관계 없는 문장을 고릅니다. 문장에는 ①부터 ⑤까지 번호가 붙어 있습니다. 답이 되는 문장은 문법적으로 틀리지 않습니다. 그 문장만 읽으면 사실이거나 자연스러운 영어입니다. 틀린 이유는 이 글의 화제에서 벗어나기 때문입니다.</p>
 <p>소재와 화제를 나눕니다. 소재는 글에 등장하는 대상의 이름입니다. 버스, 침묵, 공책처럼 눈에 보이는 단어입니다. 화제는 그 소재로 필자가 말하는 주장입니다. ‘병원 앞을 도는 짧은 버스가 예약 시간을 지키게 한다’처럼 한 줄로 적는 말입니다. 무관 문장은 소재 단어는 나누어 가지면서 화제만 빠져나갑니다. 같은 단어가 있으면 유관하다는 판단이 35번의 가장 흔한 오답입니다.</p>
 <div class="formula">화제 = 이 글이 밀고 가는 주장 한 줄<br>소재 = 그 안에 등장하는 대상의 이름<br>무관 문장 = 소재는 남고 화제가 바뀌는 문장</div>
@@ -117,6 +148,12 @@
 <li>①이 버스를 소개하고 ②가 결과를 말합니다. ④의 this loop는 ①의 순환 버스를 다시 받습니다. ③을 빼도 ①②④가 이어집니다.</li>
 <li>③은 bus라는 소재를 유지합니다. 그러나 주체가 다른 도시이고, 하는 일이 공항 야간 운행입니다. 병원 순환이라는 화제가 끊깁니다. ④는 ③의 공항 버스를 this loop로 받지 않습니다.</li>
 </ul>
+<figure class="vw-mo"><figcaption><b>🎬 무관한 문장 — 소재는 남고 화제가 바뀐다</b><a href="../motion.html#s25">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=25" loading="lazy" allowfullscreen title="무관한 문장 — 소재는 남고 화제가 바뀐다 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>왜 무관 문장에 소재 단어가 남아 있는지도 사슬로 보면 분명해집니다. 소재까지 다른 문장을 넣으면 누구나 바로 찾습니다 → 그래서 무관 문장은 글의 핵심 낱말을 일부러 품습니다 → 낱말로 찾으면 그 문장이 오히려 가장 유관해 보입니다 → 주체와 주장으로 찾아야 드러납니다. 낱말의 겹침은 무관 문장을 숨기는 장치입니다.</p>
+<h3>무관 문장이 화제를 벗어나는 세 가지 방식</h3>
+<div class="tbl-wrap"><table><thead><tr><th>벗어나는 방식</th><th>예(병원 순환 버스 글에 끼운 문장)</th><th>알아보는 단서</th></tr></thead><tbody><tr><td data-l="벗어나는 방식">주체가 바뀜</td><td data-l="예(병원 순환 버스 글에 끼운 문장)">Other cities run night buses for airport workers.</td><td data-l="알아보는 단서">주어가 글의 주인공과 다른 집단</td></tr><tr><td data-l="벗어나는 방식">측면이 바뀜</td><td data-l="예(병원 순환 버스 글에 끼운 문장)">The first buses in the town were pulled by horses.</td><td data-l="알아보는 단서">효과를 말하던 글에 역사·가격·종류가 끼어듦</td></tr><tr><td data-l="벗어나는 방식">범위가 바뀜</td><td data-l="예(병원 순환 버스 글에 끼운 문장)">Public transport makes every city cleaner.</td><td data-l="알아보는 단서">이 마을 이야기가 모든 도시의 일반론으로 커짐</td></tr></tbody></table></div>
+<p>세 문장 모두 버스라는 소재는 남아 있습니다. 바뀐 것은 누가(주체), 무엇에 대해(측면), 어디까지(범위)입니다. 그래서 후보 문장마다 주어와 말하는 측면을 화제 한 줄과 나란히 놓고 비교합니다. 표의 영어 문장은 이 노트에서 만든 예시이며 사실 진술이 아닙니다.</p>
+<p><strong>수능은 이렇게 묻는다</strong> 35번 지문은 첫 문장이 화제를 세우고 그 뒤 ①~⑤가 이어지는 꼴이 보통입니다. 무관 문장은 앞뒤 문장 사이에 끼어 있으므로, 빼 보고 앞뒤가 바로 붙는지로 확인합니다.</p>
 <p>판별은 다섯 단계입니다.</p>
 <ol>
 <li>첫 문장으로 화제를 한국어 한 줄로 적습니다. 첫 문장이 예시이면 그 예시가 받치는 일반 문장을 화제로 적습니다.</li>
@@ -129,7 +166,7 @@
 <div class="warning-box"><strong>함정:</strong> also가 있으면 앞 문장과 같은 화제의 추가 사례인지 확인합니다. 단어만 같고 주체와 상황이 바뀌면 also는 연결이 아니라 함정입니다.</div>
 <p>필수 표현은 연결을 만드는 말과 거짓 연결을 만드는 말입니다. this, these, such, the + 이미 나온 명사, because of this는 진짜 연결입니다. also, too, another, similar는 같은 화제 안에서만 진짜 연결입니다. 화제가 바뀌었는데도 이 말이 붙어 있으면 그 문장을 우선 의심합니다.</p>
 
-</details><details class="sec"><summary><h2>3. 글의 순서: 지시어·연결어·시간</h2></summary>
+<h2 id="sec-3">3. 글의 순서: 지시어·연결어·시간</h2>
 <p>36번과 37번은 주어진 글 다음에 이어질 글의 순서를 고릅니다. (A), (B), (C) 세 블록의 배열이 선지입니다. 두 문항은 같은 단서를 씁니다. 블록이 길면 전체를 반복해 번역하지 않고, 각 블록의 첫 문장과 끝 문장만 먼저 잇습니다.</p>
 <p>단서는 네 종류입니다.</p>
 <ul>
@@ -140,9 +177,20 @@
 </ul>
 <div class="formula">1. 주어진 글이 새로 소개한 명사를 표시<br>2. 블록 첫 문장의 지시어가 그 명사를 받는지 확인<br>3. 앞 블록의 끝이 다음 블록의 첫 지시어를 만드는지 연결<br>4. 시간·연결어로 검산</div>
 <p>풀이 순서는 위 공식과 같습니다. 첫 블록 후보가 둘이면, 각 후보의 마지막 문장이 무엇을 새로 만드는지 적습니다. 다음 블록의 첫 단어가 그 새 정보를 받지 못하면 그 배열을 지웁니다. 오답 배열의 전형은 소재 단어는 모두 나오는데 This, the, Each처럼 앞을 요구하는 말이 아직 없는 정보를 받는 배열입니다. 정답 배열은 화살표가 앞에서 뒤로만 갑니다. 뒤로 가야 받을 대상이 생기는 배열은 지웁니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 글의 순서 — a로 소개하고 the · This로 받는다</b><a href="../motion.html#s22">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=22" loading="lazy" allowfullscreen title="글의 순서 — a로 소개하고 the · This로 받는다 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<h3>시간 표지와 받는 말을 같이 쓰는 예</h3>
+<p><strong>시간 표지로 먼저 놓고, 받는 말로 검산하면 배열이 하나로 좁혀집니다.</strong> 사슬로 보면, 시간 표지만 쓰면 Then이나 Later가 여러 자리에 붙을 수 있습니다 → 받는 말만 쓰면 비슷한 명사가 여럿일 때 헷갈립니다 → 두 단서가 같은 배열을 가리킬 때 확정합니다.</p>
+<p>예문입니다. 주어진 글: <em>Jisu planted tomato seeds in small cups on her windowsill.</em> (A) <em>Then she moved them to the garden, where they grew taller than the fence.</em> (B) <em>Within a week, tiny green leaves pushed through the soil.</em> (C) <em>These seedlings, however, leaned toward the glass and grew thin.</em></p>
+<ul>
+<li>첫 자리: (C)의 These seedlings는 싹이 난 뒤에만 쓸 수 있습니다. 주어진 글에는 씨앗만 있습니다. (A)도 첫 자리가 되기 어렵습니다. (A) 뒤에 무엇을 놓아도 (C)의 the glass(창유리)가 정원에서는 받을 대상이 없기 때문입니다. (B)는 씨앗에서 싹이 나는 장면이라 주어진 글을 바로 받습니다.</li>
+<li>둘째 자리: (B)가 싹(leaves)을 만들었으므로 (C)의 These seedlings가 받습니다. however는 싹이 잘 났다는 좋은 소식과 가늘게 웃자랐다는 문제를 대조합니다. the glass는 주어진 글의 windowsill을 받습니다.</li>
+<li>셋째 자리: (A)의 Then은 문제를 푸는 다음 행동입니다. 창가에서 웃자란 모종을 정원으로 옮기자 울타리보다 크게 자랐습니다. 순서는 (B)-(C)-(A)입니다.</li>
+</ul>
+<p>이 글은 상황 → 좋은 시작 → 문제(however) → 해결(Then)의 흐름입니다. 설명문도 이야기도 ‘문제가 생긴 뒤에 해결이 온다’는 순서를 자주 따릅니다. 그래서 However로 시작하는 블록은 문제를, Then · So로 시작하는 블록은 해결을 담는지 함께 봅니다.</p>
+<div class="warning-box"><strong>함정:</strong> 시간 표지가 같은 블록이 둘이거나 아예 없을 수도 있습니다. 그때는 받는 말(These, the + 명사, 대명사)만으로 배열을 정하고, 시간은 마지막 검산에만 씁니다.</div>
 <div class="study-tip"><strong>TIP:</strong> 블록 전체를 읽기 전에 첫 문장의 첫 두 단어만 보아도 후보가 줄어듭니다. This, They, The, Each, However, At first가 대표입니다.</div>
 
-</details><details class="sec"><summary><h2>4. 문장 삽입: 삽입문의 단서와 앞뒤 논리</h2></summary>
+<h2 id="sec-4">4. 문장 삽입: 삽입문의 단서와 앞뒤 논리</h2>
 <p>38번과 39번은 주어진 한 문장을 본문의 어느 자리에 넣을지 고릅니다. 실제 문항의 자리는 ①부터 ⑤까지 다섯 곳입니다. 순서가 ‘블록을 배열’하는 일이라면, 삽입은 ‘한 문장이 앞과 뒤를 동시에 받는지’ 보는 일입니다. 단서의 종류는 순서와 같습니다. 대명사, 접속·연결어, 정관사입니다.</p>
 <p>삽입문 첫머리에서 단서를 읽습니다.</p>
 <ul>
@@ -153,10 +201,21 @@
 </ul>
 <p>자리는 앞만 맞아서는 부족합니다. 삽입문 다음 문장이 삽입문을 받아 주는지도 봅니다. 다음 문장의 this나 the + 명사가 삽입문의 내용을 가리키면 그 자리입니다. 반대로, 삽입문을 넣었을 때 원래 이어지던 두 문장 사이의 지시어가 깨지면 그 자리는 아닙니다. 다섯 자리 옆에 ‘대명사 없음’, ‘대조 없음’, ‘정관사의 선행 없음’, ‘뒤 문장이 안 받음’처럼 탈락 이유를 한 단어로 적습니다. 이유가 안 적히는 자리가 답입니다.</p>
 <p>짧은 세 문장으로 앞뒤만 연습합니다. <em>The guide printed a one-page map. Visitors kept stopping at the same statue. They also asked where the exit was.</em> They는 Visitors이고, also는 ‘같은 상에서 멈추는 일’에 더해진 질문입니다. They also asked를 첫 문장 앞에 넣으면 Visitors가 아직 없습니다. 출구 질문을 지도 문장과 statue 문장 사이로 넣으면, also가 받을 앞선 동작이 방문객에게 없습니다. 셋째 자리, 곧 statue 문장 뒤가 맞습니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 문장 삽입 — 탈락 이유가 안 적히는 자리</b><a href="../motion.html#s23">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=23" loading="lazy" allowfullscreen title="문장 삽입 — 탈락 이유가 안 적히는 자리 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<p>왜 ‘탈락 이유’를 적는 방식이 통하는지 사슬로 보면 이렇습니다. 본문은 삽입문 없이도 거의 이어지게 쓰여 있습니다 → 그런데 정답 자리 한 곳에서만 흐름이 끊깁니다. 지시어가 받을 대상이 없거나, 평가가 갑자기 뒤집히거나, 이유 없이 결과가 나옵니다 → 삽입문이 그 끊긴 틈을 메웁니다. 그래서 ‘어디가 끊겼는가’를 찾는 일이 곧 자리를 찾는 일입니다.</p>
+<h3>However로 시작하는 삽입문</h3>
+<p><strong>However 삽입문은 평가가 뒤집히는데 전환어가 없는 자리에 들어갑니다.</strong> 본문에서 평가가 +에서 −로 바뀌는 곳이 있습니다 → 그 사이에 전환어가 없으면 글이 갑자기 꺾여 어색합니다 → However 문장이 들어가면 꺾임이 설명됩니다.</p>
+<p>예문으로 적용합니다. 주어진 문장: <em>However, the paint began to peel within a year.</em> 본문: <em>The school painted its old wall with bright colors. ① Students liked the new look and took photos in front of it. ② Visitors also praised the cheerful entrance. ③ So the staff repainted the wall the following summer. ④ This time they chose a paint made for outdoor use. ⑤</em></p>
+<ul>
+<li>① · ②: 앞뒤가 모두 칭찬(+)입니다. 여기에 벗겨짐을 넣으면 바로 뒤의 칭찬과 어긋납니다. 탈락 이유는 ‘대조 뒤에 다시 칭찬’.</li>
+<li>③: 앞은 방문객의 칭찬(+), 뒤는 So로 시작하는 다시 칠하기입니다. So는 바로 앞에 원인이 있어야 합니다. 칭찬은 다시 칠할 원인이 아니므로 이 자리가 끊겨 있습니다. 벗겨짐이 그 원인을 채웁니다.</li>
+<li>④ · ⑤: 이미 다시 칠한 뒤라 문제가 해결 뒤에 옵니다. 또 ③ 뒤의 So가 원인 없이 남습니다. 탈락 이유는 ‘순서 뒤집힘’. 답은 ③입니다.</li>
+</ul>
+<p><strong>수능은 이렇게 묻는다</strong> 정답 자리 바로 뒤 문장에는 삽입문 없이는 설명이 안 되는 말(So, This, the + 명사, 갑작스러운 평가 변화)이 있는 일이 많습니다. 삽입문의 첫 단어만 보지 말고, 각 자리 바로 뒤 문장의 첫 단어도 같이 봅니다.</p>
 <div class="warning-box"><strong>함정:</strong> 가장 비슷한 소재 옆에 넣는 것이 삽입의 방법이 아닙니다. 삽입문의 첫 단어가 요구하는 선행 정보가 그 자리 바로 앞에 있는지를 먼저 봅니다.</div>
 <p>정답 자리의 전형은 삽입문의 대명사·the·연결어가 바로 앞을 받고, 뒤 문장이 그 내용을 이어서 진행하는 곳입니다. 오답 자리의 전형은 소재만 같거나, However가 들어갈 대조가 없거나, They가 가리킬 복수 명사가 아직 없는 곳입니다. 필수 표현은 삽입문 첫머리의 They / This / However / the / also 다섯 개입니다. 이 다섯 개 중 무엇이 쓰였는지 주어진 문장에 먼저 동그라미를 칩니다.</p>
 
-</details><details class="sec"><summary><h2>5. 요약문: 핵심을 추상화하고 (A)(B)를 가르기</h2></summary>
+<h2 id="sec-5">5. 요약문: 핵심을 추상화하고 (A)(B)를 가르기</h2>
 <p>40번은 본문을 한 문장으로 요약한 뒤, 빈칸 (A)와 (B)에 들어갈 짝을 고릅니다. 선지는 영어 단어의 쌍입니다. 빈칸 추론과 같이 재진술·추상화를 쓰되, 칸이 둘이고 두 칸의 관계가 글의 구조와 맞아야 합니다.</p>
 <p>글을 두 덩어리로 나눕니다. 자주 쓰이는 나눔은 통념과 반박, 과거와 현재, 문제와 결과, 원인과 결과입니다. 전환 표지 however, but, now, as a result가 나눔의 경계인 경우가 많습니다. (A)는 앞 덩어리의 상위 개념, (B)는 뒤 덩어리의 상위 개념인 경우가 많습니다. 사례 속의 사물 이름을 그대로 넣지 않습니다.</p>
 <p>다음 네 문장으로 두 덩어리를 나눠 보겠습니다.</p>
@@ -168,14 +227,20 @@
 </ul>
 <div class="formula">(A)(B) 절차<br>1. 전환 표지로 글을 두 덩어리로 나눈다<br>2. 각 덩어리를 사례 이름 없이 한 줄로 적는다<br>3. 요약문의 but, and, from–to가 두 줄의 관계와 같은지 본다<br>4. 한 칸이라도 반대이거나 사례에만 머무는 짝을 지운다</div>
 <p>정답 짝은 두 덩어리를 각각 추상화하고, 요약문 안의 연결어와 방향이 같습니다. from A to B, not A but B이면 두 칸이 대비됩니다. 오답 짝의 전형은 셋입니다. 한 칸은 맞고 한 칸은 반대인 쌍, 앞뒤를 뒤바꾼 쌍, 본문의 사물 이름만 가져온 쌍입니다. 한 칸이 맞아 보여도 짝을 통째로 답으로 고르지 않습니다. 40번은 31~34번의 두 칸 빈칸과 같은 검산을 글 전체 단위로 하는 문항입니다.</p>
+<figure class="vw-mo"><figcaption><b>🎬 요약문 — 두 덩어리를 한 단계 위의 말로</b><a href="../motion.html#s24">모션 노트에서 크게 →</a></figcaption><div class="mo-embed" style="position:relative;padding-top:calc(56.25% + 134px);margin:12px 0 10px"><iframe src="../motion.html?embed&amp;only=24" loading="lazy" allowfullscreen title="요약문 — 두 덩어리를 한 단계 위의 말로 — 움직이는 그림" style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px"></iframe></div></figure>
+<h3>요약문의 연결 말로 두 칸의 관계를 먼저 정하기</h3>
+<p><strong>요약문 안의 연결 말이 (A)와 (B)의 관계를 미리 알려 줍니다.</strong> 요약문은 본문의 구조를 한 문장으로 줄인 것입니다 → 그래서 요약문의 but, and, by, because가 본문의 전환·첨가·수단·원인과 짝을 이룹니다 → 본문을 읽기 전에 그 관계를 적어 두면 짝의 절반이 지워집니다.</p>
+<div class="tbl-wrap"><table><thead><tr><th>요약문의 연결 말</th><th>(A)와 (B)의 관계</th><th>먼저 지울 짝</th></tr></thead><tbody><tr><td data-l="요약문의 연결 말">but, while, whereas</td><td data-l="(A)와 (B)의 관계">대비 — 평가가 반대</td><td data-l="먼저 지울 짝">두 칸이 같은 방향인 짝</td></tr><tr><td data-l="요약문의 연결 말">and</td><td data-l="(A)와 (B)의 관계">같은 방향의 두 특징</td><td data-l="먼저 지울 짝">두 칸이 반대인 짝</td></tr><tr><td data-l="요약문의 연결 말">by + V-ing, because, so</td><td data-l="(A)와 (B)의 관계">수단·원인 → 결과</td><td data-l="먼저 지울 짝">원인과 결과가 어긋난 짝</td></tr><tr><td data-l="요약문의 연결 말">used to A … now B, from A to B</td><td data-l="(A)와 (B)의 관계">변화 — 옛 상태 → 새 상태</td><td data-l="먼저 지울 짝">옛 상태와 새 상태가 바뀐 짝</td></tr></tbody></table></div>
+<p>예문입니다. <em>Students in one class wrote a short note about each mistake on their tests. They also wrote how they would avoid it next time. By the end of the term, their scores had risen more than those of a class that only checked the right answers.</em> 요약: <em>By (A)______ their errors, the students (B)______ their results.</em></p>
+<p>By는 수단 → 결과입니다. (A)는 실수마다 메모를 적은 행동이라 reflecting on(돌아보다)입니다. (B)는 점수가 더 올랐으니 improved입니다. ignoring / improved는 (A)가 반대이고, reflecting on / lowered는 (B)가 반대입니다. 비교 대상 반(정답만 확인)과의 차이가 바로 (A)의 행동이라는 점도 확인합니다.</p>
 <div class="study-tip"><strong>TIP:</strong> 요약문에 먼저 (A)와 (B)의 관계를 표시합니다. but이면 두 칸의 평가가 반대인지, and이면 같은 방향인지를 본문을 읽기 전에 적어 두면 짝을 빨리 지웁니다.</div>
 
-</details><details class="sec"><summary><h2>6. 오답 패턴과 풀이 순서</h2></summary>
+<h2 id="sec-6">6. 오답 패턴과 풀이 순서</h2>
 <p>네 유형의 오답은 한 습관에서 갈라집니다. 단어의 재등장만 보고 연결이 있다고 판단하는 습관입니다. 35번에서는 소재가 같은 문장을 남기고, 36·37번에서는 지시어가 없는 비슷한 블록을 앞에 두며, 38·39번에서는 비슷한 명사 옆에 문장을 넣고, 40번에서는 사례에 나온 단어를 요약의 칸에 넣습니다. 고칠 때는 단어 반복 대신 지시어의 화살표를 긋습니다.</p>
 <div class="tbl-wrap"><table><thead><tr><th>유형</th><th>자주 남는 오답</th><th>지우는 기준</th></tr></thead><tbody><tr><td data-l="유형">35</td><td data-l="자주 남는 오답">소재는 같고 분야·주체가 바뀐 문장</td><td data-l="지우는 기준">뺐을 때 뒤 문장의 this/the가 더 또렷하면 그 문장이 답</td></tr><tr><td data-l="유형">36·37</td><td data-l="자주 남는 오답">This·the·Each가 아직 없는 정보를 받는 배열</td><td data-l="지우는 기준">화살표가 뒤로 돌아가지 않는 배열만 남김</td></tr><tr><td data-l="유형">38·39</td><td data-l="자주 남는 오답">However가 들어갈 대조가 없는 자리, 대명사의 선행이 없는 자리</td><td data-l="지우는 기준">삽입문 첫 단어의 요구가 바로 앞에서 충족되는 자리</td></tr><tr><td data-l="유형">40</td><td data-l="자주 남는 오답">한 칸만 맞거나 앞뒤가 바뀐 짝</td><td data-l="지우는 기준">두 덩어리의 상위어가 둘 다 맞는 짝</td></tr></tbody></table></div>
 <p>시험에서의 추천 순서는 표시의 양으로 정합니다. 35번은 화제 한 줄과 이탈 문장이면 끝나므로 먼저 처리하기 좋습니다. 40번은 세부 순서가 아니라 두 덩어리만 보면 되므로 다음에 둡니다. 36·37번은 블록의 첫 문장과 끝 문장만 잇습니다. 38·39번은 다섯 자리를 모두 비교하므로 손이 더 갑니다. 순서에서 이미 쓴 대명사·정관사·연결어를 삽입에 그대로 가져가면, 삽입을 새 유형으로 다시 배우지 않아도 됩니다. 이 순서는 배점표가 아니라 표시량에 맞춘 전략입니다. 한 문항이 막히면 표시하고 다음 유형으로 넘어가, 장문 앞에 시간을 남깁니다.</p>
-<p>간접 쓰기에서 외울 표현은 길지 않습니다. 새 정보는 a, 이미 나온 정보는 the, 직전 내용을 받으면 this/these/such, 대조는 however, 예시는 for example, 시간의 시작은 at first, 시간의 끝은 finally입니다. 이 표현들을 문장 첫머리에서 찾는 일이 35번부터 39번까지의 공통 기술이고, 40번은 그 경계로 나뉜 두 덩어리를 상위어로 바꾸는 일입니다.</p></details>
-<div class="nms-stepband"><b>③ 확인하기</b><span>조건이 바뀐 문제로 확인 — 막히면 가장 쉬운 문제부터</span></div>
+<p>간접 쓰기에서 외울 표현은 길지 않습니다. 새 정보는 a, 이미 나온 정보는 the, 직전 내용을 받으면 this/these/such, 대조는 however, 예시는 for example, 시간의 시작은 at first, 시간의 끝은 finally입니다. 이 표현들을 문장 첫머리에서 찾는 일이 35번부터 39번까지의 공통 기술이고, 40번은 그 경계로 나뉜 두 덩어리를 상위어로 바꾸는 일입니다.</p>
+</div>
 <h2>자주 나오는 함정</h2><div class="trap-list"><ul>
 <li><strong>소재가 같으면 유관하다고 보기.</strong> 같은 명사가 있어도 주체와 주장이 바뀌면 35번의 답입니다. also가 붙어 있어도 화제를 다시 확인합니다.</li>
 <li><strong>무관 후보를 뺄 때 뒤 문장을 안 보기.</strong> 뺐더니 뒤 문장의 this나 the가 받을 대상을 잃으면 그 문장은 유관입니다. 빼도 화살표가 남는 문장만 답입니다.</li>
@@ -185,6 +250,8 @@
 <li><strong>They를 글 전체에서 가장 익숙한 명사에 연결하기.</strong> 삽입문의 대명사는 바로 앞의 수·성이 맞는 명사를 받습니다. 멀리 있는 주인공을 습관으로 고르지 않습니다.</li>
 <li><strong>요약에서 한 칸만 보고 짝을 고르기.</strong> 한 칸은 맞고 한 칸은 반대인 쌍이 가장 오래 남습니다. but이면 두 칸의 방향이 둘 다 글과 같은지 확인합니다.</li>
 <li><strong>사례의 사물 이름을 요약의 상위어로 쓰기.</strong> 카드, 빵, 버스 같은 구체어는 두 덩어리를 포괄하지 못합니다. 제한, 추적, 접근처럼 한 단계 위의 말을 찾습니다.</li>
+<li><strong>시간 표지만으로 순서를 확정하기.</strong> Then, Later는 여러 블록에 붙을 수 있습니다. These · the + 명사가 받을 대상이 앞에 있는지로 검산합니다.</li>
+<li><strong>삽입문의 첫 단어만 보고 자리 뒤 문장을 안 보기.</strong> 정답 자리 바로 뒤의 So · This는 삽입문이 있어야 설명됩니다. 자리 앞뒤를 함께 확인합니다.</li>
 </ul></div>
 <h2 id="examples">대표 예제</h2><p>눌러서 풀이를 펼치세요.</p><details class="example"><summary>다음 글에서 전체 흐름과 관계 없는 문장은?<br><br>① Teachers who give students a minute of quiet before a test often see calmer classrooms. ② The pause lets students read the instructions and slow their breathing. ③ Several famous writers also sat in silence before they began a novel. ④ After the quiet minute, students ask fewer panicked questions about the time limit. ⑤ Schools that keep this short routine report smoother starts on exam day.</summary><div class="example-sol"><p><strong>정답: ③</strong></p>
 <p>1. 화제는 ①에 있습니다. 시험 전에 주는 1분의 정적이 교실을 안정시킨다는 주장입니다. 소재는 quiet, silence, minute입니다. 화제와 소재를 나눈 뒤에 ③을 보면, silence라는 소재만 같고 주체가 학생에서 작가로, 상황이 시험에서 소설 집필로 바뀝니다.</p>
@@ -202,26 +269,15 @@
 <p>1. 글을 두 덩어리로 나눕니다. 앞은 once, closed rooms, only a few scholars입니다. 접근이 제한됩니다. 뒤는 now, online, students far away can study입니다. 접근이 넓어집니다. 마지막 문장은 방문이 여전히 의미 있지만 유일한 방법은 아니라는 한정입니다. 온라인이 방문을 없앤다는 뜻은 아닙니다.</p>
 <p>2. 요약문의 but은 두 칸의 대비를 요구합니다. (A)는 앞 덩어리의 상위어 limited, (B)는 뒤 덩어리의 상위어 open입니다. closed rooms와 scholars라는 사례 이름을 벗긴 말입니다.</p>
 <p>3. ②는 (A)만 맞고 (B) useless가 students can study와 반대입니다. ④는 두 칸이 모두 반대 방향입니다. ③의 expensive와 silent는 닫힌 방의 소재를 가격과 소음으로 바꾼 것이고 지문에 없습니다. ⑤는 마지막 문장의 only way를 의무(required)로 오독한 부분적 사실입니다. 글은 방문이 의무인지가 아니라 접근의 폭을 말합니다.</p>
-<p>4. ①의 open은 ‘온라인만 남는다’가 아닙니다. more open이고, 본문의 no longer the only way와 같습니다. 한 칸만 본 ②를 지우면 ①이 남습니다.</p></div></details>
-<h2>난이도별 한 줄 정리</h2>
-<div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">쉬움</button>
-  <button class="difficulty-tab" data-target="hard">고급</button>
-</div>
-<div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">쉬움</span>
-<h3>한 줄</h3>
-<p>간접 쓰기는 새 정보를 a로, 이미 나온 정보를 the·this·대명사로 받는지 보는 문항입니다. 같은 단어가 있어도 화제가 바뀌면 35번의 답입니다.</p>
-<ul>
-<li>순서는 블록 첫 문장의 This, They, The, At first만 먼저 잇습니다.</li>
-<li>삽입은 주어진 문장의 첫 단어가 요구하는 정보가 바로 앞에 있는 자리를 고릅니다.</li>
-<li>요약은 글을 두 덩어리로 나누어 각각 한 단계 위로 올립니다.</li>
-</ul>
-</div>
-<div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">고급</span>
-<p>35번은 후보를 뺀 뒤 다음 문장의 지시어가 살아 있는지까지 확인합니다. 36·37번은 블록 본문을 반복하지 않고, 앞 블록의 끝이 만든 새 정보와 다음 블록의 첫 지시어만 연결합니다. 배열이 둘 남으면 시간 표지와 However의 방향만 검산합니다.</p>
-<p>38·39번은 다섯 자리 옆에 탈락 이유를 한 단어로 적고, 이유가 없는 자리를 고릅니다. 40번은 (A)만 맞는 짝을 마지막에 한 번 더 지웁니다. 요약문 안의 but, from–to가 두 칸의 관계와 같은지가 그 기준입니다. 막힌 문항은 표시하고 장문으로 넘어갑니다.</p>
+<p>4. ①의 open은 ‘온라인만 남는다’가 아닙니다. more open이고, 본문의 no longer the only way와 같습니다. 한 칸만 본 ②를 지우면 ①이 남습니다.</p></div></details><details class="example"><summary>글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?<br><br>주어진 문장: However, the noise from the street made it hard for anyone to focus.<br><br>A small café opened next to a busy bus stop. ① Its large windows let in plenty of sunlight, and the coffee was cheap. ② Many students came in the first week with their books. ③ Soon most of them took their coffee to go. ④ The owner later added thick curtains and soft music. ⑤ After that, the tables filled up again in the afternoon.</summary><div class="example-sol"><p><strong>정답: ③</strong></p>
+<p>1. 삽입문은 However로 시작하고 내용은 소음이라는 문제(−)입니다. 그러니 바로 앞은 좋은 점(+)이어야 하고, 바로 뒤는 그 문제의 결과여야 합니다.</p>
+<p>2. ②의 앞뒤: 햇빛과 싼 커피(+) 다음에 학생들이 책을 들고 왔다(+)입니다. 소음을 넣으면 바로 뒤에 학생이 몰려오는 장면과 어긋납니다. ①도 가게가 문을 연 직후라 좋은 점이 아직 나오지 않았습니다.</p>
+<p>3. ③의 앞뒤: 책을 들고 온 학생들(+) 뒤에 Soon most of them took their coffee to go가 옵니다. 공부하러 왔던 학생들이 왜 떠나는지 이유가 빠져 있습니다. 소음이 집중을 막았다는 삽입문이 그 이유를 채웁니다.</p>
+<p>4. ④는 떠난 뒤라 원인이 결과보다 늦고, 앞 문장도 이미 부정이라 However가 뒤집을 것이 없습니다. ⑤는 커튼과 음악으로 해결된 뒤라 순서가 뒤집힙니다. 두꺼운 커튼과 부드러운 음악이 소음에 대한 해결이라는 점도 ③을 확인해 줍니다.</p></div></details><details class="example"><summary>주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?<br><br>Minho bought an old bicycle at a yard sale for his younger sister.<br><br>(A) When she finally rode it to school, her friends asked where she had found such a beautiful bike.<br>(B) Its chain was rusty, and one of the tires was flat.<br>(C) So he spent the weekend cleaning the chain and fixing the tire, and he painted the frame blue.<br><br>① (A)-(C)-(B) &nbsp; ② (B)-(A)-(C) &nbsp; ③ (B)-(C)-(A) &nbsp; ④ (C)-(A)-(B) &nbsp; ⑤ (C)-(B)-(A)</summary><div class="example-sol"><p><strong>정답: ③ (B)-(C)-(A)</strong></p>
+<p>1. 주어진 글이 소개한 것은 an old bicycle과 동생입니다. (B)의 Its는 그 자전거를 받고, 낡은 자전거의 문제(녹슨 체인, 바람 빠진 타이어)를 말합니다. 앞 사건이 필요 없으므로 첫 자리입니다.</p>
+<p>2. (C)의 So는 바로 앞에 원인이 있어야 합니다. 체인을 닦고 타이어를 고친 이유가 (B)의 녹과 바람 빠진 타이어입니다. (C)가 첫 자리이면 So가 받을 원인이 없습니다.</p>
+<p>3. (A)의 finally와 such a beautiful bike는 수리와 칠이 끝난 뒤에만 쓸 수 있습니다. 그래서 (A)는 마지막입니다. (A)가 (B)보다 앞서면 아름다운 자전거가 다시 녹슨 꼴이 됩니다.</p>
+<p>4. 흐름은 상황 → 문제 → 해결 → 결과입니다. 받는 말(Its, So, finally)과 시간이 같은 배열 (B)-(C)-(A)를 가리킵니다.</p></div></details>
 </div>
 <h2>직접 해보기</h2>
 <p>간접 쓰기의 단서와 쓰임을 짝지으세요.</p>

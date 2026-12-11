@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">📊 표지</a></li>
@@ -24,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 종형 곡선과 68-95-99.7 구간을 돌려 보세요</span>
 <h2>확률분포</h2><p>확률분포(probability distribution)는 <strong>확률변수가 어떤 값을 어느 정도 확률로 갖는지</strong>를 보여 주는 모형입니다. 결과는 매번 달라져도 그 퍼진 모양에는 규칙이 있습니다. 불량품 수, 콜센터에 걸려오는 전화 건수, 일일 매출처럼 매번 달라지는 수치를 다루는 경영 문제에서 확률분포는 "일어날 수 있는 일과 그 가능성"을 숫자로 정리하는 지도 역할을 합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>셀 수 있는 값(불량 수, 전화 건수)은 <strong>이산분포</strong> — 이항분포·포아송분포, 끊기지 않는 연속적인 값(대기시간, 시험점수)은 <strong>연속분포</strong> — 정규분포·지수분포로 다룹니다. 모든 분포는 <strong>기대값(평균)</strong>과 <strong>분산(퍼짐)</strong>으로 요약할 수 있습니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>확률분포는 <strong>"어떤 값이 얼마나 자주 나오는지"를 그림으로 보여 주는 지도</strong>예요. 결과가 매번 달라져도, 그 퍼진 모양에는 규칙이 있어요. 🗺️</p>
   <h3>🪙 동전 10번 던지기</h3><p>동전을 10번 던지면 앞면이 몇 번 나올까요? 매번 달라요. 그런데 이 실험을 수천 번 반복해서 기록하면 신기한 일이 생겨요 — <strong>5번 앞면이 제일 많고(약 25%)</strong>, 4~6번 사이가 약 66%, 0번이나 10번처럼 극단적인 결과는 1,000번에 한 번꼴이에요. 이 "자주 나오는 횟수 지도"가 바로 <strong>이항분포</strong>예요.</p>
   <h3>🔔 종 모양의 비밀</h3><p>전국 학생들의 시험점수를 그래프로 그리면 종 🔔 모양이 돼요. 평균 근처에 학생이 가장 많고, 아주 낮거나 아주 높은 점수는 드물죠. 이걸 <strong>정규분포</strong>라고 해요. 평균이 70점이고 점수가 퍼진 폭(표준편차)이 10점이면, 60~80점 사이에 학생의 약 68%, 50~90점 사이에 약 95%가 들어가요. 요술 같은 <strong>"68-95-99.7 규칙"</strong>이에요! ✨</p>
@@ -42,7 +43,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>확률변수와 기대값</h3><p><strong>확률변수(random variable)</strong>는 확률실험의 각 결과에 숫자를 대응시킨 변수입니다. 동전 10번 던지기의 '앞면 횟수'처럼 셀 수 있는 값은 <strong>이산확률변수</strong>, 대기시간·키처럼 연속적인 값은 <strong>연속확률변수</strong>입니다. 이산확률변수의 기대값은 E(X)=Σx·p(x), 즉 각 값에 확률을 곱해 모두 더한 확률 가중평균입니다. 주사위 한 번의 눈은 E(X)=1×1/6+2×1/6+…+6×1/6=3.5입니다. 기대값은 '가장 잘 나오는 값'이 아니라 '오래 반복했을 때의 평균'이며, 분산 Var(X)=E[(X−μ)²]과 그 제곱근인 표준편차 σ는 평균 주변의 퍼짐 정도를 잡니다.</p>
   <h3>이산분포 — 이항분포와 포아송분포</h3>
   <div class="info-card"><h4>📊 주요 확률분포 한눈에 보기</h4><ul><li><strong>이항분포 B(n,p)</strong>: n번 시행의 성공 횟수 — E(X)=np, Var(X)=np(1−p) — 불량품 수</li><li><strong>포아송분포</strong>: 단위시간당 발생 횟수 — E(X)=Var(X)=λ — 시간당 전화 건수</li><li><strong>기하분포</strong>: 첫 성공까지의 시행 횟수 — E(X)=1/p — 첫 불량까지의 검사 개수</li><li><strong>정규분포 N(μ,σ²)</strong>: 종형·대칭 연속분포 — 시험점수·제품 무게</li><li><strong>균등분포</strong>: 구간의 모든 값이 같은 확률밀도 — 난수 생성</li><li><strong>지수분포</strong>: 사건 사이의 대기시간 — E(X)=1/λ — 고장까지 걸리는 시간</li></ul></div>
@@ -60,12 +61,8 @@
   <div class="formula">M/M/1: 평균 체류시간 W = 1/(μ−λ), 이용률 ρ = λ/μ (단, μ>λ)</div>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 두 지점의 일매출이 모두 평균 100만 원이지만 A지점은 σ=5만 원, B지점은 σ=30만 원이라고 합시다. "매출이 80만 원 이하로 떨어지는 날"은 어느 지점에서 더 자주 일어날까요? Z값으로 비교해 보세요. (A: Z=(80−100)/5=−4로 거의 일어나지 않음 / B: Z≈−0.67로 약 25%의 날이 해당 — 평균이 같아도 σ가 크면 하방 리스크가 커집니다)</div>
 </div>
-<h2>🕹️ 직접 핵보기 — 이산분포 vs 연속분포 분류</h2>
-<p>각 확률분포를 알맞은 바구니에 넣어 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#7c3aed","prompt":"각 확률분포를 이산분포·연속분포로 분류하세요","groups":[{"name":"이산분포","items":["이항분포","포아송분포","기하분포"]},{"name":"연속분포","items":["정규분포","균등분포","지수분포"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해 보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#7c3aed","questions":[{"q":"이항분포 B(10, 0.5)의 기대값은?","choices":["2.5","5","10","7.5"],"answer":1},{"q":"정규분포에서 μ±2σ 범위 안에 들어가는 자료는 약 몇 %인가?","choices":["약 50%","약 68%","약 95%","약 99.7%"],"answer":2},{"q":"Z=(X−μ)/σ로 구한 Z값이 2라는 것의 의미는?","choices":["평균보다 값이 2만큼 크다","평균에서 표준편차 2개만큼 떨어져 있다","해당 값이 나올 확률이 2%다","분산이 2라는 뜻이다"],"answer":1},{"q":"포아송분포가 적합한 사례는?","choices":["콜센터에 시간당 걸려오는 전화 건수","전국 학생들의 시험점수","동전 10번 던지기의 앞면 횟수","제품 하나의 무게"],"answer":0},{"q":"확률변수의 정의로 옳은 것은?","choices":["항상 0과 1 사이의 값을 갖는 변수","표본에서 계산한 요약값","확률실험의 각 결과에 숫자를 대응시킨 변수","모집단의 특성을 나타내는 고정된 수"],"answer":2}]};</script>
 </main></div>

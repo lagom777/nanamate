@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="05-conversation.html" style="text-decoration:none;">← 5. 회화 패턴과 표현</a><a href="07-writing.html" style="text-decoration:none;">7. 영작문 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 문장으로!</h3>
   <p>독해는 한국어로 하나하나 번역하는 게 아니라, 영어를 영어 그대로 이해하는 거예요! 📖 단락 첫 문장이 주제, however·therefore 같은 신호등만 잘 보면 술술 읽혀요. 그리고 매일 30분 다독이 모든 실력을 같이 키우는 마법! ✨</p>
   <h3>🗺️ 지도 보기에 비유하면?</h3>
@@ -103,7 +104,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>독해의 핵심 인지 모델은 Kintsch &amp; van Dijk(1978)의 <strong>구성-통합 모델(Construction-Integration)</strong>입니다. 독자는 ① 명제(proposition) 추출, ② 명제 간 의미적 연결, ③ 상황 모델(situation model) 구성의 3단계로 글을 이해합니다. L2 독자는 1단계(어휘)에서 작업기억이 소진되어 2~3단계가 약해지는 패턴이 흔합니다. 따라서 핵심 어휘 자동화가 독해 속도·이해도의 결정적 전제조건입니다.</p>
   <p>Carrell(1983)의 <strong>Schema Theory</strong>는 배경지식(스키마)이 이해에 미치는 영향을 정리했습니다. ① <strong>Content schema</strong>(주제 지식)와 ② <strong>Formal schema</strong>(글의 구조 지식). 한국 학습자가 미국 정치·스포츠 기사를 어려워하는 건 어휘가 아니라 content schema 부족 때문이며, 학술 논문이 어려운 건 formal schema(서론-방법-결과-논의 구조) 미숙 때문입니다.</p>
@@ -170,12 +171,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> 90일 독해 가속 프로젝트: ① Lexile 자가 진단 + 본인 수준 -50~+100L 자료 선정, ② 매일 30분 다독(즐기기) + 주 1회 정독(Active Reading 5단계), ③ 정독한 글을 영어로 요약 + ChatGPT 요약과 비교, ④ 매월 reading speed 측정(WPM), ⑤ 90일 후 동일 난이도 글로 속도·정확도 비교. 동시에 어휘량(Vocab Test)·문법·청해까지 연쇄 향상이 나타나는 경험을 직접 측정할 수 있습니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — Active Reading 5단계</h2>
-<p>효과적인 능동 독해의 순서를 올바르게 클릭해보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#3b82f6","prompt":"능동 독해(Active Reading) 순서대로 클릭하세요","steps":["전체 skim — 제목·소제목·첫 문장","첫 단락 정독 — thesis 찾기","본문 정독 — 주제문·담화 표지 표시","영어로 3~5문장 요약","자가 평가 — thesis·근거 확인"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#3b82f6","questions":[{"q":"영어 단락의 주제 문장 위치는?","choices":["첫 문장","중간","마지막","제목"],"answer":0},{"q":"특정 정보를 찾는 검색식 읽기는?","choices":["skimming","scanning","정독","다독"],"answer":1},{"q":"\"however\"는 어떤 담화 표지인가?","choices":["추가","인과","대조","예시"],"answer":2},{"q":"다독 자료의 적정 어휘 이해율은?","choices":["70%+","80%+","50%+","95%+"],"answer":3},{"q":"학술 논문의 표준 구조 이름은?","choices":["PEEL","STAR","IMRaD","BLUF"],"answer":2}]};</script>
 </main>

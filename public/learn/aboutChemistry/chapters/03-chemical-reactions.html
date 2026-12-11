@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -55,15 +56,15 @@
   <p>한 원소가 화합물 속의 다른 원소를 대체합니다. A + BC → AC + B</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>✨ 화학 반응이 뭐예요?</h3>
   <p>원자들이 손잡은 걸 풀고 <strong>짝을 바꿔</strong> 완전히 새로운 물질이 되는 것! 이게 화학 반응이에요. 신기한 건, 원자는 절대 사라지거나 새로 생기지 않아요. 그냥 <strong>자리만</strong> 바꿔요. (원자의 종류와 개수는 그대로!) 🔄</p>
   <h3>🍳 요리 레시피랑 똑같아요!</h3>
@@ -95,7 +96,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>화학량론은 균형 반응식의 계수가 분자(또는 몰) 수의 비율임을 이용해 양적 관계를 계산하는 분야입니다. 예를 들어 2H₂ + O₂ → 2H₂O에서 수소 2몰과 산소 1몰이 반응해 물 2몰이 생기므로, 주어진 반응물 양에서 한계 반응물을 찾고 이론 수득량을 구할 수 있습니다. 반응 속도론은 반응이 얼마나 빠른지를 다룹니다. 속도 법칙 v = k[A]ᵐ[B]ⁿ에서 지수 m, n은 반응 차수로, 반드시 계수와 같지는 않으며 실험으로 결정됩니다. 속도 상수 k는 아레니우스 식 k = Ae^(−Ea/RT)를 따라 온도가 오르면 지수적으로 커집니다. 촉매는 활성화 에너지 Ea를 낮추는 다른 반응 경로를 제공해 정반응과 역반응을 모두 빠르게 하지만, 평형 위치 자체는 바꾸지 않습니다. 화학 평형에서는 정반응과 역반응 속도가 같아져 농도가 일정해지며, 평형 상수 K = [생성물]/[반응물](각각 계수만큼 거듭제곱)로 표현됩니다. K는 온도에만 의존하고 농도나 촉매에는 변하지 않습니다.</p>
   <h3>핵심 공식과 반응식</h3>
@@ -189,12 +190,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 반응 개념 분류</h2>
-<p>각 항목이 '반응 속도를 높이는 요인'인지 '화학 평형 관련 개념'인지 알맞은 그룹으로 분류하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#00e896","prompt":"반응 속도 요인과 평형 개념으로 분류하세요","groups":[{"name":"속도를 높이는 요인","items":["온도 상승","농도 증가","촉매"]},{"name":"화학 평형 관련","items":["르샤틀리에 원리","평형 상수 K","정반응·역반응 속도 같음"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e896","questions":[{"q":"A + B → AB 는 무슨 반응인가?","choices":["합성 반응","분해 반응","치환 반응","중화 반응"],"answer":0},{"q":"AB → A + B 는 무슨 반응인가?","choices":["합성 반응","분해 반응","치환 반응","산화 반응"],"answer":1},{"q":"촉매의 역할은?","choices":["온도 상승","질량 증가","활성화E 낮춤","평형 제거"],"answer":2},{"q":"르샤틀리에 원리는 무엇에 관한가?","choices":["원자 구조","전자 배치","결합 종류","평형 이동"],"answer":3},{"q":"K > 1 일 때 우세한 것은?","choices":["반응물","생성물","촉매","용매"],"answer":1}]};</script>
 </main>

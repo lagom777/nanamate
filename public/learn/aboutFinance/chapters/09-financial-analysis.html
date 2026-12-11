@@ -5,8 +5,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout"><aside><a href="../../index.html" class="hub-back-link">↑ 통합 허브</a><h3>전체 목차</h3><ol>
 <li><a href="../index.html">💼 표지</a></li>
@@ -24,14 +25,14 @@
 <div class="scene-3d" id="sim-scene"></div><span class="interact-hint">⟳ 듀폰 트리(ROE → 3요소)와 재무제표 서류 박스</span>
 <h2>재무분석과 기업가치</h2><p>재무분석(Financial Analysis)은 재무제표를 읽어 기업의 <strong>수익성·안정성·활동성</strong>을 진단하는 일이고, 기업가치평가(Valuation)는 그 진단을 바탕으로 회사의 <strong>값어치</strong>를 매기는 일입니다. 의사가 건강검진 수치로 몸 상태를 판단하듯, 투자자와 경영자는 ROE·유동비율 같은 재무비율로 회사의 건강을 판단하고, DCF·PER 같은 도구로 기업가치를 추정합니다.</p>
 <div class="info-card"><h4>핵심 개념</h4><p>재무제표는 회사의 '<strong>건강검진표</strong>', 재무비율은 '<strong>검진 수치</strong>', 기업가치는 검진 결과를 종합한 '<strong>몸값</strong>'입니다. 숫자 하나하나보다, 숫자들의 <strong>관계</strong>를 읽는 것이 분석의 핵심입니다.</p></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 줄로 이해하기</h3><p>재무분석은 <strong>회사의 건강검진표 읽기</strong>, 기업가치 평가는 <strong>회사의 몸값 매기기</strong>예요.</p>
   <h3>😮 왜 재밌을까?</h3><p>병원 건강검진에서 혈압·혈당·체중을 재면 몸 상태를 알 수 있죠? 🩺 회사도 똑같아요. '이 회사는 돈을 잘 버나?'(<strong>수익성</strong>), '빚을 갚을 힘이 있나?'(<strong>안정성</strong>), '가진 것을 잘 굴리나?'(<strong>활동성</strong>)를 숫자로 재요. 숫자만 볼 줄 알면 뉴스에 나오는 회사의 건강 상태를 스스로 진단할 수 있어요!</p>
   <div class="info-card"><h4>🌱 핵심 용어</h4><ul><li><strong>재무제표</strong>: 회사의 상태를 숫자로 적은 보고서 — 건강검진표</li><li><strong>재무상태표</strong>: 지금 이 순간 가진 것(자산)과 빚(부채)의 사진</li><li><strong>손익계산서</strong>: 한 해 동안 얼마나 벌었는지 적은 성적표</li><li><strong>현금흐름표</strong>: 통장에 실제 돈이 들어오고 나간 기록</li><li><strong>ROE(자기자본이익률)</strong>: 주인 돈으로 얼마나 벌었나 — 순이익 ÷ 자기자본</li><li><strong>듀폰분석</strong>: ROE를 세 조각으로 쪼개 원인을 찾는 기술</li><li><strong>DCF</strong>: 앞으로 벌 돈을 오늘 가치로 바꿔 몸값을 매기는 방법</li><li><strong>IPO(기업공개)</strong>: 회사가 처음으로 주식시장에 주식을 파는 것</li></ul></div>
@@ -41,7 +42,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>재무제표 3종: 분석의 출발점</h3><p><strong>① 재무상태표(Balance Sheet)</strong>: 특정 <strong>시점</strong>의 재무상태를 보여줍니다. 자산 = 부채 + 자기자본이라는 회계등식이 항상 성립하며, 자산은 1년 내 현금화 여부에 따라 유동자산과 비유동자산으로 나뉩니다. <strong>② 손익계산서(Income Statement)</strong>: 일정 <strong>기간</strong>의 경영성과를 보여줍니다. 매출액에서 시작해 매출총이익 → 영업이익 → 당기순이익 순으로 낮아지며, 발생주의 회계(돈이 아니라 거래 발생 시점에 기록)에 따라 작성됩니다. <strong>③ 현금흐름표(Cash Flow Statement)</strong>: 같은 기간 실제 현금의 유입·유출을 영업활동·투자활동·재무활동으로 나눠 보여줍니다. 발생주의와 현금주의의 차이 때문에, 손익계산서의 이익과 현금흐름표의 현금은 어긋날 수 있습니다.</p>
   <h3>비율분석: 수익성 · 안정성 · 활동성</h3><p><strong>수익성 지표</strong>는 '얼마나 잘 버는가'를 잽니다. <strong>ROE(자기자본이익률) = 순이익 ÷ 자기자본</strong>은 주주 입장의 수익률, <strong>ROA(총자산이익률) = 순이익 ÷ 총자산</strong>은 자산 전체의 효율, <strong>영업이익률 = 영업이익 ÷ 매출액</strong>은 본업의 경쟁력을 봅니다. <strong>안정성 지표</strong>는 '빚을 갚을 힘이 있는가'를 잽니다. <strong>유동비율 = 유동자산 ÷ 유동부채</strong>는 단기 지급능력, <strong>부채비율 = 부채 ÷ 자기자본</strong>은 재무구조의 건전성, <strong>이자보상배율 = 영업이익 ÷ 이자비용</strong>은 이자 감당 여력을 봅니다. <strong>활동성 지표</strong>는 '자산을 잘 굴리는가'를 재며, <strong>총자산회전율 = 매출액 ÷ 총자산</strong>이 대표적입니다.</p>
   <div class="info-card"><h4>🔢 숫자로 검산해 보기</h4><p>매출 1,000억 · 영업이익 80억 · 순이익 50억 · 총자산 1,000억 · 부채 500억(유동부채 150억) · 자기자본 500억 · 유동자산 300억 · 이자비용 20억인 회사라면 → ROE = 50÷500 = <strong>10%</strong>, ROA = 50÷1,000 = <strong>5%</strong>, 영업이익률 = 80÷1,000 = <strong>8%</strong>, 유동비율 = 300÷150 = <strong>200%</strong>, 부채비율 = 500÷500 = <strong>100%</strong>, 이자보상배율 = 80÷20 = <strong>4배</strong>, 총자산회전율 = 1,000÷1,000 = <strong>1.0회</strong>입니다.</p></div>
@@ -57,12 +58,8 @@
   <h3>지배구조와 기업가치: 코리아 디스카운트</h3><p>같은 이익을 내는 기업이라도 지배구조가 취약하면 시장은 할인해서 평가합니다. 한국 증시의 낮은 밸류에이션(PBR 1 미만 기업 다수)을 가리키는 '<strong>코리아 디스카운트</strong>'의 원인으로 지배주주 일가의 사익편취 유인, 낮은 배당 성향, 취약한 소액주주 보호, 지정학적 리스크 등이 꼽힙니다. 이익이 주주에게 돌아오지 않고 오너에게 새면 소액주주가 산 지분가치는 내재가치보다 낮을 수밖에 없습니다 — 가치평가의 마지막 변수는 숫자가 아니라 <strong>거버넌스</strong>입니다.</p>
   <div class="success-box"><strong>🎓 사고 실험:</strong> 두 회사의 올해 순이익이 똑같이 100억 원입니다. A는 현금 장사 위주, B는 외상 매출 위주인데 경기 침체로 거래처 대금 회수가 밀리기 시작했습니다. 둘 중 어느 회사가 먼저 위기에 빠질까요? 그리고 그 위기를 먼저 포착하려면 손익계산서와 현금흐름표 중 어느 것을 봐야 할까요?</div>
 </div>
-<h2>🕹️ 직접 해보기 — 수익성 vs 안정성 분류하기</h2>
-<p>재무비율 지표를 올바른 그룹에 넣으며 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#0f766e","prompt":"재무비율 지표를 수익성과 안정성 그룹으로 분류하세요","groups":[{"name":"수익성 지표","items":["ROE","ROA","영업이익률"]},{"name":"안정성 지표","items":["유동비율","부채비율","이자보상배율"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0f766e","questions":[{"q":"ROE(자기자본이익률)의 정의로 옳은 것은?","choices":["순이익 ÷ 자기자본","영업이익 ÷ 매출액","유동자산 ÷ 유동부채","부채 ÷ 자기자본"],"answer":0},{"q":"듀폰분석에서 ROE를 구성하는 3요소는?","choices":["유동비율·부채비율·이자보상배율","순이익률·총자산회전율·재무레버리지","PER·PBR·EV/EBITDA","매출총이익·영업이익·당기순이익"],"answer":1},{"q":"유동비율이 높을수록 일반적으로 어떤 의미인가?","choices":["수익성이 낮다","성장성이 둔화된다","단기 지급능력이 양호하다","부채가 과다하다"],"answer":2},{"q":"DCF(현금흐름할인법)의 의미로 옳은 것은?","choices":["장부가액으로 기업을 평가하는 방법","주가수익비율로 기업을 평가하는 방법","감가상각 전 이익으로 평가하는 방법","미래 현금흐름을 할인해 현재가치로 평가하는 방법"],"answer":3},{"q":"재무상태표가 보여주는 것은?","choices":["일정 기간의 경영성과","특정 시점의 자산·부채·자기자본 상태","일정 기간의 현금 유입과 유출","미래 예상 매출액"],"answer":1}]};</script>
 </main></div>

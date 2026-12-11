@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,14 +67,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="02-listening-dialog.html" style="text-decoration:none;">← 2. 청해 대화</a><a href="04-vocabulary.html" style="text-decoration:none;">4. 어휘 공략 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>담화는 한 사람이 길게 말하는 듣기예요. 첫 문장에서 "무슨 얘기를 할지" 잡고, but·for example 같은 신호어를 따라가면 돼요! 📻</p>
@@ -89,7 +90,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>유형별 공략</h3>
   <p><strong>담화</strong>: 서론의 주제 문장 + 예시·반론 구조. 요지 문제는 반론(but, however) 뒤의 화자 입장, 세부 문제는 강조 신호(the key point is) 뒤가 단골 자리입니다. 오답은 대개 부분 일치·과장·반대 정보입니다.</p>
   <h3>주간 루틴 예시</h3>
@@ -103,12 +104,8 @@
   <p>청해는 bottom-up(음소→단어)과 top-down(상황 예측)이 동시에 작동합니다. TEPS 고득점자는 top-down 예측으로 부하를 줄이고, 핵심 슬롯(who/what/when/why)만 정밀 청취합니다. 담화에서는 구조 예측(서론–전개–결론)이 곧 top-down의 뼈대입니다.</p>
   <div class="success-box"><strong>🎓:</strong> 2주간 매일 담화 1개를 ① 무자막 ② 영어자막 ③ 쉐도잉 3회 사이클로 돌리고, 같은 유형 정답률 변화를 기록하세요.</div>
 </div>
-<h2>🕹️ 직접 핵심 게임</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "matching", "color": "#7c3aed", "prompt": "신호어와 역할을 짝지으세요", "pairs": [{"term": "but / however", "def": "반전 — 화자의 진짜 입장"}, {"term": "for example", "def": "예시 — 앞 명제의 근거"}, {"term": "the key point is", "def": "강조 — 세부 문제 예고"}, {"term": "in conclusion", "def": "결론 — 요지 확정"}, {"term": "by the way", "def": "화제 전환"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "담화 유형에서 가장 먼저 잡아야 할 것은?", "choices": ["모든 숫자", "화자의 억양만", "주제·목적", "문법 오류"], "answer": 2}, {"q": "요지 문제의 단골 정답 자리는?", "choices": ["예시 문장 자체", "반론(but, however) 뒤의 화자 입장", "첫 단어", "가장 긴 문장"], "answer": 1}, {"q": "신호어 'the key point is'의 역할은?", "choices": ["화제 전환", "강조 — 세부 문제 예고", "결론 마무리", "인사"], "answer": 1}, {"q": "담화 메모의 원칙으로 맞는 것은?", "choices": ["전 문장 받아쓰기", "한 단어·기호로 구조만", "메모 금지", "한글 번역 전부 적기"], "answer": 1}, {"q": "담화 실력을 키우는 3회 사이클은?", "choices": ["번역→암기→시험", "무자막→스크립트 대조→쉐도잉", "듣기 3번 연속만", "속독→정독→포기"], "answer": 1}]};</script>
 </main>

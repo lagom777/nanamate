@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -150,7 +151,7 @@
   </div>
 </section>
 
-<div class="interactive-demo" style="margin:40px 0;padding:20px;background:#f0f4ff;border-radius:8px;border-left:4px solid #7b5cff;">
+<div class="interactive-demo" style="margin:40px 0;padding:20px;background:#f0f4ff;border-radius:8px;border: 1px solid color-mix(in srgb, #7b5cff 30%, transparent);">
   <h3>🏦 ACID 속성 시뮬레이터</h3>
   <p style="margin-bottom:15px;font-size:14px;">송금 시뮬레이션: 김철수 계좌 → 이영희 계좌</p>
 
@@ -242,15 +243,15 @@ updateDisplay();
   <a href="06-nosql.html" style="text-decoration:none;">NoSQL →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎮 한 줄로 말하면?</h3>
   <p>트랜잭션은 <strong>"다 같이 성공! 아니면 다 같이 취소!"</strong> 하는 데이터 변경 묶음이에요. 봉투에 담는다고 생각해요! ✉️</p>
 
@@ -294,7 +295,7 @@ updateDisplay();
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>SQL 표준은 4단계 격리 수준을 정의합니다. READ UNCOMMITTED는 더티 리드를 허용하며, READ COMMITTED는 커밋된 값만 읽지만 같은 트랜잭션 내 두 번 읽었을 때 값이 바뀌는 Non-Repeatable Read가 발생할 수 있습니다. REPEATABLE READ는 같은 행을 다시 읽어도 같은 값이지만 팬텀 리드(범위 조건의 결과 행 수가 바뀜)가 가능하며, SERIALIZABLE은 모든 이상을 막지만 성능 비용이 큽니다. PostgreSQL의 기본은 READ COMMITTED, MySQL InnoDB는 REPEATABLE READ가 기본입니다. 동시성 제어는 비관적 락(2PL: Two-Phase Locking)과 낙관적 락(MVCC) 두 갈래로 나뉘며, MVCC는 읽기와 쓰기가 서로를 막지 않는 것이 핵심 장점입니다. 데드락은 두 트랜잭션이 서로의 락을 기다리는 상황으로, RDBMS는 그래프 기반 데드락 디텍터로 한쪽을 자동 롤백시킵니다. 분산 트랜잭션은 2PC(Two-Phase Commit)로 구현하지만, 코디네이터 단일 장애점과 블로킹 문제로 실무에서는 사가(Saga) 패턴이 더 자주 채택됩니다.</p>
 
@@ -387,12 +388,8 @@ SELECT pg_try_advisory_lock(hashtext('daily_settlement'));
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 다른 하나 찾기</h2>
-<p>같은 묶음에 어울리지 않는 하나를 골라보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"oddone","color":"#0d6efd","prompt":"성격이 다른 하나를 고르세요","rounds":[{"items":["원자성","일관성","지속성","SERIALIZABLE"],"odd":3,"why":"나머지는 ACID 속성, SERIALIZABLE은 격리 수준"},{"items":["READ COMMITTED","REPEATABLE READ","SERIALIZABLE","원자성"],"odd":3,"why":"나머지는 격리 수준, 원자성은 ACID 속성"},{"items":["공유 잠금","배타 잠금","데드락","COMMIT"],"odd":3,"why":"나머지는 동시성·잠금 개념, COMMIT은 트랜잭션 확정 명령"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0d6efd","questions":[{"q":"트랜잭션을 영구 저장하는 명령은?","choices":["BEGIN","ROLLBACK","COMMIT","SAVE"],"answer":2},{"q":"트랜잭션을 시작 전으로 되돌리는 명령은?","choices":["ROLLBACK","COMMIT","DELETE","DROP"],"answer":0},{"q":"다 되거나 다 안 되거나를 뜻하는 속성은?","choices":["일관성","격리성","지속성","원자성"],"answer":3},{"q":"Dirty Read를 허용하는 격리 수준은?","choices":["SERIALIZABLE","READ UNCOMMITTED","REPEATABLE READ","READ COMMITTED"],"answer":1},{"q":"서로의 락을 기다리며 멈추는 상황은?","choices":["핫스팟","팬텀 리드","데드락","더티 리드"],"answer":2}]};</script>
 </main>

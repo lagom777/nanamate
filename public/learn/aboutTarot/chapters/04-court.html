@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -241,15 +242,15 @@
 
 <div class="info-card"><h4>핵심 한눈에</h4><p>코트 카드 16장은 4슈트 × 4계급으로 이루어진다. 페이지는 배움과 소식, 나이트는 행동과 이동, 퀸은 성숙과 내면, 킹은 완성과 권위를 상징하는 것으로 본다. 인물로도, 상황의 단계로도 읽을 수 있다는 이중성이 코트 카드 해석의 핵심이다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🃏 한 줄로 이해하기</h3>
 <p>코트 카드는 타로 속 '사람들'이야! 네 슈트마다 페이지·나이트·퀸·킹이라는 네 인물이 있어서 모두 16장이지.</p>
 
@@ -280,7 +281,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>코트 카드의 해석은 크게 두 갈래로 나뉜다고 본다. 첫째는 '인물 해석'으로, 카드가 질문자 주변의 특정 사람을 가리킨다고 보는 전통적 방식이다. 둘째는 '상황·태도 해석'으로, 그 사람이 보여주는 성격적 기운이 지금 질문자에게 작동하고 있다고 읽는 현대적 방식이다. 두 방식은 배타적이지 않으며, 숙련된 리더는 스프레드 안 다른 카드와의 관계를 보고 어느 쪽에 무게를 둘지 결정한다. 계급은 발전의 단계를 나타내는데, 페이지에서 킹으로 갈수록 그 슈트의 에너지가 더 안정되고 성숙해진다고 본다. 페이지는 가능성과 시작, 나이트는 그 가능성을 향한 돌진, 퀸은 안으로 무르익은 이해, 킹은 밖으로 드러난 완성이다. 슈트와 계급을 교차하면 16가지 고유한 인물상이 만들어지며, 각각은 그 슈트의 주제를 특정 성숙도로 표현한다. 예를 들어 같은 소드라도 페이지는 호기심 어린 관찰자이고 킹은 냉철한 판단가다. 코트 카드가 까다로운 이유는 이 두 변수가 동시에 작동하기 때문이며, 그만큼 풍부한 결을 담아낼 수 있다.</p>
 
@@ -320,12 +321,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 코트 카드 계급 순서</h2>
-<p>가장 어린 계급부터 가장 성숙한 계급까지, 배움→행동→성숙→완성의 순서로 클릭하세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#b18cf0","prompt":"계급을 성숙 단계 순서대로 클릭하세요","steps":["페이지 (배움)","나이트 (행동)","퀸 (성숙)","킹 (완성)"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b18cf0","questions":[{"q":"코트 카드는 모두 몇 장인가?","choices":["12장","14장","16장","22장"],"answer":2},{"q":"행동과 이동을 상징하는 계급은?","choices":["페이지","나이트","퀸","킹"],"answer":1},{"q":"페이지가 상징하는 것은?","choices":["배움·소식","행동·이동","성숙·내면","완성·권위"],"answer":0},{"q":"토트 덱이 쓰는 코트 카드 명칭은?","choices":["잭·퀸 체계","페이지·킹 체계","듀크·로드 체계","프린세스·프린스"],"answer":3},{"q":"코트 카드 16장의 구성 구조는?","choices":["슈트×계급","원소×숫자","색×모양","행성×별자리"],"answer":0}]};</script>
 </main></div>

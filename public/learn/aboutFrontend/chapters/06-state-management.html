@@ -152,7 +152,7 @@
       border-radius: 8px;
       overflow-x: auto;
       margin: 15px 0;
-      border-left: 4px solid #7b5cff;
+      border: 1px solid color-mix(in srgb, #7b5cff 30%, transparent);
     }
 
     code {
@@ -229,7 +229,7 @@
       background: rgba(0, 212, 255, 0.1);
       padding: 15px;
       border-radius: 6px;
-      border-left: 4px solid #00d4ff;
+      border: 1px solid color-mix(in srgb, #00d4ff 30%, transparent);
       margin: 10px 0;
       font-family: monospace;
       font-size: 13px;
@@ -287,7 +287,7 @@
       background: rgba(10, 10, 20, 0.6);
       padding: 15px;
       border-radius: 6px;
-      border-left: 4px solid #7b5cff;
+      border: 1px solid color-mix(in srgb, #7b5cff 30%, transparent);
     }
 
     .state-type-item h4 {
@@ -324,8 +324,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
   <div class="container">
@@ -625,14 +626,14 @@
         </div>
       </section>
 
-      <h2>📚 난이도별 학습</h2>
-      <p>본인 수준에 맞춰 탭 선택. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
+      <h2>📚 요약 / 상세</h2>
+      <p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어 학습 가능.</p>
       <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
       <div class="difficulty-content" data-level="easy">
-        <span class="difficulty-badge easy">🟢 쉬움</span>
+        <span class="difficulty-badge easy">⚡ 요약</span>
         <h3>🎯 딱 한 줄!</h3>
         <p>상태관리는 <strong>여러 컴포넌트가 함께 보는 데이터를 어디 두고 어떻게 바꿀지</strong> 정하는 약속이에요. 앱이 커질수록 중요해져요! 📚</p>
         <h3>😎 왜 배워요?</h3>
@@ -670,7 +671,7 @@
       </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
         <p>전역 상태는 크게 세 종류로 분류됩니다. (1) UI 상태(모달 열림 여부, 다크 모드)는 작고 단순하니 Context나 Zustand로 충분합니다. (2) 클라이언트 도메인 상태(장바구니, 폼 위저드 진행 단계)는 변화가 잦고 비즈니스 로직을 포함해 Redux/Zustand가 적합합니다. (3) 서버 상태(상품 목록, 사용자 프로필)는 캐싱·재시도·낙관적 갱신이 필요해 React Query·SWR이 압도적으로 유리합니다. Context는 모든 소비자가 리렌더되기 때문에 자주 바뀌는 값(예: 입력값)을 넣으면 안 됩니다. Zustand는 selector로 구독 부분만 정확히 가져오므로 Context의 성능 문제를 해결합니다. Redux Toolkit은 createSlice로 보일러플레이트를 90% 줄였고, RTK Query를 함께 쓰면 서버 상태까지 일원화됩니다.</p>
         <h3>핵심 코드 패턴</h3>
@@ -748,12 +749,8 @@ function useStore(selector) {
         </div>
 </div>
     
-<h2>🕹️ 직접 해보기 — 상태 관리 도구 분류하기</h2>
-<p>상태 관리 라이브러리를 전역 상태용과 서버 상태용으로 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#0ea5e9","prompt":"상태 관리 라이브러리를 용도별로 분류하세요","groups":[{"name":"전역 상태","items":["Redux","Zustand","Jotai"]},{"name":"서버 상태","items":["React Query","SWR"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0ea5e9","questions":[{"q":"모달 열림/닫힘은 어떤 상태인가?","choices":["서버 상태","UI 상태","캐시 상태","빌드 상태"],"answer":1},{"q":"Props Drilling을 없애는 내장 API는?","choices":["Redux","Zustand","Context API","SWR"],"answer":2},{"q":"서버 상태 관리 라이브러리는?","choices":["Jotai","Recoil","Zustand","React Query"],"answer":3},{"q":"Redux에서 상태를 바꾸는 순수 함수는?","choices":["Reducer","Action","Store","View"],"answer":0},{"q":"Redux에서 Store는 몇 개인가?","choices":["3개","하나","컴포넌트별","제한 없음"],"answer":1}]};</script>
 </main>

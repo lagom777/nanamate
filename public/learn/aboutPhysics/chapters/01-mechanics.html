@@ -11,11 +11,12 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-projectile.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -99,14 +100,14 @@ R = v₀² sin(2θ) / g &nbsp;&nbsp;&nbsp; H = v₀² sin²θ / (2g)
 <div class="formula">a_c = v²/r &nbsp;&nbsp;&nbsp; F_c = mv²/r</div>
 <p>인공위성, 자동차의 커브, 놀이공원의 회전 놀이기구 등이 모두 원운동의 예입니다.</p>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎯 한 마디로!</h3><p>역학은 "왜 물건이 움직이고, 왜 멈출까?"를 알려주는 이야기예요. 밀면 빨라지고, 아무도 안 건드리면 하던 대로 계속 가요!</p>
   <h3>🤔 왜 알아야 할까?</h3><p>버스가 갑자기 서면 몸이 앞으로 휘청! 하죠(관성). 자전거 페달을 힘껏 밟으면 쌩~ 빨라져요(가속). 무거운 가방일수록 드는 데 힘이 더 들고요(힘=질량×가속도). 전부 역학이 숨어 있는 순간이에요. 😆</p>
   <div class="info-card"><h4>🌱 이 말만 알면 돼요</h4><ul><li>속도: 얼마나 빠른지 (위치가 바뀌는 빠르기)</li><li>가속도: 속도가 바뀌는 빠르기 (점점 빨라지거나 느려짐)</li><li>힘: 물건을 밀거나 당기는 작용</li><li>질량: 변화를 싫어하는 정도 (무거울수록 꿈쩍 안 해요)</li><li>중력: 지구가 모든 걸 아래로 끌어당기는 힘</li></ul></div>
@@ -117,7 +118,7 @@ R = v₀² sin(2θ) / g &nbsp;&nbsp;&nbsp; H = v₀² sin²θ / (2g)
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>운동학과 동역학을 구분하는 것이 첫걸음입니다. 운동학은 힘을 따지지 않고 위치, 속도, 가속도의 관계만 다룹니다. 동역학은 힘이 어떻게 운동을 바꾸는지 설명합니다. 등가속도 직선운동은 v = v₀ + at, s = v₀t + ½at²로 기술됩니다. 2차원 운동, 즉 포물선 운동은 수평 방향과 수직 방향을 분리해 다룹니다. 수평 방향은 등속, 수직 방향은 중력에 의한 등가속도 운동입니다. 두 성분을 따로 풀고 합쳐서 궤적을 얻습니다. 원운동은 항상 중심을 향한 구심 가속도가 필요하며, 이 가속도를 만드는 힘이 구심력입니다.</p>
   <h3>핵심 공식과 의미</h3><div class="formula">v² = v₀² + 2as &nbsp;&nbsp; a_c = v²/r &nbsp;&nbsp; W = Fs cosθ</div>
   <h3>대표 예제</h3>
@@ -157,12 +158,8 @@ R = v₀² sin(2θ) / g &nbsp;&nbsp;&nbsp; H = v₀² sin²θ / (2g)
 <p>대포를 마우스(또는 손가락)로 <strong>당겼다 놓아</strong> 표적을 맞혀 보세요. 당긴 반대 방향으로, 당긴 만큼 세게 날아갑니다. 발사각·세기를 바꿔 가며 <strong>45°에서 사거리가 최대</strong>가 되는 포물선 운동을 직접 체감해 보세요. 단계별 표적·점수·궤적·폭발 이펙트가 있습니다.</p>
 <div id="nm-flagship"></div>
 
-<h2>🕹️ 직접 해보기 — 포물선 운동 순서</h2>
-<p>포물선 운동이 진행되는 순서대로 클릭해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#00d4ff","prompt":"포물선 운동의 진행 순서를 클릭하세요","steps":["발사","상승","최고점","하강","착지"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00d4ff","questions":[{"q":"뉴턴 제2법칙의 공식은?","choices":["E=mc²","F=ma","v=fλ","PV=nRT"],"answer":1},{"q":"관성의 법칙은 제 몇 법칙인가?","choices":["제2법칙","제3법칙","제1법칙","제0법칙"],"answer":2},{"q":"질량은 무엇의 크기인가?","choices":["속도","에너지","열","관성"],"answer":3},{"q":"구심 가속도의 공식은?","choices":["v²/r","v/r","r/v²","mv²"],"answer":0},{"q":"라그랑지안 L의 정의는?","choices":["T+V","T−V","V−T","T×V"],"answer":1}]};</script>
 </main>

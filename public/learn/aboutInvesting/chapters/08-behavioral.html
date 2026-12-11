@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -39,15 +40,15 @@
 <p>행동재무학은 인간이 합리적으로만 투자한다는 전통 경제학의 가정을 의심하는 데서 출발한다. 실제 투자자는 감정과 인지적 편향에 휘둘려 자주 비합리적인 선택을 한다. 손실회피, 확증편향, 군중심리, 과신 같은 심리 패턴이 어떻게 수익률을 갉아먹는지 이해하는 것이 이 분야의 핵심이다. 시장을 이기기에 앞서 자기 자신을 이기는 법을 배우는 셈이다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>투자의 최대 적은 시장이 아니라 자신의 감정과 편향이다. 손실은 같은 크기 이익보다 약 두 배 아프게 느껴지고(손실회피), 보고 싶은 정보만 골라 보며(확증편향), 남이 사면 따라 사고(군중심리), 자기 실력을 과대평가한다(과신). 카너먼과 트버스키의 전망이론이 이 편향들의 이론적 토대를 마련했다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>😀 한 줄로 말하면?</h3>
 <p>행동재무학은 "사람은 돈 앞에서 늘 이성적이진 않다"는 걸 인정하고, 그 실수 패턴을 연구하는 학문이야. 🧠</p>
 <h3>🤔 왜 배워야 할까?</h3>
@@ -73,7 +74,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>전통 금융 이론은 투자자를 모든 정보를 합리적으로 처리하는 '호모 이코노미쿠스'로 가정했다. 그러나 심리학자 대니얼 카너먼과 아모스 트버스키는 실제 인간이 체계적으로, 즉 예측 가능한 방식으로 비합리적임을 실험으로 보였다. 두 사람이 제시한 전망이론(prospect theory)은 사람들이 절대적 부의 수준이 아니라 기준점으로부터의 변화(이익이냐 손실이냐)에 반응하며, 손실 영역에서 더 민감하게 반응한다고 설명한다. 이 손실회피 계수는 대체로 1.5~2.5배 사이로 추정되어, 흔히 "손실은 이익보다 약 두 배 아프다"고 요약된다. 또한 사람들은 이익 앞에서는 위험을 피하려 하고(작은 확실한 이익 선호), 손실 앞에서는 위험을 감수하려 한다(손실을 만회하려 도박). 이런 비대칭이 처분효과를 만든다. 오른 종목에서는 확실한 이익을 빨리 챙기려 하고, 내린 종목에서는 손실 확정을 미루며 회복을 기대하기 때문이다. 카너먼은 이 공로로 2002년 노벨 경제학상을 받았다.</p>
 <h3>핵심 메커니즘</h3>
@@ -105,12 +106,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 투자 심리 상황 판단</h2>
-<p>대표적인 투자 심리 편향과 설명을 연결해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#16c784","prompt":"투자 심리 편향과 설명을 짝지어 보세요","pairs":[{"term":"손실회피","def":"잃는 고통이 얻는 기쁨보다 크게 느껴짐"},{"term":"확증편향","def":"내 생각 뒷받침 정보만 모으는 경향"},{"term":"FOMO","def":"남 따라 사야 할 것 같은 불안"},{"term":"처분효과","def":"오른 건 팔고 내린 건 붙잡는 습성"},{"term":"앵커링","def":"처음 본 숫자에 판단이 묶이는 현상"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#16c784","questions":[{"q":"손실은 이익보다 약 몇 배 아픈가?","choices":["두 배","네 배","열 배","같다"],"answer":0},{"q":"내린 주식을 본전 생각에 붙잡는 것은?","choices":["앵커링","과신","처분효과","확증편향"],"answer":2},{"q":"매수가에 마음이 묶이는 현상은?","choices":["FOMO","손실회피","군중심리","앵커링"],"answer":3},{"q":"전망이론을 제시한 학자는?","choices":["파마·실러","카너먼·트버스키","세일러","마코위츠"],"answer":1},{"q":"카너먼의 노벨상 수상 연도는?","choices":["1990년","2013년","2002년","1995년"],"answer":2}]};</script>
 </main></div>

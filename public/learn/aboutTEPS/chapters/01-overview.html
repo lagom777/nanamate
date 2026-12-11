@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -65,14 +66,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="../index.html" style="text-decoration:none;">← 표지</a><a href="02-listening-dialog.html" style="text-decoration:none;">2. 청해 대화 공략 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>TEPS(텝스)는 서울대가 만든 영어 시험이에요. 듣기·단어·문법·읽기 네 가지를 보고, 600점 만점이에요. 말하기·쓰기는 없어요! 📝</p>
@@ -100,7 +101,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>시험 구조 상세</h3>
   <p>TEPS는 IRT(문항반응이론) 기반 척도점수를 사용합니다. 같은 정답 수라도 문항 난이도에 따라 영역 점수가 달라질 수 있습니다. 영역 만점: 청해 240 · 어휘 60 · 문법 60 · 독해 240. 총점 0~600.</p>
   <div class="info-card"><h4>📋 영역 요약</h4><ul>
@@ -125,12 +126,8 @@
   </ul>
   <div class="success-box"><strong>🎓 도전:</strong> 공식 모의 1회 → 영역별 원점수·체감 난이도 기록 → 약점 1영역에 4주 집중 → 재모의로 총점 +30 이상 목표를 검증하세요.</div>
 </div>
-<h2>🕹️ 직접 해보기</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "matching", "color": "#7c3aed", "prompt": "TEPS 영역과 배점을 짝지으세요", "pairs": [{"term": "청해", "def": "40문항 · 0~240점"}, {"term": "어휘", "def": "30문항 · 0~60점"}, {"term": "문법", "def": "30문항 · 0~60점"}, {"term": "독해", "def": "35문항 · 0~240점"}, {"term": "총점", "def": "135문항 · 0~600점"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "TEPS를 개발·운영하는 기관은?", "choices": ["ETS", "영국문화원", "서울대 언어교육원", "Cambridge"], "answer": 2}, {"q": "TEPS 총점 만점은?", "choices": ["990점", "120점", "600점", "300점"], "answer": 2}, {"q": "청해와 독해의 영역 만점은 각각?", "choices": ["60점", "100점", "150점", "240점"], "answer": 3}, {"q": "2026년부터 어휘·문법·독해 통합 시간은?", "choices": ["40분", "50분", "65분", "90분"], "answer": 2}, {"q": "TEPS에 없는 영역은?", "choices": ["청해", "독해", "말하기", "문법"], "answer": 2}]};</script>
 </main>

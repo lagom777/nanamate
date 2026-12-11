@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -66,16 +67,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="05-trigonometry.html" style="text-decoration:none;">← 5. 삼각함수 — 원과 파동</a><a href="07-sequences-limits.html" style="text-decoration:none;">7. 수열과 극한 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄 요약</h3>
   <p>지수는 "한 칸마다 ×2"처럼 곱하기로 쑥쑥 자라는 함수, 로그는 거꾸로 "몇 번 곱했어?"를 묻는 함수예요. 종이를 42번만 접으면 달까지 닿는 게 지수의 힘이에요!</p>
   <h3>🤔 이걸 왜 배워요?</h3>
@@ -101,7 +102,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>지수·로그 방정식과 부등식의 모든 기술은 두 가지로 환원됩니다: ① <strong>밑을 통일</strong>하고 지수를 비교 (a^f = a^g ⟺ f = g), ② <strong>치환</strong> t = aˣ (t &gt; 0!)으로 2장의 다항방정식으로 변환. 부등식에서는 밑이 1보다 작으면 부등호가 뒤집힌다는 것(감소함수)이 유일한 함정입니다. 로그 방정식은 항상 <strong>진수 조건(진수 &gt; 0)</strong>을 먼저 적고 시작하세요 — 답의 절반은 조건에서 걸러집니다.</p>
   <p>상용로그의 구조: log 3700 = log(3.7×10³) = 3 + log 3.7. 정수 부분(지표)이 자릿수−1, 소수 부분(가수)이 숫자 배열을 결정합니다. "2¹⁰⁰은 몇 자리 수인가?" → 100 log 2 ≈ 30.1 → 31자리. 거대 수의 크기를 로그가 즉시 알려줍니다.</p>
@@ -137,12 +138,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> ① ln x = ∫₁ˣ dt/t 정의에서 ln(xy) = ln x + ln y를 치환 t = xs로 증명하기. ② (1+1/n)ⁿ이 단조증가하고 위로 유계임을 이항정리로 보여 e의 존재를 확인하기(7장 예고). ③ 본인 통장의 이율로 원금 2배 시점을 72의 법칙과 정확한 로그 계산으로 각각 구해 오차를 비교하기.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 지수와 로그 분류</h2>
-<p>각 개념이 지수 쪽인지 로그 쪽인지 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#f43f5e","prompt":"지수와 로그로 분류하세요","groups":[{"name":"지수","items":["지수함수 aˣ","지수 감쇠","연속 복리"]},{"name":"로그","items":["log_a N","상용로그","자연로그 ln"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f43f5e","questions":[{"q":"a⁰의 값은? (a>0)","choices":["0","a","1","정의 안 됨"],"answer":2},{"q":"log₂8의 값은?","choices":["2","4","8","3"],"answer":3},{"q":"자연상수 e의 근삿값은?","choices":["2.718","3.141","1.414","1.618"],"answer":0},{"q":"log(MN)과 같은 것은?","choices":["logM × logN","logM + logN","logM − logN","logM ÷ logN"],"answer":1},{"q":"(1+1/n)ⁿ의 극한은?","choices":["1","π","∞","e"],"answer":3}]};</script>
 </main>

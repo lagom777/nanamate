@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -314,15 +315,15 @@
   <a href="05-transaction.html" style="text-decoration:none;">트랜잭션과 동시성 →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎮 한 줄로 말하면?</h3>
   <p>인덱스는 <strong>책 뒤에 있는 '찾아보기(색인)'처럼, 원하는 데이터를 순식간에 찾게 해주는 정렬된 목록</strong>이에요! 🔍</p>
 
@@ -366,7 +367,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>인덱스는 검색 시간복잡도를 O(N)에서 O(log N)으로 낮춥니다. B-트리(B+ 트리)는 디스크 I/O 친화적인 다진 균형 트리이며, 노드 한 개가 페이지(보통 16KB) 크기와 일치합니다. PostgreSQL은 B-트리, GIN, GiST, BRIN, Hash 등 다양한 인덱스를 제공합니다. 인덱스를 타려면 SARGable한 조건이어야 하며, WHERE 절에 함수가 씌워지거나 형변환이 발생하면 인덱스가 무력화됩니다. 복합 인덱스의 컬럼 순서는 매우 중요해서, 가장 선택도가 높은(distinct 값이 많은) 컬럼이 앞에 와야 효과적입니다. 다만 등호 조건과 범위 조건이 섞이면 등호→범위 순서가 일반적인 권장입니다. 커버링 인덱스(Covering Index)는 SELECT 절의 모든 컬럼을 포함해 테이블 접근을 생략하게 해 주는 최적화입니다. 부분 인덱스(Partial Index)는 WHERE 조건을 만족하는 행만 인덱싱해 크기와 비용을 줄입니다.</p>
 
@@ -458,12 +459,8 @@ ORDER  BY idx_scan ASC;  -- 사용 안 되는 인덱스 발굴</code></pre>
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 인덱스 용어 상황 판단</h2>
-<p>인덱스 핵심 용어와 설명을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#0d6efd","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"인덱스","def":"검색을 빠르게 하는 정렬된 자료구조"},{"term":"풀스캔","def":"인덱스 없이 모든 행을 훑음"},{"term":"유니크 인덱스","def":"중복 값을 막는 인덱스"},{"term":"복합 인덱스","def":"두 개 이상 컬럼을 묶은 인덱스"},{"term":"EXPLAIN","def":"쿼리 처리 방식을 보여줌"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0d6efd","questions":[{"q":"인덱스를 책에 비유하면?","choices":["표지","색인","본문","부록"],"answer":1},{"q":"쿼리 실행 계획을 확인하는 명령은?","choices":["SHOW","DESCRIBE","EXPLAIN","COMMIT"],"answer":2},{"q":"인덱스의 대표적인 단점은?","choices":["읽기 느려짐","보안 약화","조회 불가","쓰기 느려짐"],"answer":3},{"q":"B-Tree 인덱스의 검색 시간복잡도는?","choices":["O(log n)","O(n)","O(1)","O(n²)"],"answer":0},{"q":"인덱스만으로 쿼리가 완성되는 인덱스는?","choices":["유니크 인덱스","커버링 인덱스","부분 인덱스","해시 인덱스"],"answer":1}]};</script>
 </main>

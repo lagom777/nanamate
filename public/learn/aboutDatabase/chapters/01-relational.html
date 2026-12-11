@@ -40,8 +40,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -453,15 +454,15 @@ K를 릴레이션 R의 속성들의 부분집합이라 하자.
   <a href="02-sql.html" style="text-decoration:none;">SQL 핵심 →</a>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 언어 토글로 영어/일본어/중국어 학습이 가능합니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎮 한 줄로 말하면?</h3>
   <p>관계형 데이터베이스(DB)는 <strong>정보를 표(테이블)에 착착 정리해 두고, 표끼리 연결해서 척척 꺼내 쓰는 똑똑한 정리함</strong>이에요! 📦</p>
 
@@ -505,7 +506,7 @@ K를 릴레이션 R의 속성들의 부분집합이라 하자.
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이</h3>
   <p>관계형 모델은 1970년 E.F. Codd가 발표한 수학적 집합 이론에 기반합니다. 각 테이블은 하나의 릴레이션(관계)이며, 행은 튜플, 열은 속성으로 불립니다. 관계대수와 관계해석이라는 두 가지 형식 언어가 SQL의 이론적 기반이 됩니다. 무결성 제약은 크게 개체 무결성(기본키는 NULL이 될 수 없음), 참조 무결성(외래키가 가리키는 값이 실제 존재해야 함), 도메인 무결성(컬럼 값이 정의된 자료형 범위 안에 있어야 함)으로 나뉩니다. RDBMS는 이러한 무결성을 자동으로 검사하여 잘못된 데이터를 막아 줍니다. 또한 ACID 특성을 통해 트랜잭션이 안전하게 처리되도록 보장합니다. 카디널리티(1:1, 1:N, M:N)에 따라 테이블 간 관계가 정의되며, M:N 관계는 별도의 연결 테이블로 풀어 표현하는 것이 표준 방식입니다.</p>
 
@@ -602,12 +603,8 @@ FROM   enrollment_log;</code></pre>
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 키와 개념 상황 판단</h2>
-<p>관계형 모델의 핵심 용어와 설명을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#0d6efd","prompt":"용어와 설명을 짝지으세요","pairs":[{"term":"기본 키(PK)","def":"행을 유일하게 구분하는 키"},{"term":"외래 키(FK)","def":"다른 테이블의 PK를 참조"},{"term":"튜플","def":"표의 한 행(row)"},{"term":"속성","def":"표의 한 열(column)"},{"term":"카디날리티","def":"릴레이션의 행 개수"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#0d6efd","questions":[{"q":"관계형 DB는 데이터를 무엇으로 관리하나?","choices":["그래프","표(테이블)","문서","큐"],"answer":1},{"q":"각 행을 유일하게 구분하는 키는?","choices":["외래 키","슈퍼키","기본 키","대체 키"],"answer":2},{"q":"관계형 모델을 1970년 제안한 사람은?","choices":["E.F. Codd","Chamberlin","Brewer","Kimball"],"answer":0},{"q":"릴레이션의 행(튜플) 개수를 뜻하는 용어는?","choices":["디그리","카디날리티","도메인","속성"],"answer":1},{"q":"특정 속성(열)만 선택하는 관계대수 연산은?","choices":["선택(σ)","조인(⋈)","합집합(∪)","프로젝션(π)"],"answer":3}]};</script>
 </main>

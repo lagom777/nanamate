@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -39,15 +40,15 @@
 <p>점을 쳐서 괘를 얻었다면, 그 괘가 무엇을 말하는지 읽어 내는 일이 남는다. 주역의 괘는 64개의 그림(卦象)에 짧은 글이 붙어 있어, 글과 그림을 함께 살펴야 뜻이 드러난다. 같은 괘라도 어느 효가 움직였는지, 효들이 서로 어떻게 호응하는지에 따라 풀이가 달라진다. 전통적으로 의리역(義理易)과 상수역(象數易)이라는 두 갈래로 해석이 이어져 왔다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>괘를 읽는 기본은 괘 전체를 설명한 <strong>괘사(卦辭)</strong>와 각 효를 설명한 <strong>효사(爻辭)</strong>를 읽는 것이다. 효의 길흉은 자리의 원리—가운데인 중(中), 제자리에 있는 정(正), 짝끼리 호응하는 응(應), 이웃한 비(比)—로 가늠한다. 실전 점술인 육효학(六爻)에서는 효에 천간·지지를 붙이는 납갑(納甲), 세효·응효, 육친, 용신으로 더 정밀하게 본다. 의리역은 같은 괘를 도덕과 처세의 교훈으로 읽는다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>📖 한마디로 말하면?</h3>
 <p>괘 해석은 괘 전체를 말한 '괘사'와 여섯 효 하나하나를 말한 '효사'를 함께 읽으면서, 각 효가 앉은 '자리'가 좋은지 나쁜지를 따져 보는 일이야! 🪑</p>
 
@@ -77,7 +78,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>효의 길흉을 가늠하는 전통적 잣대는 흔히 중(中)·정(正)·응(應)·비(比) 네 가지로 정리된다. 중은 한 괘를 이루는 위·아래 소성괘의 가운데 효, 곧 2효와 5효를 가리키며, 치우치지 않은 자리이므로 길하다고 본다. 정은 효가 제자리에 있는지를 따지는데, 양효(─)는 1·3·5의 홀수 자리, 음효(╌)는 2·4·6의 짝수 자리에 있을 때 '정(正)' 또는 '득위(得位)'라 하여 바르다고 여긴다. 응은 아래 괘와 위 괘에서 같은 순번에 있는 효끼리, 즉 1효와 4효, 2효와 5효, 3효와 6효가 음양으로 짝을 이루면 서로 호응한다고 본다. 비는 바로 이웃한 두 효의 관계로, 음과 양이 이웃하면 친밀하다고 풀이한다. 특히 5효는 가운데이면서 양의 자리라 흔히 군주의 자리로 여겨, 5효가 양효이면 '중정(中正)'을 얻었다고 하여 매우 좋게 본다. 이런 자리의 원리는 절대적 공식이 아니라, 효사의 짧은 글을 상황에 맞게 풀어내기 위한 해석의 길잡이로 쓰인다. 그래서 같은 자리라도 괘 전체의 뜻과 효사의 글에 따라 판단이 조정된다.</p>
 
@@ -115,12 +116,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 해석 원리 분류</h2>
-<p>네 원리를 '한 효의 자리'와 '효 사이의 관계'로 나눠 담으세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"grouping","color":"#cf9b34","prompt":"중·정·응·비를 성격에 따라 분류","groups":[{"name":"한 효의 자리","items":["중(中)","정(正)"]},{"name":"효 사이의 관계","items":["응(應)","비(比)"]}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#cf9b34","questions":[{"q":"괘 전체에 붙은 짧은 설명은?","choices":["효사","괘사","십익","납갑"],"answer":1},{"q":"'중(中)'에 해당하는 자리는?","choices":["1효·4효","3효·6효","2효·5효","1효·6효"],"answer":2},{"q":"효를 세는 올바른 순서는?","choices":["아래에서 위로","위에서 아래로","왼쪽부터","오른쪽부터"],"answer":0},{"q":"1-4, 2-5, 3-6 효의 호응 관계는?","choices":["비(比)","중(中)","정(正)","응(應)"],"answer":3},{"q":"재물을 물을 때의 용신은?","choices":["관귀","처재","부모","형제"],"answer":1}]};</script>
 </main></div>

@@ -11,8 +11,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
 <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -82,14 +83,14 @@
   로지스틱 성장: dN/dt = rN(K−N)/K
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔍 한 줄로 이해하기</h3>
   <p>생태학은 생물들이 서로서로, 그리고 자연환경과 어떻게 어울려 살아가는지를 연구하는 학문이에요! 🌳</p>
   <h3>🤔 왜 중요할까?</h3>
@@ -107,7 +108,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>로트카-볼테라 방정식은 포식자-피식자 관계를 수학적으로 모델링합니다. 피식자 수가 늘면 포식자도 증가하고, 포식자가 늘면 피식자가 감소하는 순환이 반복됩니다. 경쟁적 배타 원리에 따르면 동일한 생태적 지위를 차지하는 두 종은 공존할 수 없습니다. 천이(succession)는 생태계가 시간에 따라 변화하는 과정으로, 나지에서 극상림까지 발전합니다.</p>
   <div class="info-card"><h4>🔬 사례 — 옐로스톤 늑대 재도입</h4><p>1995년 옐로스톤에 늑대를 재도입하자 사슴 개체수가 조절되고, 식생이 회복되며, 강의 흐름까지 바뀌는 영양 단계 종속(trophic cascade) 현상이 관찰되었습니다.</p></div>
@@ -140,12 +141,8 @@
   <p class="summary-table-hint">↔ 표가 화면보다 넓으면 옆으로 밀어서 보세요.</p>
 </section>
 
-<h2>🕹️ 직접 해보기 — 에너지 흐름 순서</h2>
-<p>생태계에서 에너지가 전달되는 순서대로 배열해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#00e676","prompt":"에너지가 흐르는 순서대로 배열하세요","steps":["태양","생산자","1차 소비자","2차 소비자","분해자"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e676","questions":[{"q":"빛, 온도, 물 같은 환경 요소는?","choices":["생물적 요인","비생물적 요인","생산자","소비자"],"answer":1},{"q":"죽은 생물을 분해하는 생물은?","choices":["분해자","생산자","소비자","포식자"],"answer":0},{"q":"환경이 지탱하는 최대 개체 수는?","choices":["개체군","먹이사슬","생태계","환경 수용력"],"answer":3},{"q":"먹이단계마다 전달되는 에너지 비율은?","choices":["약 10%","30%","50%","90%"],"answer":0},{"q":"1995년 늑대를 재도입한 곳은?","choices":["세렝게티","옐로스톤","아마존","갈라파고스"],"answer":1}]};</script>
 </main>

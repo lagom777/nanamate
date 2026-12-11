@@ -11,11 +11,12 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
   <script defer src="../../shared/game-kernel.js"></script>
   <script defer src="../../shared/premium3d.js"></script>
   <script defer src="../../shared/flagship-dna.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -52,14 +53,14 @@
   <p>DNA의 이중나선 구조와 염기 서열(A-T, G-C)은 생명의 모든 유전 정보를 암호화하며, 복제·전사·번역 과정을 거쳐 생명 활동에 필요한 단백질을 합성합니다.</p>
 </div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔍 한 줄로 이해하기</h3>
   <p>DNA는 내 몸을 만드는 "설계도"이고, 유전학은 이 설계도가 부모에서 자식에게 어떻게 전달되는지를 공부하는 거예요!</p>
   <h3>🤔 왜 중요할까?</h3>
@@ -88,7 +89,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>DNA의 이중 나선은 1953년 왓슨과 크릭이 로잘린드 프랭클린의 X선 회절 사진을 토대로 제안했습니다. 두 가닥은 상보적으로 결합하며 A-T, G-C 쌍을 이룹니다. DNA 복제는 반보존적으로 일어나, 새 가닥 하나와 옛 가닥 하나가 짝을 이룹니다. 유전자 발현은 전사(DNA→RNA)와 번역(RNA→단백질)으로 이어지는 중심 원리(Central Dogma)에 따릅니다. 멘델의 분리·독립의 법칙은 단일 유전자 형질을 잘 설명하지만, 실제 형질 대부분은 여러 유전자와 환경의 상호작용으로 결정됩니다. X 염색체 연관 유전, 불완전 우성, 공동 우성, 다인자 유전 등의 개념은 이 복잡성을 설명합니다.</p>
   <h3>메커니즘과 사례</h3>
@@ -140,12 +141,8 @@
 <h2>🚀 초고급 3D 게임 — DNA 염기쌍</h2>
 <p>회전하는 이중나선의 한쪽 가닥이 순서대로 제시됩니다. 각 염기의 올바른 상보(A↔T, G↔C)를 클릭해 사다리를 채우고 가닥을 완성하세요.</p>
 <div id="nm-dna"></div>
-<h2>🕹️ 직접 해보기 — 유전정보의 흐름</h2>
-<p>중심 원리(Central Dogma)에 따라 유전 정보가 전달되는 순서를 맞춰 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#00e676","prompt":"중심 원리에 따라 올바른 순서로 배열하세요","steps":["DNA","복제","전사","RNA","번역","단백질"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#00e676","questions":[{"q":"DNA 염기 A와 짝을 이루는 것은?","choices":["A","G","T","C"],"answer":2},{"q":"DNA의 염기 글자는 몇 개인가?","choices":["4개","2개","6개","8개"],"answer":0},{"q":"DNA의 기본 구조는?","choices":["단일 가닥","이중 나선","삼중 나선","원형"],"answer":1},{"q":"이중나선을 1953년 제안한 사람은?","choices":["멘델","다윈","플레밍","왓슨과 크릭"],"answer":3},{"q":"미세한 DNA를 증폭하는 기술은?","choices":["PCR","전기영동","염색","배양"],"answer":0}]};</script>
 </main>

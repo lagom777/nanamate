@@ -18,8 +18,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -289,16 +290,16 @@ Pre-LayerNorm(Xiong et al., 2020)은 훈련 안정성을 크게 향상시켜 GPT
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="03-neural.html" style="text-decoration:none;">← 신경망</a><a href="05-llm.html" style="text-decoration:none;">대규모 언어모델 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🔎 한마디로 말하면?</h3>
   <p>Transformer는 문장 속 <strong>모든 단어가 서로서로 쳐다보면서</strong> "누가 누구랑 관련 있지?"를 한꺼번에 알아내는 신경망이에요! 2017년 구글의 논문 "Attention is All You Need"에서 처음 나왔고, 지금 <strong>GPT, Claude, Gemini의 뼈대</strong>가 됐어요 🦴</p>
   <div class="analogy">📚 도서관 비유! "사과 색깔이 뭐지?"라는 질문(Query)을 들고 도서관에 가요. 책마다 제목표(Key)와 내용(Value)이 있죠. 내 질문과 가장 비슷한 제목표를 가진 책을 찾아 읽으면 끝! 문장 속 단어들이 이렇게 서로의 책을 동시에 찾아봐요.</div>
@@ -325,7 +326,7 @@ Pre-LayerNorm(Xiong et al., 2020)은 훈련 안정성을 크게 향상시켜 GPT
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>Vaswani et al.(2017)의 핵심 통찰은 "RNN의 순환 구조 없이도 시퀀스 모델링이 가능하다"였습니다. Self-attention은 입력 시퀀스 X ∈ R^(n×d)에 대해 세 개의 선형 변환 Q = XW_Q, K = XW_K, V = XW_V를 만들고, Attention(Q, K, V) = softmax(QK^T/√d_k)V로 가중합을 계산합니다. √d_k 스케일링은 dot-product의 분산 폭주를 막아 softmax의 그래디언트 안정성을 확보합니다. Multi-Head Attention은 h개의 attention을 병렬로 수행한 뒤 concat하고 선형변환합니다. 각 head가 서로 다른 관계 패턴(문법, 의미, 공참조 등)을 학습하도록 유도하는 효과가 있습니다. Position 정보는 sin/cos 기반 절대 인코딩(원논문) 또는 RoPE(Rotary Position Embedding, Su et al., 2021), ALiBi 같은 상대 인코딩으로 주입합니다. Transformer 블록은 (1) Multi-Head Self-Attention, (2) Position-wise Feed-Forward Network(FFN), 그리고 각각의 Residual + LayerNorm으로 구성됩니다. FFN은 dim_model → 4·dim_model → dim_model로 확장-축소되며, 사실 매개변수의 약 2/3가 여기 있습니다.</p>
   <h3>핵심 개념과 코드</h3>
@@ -384,12 +385,8 @@ class SelfAttention(nn.Module):
   <div class="success-box"><strong>🎓 도전 과제:</strong> Karpathy의 nanoGPT(약 300줄)를 읽고 직접 작은 corpus(예: 셰익스피어, 한국어 위키)에서 처음부터 학습시켜보세요. 그 후 attention 가중치를 시각화해 어떤 head가 어떤 패턴을 학습했는지 분석하면, Transformer의 내부가 더 이상 블랙박스로 보이지 않게 됩니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — Transformer 용어 상황 판단</h2>
-<p>어텐션과 Transformer 핵심 용어를 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"slots","color":"#b8441c","prompt":"Self-Attention 한 방 — 각 역할에 맞는 조각을 슬롯에 조립하세요","slots":[{"label":"Q (Query)","answer":"지금 토큰이 던지는 ‘질문’"},{"label":"K (Key)","answer":"다른 토큰의 ‘이름표’"},{"label":"V (Value)","answer":"가져올 실제 정보"},{"label":"점수 Softmax","answer":"어디를 볼지 비율로 정규화"},{"label":"가중합 출력","answer":"주목한 V들을 섞은 결과"},{"label":"위치 정보","answer":"Positional Encoding 주입"}],"distractors":["풀링 커널 크기","드롭아웃 비율만"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b8441c","questions":[{"q":"Transformer 논문 발표 연도는?","choices":["2012년","2015년","2017년","2020년"],"answer":2},{"q":"어텐션에서 Q가 뜻하는 것은?","choices":["값","질의","열쇠","출력"],"answer":1},{"q":"GPT 계열의 아키텍처 유형은?","choices":["인코더 전용","인코더-디코더","순환형","디코더 전용"],"answer":3},{"q":"어텐션에서 √dk로 나누는 이유는?","choices":["softmax 포화 방지","메모리 절약","속도 향상","정확도 측정"],"answer":0},{"q":"표준 어텐션의 계산 복잡도는?","choices":["O(n)","O(n log n)","O(n²d)","O(d)"],"answer":2}]};</script>
 </main>

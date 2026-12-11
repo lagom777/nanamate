@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -75,14 +76,14 @@
 </section>
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="08-time-2026.html" style="text-decoration:none;">← 8. 시간 관리</a><a href="10-practice.html" style="text-decoration:none;">10. 실전 플랜 →</a></div>
-<h2>📚 난이도별 학습</h2>
-<p>본인 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 
   <h3>🎯 한 문장으로!</h3>
   <p>텝스는 600점 만점이고, 듣기·읽기가 각각 240점까지예요. 목표 점수를 영역별로 쪼개면 공부가 쉬워져요! 🎯</p>
@@ -92,7 +93,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>목표 설계 템플릿</h3>
   <pre><code>현재: LC__ V__ G__ RC__ = 총__
 목표: LC__ V__ G__ RC__ = 총__
@@ -111,12 +112,8 @@
   <h3>측정의 차이</h3>
   <p>세 시험은 construct(측정 구인)가 다릅니다. 점수 환산표는 참고용이며, 입학·채용 단위가 요구하는 시험 코드만 유효합니다. 동시 준비 시 공통 코어(어휘·청해) + 시험별 유형 주 2회로 분리하세요.</p>
 </div>
-<h2>🕹️ 직접 해보기</h2>
-<p>이 챕터의 핵심을 게임으로 복습해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type": "matching", "color": "#7c3aed", "prompt": "영역과 만점 상황 판단", "pairs": [{"term": "청해", "def": "240점"}, {"term": "독해", "def": "240점"}, {"term": "어휘", "def": "60점"}, {"term": "문법", "def": "60점"}, {"term": "총점", "def": "600점"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>떠 있는 보기 중 정답을 클릭하세요!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color": "#7c3aed", "questions": [{"q": "TEPS 총점 만점은?", "choices": ["400", "500", "600", "990"], "answer": 2}, {"q": "점수 산정 방식으로 본문에서 언급한 것은?", "choices": ["무조건 원점수", "IRT 척도점수", "상대평가 등급만", "Pass/Fail"], "answer": 1}, {"q": "청해 영역 만점은?", "choices": ["60", "100", "240", "300"], "answer": 2}, {"q": "말하기·쓰기가 있는 시험은?", "choices": ["TEPS만", "TOEIC L&R만", "TOEFL iBT", "세 시험 모두 없음"], "answer": 2}, {"q": "세 시험의 공통 자산은?", "choices": ["사진 묘사만", "고빈도 어휘·정밀 청해·논리 독해", "에세이 템플릿만", "한자"], "answer": 1}]};</script>
 </main>

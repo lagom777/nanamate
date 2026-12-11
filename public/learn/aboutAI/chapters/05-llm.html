@@ -18,8 +18,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -267,16 +268,16 @@ RAG의 구성요소: 임베딩 모델, 벡터 데이터베이스(FAISS, Milvus),
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="04-transformer.html" style="text-decoration:none;">← Transformer</a><a href="06-generative.html" style="text-decoration:none;">생성모델 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>💬 한마디로 말하면?</h3>
   <p>대규모 언어모델(LLM)은 <strong>인터넷에 있는 어마어마한 글을 읽고 "다음 단어 맞히기" 게임을 수십억 번 반복</strong>한 거대 신경망이에요! ChatGPT, Claude, Gemini가 모두 LLM이에요. 이름의 "Large(라지)"는 기억 단위(매개변수)가 <strong>수십억~수조 개</strong>라는 뜻! 😮</p>
   <div class="analogy">📖 빈칸 채우기 비유! 어린이한테 빈칸 뚫린 책 1조 권을 주고 "여기 들어갈 단어 뭘까?"를 계속 물어봐요. 처음엔 아무거나 찍지만, 수억 번 하다 보면 문맥에 딱 맞는 단어를 척척 맞혀요. 그러다 문법·상식·코딩·농담까지 저절로 익히죠!</div>
@@ -303,7 +304,7 @@ RAG의 구성요소: 임베딩 모델, 벡터 데이터베이스(FAISS, Milvus),
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>LLM의 학습 파이프라인은 (1) 사전학습(pretraining), (2) 지도 미세조정(SFT), (3) 선호 정렬(RLHF/DPO), (4) 평가·배포로 구성됩니다. 사전학습은 next-token prediction objective L = −Σ log p(x_t | x_(<t))로 진행되며, 이 단순한 목표만으로도 모델이 문법·상식·코드·번역까지 학습합니다. Brown et al.(2020)의 GPT-3는 175B 매개변수로 in-context learning과 few-shot 능력을 emergent property로 보였습니다. Wei et al.(2022)는 chain-of-thought prompting이 추론 능력을 촉발함을 보였고, Kaplan et al.(2020)과 Hoffmann et al.(Chinchilla, 2022)은 매개변수와 데이터의 최적 스케일링 비율을 도출했습니다. RLHF(Ouyang 2022)는 (1) SFT 모델 학습, (2) 보상 모델(RM) 학습 — 사람이 선호한 응답에 높은 점수, (3) PPO로 RM 보상을 최대화하면서 KL(π||π_SFT)을 정칙화. DPO(Rafailov 2023)는 RM 없이 직접 선호 쌍으로 학습하여 단순화했습니다. 추론 시 sampling 전략(temperature, top-k, top-p, beam search)이 출력 다양성/품질을 결정합니다.</p>
   <h3>핵심 개념과 코드</h3>
@@ -357,12 +358,8 @@ print(tok.decode(out[0], skip_special_tokens=True))</code></pre>
   <div class="success-box"><strong>🎓 도전 과제:</strong> Karpathy의 nanoGPT를 fork해서 TinyStories 데이터셋(약 500MB)으로 작은 LLM을 처음부터 학습시키고, SFT용 instruction 데이터를 생성한 뒤 LoRA로 미세조정해보세요. 이 한 사이클을 직접 경험하면 산업용 LLM 파이프라인의 본질이 손에 잡힙니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — LLM 학습 파이프라인</h2>
-<p>LLM이 만들어지는 단계를 순서대로 정렬해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"trace","color":"#b8441c","prompt":"챗봇이 ‘말 잘 듣게’ 되는 길 — 사전학습부터 RLHF까지 순서를 따라가세요","stages":[{"name":"사전학습 (다음 토큰 예측)","why":"인터넷 규모 텍스트로 ‘다음에 올 말’을 수조 번 연습."},{"name":"지도 미세조정 (SFT)","why":"지시-응답 예시로 ‘대화 형식’을 익혀요."},{"name":"보상 모델(RM) 학습","why":"사람 선호 비교 데이터로 ‘좋은 답’ 점수를 배워요."},{"name":"PPO 등 강화학습 정렬","why":"보상 점수가 높아지도록 정책을 다듬어요 (RLHF)."},{"name":"추론·도구 사용 (선택)","why":"CoT, RAG, 테스트-타임 스케일링으로 실전 능력을 키워요."}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b8441c","questions":[{"q":"LLM 사전학습의 목표는?","choices":["이미지 분류","다음 토큰 예측","음성 인식","보상 최대화"],"answer":1},{"q":"Chinchilla 경험칙의 토큰 수는?","choices":["파라미터의 2배","파라미터의 5배","파라미터의 10배","파라미터의 20배"],"answer":3},{"q":"RLHF 파이프라인의 1단계는?","choices":["SFT","보상 모델 학습","PPO","RAG"],"answer":0},{"q":"보상 모델 없이 직접 최적화하는 기법은?","choices":["PPO","SFT","DPO","CoT"],"answer":2},{"q":"헌법 AI를 제안한 곳은?","choices":["OpenAI","Anthropic","Google","Meta"],"answer":1}]};</script>
 </main>

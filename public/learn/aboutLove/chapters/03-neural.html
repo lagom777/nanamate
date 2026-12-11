@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -40,15 +41,15 @@
 
 <div class="info-card"><h4>핵심 개념</h4><p>옥시토신은 유대를 만들고, 도파민은 보상을 만들며, 내인성 오피오이드는 분리의 고통을 만든다. 세 시스템이 VTA-NAc-mPFC 축에서 통합되어 우리가 "사랑"이라 부르는 경험이 만들어진다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🎻 한 줄로 이해하기</h3><p>사랑은 뇌에서 '포근(옥시토신) + 신남(도파민) + 아픔(오피오이드)' 세 악기가 함께 연주하는 음악이야!</p>
   <h3>🤔 왜 중요할까?</h3><p>"헤어지면 왜 진짜로 가슴이 아플까?" 답이 여기 있어. 이별의 아픔은 마음이 약해서가 아니라, 뇌에서 <strong>진짜 '아픔을 느끼는 부분'이 켜지기 때문</strong>이야. 몸을 다쳤을 때랑 비슷한 곳이 반응하지! 그러니 힘들 때 스스로를 탓하지 마. 뇌가 원래 그렇게 만들어졌으니까. 🧠</p>
   <div class="info-card"><h4>🌱 이 단어만 알면 끝!</h4><ul><li><strong>옥시토신</strong>: 포근하고 믿음이 생기는 호르몬 🤗</li><li><strong>바소프레신</strong>: 짝을 지키게 하는 호르몬</li><li><strong>도파민</strong>: 신나고 두근거리게 하는 호르몬 ✨</li><li><strong>오피오이드</strong>: 헤어질 때 아픔을 만드는 신호</li><li><strong>mPFC</strong>: 사랑하는 사람을 떠올리는 뇌의 방</li></ul></div>
@@ -58,7 +59,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3><p>Helen Fisher(2002)는 사랑을 lust(욕망, 테스토스테론·에스트로겐) – attraction(끌림, 도파민·노르아드레날린·세로토닌↓) – attachment(애착, 옥시토신·바소프레신)의 3단계로 구분했다. 낭만 사랑의 fMRI 연구는 VTA·caudate·NAc의 강한 활성화와 amygdala·right prefrontal의 비활성화를 보였는데, 이는 "판단력이 떨어지는 사랑"의 신경적 기반이다. 모성 행동은 시상하부의 medial preoptic area(MPOA)가 핵심 허브이다. OXTR 유전자의 rs53576 다형성(GG vs AA)은 공감·반응성·결혼 만족도와 연관된다.</p>
   <h3>핵심 메커니즘</h3><div class="info-card"><h4>📐 사랑 회로 4 노드</h4><p>① VTA(도파민 시작점) → ② NAc(보상) → ③ mPFC(사랑하는 사람의 표상·자기-타인 융합) → ④ Hypothalamus(옥시토신·바소프레신 방출). 이 4 노드의 상호 활성화 패턴이 "이 사람을 사랑한다"의 신경적 정의이다.</p></div>
   <h3>대표 예제</h3>
@@ -75,12 +76,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 신경 물질과 기능 상황 판단</h2>
-<p>각 신경 물질·부위를 그 기능과을 보고 알맞은 답을 고르세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"matching","color":"#ec4899","prompt":"신경 물질·부위와 기능을 짝지으세요","pairs":[{"term":"옥시토신","def":"유대·신뢰·진정"},{"term":"도파민","def":"보상·열정·갈망"},{"term":"내인성 오피오이드","def":"분리의 고통"},{"term":"바소프레신","def":"수컷 짝 결합"},{"term":"mPFC","def":"사랑하는 사람의 표상"}]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#ec4899","questions":[{"q":"분리의 고통을 만드는 시스템은?","choices":["도파민","내인성 오피오이드","옥시토신","세로토닌"],"answer":1},{"q":"유대·신뢰·진정에 관여하는 호르몬은?","choices":["도파민","바소프레신","옥시토신","오피오이드"],"answer":2},{"q":"포옹 몇 초 이상이면 옥시토신 증가?","choices":["2초","20초","10분","1시간"],"answer":1},{"q":"사랑을 3단계로 구분한 학자는?","choices":["Helen Fisher","Bowlby","Aron","Sternberg"],"answer":0},{"q":"이별 충격 후 오는 심장 질환은?","choices":["Takotsubo","협심증","부정맥","심근경색"],"answer":0}]};</script>
 </main></div>

@@ -61,7 +61,7 @@
   var SRC_KEY = 'sn:src', SRC_NAME = { csat: '수능', mock: '모의평가', all: '수능+모의평가' };
   var SRC = (function () { var v = store(SRC_KEY); return v === 'mock' || v === 'all' ? v : 'csat'; })();
   function isCsat(e) { return e.kind === 'csat'; }
-  function inSrc(e) { return SRC === 'all' || (SRC === 'csat') === isCsat(e); }
+  function inSrc(e) { return SRC === 'all' || (SRC === 'csat') === (isCsat(e) || e.kind === 'ex'); }   // 예시문항(ex)은 수능 형식이라 '수능' 쪽에 센다(통합사회·통합과학은 예시문항뿐)
   function pickedOf(id) { var d = DONE && DONE[id]; return (d && d[2]) || 0; }   // 그때 고른 답(모르면 0)
   function noteDone(exam, n, ok, ts, picked) {
     if (PAPER || !DONE || !exam || !n) return;
@@ -92,11 +92,25 @@
     ((window.SnAuth && SnAuth.pending && SnAuth.pending()) || []).forEach(function (r) { if (r && r.sub === SUB) noteDone(r.exam, r.q, r.ok, r.ts, r.picked); });
     doneDirty = true; saveDone();
   }
+  /* 지금 수학(mathprob)의 1~22번은 옛 수학(math · 공통+미적분, 지금은 ‘지난 수능 복습’)과 같은 문항 — 옛 페이지에서 푼 답(이 기기·계정)도 여기 기록으로 같이 쓴다 */
+  var SHARE = SUB === 'mathprob' ? { sub: 'math', max: 22 } : null;
+  function shareNote(exam, n, ok, ts, picked) { if (+n <= SHARE.max && examOf(exam)) noteDone(exam, +n, ok, ts, picked); }
+  function shareLocal() {
+    if (!SHARE || !DONE) return;
+    var od = store('sn:' + SHARE.sub + ':done') || {};
+    Object.keys(od).forEach(function (id) { var p = id.split('/'), d = od[id]; if (d) shareNote(p[0], p[1], d[0], d[1], d[2]); });
+    examList().forEach(function (e) {
+      var st = store('sn:' + SHARE.sub + ':exam:' + e.key);
+      if (st && st.g && st.ans) st.ans.forEach(function (a, i) { if (a) shareNote(e.key, i + 1, 0, st.t || 1, a); });
+    });
+    saveDone();
+  }
   /* 계정에 쌓인 풀이 기록(다른 기기에서 푼 것 포함)을 받아 합친다 */
   function doneSync() {
     if (PAPER || !meUser.id || !window.SnAuth || !SnAuth.done) return;
-    SnAuth.done(SUB).then(function (rows) {
-      (rows || []).forEach(function (r) { noteDone(r.exam, r.q, r.ok, r.ts, r.picked); });
+    Promise.all([SnAuth.done(SUB), SHARE ? SnAuth.done(SHARE.sub).catch(function () { return []; }) : []]).then(function (rr) {
+      (rr[0] || []).forEach(function (r) { noteDone(r.exam, r.q, r.ok, r.ts, r.picked); });
+      (rr[1] || []).forEach(function (r) { shareNote(r.exam, r.q, r.ok, r.ts, r.picked); });
       if (!doneDirty) return;
       saveDone();
       if (/^(part|topic):/.test(S.set) && !setTouched()) startSet(S.set);   // 아직 손대지 않았으면 받은 기록(푼 문제·고른 답)으로 다시 차린다
@@ -225,7 +239,7 @@
     chem2: '2020-csat/5 2020-jun/5 2020-sep/5 2021-csat/5 2021-jun/5 2021-sep/5 2021-sep/6 2022-csat/4 2022-csat/5 2022-jun/4 2022-jun/5 2022-sep/5 2022-sep/6 2023-csat/5 2023-csat/6 2023-jun/5 2023-sep/5 2023-sep/6 2024-csat/5 2024-jun/5 2024-jun/6 2024-sep/5 2024-sep/6 2025-csat/4 2025-csat/5 2025-jun/4 2025-jun/5 2025-sep/5 2025-sep/6 2026-csat/1 2026-csat/5 2026-jun/5 2026-jun/15 2026-sep/5 2027-jun/5 2027-sep/5 2027-csat/5 2027-csat/6',
     earth1: '2020-csat/4 2020-jun/4 2020-sep/4 2021-csat/4 2021-csat/5 2021-jun/4 2021-sep/4 2022-csat/4 2022-csat/16 2022-jun/4 2022-jun/5 2022-sep/4 2023-csat/4 2023-jun/4 2023-sep/4 2024-csat/4 2024-jun/4 2024-sep/4 2024-sep/17 2025-csat/4 2025-jun/4 2025-sep/4 2026-csat/4 2026-jun/4 2026-jun/20 2026-sep/4 2027-jun/4 2027-sep/4 2027-csat/4',
     earth2: '2020-csat/5 2020-jun/5 2020-sep/5 2021-csat/5 2021-jun/5 2021-sep/5 2022-csat/5 2022-jun/5 2022-sep/5 2023-csat/4 2023-jun/5 2023-sep/5 2024-csat/5 2024-jun/5 2024-sep/6 2025-csat/6 2025-jun/6 2025-sep/5 2026-csat/5 2026-jun/5 2026-jun/7 2026-sep/5 2027-jun/5 2027-sep/5 2027-csat/6',
-    math: '2018-sep/10 2018-sep/16 2018-sep/28 2019-sep/24 2019-csat/28 2020-csat/24 2020-jun/18 2020-jun/24 2020-jun/28 2020-jun/30 2021-csat/10 2021-csat/24 2021-csat/26 2021-jun/8 2021-jun/16 2021-jun/28 2021-jun/30 2021-sep/12 2021-sep/28 2022-csat/23 2022-sep/10 2022-sep/12 2022-sep/28 2023-csat/2 2023-csat/10 2023-sep/12 2024-jun/10 2024-sep/30 2025-jun/1 2025-jun/23 2025-jun/26 2026-csat/7 2026-jun/14 2026-sep/14 2026-sep/24 2027-jun/28 2027-sep/26 2027-sep/28 2027-csat/14',
+    math: '2018-sep/10 2018-sep/16 2018-sep/28 2019-sep/24 2019-csat/28 2020-csat/24 2020-jun/18 2020-jun/24 2020-jun/28 2020-jun/30 2021-csat/10 2021-csat/24 2021-csat/26 2021-jun/8 2021-jun/16 2021-jun/28 2021-jun/30 2021-sep/12 2021-sep/28 2022-csat/23 2022-sep/10 2022-sep/12 2022-sep/28 2023-csat/2 2023-csat/10 2023-sep/12 2024-jun/10 2024-sep/30 2025-jun/1 2025-jun/23 2025-jun/26 2026-csat/7 2026-jun/14 2026-sep/14 2026-sep/24 2027-jun/28 2027-sep/26 2027-sep/28 2027-csat/14 2028-ex/3 2028-ex/5 2028-ex/8 2028-ex/10 2028-ex/11 2028-ex/12 2028-ex/13 2028-ex/14 2028-ex/15 2028-ex/16 2028-ex/18 2028-ex/20 2028-ex/21 2028-ex/24 2028-ex/26 2028-ex/27 2028-ex/28 2028-ex/29 2028-ex/30',
     phys1: '2019-jun/8 2020-csat/12 2020-jun/4 2021-jun/5 2022-jun/10 2022-sep/17 2023-jun/10 2023-sep/2 2023-sep/10 2024-csat/17 2024-sep/13 2026-jun/5 2027-sep/10',
     phys2: '2020-csat/4 2020-jun/4 2020-jun/5 2020-sep/5 2021-csat/4 2021-csat/5 2021-jun/4 2021-sep/4 2021-sep/5 2022-csat/4 2022-jun/5 2022-sep/4 2023-csat/4 2023-jun/4 2023-jun/5 2023-sep/4 2024-csat/4 2024-csat/5 2024-jun/5 2024-sep/5 2025-csat/5 2025-csat/7 2025-jun/5 2025-jun/6 2025-sep/5 2026-csat/5 2026-jun/5 2026-sep/4 2026-sep/15 2027-jun/5 2027-jun/11 2027-sep/4 2027-csat/4 2027-csat/5',
     hist: '2020-jun/1',
@@ -245,20 +259,23 @@
   };
   function imgFixed(key, n, sub) { var l = IMG_FIX[sub || SUB]; return !!l && (' ' + l + ' ').indexOf(' ' + key + '/' + n + ' ') >= 0; }
   /* 확률과 통계·기하의 공통 1~22번은 미적분(math)과 같은 문항이라 그림도 math 것을 쓴다(R2 에는 23~30번만 따로 있다, 2027학년도 수능만 30장 다 있다) */
-  function imgSub(n) { return (SUB === 'mathprob' || SUB === 'mathgeo') && n <= 22 ? 'math' : SUB; }
+  function imgSub(n, key) { return (SUB === 'mathprob' || SUB === 'mathgeo') && (n <= 22 || key === '2028-ex') ? 'math' : SUB; }   // 예시문항(2028-ex)은 30문항이 모두 math 폴더
   function mk(e, n) {
     var s = e[SUB];
     return {
       id: e.key + '/' + n, ex: e.key, title: etitle(e), n: n, ans: s.a[n - 1], pts: s.p[n - 1], tag: s.t && !oos(s, n) ? s.t[n - 1] : null,
       tp: s.u && topicName[s.u[n - 1]] ? s.u[n - 1] : null, oos: oos(s, n), csat: isCsat(e), prev: doneOf(e.key + '/' + n), pp: pickedOf(e.key + '/' + n),
       num: !!(s.n && s.n.indexOf(n) >= 0),
-      img: imgFixed(e.key, n, imgSub(n)) ? new URL(cfg.base + 'fix/' + e.key + '/' + imgSub(n) + '/q' + pad(n) + '.webp', location.href).href
-        : (cfg.imgBase || cfg.base) + e.key + '/' + imgSub(n) + '/q' + pad(n) + '.webp'
+      img: e.kind === 'hak' ? new URL('/api/ebs/hak/' + e.key + '/' + SUB + '/q' + pad(n) + '.webp', location.href).href
+        : imgFixed(e.key, n, imgSub(n, e.key)) ? new URL(cfg.base + 'fix/' + e.key + '/' + imgSub(n, e.key) + '/q' + pad(n) + '.webp', location.href).href
+        : (cfg.imgBase || cfg.base) + e.key + '/' + imgSub(n, e.key) + '/q' + pad(n) + '.webp'
     };
   }
 
   /* ───────── paper (국어·영어) ───────── */
   var SEC_NAME = { c: '공통', a: '선택 · 화법과 작문', b: '선택 · 언어와 매체' };
+  /* 구역이 하나뿐인 시험(선택과목이 없는 시험·영어)은 '공통'이라는 이름을 붙이지 않는다 */
+  function secName(sec, m) { m = m || S.meta; return m && m.answers && !m.answers.a ? '' : SEC_NAME[sec]; }
   var SEC_LO = { c: 1, a: 35, b: 35 };
   function paperSecs() { return SUB === 'korean' && S.meta && S.meta.answers[S.sel] ? ['c', S.sel] : ['c']; }
   function buildPaper() {
@@ -299,9 +316,13 @@
     /* 예시문항(kind 'ex' — 2028학년도 수능 체제 안내용으로 평가원이 낸 문제지)은 모의평가와 따로 묶는다 */
     var gX = el('optgroup', { label: '수능 예시문항 (' + QN + '문항 · ' + (EXAM_SECONDS / 60) + '분)' });
     Array.prototype.slice.call(gM.children).forEach(function (o) { var e = examOf(o.value.slice(5)); if (e && e.kind === 'ex') gX.appendChild(o); });
+    /* 교육청 학력평가(kind 'hak' — 고1·고2 통합사회·통합과학, 주인 계정에만 내려옴)도 따로 묶는다 */
+    var gH = el('optgroup', { label: '학력평가 고1·고2 (' + QN + '문항 · ' + (EXAM_SECONDS / 60) + '분)' });
+    Array.prototype.slice.call(gM.children).forEach(function (o) { var e = examOf(o.value.slice(5)); if (e && e.kind === 'hak') gH.appendChild(o); });
     if (gC.children.length) setSel.appendChild(gC);
     if (gX.children.length) setSel.appendChild(gX);
     if (gM.children.length) setSel.appendChild(gM);
+    if (gH.children.length) setSel.appendChild(gH);
     if (HAS_PARTS && !PAPER) {
       var hasTopics = cfg.parts.some(function (p) { return p.topics && p.topics.length; });
       var g2 = el('optgroup', { label: (hasTopics ? '파트·유형별' : '파트별') + ' 모아 풀기' });
@@ -361,6 +382,7 @@
       selSel = el('select', { 'aria-label': '선택과목', onchange: function () { S.sel = selSel.value; store('sn:' + SUB + ':sel', S.sel); startSet(setSel.value, true); } }, [
         el('option', { value: 'a', text: '선택과목: 화법과 작문' }), el('option', { value: 'b', text: '선택과목: 언어와 매체' })
       ]);
+      selSel.style.display = 'none';   // 선택 구역이 있는 시험(2022~2027학년도)을 열었을 때만 보인다
       row1.push(selSel);
     } else row1.push(countWrap);
     if (scopeWrap) row1.push(scopeWrap);
@@ -402,11 +424,7 @@
   /* 맨 위 이동 줄: 풀어보기 화면은 왼쪽 목차를 접으므로(pr-wide-page) 과목 목차·통합 허브로 돌아가는 길과 다른 과목 풀어보기로 가는 길을 여기 둔다.
    * 목차·허브 주소는 접힌 목차(aside)에서 읽고, 과목 목록은 풀어보기 화면이 있는 과목 전부(폴더는 public/learn 기준) */
   var NAV_SUBS = [
-    ['korean', '국어', 'aboutSuneungKorean/practice.html'], ['math', '수학', 'aboutSuneungMath/practice.html'], ['mathprob', '확률과 통계', 'aboutSuneungMath/practice-prob.html'], ['mathgeo', '기하', 'aboutSuneungMath/practice-geo.html'], ['english', '영어', 'aboutSuneungEnglish/practice.html'], ['hist', '한국사', 'aboutSuneungHistory/practice.html'],
-    ['phys1', '물리학Ⅰ', 'aboutSuneungPhysics1/practice.html'], ['chem1', '화학Ⅰ', 'aboutSuneungChem1/practice.html'], ['bio1', '생명과학Ⅰ', 'aboutSuneungBio1/practice.html'], ['earth1', '지구과학Ⅰ', 'aboutSuneungEarth1/practice.html'],
-    ['phys2', '물리학Ⅱ', 'aboutSuneungScience2/practice-phys2.html'], ['chem2', '화학Ⅱ', 'aboutSuneungScience2/practice-chem2.html'], ['bio2', '생명과학Ⅱ', 'aboutSuneungScience2/practice-bio2.html'], ['earth2', '지구과학Ⅱ', 'aboutSuneungScience2/practice-earth2.html'],
-    ['lifeeth', '생활과 윤리', 'aboutSuneungSocial/practice-lifeeth.html'], ['ethth', '윤리와 사상', 'aboutSuneungSocial/practice-ethth.html'], ['kgeo', '한국지리', 'aboutSuneungSocial/practice-kgeo.html'], ['wgeo', '세계지리', 'aboutSuneungSocial/practice-wgeo.html'], ['eahist', '동아시아사', 'aboutSuneungSocial/practice-eahist.html'], ['whist', '세계사', 'aboutSuneungSocial/practice-whist.html'], ['econ', '경제', 'aboutSuneungSocial/practice-econ.html'], ['pol', '정치와 법', 'aboutSuneungSocial/practice-pol.html'], ['soc', '사회·문화', 'aboutSuneungSocial/practice-soc.html'],
-    ['intsoc', '통합사회', 'aboutSuneungIntegrated/practice-soc.html'], ['intsci', '통합과학', 'aboutSuneungIntegrated/practice-sci.html']
+    ['korean', '국어', 'aboutSuneungKorean/practice.html'], ['mathprob', '수학', 'aboutSuneungMath/practice.html'], ['english', '영어', 'aboutSuneungEnglish/practice.html'], ['hist', '한국사', 'aboutSuneungHistory/practice.html'], ['intsoc', '통합사회', 'aboutSuneungIntSocial/practice.html'], ['intsci', '통합과학', 'aboutSuneungIntScience/practice.html']
   ];
   function navRow() {
     var aside = document.querySelector('.layout > aside'), q = function (sel) { return aside && aside.querySelector(sel); };
@@ -420,7 +438,7 @@
     return el('nav', { class: 'pr-nav', 'aria-label': '과목 이동' }, [el('div', { class: 'pr-nav-backs' }, back), subs]);
   }
 
-  /* 📖 정답 보기(공부 모드): 화면에서만 모든 문항의 정답을 고른 것처럼 체크하고 해설을 펼친다. S.ans(내 답)·채점·기록은 건드리지 않고,
+  /* 📖 정답 보기(공부 모드): 내 답(검은 칠)은 그대로 두고 정답을 빨간 칠로 같이 보이며 해설을 펼친다 — 내가 왜 틀렸는지 비교하며 보게. S.ans·채점·기록은 건드리지 않고,
    * 이 동안에는 답을 고르거나 채점하지 않는다. 문항마다 ‘해설 접기’ 는 S.studyHide 에만 적는다 */
   function toggleStudy(on) {
     S.study = on === undefined ? !S.study : !!on;
@@ -429,7 +447,13 @@
     renderAll();
   }
   function rightOf(it) { return it.ans === 0 ? 0 : Array.isArray(it.ans) ? it.ans[0] : it.ans; }
-  function ansView(i) { return S.study ? rightOf(S.items[i]) : S.ans[i]; }   // 화면에 ‘고른 답’ 으로 칠할 값
+  /* 내 답: 지금 시트의 답, 없으면 전에 푼 기록의 그때 고른 답(👁 푼 답 보임 · 다시 풀기 뒤의 기록만 — fillSeen 과 같은 조건) */
+  function myAns(i) {
+    var it = S.items[i];
+    if (S.ans[i]) return S.ans[i];
+    return S.study && showDone() && it.prev >= 0 && it.pp && doneTs(it.id) > resetAt(S.set) ? it.pp : 0;
+  }
+  function ansView(i) { return S.study ? myAns(i) : S.ans[i]; }   // 화면에 ‘고른 답’ 으로 칠할 값
   function setMode(m) {
     S.mode = m;
     store('sn:' + SUB + ':mode', m);
@@ -500,7 +524,7 @@
         if (have[id]) return;
         var p = String(id).split('/');
         var q = parseInt(p[1], 10);
-        if (!/^[0-9]{4}-(csat|jun|sep|ex)$/.test(p[0]) || !q) return;
+        if (!/^[0-9]{4}-(csat|jun|sep|ex|g[12]m(0[1-9]|1[0-2]))$/.test(p[0]) || !q) return;
         extra.push({ exam: p[0], sub: SUB, q: q, picked: 0, ok: 0, ts: ts });
       });
       var mark = function () { store('sn:' + SUB + ':migrated', 1); };
@@ -624,8 +648,8 @@
     var go = function (id) { toggleSetPanel(false); setBtn.focus(); if (id === S.set) return; setSel.value = id; startSet(id); window.scrollTo({ top: 0, behavior: 'instant' }); };
     var head = function (t) { setPanel.appendChild(el('p', { class: 'pr-set-h', text: t })); };
     setPanel.appendChild(el('p', { class: 'pr-set-key' }, ['막대: ', el('span', { class: 'pr-acc-key ok', text: '맞음' }), ' ', el('span', { class: 'pr-acc-key no', text: '틀림' }), ' ', el('span', { class: 'pr-acc-key', text: '안 풂' }), ' · 퍼센트는 푼 문제 중 맞은 비율']));
-    [['csat', '수능'], ['ex', '수능 예시문항'], ['mock', '모의평가 6월·9월']].forEach(function (g) {
-      var rows = examOpts.filter(function (o) { return (isCsat(o.e) ? 'csat' : o.e.kind === 'ex' ? 'ex' : 'mock') === g[0]; });
+    [['csat', '수능'], ['ex', '수능 예시문항'], ['mock', '모의평가 6월·9월'], ['hak', '학력평가 고1·고2']].forEach(function (g) {
+      var rows = examOpts.filter(function (o) { return (isCsat(o.e) ? 'csat' : o.e.kind === 'ex' || o.e.kind === 'hak' ? o.e.kind : 'mock') === g[0]; });
       if (!rows.length) return;
       head(g[1] + ' (' + QN + '문항 · ' + (EXAM_SECONDS / 60) + '분)');
       rows.forEach(function (o) {
@@ -921,7 +945,7 @@
     paintTopics();
     modeBtns.exam.disabled = !isExam;
     var done = S.ans.filter(Boolean).length;
-    progEl.textContent = S.study ? '📖 정답 보기 중 · 내 답(' + done + '문항)은 그대로 있어요' : '푼 문항 ' + done + ' / ' + S.items.length;
+    progEl.textContent = S.study ? '📖 정답 보기 중 · 검은 칠 = 내 답, 빨간 칠 = 정답' : '푼 문항 ' + done + ' / ' + S.items.length;
     if (studyBtn) { studyBtn.textContent = S.study ? '📖 정답 보기 끄기' : '📖 정답 보기'; studyBtn.setAttribute('aria-pressed', S.study ? 'true' : 'false'); studyBtn.classList.toggle('on', S.study); }
     root.classList.toggle('pr-studying', !!S.study);
     if (S.mode === 'exam' && isExam && !S.graded && !S.study) {
@@ -968,7 +992,7 @@
   }
   /* 문항 하나만 채점·해설 열기/접기 (시험 모드에서도 가능) */
   function toggleReveal(i) {
-    if (S.study && PAPER) { var it1 = S.items[i]; return exqKey === it1.sec + it1.n ? closeExq() : openExq(it1.sec + it1.n); }
+    if ((S.study || S.graded) && PAPER) { var it1 = S.items[i]; return exqKey === it1.sec + it1.n ? closeExq() : openExq(it1.sec + it1.n); }
     if (S.study) { S.studyHide[i] = !S.studyHide[i]; refreshCard(i); renderOmr(); return; }
     var open = !isShown(i);
     S.revealed[i] = open;
@@ -1009,7 +1033,7 @@
         onchange: function () { setNum(i, inp.value); },
         onkeydown: function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); setNum(i, inp.value); } }
       });
-      c.appendChild(el('div', { class: 'pr-numrow' }, [el('span', { text: S.study ? '단답형 · 정답' : '단답형 · 답 입력' }), inp]));
+      c.appendChild(el('div', { class: 'pr-numrow' }, [el('span', { text: S.study ? '단답형 · 내 답' : '단답형 · 답 입력' }), inp, S.study ? el('span', { class: 'pr-numans', text: '정답 ' + it.ans }) : null]));
     } else {
       var ch = el('div', { class: 'pr-choices', role: 'group', 'aria-label': (i + 1) + '번 답 선택' });
       for (var k = 1; k <= 5; k++) (function (k) {
@@ -1024,7 +1048,7 @@
     c.appendChild(el('div', { class: 'pr-chk-row' }, [
       el('button', { type: 'button', class: 'pr-chk-btn' + (shown ? ' on' : ''), text: shown ? '해설 접기' : S.study ? '해설 보기' : '이 문제 채점 · 해설 보기', onclick: function () { toggleReveal(i); } }),
       shown || S.study ? null : el('button', { type: 'button', class: 'pr-chk-btn pr-hint-btn', text: '💡 힌트만', title: '정답은 숨기고 실마리만', onclick: function () { askHint(i); } }),
-      el('button', { type: 'button', class: 'pr-chk-btn pr-ai-btn', text: '🤖 AI 해설' + (shown && !S.study && S.ans[i] && !isRight(it, S.ans[i]) ? ' · 내 실수 분석' : ''), onclick: function () { askItem(i); } }),
+      el('button', { type: 'button', class: 'pr-chk-btn pr-ai-btn', text: '🤖 AI 해설' + (shown && ansView(i) && !isRight(it, ansView(i)) ? ' · 내 실수 분석' : ''), onclick: function () { askItem(i); } }),
       el('button', { type: 'button', class: 'pr-chk-btn pr-unsure-btn', 'aria-pressed': unsureOf(it) ? 'true' : 'false', title: '맞았어도 확신이 없었으면 — 틀린·헷갈린 문제 다시 풀기에 들어갑니다', text: '🤔 헷갈림', onclick: function () { toggleUnsure(it, i); } }),
       el('button', { type: 'button', class: 'pr-chk-btn pr-memo-btn' + (noteFilled(it) ? ' has' : ''), 'data-memo-for': noteKey(it), 'aria-expanded': memoOpen(it, i) ? 'true' : 'false', text: '📝 메모', onclick: function () { toggleMemo(it, i); } }),
       (shown && !S.study && !isRight(it, S.ans[i])) || unsureOf(it) ? el('button', { type: 'button', class: 'pr-chk-btn pr-sheet-btn', title: '시험지·내 답·원인·AI 분석·비슷한 기출을 한 화면에', text: '📋 한 장', onclick: function () {
@@ -1036,7 +1060,7 @@
     if (!shown && aiNeed(hintAiId(i), function () { return hintReq(i); }).status !== 'idle') c.appendChild(el('div', { class: 'pr-explain pr-hint' }, [aiBox(hintAiId(i))]));
     if (!shown && aiRun(itemAiId(i)).status === 'ask') c.appendChild(el('div', { class: 'pr-explain pr-hint' }, [aiBox(itemAiId(i))]));
     if (shown) c.appendChild(reveal(it, i));
-    if (S.study && shown && !PAPER) cardEv(it, i, ib, c);
+    if (shown && !PAPER) cardEv(it, i, ib, c);
     return c;
   }
 
@@ -1062,7 +1086,7 @@
   function cardEv(it, i, ib, c) {
     loadEv(it.ex).then(function (map) {
       var e = map && map[it.n];
-      if (!e || !S.study || !c.isConnected) return;
+      if (!e || (!S.study && !isShown(i)) || !c.isConnected) return;
       var pct = function (b, cls, extra) {
         /* 키 큰 식(분수·극한)이 든 첫 줄은 줄 상자가 그림 위로 삐져나오기도 해서 그림 안으로 자른다 */
         var x0 = Math.max(0, b[0]), y0 = Math.max(0, b[1]), x1 = Math.min(e.w, b[0] + b[2]), y1 = Math.min(e.h, b[1] + b[3]);
@@ -1091,6 +1115,13 @@
       var box = c.querySelector('.pr-qev-list');
       if (!box) return;
       box.hidden = false;
+      var tog = el('button', { type: 'button', class: 'pr-ev-toggle', 'aria-pressed': 'true', text: '🖍 형광펜 숨기기', onclick: function () {
+        var hide = c.classList.toggle('pr-ev-hide');
+        tog.textContent = hide ? '🖍 형광펜 보기' : '🖍 형광펜 숨기기';
+        tog.setAttribute('aria-pressed', hide ? 'false' : 'true');
+        if (hide) evArrow(null);
+      } });
+      box.appendChild(tog);
       items.forEach(function (o, j) {
         var ch = el('button', { type: 'button', class: 'pr-qev-chip', 'data-j': j }, [el('b', { text: (j + 1) + '' }), ' ' + o.v.n]);
         ch.addEventListener('mouseenter', function () { if (canHover()) o.on(true); });
@@ -1103,24 +1134,24 @@
   function ansText(it, a) { return it.num ? String(a) : chLabel(a); }
 
   function reveal(it, i) {
-    var okk = isRight(it, S.ans[i]);
-    var verdict = S.study ? '📖 정답 보기' : S.ans[i] ? (okk ? '정답입니다' : '오답입니다 · 내 답 ' + ansText(it, S.ans[i])) : okk ? '풀지 않은 문항(모두 정답 처리)' : '오답입니다 · 못 푼 문항';   // 못 푼 문제도 틀린 것
+    var mine = ansView(i), okk = isRight(it, mine);
+    var verdict = S.study ? (mine ? '📖 내 답 ' + ansText(it, mine) + (okk ? ' · 맞힘' : ' · 틀림') : '📖 정답 보기 · 안 푼 문항') : mine ? (okk ? '정답입니다' : '오답입니다 · 내 답 ' + ansText(it, mine)) : okk ? '풀지 않은 문항(모두 정답 처리)' : '오답입니다 · 못 푼 문항';   // 못 푼 문제도 틀린 것
     var corr = it.ans === 0 ? '정답 없음(배점 인정)' : Array.isArray(it.ans) ? it.ans.map(function (x) { return ansText(it, x); }).join(' 또는 ') + ' (복수 정답)' : ansText(it, it.ans);
     var box = el('div', { class: 'pr-explain' }, [
       el('p', { class: 'pr-verdict' }, [el('b', { text: verdict }), ' · ', el('b', { class: 'pr-ans-t', text: (it.ans === 0 ? '' : '정답 ') + corr }), ' · 배점 ' + it.pts + '점']),
     ]);
-    if (!S.study && S.ans[i] && !okk && !it.num && !Array.isArray(it.ans)) {
+    if (mine && !okk && !it.num && !Array.isArray(it.ans)) {
       var trap = el('p', { class: 'pr-trap', hidden: true });
       box.appendChild(trap);
       loadTrap(it.ex).then(function (map) {
-        var t = map && map[it.n] && map[it.n].o && map[it.n].o[S.ans[i]];
+        var t = map && map[it.n] && map[it.n].o && map[it.n].o[mine];
         if (!t) return;
-        trap.appendChild(el('b', { text: '내가 고른 ' + chLabel(S.ans[i]) + ' — 왜 오답일까? ' }));
+        trap.appendChild(el('b', { text: '내가 고른 ' + chLabel(mine) + ' — 왜 오답일까? ' }));
         trap.appendChild(document.createTextNode(t));
         trap.hidden = false;
       });
     }
-    if (S.study && !PAPER) box.appendChild(el('div', { class: 'pr-qev-list', hidden: true }, [el('span', { class: 'pr-exq-l', text: '문제 속 근거 — 마우스를 올리면 문제 위에 표시돼요' })]));
+    if (!PAPER) box.appendChild(el('div', { class: 'pr-qev-list', hidden: true }, [el('span', { class: 'pr-exq-l', text: '문제 속 근거 — 마우스를 올리면 문제 위에 표시돼요' })]));
     var body = el('div', { class: 'pr-exp-body', text: '해설 불러오는 중…' });
     box.appendChild(body);
     var aid = itemAiId(i);
@@ -1158,6 +1189,26 @@
   /* ───────── AI 해설·분석: 내 Anthropic API 키로 브라우저에서 바로 호출 (키는 이 브라우저에만 저장) ───────── */
   var AI_MODEL = 'claude-opus-5-5';
   var AI_SDK = 'https://cdn.jsdelivr.net/npm/@anthropic-ai/sdk@0.131.0/+esm';
+  var AI_EFFORT_KEY = 'sn:ai:effort';
+  function aiEffort() { return store(AI_EFFORT_KEY) === 'low' ? 'low' : 'high'; }
+  function aiEffortSwitch() {
+    var cur = aiEffort();
+    var row = el('div', { class: 'pr-ai-eff', role: 'group', 'aria-label': 'AI 생각 깊이' }, [
+      el('span', { class: 'pr-ai-eff-l', text: '풀이 깊이:' })
+    ]);
+    [['high', '깊게 (킬러용)'], ['low', '빠르게 (비용 절약)']].forEach(function (o) {
+      var btn = el('button', { type: 'button', class: 'pr-ai-eff-b' + (cur === o[0] ? ' on' : ''), 'aria-pressed': cur === o[0] ? 'true' : 'false', text: o[1], onclick: function () {
+        store(AI_EFFORT_KEY, o[0]);
+        Array.prototype.forEach.call(root.querySelectorAll('.pr-ai-eff-b'), function (b) {
+          var on = b.getAttribute('data-eff') === o[0];
+          b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      } });
+      btn.setAttribute('data-eff', o[0]);
+      row.appendChild(btn);
+    });
+    return row;
+  }
   var AI_KEY = 'sn:ai:key';
   /* 로그인해 계정에 키를 저장했으면 서버(/api/claude)가 그 키로 대신 보낸다 — 키 원문은 브라우저에 없다. 아니면 이 브라우저의 키 */
   var acctKey = null;
@@ -1862,6 +1913,7 @@
         el('p', { class: 'pr-ai-ask-h', text: '🤖 AI에게 물어볼까요?' }),
         el('p', { class: 'pr-ai-ask-w', text: r.what || '같은 자료로 AI 해설을 처음부터 다시 받아요.' }),
         el('p', { class: 'pr-ai-ask-c', text: (keyMode() === 'acct' ? '계정에 넣어 둔' : '이 브라우저에 넣어 둔') + ' 내 Anthropic API 키로 요청해요(요금이 조금 들어요).' }),
+        aiEffortSwitch(),
         el('div', { class: 'pr-ai-keyrow' }, [
           el('button', { type: 'button', class: 'pr-btn pr-ai-go', text: '시작', onclick: function () { if (r.go) r.go(); } }),
           el('button', { type: 'button', class: 'pr-btn', text: '취소', onclick: function () { aiCancel(r); } })
@@ -1925,6 +1977,7 @@
     }
     if (aiCloudOn() && aiIdx && aiIdx[r.id]) foot.appendChild(el('span', { class: 'pr-ai-saved', text: '☁️ 내 계정에 저장됨 · 다른 기기에서도 보여요' }));
     else if (!aiCloudOn() && store('sn:ai:' + r.id)) foot.appendChild(el('span', { class: 'pr-ai-saved', text: '이 기기에만 저장됨 · 로그인하면 계정에도 저장돼요' }));
+    if (r.build) foot.appendChild(aiEffortSwitch());
     if (r.build) foot.appendChild(el('button', { type: 'button', class: 'pr-ai-link', text: '처음부터 다시 생성', onclick: function () { aiStart(r.id, r.build, true, null, function () { store('sn:ai:' + r.id, null); }); } }));
     var rm = el('button', { type: 'button', class: 'pr-ai-link', text: keyMode() === 'acct' ? '계정의 API 키 지우기' : 'API 키 지우기', onclick: function () {
       if (keyMode() === 'acct') SnAuth.saveAiKey(null).then(function () { acctKey = { has: false }; rm.textContent = '계정에서 키를 지웠습니다'; }).catch(function () { rm.textContent = '지우지 못했어요'; });
@@ -1951,14 +2004,14 @@
     var turn = r.turns[r.turns.length - 1];
     r.status = 'run'; r.err = ''; turn.a = '';
     aiPaintAll(r.id);
-    return loadSdk().then(function (Anthropic) {
+    return inlineOwnerImgs(r.msgs).then(loadSdk).then(function (Anthropic) {
       var client = keyMode() === 'acct'
         ? new Anthropic({ apiKey: 'account', baseURL: location.origin + '/api/claude', dangerouslyAllowBrowser: true })
         : new Anthropic({ apiKey: store(AI_KEY), dangerouslyAllowBrowser: true });
       var stream = client.beta.messages.stream({
         model: AI_MODEL, max_tokens: 64000,
         betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default',
-        thinking: { type: 'adaptive' }, output_config: { effort: 'high' },
+        thinking: { type: 'adaptive' }, output_config: { effort: aiEffort() },
         system: AI_SYS,
         messages: r.msgs
       });
@@ -2498,16 +2551,29 @@
     return out;
   }
   function imgBlock(url) { return { type: 'image', source: { type: 'url', url: url } }; }
+  /* 학력평가 문항 그림(/api/ebs/…)은 로그인한 주인에게만 열려 AI 서버가 주소로 받지 못한다 — 보내기 전에 그림 바이트를 넣는다(한 번 바꾸면 이어지는 질문에도 그대로) */
+  function inlineOwnerImgs(msgs) {
+    var own = location.origin + '/api/ebs/', jobs = [];
+    (msgs || []).forEach(function (m) {
+      (Array.isArray(m.content) ? m.content : []).forEach(function (b) {
+        if (!b || b.type !== 'image' || !b.source || b.source.type !== 'url' || String(b.source.url).indexOf(own) !== 0) return;
+        jobs.push(fetch(b.source.url, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('그림을 불러오지 못했습니다(' + r.status + ').'); return r.blob(); }).then(function (bl) {
+          return new Promise(function (ok, no) { var fr = new FileReader(); fr.onload = function () { ok(String(fr.result).split(',')[1]); }; fr.onerror = no; fr.readAsDataURL(bl); });
+        }).then(function (data) { b.source = { type: 'base64', media_type: 'image/webp', data: data }; }));
+      });
+    });
+    return Promise.all(jobs);
+  }
   function itemLine(it, i) { return lineOf(it, S.ans[i], S.ms && S.ms[i]); }
   function lineOf(it, a, ms) {
     var t = ms != null && ms < 600000 ? ' · 풀이 시간 약 ' + Math.round(ms / 1000) + '초' : '';
-    return it.n + '번 (' + it.pts + '점' + (it.tag && partName[it.tag] ? ', ' + partName[it.tag] + (it.tp ? ' › ' + topicName[it.tp] : '') : '') + (it.sec && SUB === 'korean' ? ', ' + SEC_NAME[it.sec] : '') + ') · 공식 정답 ' + corrText(it) + ' · 내 답 ' + (a === -1 ? '기록 없음(틀린 문제로 저장됨)' : pickText(it, a)) + t;
+    return it.n + '번 (' + it.pts + '점' + (it.tag && partName[it.tag] ? ', ' + partName[it.tag] + (it.tp ? ' › ' + topicName[it.tp] : '') : '') + (it.sec && SUB === 'korean' && secName(it.sec) ? ', ' + secName(it.sec) : '') + ') · 공식 정답 ' + corrText(it) + ' · 내 답 ' + (a === -1 ? '기록 없음(틀린 문제로 저장됨)' : pickText(it, a)) + t;
   }
-  function itemReq(i) { return reqFor(S.items[i], S.study ? 0 : S.ans[i], S.ms && S.ms[i], PAPER ? S.meta : null); }
+  function itemReq(i) { return reqFor(S.items[i], ansView(i), S.ms && S.ms[i], PAPER ? S.meta : null); }
   /* 문항 하나의 AI 해설 요청. a = 내 답(0 미응답, -1 틀렸지만 고른 답을 모름), m = 그 회차 시험지 meta(국어·영어) */
   /* 과목·문항에 맞는 그림 블록 권하기 */
   function visHint(it) {
-    if (SUB === 'math') return '함수·그래프·넓이가 나오면 ```그래프, 도형·좌표·위치 관계가 핵심이면 ```그림 으로 직접 그리고, 그 밖에는 풀이의 뼈대를 ```흐름 4단계 이내로' + (it.num ? '' : ', 선지 판단이 핵심이면 ```선지');
+    if (/^math/.test(SUB)) return '함수·그래프·넓이가 나오면 ```그래프, 도형·좌표·위치 관계가 핵심이면 ```그림 으로 직접 그리고, 그 밖에는 풀이의 뼈대를 ```흐름 4단계 이내로' + (it.num ? '' : ', 선지 판단이 핵심이면 ```선지');
     if (FORMULA) return '장치·운동·파동·회로·세포·가계도처럼 상황이 있는 문항은 ```그림 으로 그 상황과 답의 근거를 직접 그리고, 시간·관계 그래프는 ```그래프, 보기 ㄱ·ㄴ·ㄷ 판단만 하는 문항은 ```선지, 두 대상 비교는 ```비교. 풀이 단계를 ```흐름 으로 길게 나열하지 않는다';
     if (SUB === 'hist') return '시대·사건 순서는 ```연표, 원인→결과는 ```흐름, 제도·인물 비교는 ```비교, 선지 판단은 ```선지';
     return '지문의 논리·구조는 ```흐름, 대상 비교는 ```비교, 선지 판단은 ```선지';
@@ -2532,7 +2598,7 @@
       var exp = maps[0] && maps[0][it.n], trap = picked && wrong && maps[1] && maps[1][it.n] && maps[1][it.n].o && maps[1][it.n].o[a];
       if (exp || trap) lines.push('참고(사이트에 실린 기존 해설, 틀릴 수 있음):' + (exp ? '\n' + textOf(exp) : '') + (trap ? '\n고른 선택지 메모: ' + trap : ''));
       lines.push('맨 끝에 "===약점===" 한 줄을 쓰고, 그 다음 줄에 이 문항에서 ' + (wrong || skip ? '내가 몰랐거나 놓친' : '핵심이 되는') + ' 것을 ' +
-        (PAPER ? '"문항 유형 | 개념 이름 | 한 줄 설명" (문항 유형 예: ' + (SUB === 'korean' ? '독서-과학, 문학-현대시, 언어와 매체' : '빈칸 추론, 어법, 글의 순서') + ')' : '"개념 이름 | 한 줄 설명"') + ' 형식으로 한 줄만 쓰세요.');
+        (PAPER ? '"문항 유형 | 개념 이름 | 한 줄 설명" (문항 유형 예: ' + (SUB === 'korean' ? '독서-과학, 문학-현대시, 문법-음운' : '빈칸 추론, 어법, 글의 순서') + ')' : '"개념 이름 | 한 줄 설명"') + ' 형식으로 한 줄만 쓰세요.');
       content.push({ type: 'text', text: lines.join('\n\n') });
       var qid = key + '/' + (it.sec || '') + it.n;
       return { content: content, persist: true, chips: ITEM_CHIPS,
@@ -3467,33 +3533,43 @@
 
   /* ───────── paper 렌더 ───────── */
   function renderPaper() {
-    var m = S.meta, key = S.set.slice(5);
+    var m = S.meta, key = S.set.slice(5), evOn = !!(S.study || S.graded);
     evBoxes = []; evMap = null; closeExq();
-    if (S.study) {
-      var note = el('p', { class: 'pr-ev-note', text: '📖 정답 보기 중 — 해설·근거를 불러오는 중…' });
+    if (evOn) {
+      var prefix = S.study ? '📖 정답 보기 중' : '✅ 채점 완료';
+      var noteTxt = el('span', { text: prefix + ' — 해설·근거를 불러오는 중…' });
+      var note = el('p', { class: 'pr-ev-note' }, [noteTxt]);
       list.appendChild(note);
       loadExplain(key).then(function (map) {
-        if (S.set.slice(5) !== key || !S.study) return;
+        if (S.set.slice(5) !== key || !(S.study || S.graded)) return;
         evMap = map || null;
         if (!map) {   // 해설이 없는 회차: 눌러도 열 것이 없는 💡 단추는 지운다
-          note.textContent = '📖 정답 보기 중 — 이 회차는 지문 근거 해설이 아직 없어 정답만 표시합니다.';
+          noteTxt.textContent = prefix + ' — 이 회차는 지문 근거 해설이 아직 없어 정답만 표시합니다.';
           Array.prototype.forEach.call(root.querySelectorAll('.pr-exq'), function (b) { b.remove(); });
           return;
         }
-        note.textContent = '📖 정답 보기 중 — 노란 형광펜이 정답의 근거예요. 문항 옆 💡 단추나 답안지의 ✓ 를 누르면 그 문항의 해설과 근거만 진하게 보여요.';
+        noteTxt.textContent = prefix + ' — 노란 형광펜이 정답의 근거예요. 문항 옆 💡 단추나 답안지의 ✓ 를 누르면 그 문항의 해설과 근거만 진하게 보여요.';
+        var hide = root.classList.contains('pr-ev-hide');
+        var tog = el('button', { type: 'button', class: 'pr-ev-toggle', 'aria-pressed': hide ? 'false' : 'true', text: hide ? '🖍 형광펜 보기' : '🖍 형광펜 숨기기', onclick: function () {
+          var h = root.classList.toggle('pr-ev-hide');
+          tog.textContent = h ? '🖍 형광펜 보기' : '🖍 형광펜 숨기기';
+          tog.setAttribute('aria-pressed', h ? 'false' : 'true');
+          if (h) evArrow(null);
+        } });
+        note.appendChild(tog);
         paintEvidence(map);
       });
     }
     if (SUB === 'english' && m.script) list.appendChild(scriptBox());
     paperSecs().forEach(function (sec) {
-      list.appendChild(el('h3', { class: 'pr-sec', text: SEC_NAME[sec] + ' (' + SEC_LO[sec] + '~' + (SEC_LO[sec] + m.answers[sec].length - 1) + '번)' }));
+      list.appendChild(el('h3', { class: 'pr-sec', text: secName(sec, m) ? secName(sec, m) + ' (' + SEC_LO[sec] + '~' + (SEC_LO[sec] + m.answers[sec].length - 1) + '번)' : SEC_LO[sec] + '~' + (SEC_LO[sec] + m.answers[sec].length - 1) + '번' }));
       var wrap = el('div', { class: 'pr-strips' });
       var strips = m.strips[sec], anchors = m.anchors[sec], hots = hotByStrip(m, sec);
       /* 영어 듣기(1~17번) 단은 음성 막대와 한 묶음 — 막대가 그 단을 지나는 동안만 위에 붙어 따라온다 */
       var a18 = SUB === 'english' && sec === 'c' && m.audio && anchors['18'], listen = null;
       if (a18) wrap.appendChild(listen = el('div', { class: 'pr-listen' }, [listenBar(key, m.audio)]));
       strips.forEach(function (s, idx) {
-        var img = el('img', { src: (cfg.imgBase || cfg.base) + key + '/' + SUB + '/' + s.file, width: s.w, height: s.h, alt: SEC_NAME[sec] + ' 시험지 ' + (idx + 1) + '단', loading: 'lazy', decoding: 'async' });
+        var img = el('img', { src: (cfg.imgBase || cfg.base) + key + '/' + SUB + '/' + s.file, width: s.w, height: s.h, alt: (secName(sec, m) ? secName(sec, m) + ' ' : '') + '시험지 ' + (idx + 1) + '단', loading: 'lazy', decoding: 'async' });
         var ib = inkWrap(img, inkKey(key, s.file), s.w, s.h, true);
         hotAdd(ib, hots[idx], s.w, s.h);
         var box = el('div', { class: 'pr-strip' }, [ib]);
@@ -3501,7 +3577,7 @@
         for (var n in anchors) {
           var a = anchors[n];
           if (a[0] === idx) box.appendChild(el('span', { class: 'pr-anchor', id: 'pq-' + sec + n, style: 'top:' + (a[1] / s.h * 100).toFixed(2) + '%', 'aria-hidden': 'true' }));
-          if (a[0] === idx && S.study) (function (k) { box.appendChild(el('button', { type: 'button', class: 'pr-exq', 'data-k': k, style: 'top:' + (a[1] / s.h * 100).toFixed(2) + '%', title: k.slice(1) + '번 해설과 지문 근거 보기', text: '💡 ' + k.slice(1) + '번 해설', onclick: function () { openExq(k, true); } })); })(sec + n);
+          if (a[0] === idx && evOn) (function (k) { box.appendChild(el('button', { type: 'button', class: 'pr-exq', 'data-k': k, style: 'top:' + (a[1] / s.h * 100).toFixed(2) + '%', title: k.slice(1) + '번 해설과 지문 근거 보기', text: '💡 ' + k.slice(1) + '번 해설', onclick: function () { openExq(k, true); } })); })(sec + n);
         }
         (listen && (idx < a18[0] || (idx === a18[0] && a18[1] > 40)) ? listen : wrap).appendChild(box);
       });
@@ -3602,15 +3678,15 @@
     var e = evMap[k], it = S.items.filter(function (x) { return x.sec + x.n === k; })[0];
     if (!e || !it) return;
     closeExq(); exqKey = k;
-    var a = rightOf(it), sec = k[0];
+    var a = rightOf(it), sec = k[0], m = ansView(S.items.indexOf(it)), mOk = m && isRight(it, m);
     var body = el('div', { class: 'pr-exq-body' });
     var why = el('div', { class: 'pr-exq-why' }); why.innerHTML = e.w || ''; body.appendChild(why);
     if (e.ev && e.ev.length) body.appendChild(el('div', { class: 'pr-exq-evs' }, [el('span', { class: 'pr-exq-l', text: '지문 근거' })].concat(e.ev.map(function (v, jj) {
       return el('button', { type: 'button', class: 'pr-exq-ev' + (v.c === a ? ' ans' : ''), onclick: function () { evGo(k, jj); }, onmouseenter: function () { if (!canHover()) return; var d = root.querySelector('.pr-ev[data-k="' + k + '"][data-j="' + jj + '"]'); if (d) evArrow(d, k, v.c); }, onmouseleave: function () { evArrow(null); } }, [v.c && (v.n || '').indexOf(CIRC[v.c - 1]) !== 0 ? el('b', { text: CIRC[v.c - 1] + ' ' }) : null, v.n || '근거 ' + (jj + 1)]);
     }))));
-    if (e.x && e.x.length) body.appendChild(el('ol', { class: 'pr-exq-x' }, e.x.map(function (t, c) { return el('li', { class: c + 1 === a ? 'ans' : '' }, [el('b', { text: CIRC[c] + ' ' }), t]); })));
+    if (e.x && e.x.length) body.appendChild(el('ol', { class: 'pr-exq-x' }, e.x.map(function (t, c) { return el('li', { class: (c + 1 === a ? 'ans' : '') + (c + 1 === m && !mOk ? ' mine' : '') }, [el('b', { text: CIRC[c] + ' ' }), t, c + 1 === m ? el('span', { class: 'pr-exq-me', text: mOk ? '내 답 ✓' : '내 답' }) : null]); })));
     exqDock = el('section', { class: 'pr-exq-dock', role: 'dialog', 'aria-label': it.n + '번 해설' }, [
-      el('div', { class: 'pr-exq-head' }, [el('b', { text: (SUB === 'korean' ? SEC_NAME[sec].replace('선택 · ', '') + ' ' : '') + it.n + '번 해설' }), el('span', { class: 'pr-exq-ans', text: '정답 ' + CIRC[a - 1] }),
+      el('div', { class: 'pr-exq-head' }, [el('b', { text: (SUB === 'korean' && secName(sec) ? secName(sec).replace('선택 · ', '') + ' ' : '') + it.n + '번 해설' }), el('span', { class: 'pr-exq-ans', text: '정답 ' + CIRC[a - 1] }), m ? el('span', { class: 'pr-exq-mine' + (mOk ? ' ok' : ''), text: '내 답 ' + CIRC[m - 1] + (mOk ? ' · 맞힘' : ' · 틀림') }) : null,
         el('button', { type: 'button', class: 'pr-exq-go', text: '문항으로', title: '시험지에서 이 문항 자리로', onclick: function () { jump(S.items.indexOf(it)); } }),
         el('button', { type: 'button', class: 'pr-exq-x-btn', 'aria-label': '해설 닫기', text: '✕', onclick: closeExq })]),
       body
@@ -3649,7 +3725,7 @@
   function hotKey(it) { return it.sec ? it.sec + it.n : it.id; }
   function hotPick(q, k) {
     if (Date.now() - inkDrew < 400) return;   // 번호에서 시작해 끌어 쓴 경우
-    for (var i = 0; i < S.items.length; i++) if (hotKey(S.items[i]) === q) return S.study && PAPER ? openExq(S.items[i].sec + S.items[i].n) : S.markMode ? cycleMark(i, k) : choose(i, k);
+    for (var i = 0; i < S.items.length; i++) if (hotKey(S.items[i]) === q) return (S.study || S.graded) && PAPER ? openExq(S.items[i].sec + S.items[i].n) : S.markMode ? cycleMark(i, k) : choose(i, k);
   }
   function paintHot() {
     var at = {};
@@ -3806,7 +3882,7 @@
     S.items.forEach(function (it, i) {
       if (PAPER && it.sec !== lastSec) {
         lastSec = it.sec;
-        grid.appendChild(el('div', { class: 'pr-omr-sec', text: SEC_NAME[it.sec] }));
+        if (secName(it.sec)) grid.appendChild(el('div', { class: 'pr-omr-sec', text: SEC_NAME[it.sec] }));
       }
       var row = el('div', { class: 'pr-row' + stateCls(it, i) + (it.num ? ' numrow' : '') + (PAPER && unsureOf(it) ? ' unsure' : ''), 'data-i': i });
       var label = PAPER ? it.n : (i + 1);
@@ -3816,7 +3892,7 @@
           type: 'text', inputmode: 'numeric', pattern: '[0-9]*', maxlength: '3', class: 'pr-numo', 'aria-label': (i + 1) + '번 답 입력', placeholder: '단답', value: ansView(i) ? String(ansView(i)) : '',
           disabled: S.graded || S.study ? 'disabled' : false, onchange: function (ev) { setNum(i, ev.target.value); }
         }));
-        if (S.graded && !S.study) row.appendChild(el('span', { class: 'pr-numans', text: '정답 ' + it.ans }));
+        if (S.graded || S.study) row.appendChild(el('span', { class: 'pr-numans', text: '정답 ' + it.ans }));
       } else for (var k = 1; k <= 5; k++) (function (k) {
         var cls = 'pr-b';
         if (ansView(i) === k) cls += ' sel';
@@ -3828,7 +3904,7 @@
           onclick: function () { if (PAPER && S.markMode) cycleMark(i, k); else choose(i, k); }
         }));
       })(k);
-      if (PAPER) row.appendChild(el('button', { type: 'button', class: 'pr-chk' + (isShown(i) ? ' on' : ''), title: S.study ? '이 문제 해설·지문 근거 보기' : isShown(i) ? '정답 가리기' : '이 문제 채점', 'aria-label': label + '번 채점', text: '✓', onclick: function () { toggleReveal(i); } }));
+      if (PAPER) row.appendChild(el('button', { type: 'button', class: 'pr-chk' + (isShown(i) ? ' on' : ''), title: (S.study || S.graded) ? '이 문제 해설·지문 근거 보기' : isShown(i) ? '정답 가리기' : '이 문제 채점', 'aria-label': label + '번 채점', text: '✓', onclick: function () { toggleReveal(i); } }));
       if (PAPER && !it.num) row.appendChild(el('button', { type: 'button', class: 'pr-chk pr-ai-mini', title: 'AI 해설 · 내 실수 분석', 'aria-label': label + '번 AI 해설', text: 'AI', onclick: function () { askItem(i); } }));
       if (PAPER) row.appendChild(el('button', {
         type: 'button', class: 'pr-chk pr-memo-mini' + (noteFilled(it) ? ' has' : memoWanted(it, i) ? ' want' : ''), title: '메모 · 헷갈림 · 틀린 이유', 'data-memo-for': noteKey(it),
@@ -3857,7 +3933,7 @@
 
   function setLabel() {
     var p = S.set.split(':');
-    if (p[0] === 'exam') return etitle(examOf(p[1])) + (SUB === 'korean' ? ' (' + (S.sel === 'a' ? '화작' : '언매') + ')' : '');
+    if (p[0] === 'exam') return etitle(examOf(p[1])) + (SUB === 'korean' && S.meta && S.meta.answers && S.meta.answers[S.sel] ? ' (' + (S.sel === 'a' ? '화작' : '언매') + ')' : '');
     if (p[0] === 'part') return partName[p[1]] + ' 모아 풀기';
     if (p[0] === 'topic') return topicName[p[1]] + ' 모아 풀기';
     if (p[0] === 'due') return '오늘 다시 풀 오답';
@@ -4018,11 +4094,20 @@
 
   /* ───────── boot ───────── */
   var examsP = fetch(cfg.base + 'exams.json').then(function (r) { return r.json(); });
+  /* 교육청 학력평가(통합사회·통합과학)는 주인 계정에게만 내려온다 — 아니면 404·401·403 이라 조용히 빠진다 */
+  var hakP = (SUB === 'intsoc' || SUB === 'intsci') && /^https?:$/.test(location.protocol)
+    ? fetch('/api/ebs/hak/exams.json', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : null;
   var meP = window.SnAuth ? SnAuth.me() : Promise.resolve({ id: null });
   var cutsP = ABS_CUT[SUB] ? null : fetch(cfg.base + 'cuts.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   var hotP = PAPER ? null : fetch(cfg.base + 'hot/' + SUB + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
-  Promise.all([examsP, meP, cutsP, hotP]).then(function (pair) {
+  Promise.all([examsP, meP, cutsP, hotP, hakP]).then(function (pair) {
     EXAMS = pair[0].exams;
+    var hak = pair[4];
+    if (hak && Array.isArray(hak.exams)) {
+      EXAMS = EXAMS.concat(hak.exams.filter(function (e) { return e && e.kind === 'hak' && e[SUB]; }));
+      if (hak.hot && hak.hot[SUB]) { pair[3] = pair[3] || {}; Object.keys(hak.hot[SUB]).forEach(function (k) { pair[3][k] = hak.hot[SUB][k]; }); }
+      SRC_NAME.mock = '모의·학력평가'; SRC_NAME.all = '수능+모의·학력평가';
+    }
     meUser = pair[1] && pair[1].id ? pair[1] : { id: null };
     CUTS = pair[2] && pair[2].cuts;
     EST = pair[2] && pair[2].est;
@@ -4043,7 +4128,7 @@
     if (start.indexOf('exam:') === 0 && !examOf(start.slice(5))) start = 'exam:' + firstKey;
     if (start.indexOf('part:') === 0 && !partName[start.slice(5)]) start = 'exam:' + firstKey;
     if (start.indexOf('topic:') === 0 && !topicName[start.slice(6)]) start = 'exam:' + firstKey;
-    loadDone();
+    loadDone(); shareLocal();
     var begin = function () { startSet(start); window.scrollTo(0, 0); };
     if (meUser.id && start.indexOf('wrong:') === 0) migrateWrong().then(begin);
     else { begin(); if (meUser.id) migrateWrong(); }

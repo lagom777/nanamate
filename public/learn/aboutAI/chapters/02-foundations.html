@@ -18,8 +18,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -224,16 +225,16 @@ PAC-Bayes 경계, 라데마허 복잡도, 그리고 암묵적 정규화(implicit
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="01-history.html" style="text-decoration:none;">← 서론·역사</a><a href="03-neural.html" style="text-decoration:none;">신경망 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🧮 한마디로 말하면?</h3>
   <p>AI 속에는 <strong>수학 4총사</strong>가 숨어 있어요! 선형대수(숫자 줄 세우기), 미적분(얼마나 변하나), 확률통계(얼마나 확실하나), 정보이론(얼마나 놀라운 소식인가). 이 네 도구로 컴퓨터한테 "데이터에서 규칙 찾아봐!"를 시키는 거예요 🕵️</p>
   <div class="analogy">🏔️ 안개 낀 산에서 내려오기! 멀리는 안 보여도 발밑 경사는 느껴지죠? 가장 가파르게 내려가는 쪽으로 한 걸음씩 옮기면 골짜기에 도착해요. AI가 실수를 줄이는 방법(경사하강법)이 딱 이거예요.</div>
@@ -260,7 +261,7 @@ PAC-Bayes 경계, 라데마허 복잡도, 그리고 암묵적 정규화(implicit
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>머신러닝의 형식적 정의는 Mitchell(1997)을 따릅니다. "어떤 작업 T에 대해 경험 E로부터 성능 P가 향상되는 시스템." 가설 공간 H, 손실함수 L(y, ŷ), 데이터 분포 D가 주어졌을 때, 학습은 경험적 위험 최소화(ERM) 문제로 정식화됩니다. 즉 ĥ = argmin_(h∈H) (1/n)Σ L(h(xᵢ), yᵢ)입니다. 그러나 진짜 목표는 일반화 성능, 즉 R(h) = E_(x,y)~D [L(h(x), y)]를 최소화하는 것이죠. 이 둘 사이의 간격을 일반화 오차라 부르고, VC 차원이나 Rademacher 복잡도로 상한이 결정됩니다. 정칙화(regularization)는 가설 공간을 제약해 과적합을 막는 도구예요. L2(가중치 감쇠), L1(희소성), Dropout, Early Stopping이 대표적입니다. 베이지안 관점에서는 사전분포 p(θ) × 가능도 p(D|θ) ∝ 사후분포 p(θ|D)이며, MAP 추정은 L2 정칙화와 가우시안 사전분포 가정 하에서 동치입니다. 정보이론적으로 cross-entropy 손실은 KL divergence와 직결되며, 모델 분포가 실제 분포에 얼마나 가까운지 측정합니다.</p>
   <h3>핵심 개념과 코드</h3>
@@ -313,12 +314,8 @@ print("학습된 w:", w)   # ≈ [2.0, -1.0, 0.5]</code></pre>
   <div class="success-box"><strong>🎓 도전 과제:</strong> MNIST 데이터에서 선형회귀, 로지스틱 회귀, 다층 퍼셉트론(2층, 3층, 5층)을 직접 NumPy만으로 구현하고, 매개변수 수에 따른 학습/검증 오차 곡선을 그려보세요. Belkin이 발견한 double descent 곡선이 재현되는지 확인하면, 현대 딥러닝의 일반화 미스터리를 직접 체험할 수 있습니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 수학적 기초 분류</h2>
-<p>각 개념이 어느 수학 분야에 속하는지 분류해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"slots","color":"#b8441c","prompt":"ML 학습 루프의 빈 칸을 채우세요 — 데이터가 모델이 되기까지의 핵심 구조","slots":[{"label":"① 입력","answer":"학습 데이터 (특징 벡터)"},{"label":"② 가설","answer":"모델 f(x; θ)"},{"label":"③ 채점","answer":"손실 함수 L"},{"label":"④ 갱신","answer":"경사하강법으로 θ 수정"},{"label":"⑤ 점검","answer":"검증 세트로 일반화 확인"}],"distractors":["랜덤 포레스트 앙상블","배치 정규화만 수행"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#b8441c","questions":[{"q":"분류 손실로 쓰이는 정보이론 개념은?","choices":["교차엔트로피","상호정보량","조건부확률","공분산"],"answer":0},{"q":"경사하강법을 비유한 상황은?","choices":["바다 수영","산에서 내려가기","사다리 오르기","줄넘기"],"answer":1},{"q":"LLM 훈련의 사실상 표준 최적화기는?","choices":["SGD","RMSProp","AdamW","Adagrad"],"answer":2},{"q":"ℓ2 정규화에 대응하는 사전분포는?","choices":["라플라스","균등 분포","베타 분포","가우시안"],"answer":3},{"q":"이중 하강 현상을 보고한 연구자는?","choices":["Vapnik","Belkin","Valiant","Kingma"],"answer":1}]};</script>
 </main>

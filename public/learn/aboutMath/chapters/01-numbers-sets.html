@@ -10,8 +10,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body>
 <div class="layout">
@@ -68,16 +69,16 @@
 
 <div style="display:flex; justify-content:space-between; margin:60px 0 20px 0; padding:20px 0; border-top:1px solid var(--border);"><a href="../index.html" style="text-decoration:none;">← 표지</a><a href="02-algebra.html" style="text-decoration:none;">2. 대수 — 방정식과 다항식 →</a></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 왼쪽 사이드바의 언어 선택으로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
   <h3>🌟 한 줄 요약</h3>
   <p>수는 필요할 때마다 식구가 늘어난 "수 가족"이에요. 세는 수 → 음수 → 분수 → 빈틈을 메우는 무리수. 이걸 다 합치면 실수(빈틈 없는 수직선)!</p>
   <h3>🤔 이걸 왜 배워요?</h3>
@@ -104,7 +105,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
   <p>유리수와 소수 표현의 관계를 정확히 하면: <strong>유리수 ⟺ 유한소수 또는 순환소수</strong>입니다. p/q를 나눗셈하면 나머지가 0~q−1의 q가지뿐이라 언젠가 반복될 수밖에 없습니다(비둘기집 원리). 역으로 순환소수는 항상 분수로 바꿀 수 있습니다: x = 0.121212…라면 100x = 12.1212…이므로 99x = 12, x = 12/99 = 4/33.</p>
   <p>집합의 크기로 가면 칸토어의 결과가 기다립니다. 유리수는 자연수와 일대일 대응이 가능한 <strong>가산무한(ℵ₀)</strong>이지만, 실수는 <strong>대각선 논법</strong>으로 가산이 아님이 증명됩니다. 즉 무리수는 유리수보다 "압도적으로 많은" 무한입니다. 조밀함(어디에나 있음)과 많음(크기)은 별개라는 좋은 예입니다.</p>
@@ -140,12 +141,8 @@
   <div class="success-box"><strong>🎓 도전 과제:</strong> ① √3이 무리수임을 √2 증명을 변형해 직접 증명하기. ② "유리수 + 무리수 = 무리수"를 귀류법으로 증명하기. ③ 0.999… = 1을 세 가지 다른 방법(분수 변환, 등비급수, 완비성)으로 설명해 보기 — 세 번째까지 되면 실수의 구조를 이해한 것입니다.</div>
 </div>
 
-<h2>🕹️ 직접 해보기 — 수 체계 확장 순서</h2>
-<p>좁은 수에서 넓은 수로, 수가 확장된 순서대로 블록을 쌓아보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#f43f5e","prompt":"수 체계가 확장된 순서대로 배열하세요","steps":["자연수 ℕ","정수 ℤ","유리수 ℚ","무리수","실수 ℝ"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#f43f5e","questions":[{"q":"분수로 표현할 수 없는 수는?","choices":["자연수","무리수","유리수","정수"],"answer":1},{"q":"수 체계 확장 순서로 옳은 것은?","choices":["ℤ⊂ℕ⊂ℚ","ℚ⊂ℤ⊂ℕ","ℝ⊂ℚ⊂ℤ","ℕ⊂ℤ⊂ℚ"],"answer":3},{"q":"(A∪B)ᶜ와 같은 것은?","choices":["Aᶜ∩Bᶜ","Aᶜ∪Bᶜ","A∩B","A∪B"],"answer":0},{"q":"√2 무리수 증명에 쓰인 방법은?","choices":["귀납법","대각선 논법","귀류법","작도법"],"answer":2},{"q":"실수 완비성의 의미는?","choices":["음수 존재","수직선에 빈틈 없음","분수 표현 가능","원소가 유한"],"answer":1}]};</script>
 </main>

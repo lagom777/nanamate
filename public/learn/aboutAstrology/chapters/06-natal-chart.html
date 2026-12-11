@@ -6,8 +6,9 @@
   <script defer src="../../shared/support.js"></script>
   <script defer src="../../shared/search.js"></script>
   <script defer src="../../shared/difficulty.js"></script>
-  <script defer src="../../shared/quizgame3d.js"></script>
-  <script defer src="../../shared/learngame3d.js"></script>
+  <link rel="stylesheet" href="../../shared/practice-simple.css">
+  <script defer src="../../shared/practice-simple.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5b7e3f1c91c242e3baa66c5d377d7a53"}'></script>
 </head>
 <body><div class="layout">
 <aside>
@@ -39,15 +40,15 @@
 <p>출생 차트(네이탈 차트)는 어떤 사람이 태어난 순간의 하늘을 그대로 옮겨 그린 한 장의 '하늘 지도'다. 생년월일, 정확한 출생 시각, 출생 장소라는 세 가지 정보가 모여 그 사람만의 고유한 별자리 배치가 만들어진다. 이 챕터에서는 차트를 이루는 핵심 요소들과, 그것들을 종합해 하나의 해석으로 엮어내는 방법을 단계별로 살펴본다.</p>
 <div class="info-card"><h4>핵심 한눈에</h4><p>출생 차트는 어센던트(상승궁)와 하우스 커스프로 짜인 12칸의 무대 위에, 태양·달을 비롯한 행성들이 각자의 별자리에 배치되고, 그 행성들이 서로 맺는 각도(아스펙트)로 연결된 구조다. <strong>별자리는 '어떻게', 하우스는 '어디서', 행성은 '무엇이', 아스펙트는 '서로 어떤 관계로'</strong>를 알려준다. 이 네 층위를 겹쳐 읽는 것이 차트 해석의 기본이다.</p></div>
 
-<h2>📚 난이도별 학습</h2>
-<p>본인의 수준에 맞춰 탭을 선택하세요. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
+<h2>📚 요약 / 상세</h2>
+<p>⚡ 요약은 핵심만, 📖 상세는 원리 · 연구 · 사례까지 모두 보여 줍니다. 우측 상단 언어 토글로 영어/일본어/중국어로도 학습할 수 있습니다.</p>
 <div class="difficulty-tabs">
-  <button class="difficulty-tab" data-target="easy">🟢 쉬움</button>
-  <button class="difficulty-tab" data-target="hard">🔴 고급</button>
+  <button class="difficulty-tab" data-target="easy">⚡ 요약</button>
+  <button class="difficulty-tab" data-target="hard">📖 상세</button>
 </div>
 
 <div class="difficulty-content" data-level="easy">
-  <span class="difficulty-badge easy">🟢 쉬움</span>
+  <span class="difficulty-badge easy">⚡ 요약</span>
 <h3>🌟 한 줄로 이해하기</h3>
 <p>출생 차트는 '내가 태어난 바로 그 순간 하늘이 어떻게 생겼는지'를 동그란 지도 한 장에 담은 거예요. 🗺️ 나만의 하늘 지도랍니다!</p>
 
@@ -77,7 +78,7 @@
 </div>
 
 <div class="difficulty-content" data-level="hard">
-  <span class="difficulty-badge hard">🔴 고급</span>
+  <span class="difficulty-badge hard">📖 상세</span>
 <h3>이론 깊이 들어가기</h3>
 <p>출생 차트는 황도(태양이 지나가는 길)를 따라 펼쳐진 12별자리를 바깥 테두리에 두고, 그 안쪽에 태어난 순간의 행성 위치를 점으로 찍어 만든 원형 도표다. 차트를 만들려면 세 가지 정보가 반드시 필요한데, 생년월일은 태양과 행성의 별자리 위치를, 출생 장소는 지평선의 방향을, 그리고 정확한 출생 시각은 어센던트와 하우스의 배치를 결정한다. 지구는 약 24시간에 한 바퀴 자전하므로, 어센던트는 약 2시간마다 한 별자리씩 옮겨간다. 그래서 출생 시각이 몇 분만 어긋나도 하우스 전체가 틀어질 수 있다고 본다. 차트에서 가장 먼저 정해지는 기준점이 어센던트이며, 보통 차트의 왼쪽 9시 방향에 놓인다. 어센던트를 1하우스의 시작(커스프)으로 삼아 12개의 하우스가 순서대로 그려지고, 각 하우스의 경계선이 어느 별자리에 걸리는지가 정해진다. 이렇게 무대(하우스)와 의상(별자리)이 깔리면, 그 위에 배우(행성)들이 자리를 잡는다. 마지막으로 행성들이 서로 맺는 각도를 따져 아스펙트를 그으면, 차트의 뼈대가 완성된다. 전통적으로 점성가는 이 모든 층위를 한꺼번에 종합해 한 사람의 성향을 읽어낸다고 여겨진다.</p>
 
@@ -115,12 +116,8 @@
 </div>
 
 
-<h2>🕹️ 직접 해보기 — 출생 차트 읽는 순서</h2>
-<p>출생 차트를 만들고 해석하는 단계를 순서대로 배치해 보세요.</p>
-<div id="nm-game-host"></div>
-<script>window.NANAMATE_GAME={"type":"sequence","color":"#c084fc","prompt":"출생 차트를 그리고 읽는 단계를 순서대로 배치하세요","steps":["생년월일·시각·장소 입력","어센던트로 차트 시작점 정하기","12하우스로 나누기","행성 배치하기","아스펙트 종합해 해석"]};</script>
-<h2>🎮 3D 미니게임</h2>
-<p>이 챕터에서 배운 내용을 게임으로 확인해보세요. 떠 있는 보기 중 정답을 클릭!</p>
+<h2>✅ 개념 확인</h2>
+<p>배운 내용을 확인해 보세요. 보기를 누르면 바로 정답이 보입니다.</p>
 <div id="nm-quiz-host"></div>
 <script>window.NANAMATE_QUIZ={"color":"#c084fc","questions":[{"q":"출생 차트에 필요 없는 정보는?","choices":["생년월일","출생 시각","출생 장소","혈액형"],"answer":3},{"q":"행성 사이의 각도를 부르는 말은?","choices":["커스프","아스펙트","오브","하우스"],"answer":1},{"q":"어센던트가 바뀌는 주기는?","choices":["약 2시간","약 12시간","약 24시간","약 1주일"],"answer":0},{"q":"120도 아스펙트의 이름은?","choices":["스퀘어","합","트라인","섹스타일"],"answer":2},{"q":"긴장과 갈등으로 보는 각도는?","choices":["60도","120도","0도","90도"],"answer":3}]};</script>
 </main></div>
