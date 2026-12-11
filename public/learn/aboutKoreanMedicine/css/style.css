@@ -4,7 +4,7 @@
   --primary: #3f7a5a; --primary-dark: #2c5a41; --primary-light: #e3f0e8;
   --accent: #b94e2a; --accent-light: #fde8dc;
   --green: #467346; --green-light: #e0f0dc;
-  --blue: #4a7ba6; --blue-light: #dce9f5;
+  --blue: #2f6491; --blue-light: #dce9f5;
   --yellow: #c9a227; --yellow-light: #fff0cc;
   --pink: #c77b9e; --pink-light: #f5e0ea;
   --border: #e5e1d8; --shadow: 0 2px 12px rgba(0,0,0,0.05);
@@ -122,7 +122,7 @@ main { flex: 1; padding: 50px 60px; max-width: 960px; }
 }
 .page-nav-bottom .spacer { flex: 1; }
 .hero {
-  background: linear-gradient(135deg, #5b4b8a 0%, #d97757 100%);
+  background: linear-gradient(135deg, #5b4b8a 0%, #b9562f 100%);
   color: #fff; padding: 50px 42px;
   border-radius: 14px; margin-bottom: 40px;
 }
@@ -352,3 +352,12 @@ section.chapter > .vw-bar { margin-top: 18px; }
 [data-theme="dark"] .example .label { color: var(--yellow); }
 [data-theme="dark"] .warn .label { color: var(--accent); }
 [data-theme="dark"] .tip .label { color: var(--green); }
+
+/* 좁은 화면: 칸이 많은 표는 표 안에서만 가로로 넘긴다(본문이 화면 밖으로 밀리지 않게) */
+@media (max-width: 640px) {
+  table.compare { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.compare th, table.compare td { padding: 8px 9px; }
+}
+
+/* 표지 머리 상자: 색 바탕 위 글자는 흰색(공용 밝은 테마가 어두운 글자로 덮어쓰던 것 바로잡기) */
+.hero, .hero h2, .hero p, .hero b, .hero strong, .hero .tags span { color: #fff !important; }

@@ -1120,7 +1120,7 @@ export default defineConfig({
     let renderer;
     try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { return; }
 
-    renderer.setSize(canvas.clientWidth, canvas.clientHeight);
+    renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
     renderer.setClearColor(0x0f3460, 1);
     camera.position.z = 10;
     camera.position.y = 2;
@@ -1247,7 +1247,7 @@ export default defineConfig({
       const height = canvas.clientHeight;
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
-      renderer.setSize(width, height);
+      renderer.setSize(width, height, false);
     });
     })();
 

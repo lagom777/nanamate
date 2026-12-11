@@ -206,7 +206,7 @@ export function mapPage() {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#09131F;--bg2:#0E1B2A;--line:#1F3349;--text:#E6EDF5;--muted:#91A5BA;--dim:#5E738B;--acc:#FDE047;
+:root{color-scheme:dark;--bg:#09131F;--bg2:#0E1B2A;--line:#1F3349;--text:#E6EDF5;--muted:#91A5BA;--dim:#8497AE;--acc:#FDE047;
   --fd:"Black Han Sans","IBM Plex Sans KR",system-ui,sans-serif;--fb:"IBM Plex Sans KR",system-ui,-apple-system,sans-serif;--fm:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 html,body{background:var(--bg);color:var(--text);margin:0}
 body{font-family:var(--fb);font-size:15px;line-height:1.6;padding:22px clamp(16px,3vw,40px) 56px}

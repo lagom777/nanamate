@@ -338,6 +338,7 @@ function replayEvents() {
 window.addEventListener('load', initEventViz);
 window.addEventListener('resize', () => {
   const container = document.getElementById('event-3d');
+  if (!container || !eventCamera || !eventRenderer) return;
   const width = container.clientWidth;
   eventCamera.aspect = width / 400;
   eventCamera.updateProjectionMatrix();

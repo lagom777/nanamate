@@ -774,7 +774,7 @@ function useStore(selector) {
       reduxCamera.position.set(0, 0, 25);
 
       reduxRenderer = new THREE.WebGLRenderer({ canvas, antialias: true });
-      reduxRenderer.setSize(canvas.clientWidth, canvas.clientHeight);
+      reduxRenderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
       reduxRenderer.setPixelRatio(window.devicePixelRatio);
 
       // Lighting
@@ -962,7 +962,7 @@ function useStore(selector) {
         reduxCamera.updateProjectionMatrix();
       }
       if (reduxRenderer) {
-        reduxRenderer.setSize(width, height);
+        reduxRenderer.setSize(width, height, false);
       }
     });
 
