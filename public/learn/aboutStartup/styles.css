@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
-:root{--bg:#080a0f;--bg-panel:#0c1015;--bg-card:#121820;--bg-elevated:#1a222e;--text:#e8edf5;--text-dim:#8899b0;--text-mute:#5a6a80;--accent:#f97316;--accent-glow:rgba(0,0,0,0.12);--border:rgba(136,153,176,0.12);--font-display:'Space Grotesk','IBM Plex Sans KR',sans-serif;--font-body:'IBM Plex Sans KR',-apple-system,sans-serif;--font-mono:'JetBrains Mono',monospace;}
+/* 강조색: 밝은 바탕에서 글자가 읽히게 같은 색상을 어둡게(#f97316 → #c2410c, 흰 바탕 대비 2.8 → 5.2). 2026-12 디자인 점검 */
+:root{--bg:#080a0f;--bg-panel:#0c1015;--bg-card:#121820;--bg-elevated:#1a222e;--text:#e8edf5;--text-dim:#8899b0;--text-mute:#5a6a80;--accent:#c2410c;--accent-glow:rgba(0,0,0,0.12);--border:rgba(136,153,176,0.12);--font-display:'Space Grotesk','IBM Plex Sans KR',sans-serif;--font-body:'IBM Plex Sans KR',-apple-system,sans-serif;--font-mono:'JetBrains Mono',monospace;}
 *{box-sizing:border-box;}html{scroll-behavior:smooth;}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;}
 .layout{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh;}
 aside{background:var(--bg-panel);border-right:1px solid var(--border);padding:40px 24px;position:sticky;top:0;height:100vh;overflow-y:auto;}

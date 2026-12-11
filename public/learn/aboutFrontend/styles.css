@@ -1,3 +1,4 @@
+/* 강조색: 밝은 바탕에서 글자가 읽히게 같은 색상을 어둡게(#0ea5e9 → #0369a1, 흰 바탕 대비 2.8 → 5.9). 2026-12 디자인 점검 */
 /* ============================================================
    aboutFrontend — Interactive Frontend Academy
    Aesthetic: 모던 코드 에디터 × Distill.pub × Vercel Docs
@@ -16,8 +17,8 @@
   --ink-mute:    #475569;
   --ink-faint:   #94a3b8;
 
-  --accent:      #0ea5e9;
-  --accent-dim:  #0284c7;
+  --accent:      #0369a1;
+  --accent-dim:  #075985;
   --accent-glow: rgba(14,165,233,0.15);
   --cyan:        #06b6d4;
   --violet:      #8b5cf6;
@@ -700,3 +701,9 @@ main > *:nth-child(n+5) { animation-delay: 0.08s; }
 .hl-cm { color: #64748b; font-style: italic; }
 .hl-num { color: #f97316; }
 .hl-op { color: #94a3b8; }
+
+/* 밝은 테마 보정(2026-12 점검): 쪽 안 스타일의 어두운 상자가 남아 어두운 글자가 안 보이던 곳 */
+.comparison-item, .state-type-item, .flow-step, .timeline-content { background: #f5f7fa !important; border-color: rgba(0,0,0,0.1) !important; }
+.comparison-item h4, .state-type-item h4 { color: #0369a1 !important; }
+.comparison-item ul, .comparison-item li, .state-type-item p, .timeline-content p, .flow-step p { color: #1a1f2e !important; }
+.highlight { color: #a21caf !important; }

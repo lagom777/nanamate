@@ -1,7 +1,7 @@
 // aboutEnglish/daily-data.js — 오늘의 영어 데이터 뱅크 (shared/daily.js보다 먼저 defer 로드)
 // LessonItem: {badge, front, mean, ex, exMean, hint}
 window.NANAMATE_DAILY = {
-  kind: 'lesson', subject: 'ENGLISH', accent: '#3b82f6',
+  kind: 'lesson', subject: 'ENGLISH', accent: '#2563eb',
   title: '오늘의 영어', epoch: '2026-07-01', perDay: 5, quizPerDay: 3,
   items: [
     // ---- 표현 (이디엄) — ch.5 회화 / ch.9 미디어 ----

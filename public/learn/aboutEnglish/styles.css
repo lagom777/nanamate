@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
-:root { --bg:#0a0e1a; --bg-panel:#0f1623; --bg-card:#141c2c; --bg-elevated:#1c2538; --text:#e6ecf5; --text-dim:#9aa6bb; --text-mute:#647088; --accent:#3b82f6; --accent-glow:rgba(59,130,246,0.18); --border:rgba(59,130,246,0.25); --font-display:'Space Grotesk','IBM Plex Sans KR',sans-serif; --font-body:'IBM Plex Sans KR',-apple-system,sans-serif; --font-mono:'JetBrains Mono',monospace; }
+/* 강조색: 밝은 바탕에서 글자가 읽히게 같은 색상을 어둡게(#3b82f6 → #2563eb, 흰 바탕 대비 3.7 → 5.2). 2026-12 디자인 점검 */
+:root { --bg:#0a0e1a; --bg-panel:#0f1623; --bg-card:#141c2c; --bg-elevated:#1c2538; --text:#e6ecf5; --text-dim:#9aa6bb; --text-mute:#647088; --accent:#2563eb; --accent-glow:rgba(59,130,246,0.18); --border:rgba(59,130,246,0.25); --font-display:'Space Grotesk','IBM Plex Sans KR',sans-serif; --font-body:'IBM Plex Sans KR',-apple-system,sans-serif; --font-mono:'JetBrains Mono',monospace; }
 * { box-sizing:border-box; } html { scroll-behavior:smooth; }
 body { margin:0; background:var(--bg); color:var(--text); font-family:var(--font-body); font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased; }
 .layout { display:grid; grid-template-columns:280px minmax(0,1fr); min-height:100vh; }
@@ -30,3 +31,7 @@ p { margin:0 0 16px; }
 .outline-card p { font-size:0.85em; color:var(--text-dim); margin:0; }
 .coming-soon { display:inline-block; padding:4px 10px; background:#fef3c7; color:#92400e; font-size:0.72em; font-weight:700; border-radius:999px; margin-left:8px; letter-spacing:0.04em; }
 @media (max-width:900px) { .layout { grid-template-columns:1fr; } aside { position:static; height:auto; border-right:none; border-bottom:1px solid var(--border); padding:24px; } main { padding:40px 24px 80px; } .paper-header h1 { font-size:2em; } }
+
+/* 표지 카드가 장으로 가는 링크가 되게(2026-12 점검 — 전에는 눌러도 아무 일이 없었다) */
+a.outline-card { display:block; text-decoration:none; color:inherit; transition:border-color .15s, transform .15s; }
+a.outline-card:hover { border-color:var(--accent); transform:translateY(-2px); }

@@ -6,7 +6,7 @@ const chapters = [...(await load("ch-1")), ...(await load("ch-2")), ...(await lo
 const N = examsOf("chem1").length;
 
 export const spec = {
-  sub: "chem1", folder: "aboutSuneungChem1", label: "수능 화학Ⅰ", short: "화학Ⅰ", color: "#0d9488",
+  sub: "chem1", folder: "aboutSuneungChem1", label: "수능 화학Ⅰ", short: "화학Ⅰ", color: "#0f766e",
   glow: "rgba(13,148,136,0.12)", border: "rgba(13,148,136,0.16)",
   asideSub: "수능 화학Ⅰ — 4단원 9파트 + 기출",
   h1: "수능 화학Ⅰ,<br><em>파트별</em>로<br>끝까지",

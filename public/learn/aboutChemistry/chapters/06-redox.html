@@ -205,12 +205,12 @@
   const g = new THREE.Group(); scene.add(g);
 
   // Electrodes
-  g.add(Object.assign(new THREE.Mesh(new THREE.BoxGeometry(0.4, 3, 1.5), new THREE.MeshBasicMaterial({ color: 0x888888, transparent: true, opacity: 0.8 })), { position: new THREE.Vector3(-3, 0, 0) }));
-  g.add(Object.assign(new THREE.Mesh(new THREE.BoxGeometry(0.4, 3, 1.5), new THREE.MeshBasicMaterial({ color: 0xcc6633, transparent: true, opacity: 0.8 })), { position: new THREE.Vector3(3, 0, 0) }));
+  g.add((function (m) { m.position.set(-3, 0, 0); return m; })(new THREE.Mesh(new THREE.BoxGeometry(0.4, 3, 1.5), new THREE.MeshBasicMaterial({ color: 0x888888, transparent: true, opacity: 0.8 }))));
+  g.add((function (m) { m.position.set(3, 0, 0); return m; })(new THREE.Mesh(new THREE.BoxGeometry(0.4, 3, 1.5), new THREE.MeshBasicMaterial({ color: 0xcc6633, transparent: true, opacity: 0.8 }))));
 
   // Solutions
-  g.add(Object.assign(new THREE.Mesh(new THREE.BoxGeometry(3, 2.5, 2), new THREE.MeshBasicMaterial({ color: 0x88aacc, transparent: true, opacity: 0.12 })), { position: new THREE.Vector3(-2, -0.5, 0) }));
-  g.add(Object.assign(new THREE.Mesh(new THREE.BoxGeometry(3, 2.5, 2), new THREE.MeshBasicMaterial({ color: 0x4488ff, transparent: true, opacity: 0.12 })), { position: new THREE.Vector3(2, -0.5, 0) }));
+  g.add((function (m) { m.position.set(-2, -0.5, 0); return m; })(new THREE.Mesh(new THREE.BoxGeometry(3, 2.5, 2), new THREE.MeshBasicMaterial({ color: 0x88aacc, transparent: true, opacity: 0.12 }))));
+  g.add((function (m) { m.position.set(2, -0.5, 0); return m; })(new THREE.Mesh(new THREE.BoxGeometry(3, 2.5, 2), new THREE.MeshBasicMaterial({ color: 0x4488ff, transparent: true, opacity: 0.12 }))));
 
   // Wire
   const wirePts = [];

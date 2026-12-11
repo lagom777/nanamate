@@ -423,7 +423,7 @@
       if (eq.material.opacity > 0) eq.scale.setScalar(Math.max(0.001, easeOutBack(eqPop)) * (RM ? 1 : 0.9 + 0.25 * Math.sin(T * 5)));
       if (cine) cine.tick(dt, T);
       if (fx) fx.tick(dt);
-      for (var i = 0; i < POOL; i++) {
+      for (var i = 0; i < pool.length; i++) {   // fx(NMP3.particles)를 쓰면 pool 은 비어 있다
         var sm = pool[i]; if (!sm.visible) continue;
         sm.userData.life -= dt;
         if (sm.userData.life <= 0) { sm.visible = false; continue; }

@@ -6,7 +6,7 @@ const chapters = [...(await load("es-1")), ...(await load("es-2")), ...(await lo
 const N = examsOf("earth1").length;
 
 export const spec = {
-  sub: "earth1", folder: "aboutSuneungEarth1", label: "수능 지구과학Ⅰ", short: "지구과학Ⅰ", color: "#ca8a04",
+  sub: "earth1", folder: "aboutSuneungEarth1", label: "수능 지구과학Ⅰ", short: "지구과학Ⅰ", color: "#a16207",
   glow: "rgba(202,138,4,0.12)", border: "rgba(202,138,4,0.16)",
   asideSub: "수능 지구과학Ⅰ — 3단원 6파트 + 기출",
   h1: "수능 지구과학Ⅰ,<br><em>파트별</em>로<br>끝까지",
