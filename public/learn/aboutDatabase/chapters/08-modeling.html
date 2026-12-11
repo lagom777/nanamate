@@ -439,8 +439,8 @@ CREATE TABLE sat_customer_profile (
 );
 
 -- DynamoDB single-table design (개념)
--- PK = ORG#<id>, SK = USER#<id> | SUB#<id>
--- GSI1: GSI1PK = USER#<id>, GSI1SK = ORG#<id>
+-- PK = ORG#&lt;id&gt;, SK = USER#&lt;id&gt; | SUB#&lt;id&gt;
+-- GSI1: GSI1PK = USER#&lt;id&gt;, GSI1SK = ORG#&lt;id&gt;
 -- 한 테이블로 다대다·계층·시간 정렬을 모두 표현
 
 -- bitemporal 갱신 패턴

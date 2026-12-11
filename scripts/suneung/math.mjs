@@ -22,7 +22,7 @@ const ml = motionLinks("math");
 for (const c of chapters) if (ml[c.file]) c.motion = ml[c.file];
 // 묶음 이름을 지금 과목 이름으로(2015 개정 수학Ⅰ → 대수, 수학Ⅱ → 미적분Ⅰ)
 const GROUP = { "수학Ⅰ": "대수", "수학Ⅱ": "미적분Ⅰ" };
-for (const c of chapters) if (GROUP[c.group]) c.group = GROUP[c.group];
+for (const c of chapters) { if (GROUP[c.group]) c.group = GROUP[c.group]; if (GROUP[c.unit]) c.unit = GROUP[c.unit]; }   // unit 은 장 머리 ‘Part n · …’ 와 요약 쪽에 보인다
 const N = examsOf("mathprob").length;   // 지금 시험과 같은 구성(공통 1~22 + 확률과 통계 23~30) + 예시문항. 과목 키 math 는 옛 공통+미적분(지난 수능 복습용)
 
 export const spec = {
@@ -39,9 +39,9 @@ export const spec = {
     { img: "images/04-geometry.svg", title: "기하 — 도형과 좌표기하", desc: "피타고라스 정리, 특수각 삼각비, 점과 직선 거리, 원과 접선", chapter: "02-trig.html" },
     { img: "images/05-trigonometry.svg", title: "삼각함수 — 원과 파동", desc: "단위원, 호도법(π=180°), 주기 2π/|b|, 사인법칙, 코사인법칙", chapter: "02-trig.html" },
     { img: "images/06-exponential-log.svg", title: "지수와 로그", desc: "거듭제곱근 개수, 밑변환 공식, 지수·로그 그래프와 역함수 대칭", chapter: "01-exp-log.html" },
-    { img: "images/07-sequences-limits.svg", title: "수열과 극한", desc: "등차·등비 일반항과 합, 시그마 ∑k 공식, 무한등비급수 a/(1-r)", chapter: "03-sequence.html" },
+    { img: "images/07-sequences-limits.svg", title: "수열과 극한", desc: "등차·등비 일반항과 합, 시그마 ∑k 공식 (수열의 극한·무한등비급수 a/(1-r)는 미적분Ⅱ — 지금 수능 범위 밖)", chapter: "03-sequence.html" },
     { img: "images/08-differentiation.svg", title: "미분 — 도함수와 그래프", desc: "미분계수 정의, 극대·극소 판정, 접선의 방정식, 3·4차함수 비율관계", chapter: "05-diff.html" },
-    { img: "images/09-integration.svg", title: "적분과 통계", desc: "미적분학 기본정리(FTC), 곡선 넓이 공식 (중복조합·정규분포 표준화 Z는 확률과 통계 — 이 노트 범위 밖)", chapter: "06-integral.html" },
+    { img: "images/09-integration.svg", title: "적분과 통계", desc: "미적분학 기본정리(FTC), 곡선 넓이 공식, 중복조합·조건부확률·정규분포 표준화 Z (확률과 통계는 7~9파트에서 자세히)", chapter: "06-integral.html" },
     { img: "images/10-quadratic-ratios.svg", title: "이차함수 — 포물선의 길이·넓이·기울기", desc: "포물선과 두 접선(길이비 1:1, 넓이비 1:2), 꼭짓점에서 가로 k → 세로 |a|k², 인수 꼴이면 함숫값은 거리의 곱", chapter: "05-diff.html" },
     { img: "images/11-cubic-ratios.svg", title: "삼차함수 — 비율 관계와 거리의 곱", desc: "극점 높이의 수평선(같은 간격, 2:1), 대칭점 1:√3, 중근이 있으면 1:2, 근에서의 기울기 = 다른 근까지 거리의 곱", chapter: "05-diff.html" },
     { img: "images/12-quartic-areas.svg", title: "사차함수 비율 관계와 넓이 공식", desc: "W자 1:√2와 높이 차 |a|d⁴, 한쪽이 평평한 사차 3:1, 넓이 공식 |a|/6·|a|/12·|a|/4, 도함수 넓이 = 높이 차", chapter: "06-integral.html" },

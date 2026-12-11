@@ -6,7 +6,7 @@ import { quick } from "./content/quick-physics1.mjs";
 import { motionLinks } from "./build-motion.mjs";
 
 const U1 = "Ⅰ. 역학과 에너지", U2 = "Ⅱ. 물질과 전자기장", U3 = "Ⅲ. 파동과 정보통신";
-const COLOR = "#0284c7";
+const COLOR = "#0369a1";
 
 const chapters = [];
 

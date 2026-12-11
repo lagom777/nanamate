@@ -6,7 +6,7 @@ import { quick } from "./content/quick-bio1.mjs";
 import { motionLinks } from "./build-motion.mjs";
 
 const U1 = "Ⅰ. 생명과학의 이해", U2 = "Ⅱ. 사람의 물질대사", U3 = "Ⅲ. 항상성과 몸의 조절", U4 = "Ⅳ. 유전", U5 = "Ⅴ. 생태계와 상호 작용";
-const COLOR = "#16a34a";
+const COLOR = "#15803d";
 // 뇌·내분비 해부도(마우스 올리면 설명·어원): shared/anatomy-*.{js,css}. 4장에서만 불러온다.
 const ANX_HEAD = `<link rel="stylesheet" href="../../shared/anatomy-explorer.css">
 <script defer src="../../shared/anatomy-data.js"></script>

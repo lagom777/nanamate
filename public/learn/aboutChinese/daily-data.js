@@ -7,7 +7,7 @@
 window.NANAMATE_DAILY = {
   kind: 'lesson',
   subject: 'CHINESE',
-  accent: '#ef4444',
+  accent: '#dc2626',
   title: '오늘의 중국어',
   epoch: '2026-07-01',
   perDay: 5,

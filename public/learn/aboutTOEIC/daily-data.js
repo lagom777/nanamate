@@ -5,7 +5,7 @@
 window.NANAMATE_DAILY = {
   kind: "quizset",
   subject: "TOEIC",
-  accent: "#f59e0b",
+  accent: "#b45309",
   title: "토익 일일 문제",
   epoch: "2026-07-01",
   setSize: 10,

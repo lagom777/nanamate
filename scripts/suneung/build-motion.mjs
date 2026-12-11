@@ -34,12 +34,12 @@ export const MOTION = {
   //   각 파일의 첫 머리 주석 앞(도구·상수)은 맨 앞에 파일 순서대로 둔다. draw() 는 다 읽은 뒤에 불리므로 묶음 안 상수의 순서는 상관없다(장면 객체를 만들 때 바로 쓰는 상수만 조심).
   intsci: {
     folder: "aboutSuneungIntScience", name: "통합과학", scenes: ["intsci-scenes.js", "intsci-scenes-1.js", "intsci-scenes-2.js", "intsci-scenes-3.js", "intsci-scenes-4.js"], sort: true, intro: "#4FD1E8",
-    footer: "2022 개정 교육과정 통합과학1·2 범위 기준 · 그림 속 수치는 개념 설명용 예시값",
+    footer: "2022 개정 교육과정 통합과학1·2 범위 기준 · 그림 속 수치는 개념 설명용 예시값", practiceLabel: "📝 예시문항 풀어보기",
     units: [u("Ⅰ", "과학의 기초", "#F4B544"), u("Ⅱ", "물질과 규칙성", "#B69CFF"), u("Ⅲ", "시스템과 상호작용", "#4FD1E8"), u("Ⅳ", "변화와 다양성", "#7BE07F"), u("Ⅴ", "환경과 에너지", "#FF9A4D"), u("Ⅵ", "과학과 미래 사회", "#FF7A8A")],
   },
   intsoc: {
     folder: "aboutSuneungIntSocial", name: "통합사회", scenes: ["intsoc-scenes.js", "intsoc-scenes-1.js", "intsoc-scenes-2.js", "intsoc-scenes-3.js", "intsoc-scenes-4.js"], sort: true, intro: "#F4B544",
-    footer: "2022 개정 교육과정 통합사회1·2 범위 기준 · 그림 속 사례·수치는 개념 설명용 예시",
+    footer: "2022 개정 교육과정 통합사회1·2 범위 기준 · 그림 속 사례·수치는 개념 설명용 예시", practiceLabel: "📝 예시문항 풀어보기",
     units: [u("Ⅰ", "관점과 행복", "#F4B544"), u("Ⅱ", "환경·문화·공간", "#7BE07F"), u("Ⅲ", "인권과 정의", "#FF7A8A"), u("Ⅳ", "시장과 세계", "#4FD1E8"), u("Ⅴ", "미래와 지속가능한 삶", "#B69CFF")],
   },
   // 심리학 기초(수능 과목 아님): 장면은 scripts/psy/ 에 있고, 장 노트는 scripts/psy/build-psy.mjs 가 같은 폴더(aboutPsy/chNN.html)에 만든다.
@@ -118,6 +118,7 @@ export function renderMotion(key, files) {   // files: 장면 파일을 따로 �
   head = rep(head, "물리학Ⅰ <span>모션 노트</span>", `${cfg.name} <span>모션 노트</span>`);
   head = rep(head, "← 수능 물리학Ⅰ 노트", cfg.back || `← 수능 ${cfg.name} 노트`);
   if (cfg.noPractice) head = rep(head, ` · <a class="back" href="practice.html">📝 기출 풀어보기</a>`, "");
+  else if (cfg.practiceLabel) head = rep(head, "📝 기출 풀어보기", cfg.practiceLabel);   // 기출이 없고 예시문항만 있는 과목
   const reN = (s, re, b) => { if (!re.test(s)) throw new Error("missing: " + re); return s.replace(re, b); };
   head = reN(head, /\d+개 핵심 개념을/, `${n}개 핵심 개념을`);
   head = reN(head, /01 \/ \d+/, `01 / ${n + 1}`);

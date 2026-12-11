@@ -168,12 +168,17 @@ function chapterViews(spec, c, i) {
     return `<figure class="vw-mo"><figcaption><b>🎬 ${t}</b><a href="../motion.html#s${n}">모션 노트에서 크게 →</a></figcaption>${moEmbed([n], t)}</figure>`;
   });
   const rest = mo.filter(([n]) => !used.has(n));
-  const stat = st
-    ? `<div class="stat-row"><div class="stat"><b>${st.avg}</b><span>회당 문항 수</span></div><div class="stat"><b>${st.avgPts}점</b><span>회당 배점</span></div><div class="stat"><b>${st.range}</b><span>회차별 범위</span></div></div>`
-    : "";
-  const practice = spec.practice === false ? "" : c.part
+  /* 시험이 한 회뿐인 과목(평가원 예시문항만 있는 통합사회·통합과학)은 ‘회당 평균’이 뜻이 없다 — 그 한 회의 문항 수를 그대로 적고, 0문항이면 그렇게 말한다 */
+  const one = st && st.exams === 1;
+  const stat = !st ? ""
+    : one
+      ? (st.total
+        ? `<div class="stat-row"><div class="stat"><b>${st.total}문항</b><span>예시문항 1회에서</span></div><div class="stat"><b>${+st.avgPts}점</b><span>그 배점 합</span></div></div>\n<p class="stat-note">평가원 예시문항 1회 기준입니다. 실제 수능의 단원별 비중은 달라질 수 있습니다.</p>`
+        : `<p class="stat-note">평가원 예시문항 1회에는 이 단원만 따로 묻는 문항이 없었습니다. 다른 단원 문항의 자료나 보기에 섞여 나올 수 있습니다.</p>`)
+      : `<div class="stat-row"><div class="stat"><b>${st.avg}</b><span>회당 문항 수</span></div><div class="stat"><b>${st.avgPts}점</b><span>회당 배점</span></div><div class="stat"><b>${st.range}</b><span>회차별 범위</span></div></div>`;
+  const practice = spec.practice === false ? "" : c.part && st.pool
     ? `<h2>이 파트 문제 풀어보기</h2>
-<p>${spec.label} 시험지에서 이 파트로 분류된 <strong>${st.pool}문항</strong>을 실제 시험지 그대로 풀고, 채점과 해설까지 볼 수 있습니다.</p>
+<p>${one ? "평가원 예시문항" : `${spec.label} 시험지`}에서 이 파트로 분류된 <strong>${st.pool}문항</strong>을 ${one ? "문제지 그대로" : "실제 시험지 그대로"} 풀고, 채점과 해설까지 볼 수 있습니다.</p>
 <p><a class="cta" href="../practice.html#part:${c.part}">📝 ${c.title} 모아 풀기 →</a></p>`
     : `<h2>실전으로 풀어보기</h2><p><a class="cta" href="../practice.html">📝 수능 풀어보기 →</a></p>`;
   const nav = `<div class="pager">${prev ? `<a href="${prev.file}">← ${prev.title}</a>` : `<a href="../index.html">← 표지</a>`}${next ? `<a href="${next.file}">${next.title} →</a>` : spec.practice === false ? "" : `<a href="../practice.html">수능 풀어보기 →</a>`}</div>`;
@@ -274,7 +279,7 @@ ${nav}
 export function indexPage(spec) {
   const card = (c, i) => {
     const st = c.part ? partStats(spec.sub, c.part) : null;
-    return `  <a class="outline-card" href="chapters/${c.file}"><div class="num">PART ${String(i + 1).padStart(2, "0")}</div><h4>${c.title}</h4><p>${c.sub}</p>${st ? `<p class="mini">회당 약 ${st.avg}문항 · ${st.avgPts}점</p>` : ""}</a>`;
+    return `  <a class="outline-card" href="chapters/${c.file}"><div class="num">PART ${String(i + 1).padStart(2, "0")}</div><h4>${c.title}</h4><p>${c.sub}</p>${!st ? "" : st.exams === 1 ? `<p class="mini">${st.total ? `예시문항 ${st.total}문항 · ${+st.avgPts}점` : "예시문항에는 단독 문항 없음"}</p>` : `<p class="mini">회당 약 ${st.avg}문항 · ${st.avgPts}점</p>`}</a>`;
   };
   const extraCards = `${spec.motion === false ? "" : `  <a class="outline-card" href="motion.html"><div class="num">MOTION</div><h4>🎬 모션 노트</h4><p>${spec.motionBlurb}</p></a>`}
 ${spec.summary ? `  <a class="outline-card" href="summary.html"><div class="num">SUMMARY</div><h4>📌 한눈에 요약</h4><p>${spec.summaryBlurb}</p></a>` : ""}
@@ -349,7 +354,7 @@ export function practicePage(spec, o = {}) {
 <body><div class="layout">
 ${o.aside || aside(spec, "practice", 0)}
 <main class="wide">
-<header class="paper-header"><h1>수능 풀어보기</h1><p class="authors">${label} · 실제 시험지 그대로</p><p class="affiliation">${years}</p></header>
+<header class="paper-header"><h1>수능 풀어보기</h1><p class="authors">${label} · ${ex.length && ex.every((e) => e.kind === "ex") ? "평가원 예시문항 그대로" : "실제 시험지 그대로"}</p><p class="affiliation">${years}</p></header>
 ${lead}
 ${expNote}
 <div id="practice-root"></div>
@@ -367,7 +372,7 @@ function mapOf(spec, i) {
   const c = spec.chapters[i];
   const st = c.part ? partStats(spec.sub, c.part) : null;
   const weights = spec.chapters.filter((x) => x.part).map((x) => ({ title: x.title, ...partStats(spec.sub, x.part) }));
-  return mapHtml(m, { weights, stat: st ? `회당 평균 ${st.avg}문항 · ${st.avgPts}점` : "" });
+  return mapHtml(m, { weights, stat: !st ? "" : st.exams === 1 ? (st.total ? `예시문항 ${st.total}문항 · ${+st.avgPts}점` : "") : `회당 평균 ${st.avg}문항 · ${st.avgPts}점` });
 }
 
 /* 챕터 본문에서 공식 상자·표만 뽑아 파트별 요약 시트를 만든다(새로 쓰는 내용 없이 본문 그대로). */
