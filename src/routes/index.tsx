@@ -10,7 +10,6 @@ const TRACKS = [
   { href: "/learn/aboutSuneungHistory/index.html", tag: "필수", title: "수능 한국사", blurb: "시대별 정리, 모션 노트, 영토 지도, 기출 채점." },
   { href: "/learn/aboutSuneungIntSocial/index.html", tag: "탐구", title: "수능 통합사회", blurb: "통합사회1·2 정리, 모션 노트, 평가원 예시문항 풀어보기." },
   { href: "/learn/aboutSuneungIntScience/index.html", tag: "탐구", title: "수능 통합과학", blurb: "통합과학1·2 정리, 모션 노트, 평가원 예시문항 풀어보기." },
-  { href: "/learn/aboutSuneungArchive/index.html", tag: "복습", title: "지난 수능 복습", blurb: "2027학년도 수능까지의 선택과목 시험(과탐·사탐·옛 수학)." },
 ];
 
 function Home() {
