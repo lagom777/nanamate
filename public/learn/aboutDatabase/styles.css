@@ -1207,3 +1207,10 @@ mjx-container { color: var(--ink) !important; }
 .db-table-card .table-cols, .db-table-card .table-cols span, .db-table-card .table-cols div { color: #1a1f2e !important; }
 .db-table-card .table-cols .pk { color: #b45309 !important; }
 .db-table-card .table-cols .fk { color: #0f766e !important; }
+
+/* ER 다이어그램 예시: 카드가 겹치고 화면 밖으로 나가던 고정 좌표 배치를 줄바꿈 배치로 바꾼다(관계는 아래 설명 목록에 있음) */
+.schema-diagram { position: static !important; height: auto !important; min-height: 0 !important; align-items: flex-start; gap: 16px; }
+.schema-diagram .db-table-card { position: static !important; left: auto !important; top: auto !important; flex: 1 1 170px; min-width: 150px; max-width: 240px; }
+.schema-diagram > svg { display: none; }
+.schema-diagram + div { margin-top: 20px !important; }
+.schema-diagram { background: #f1f5f9 !important; padding: 14px !important; border-radius: 10px; }

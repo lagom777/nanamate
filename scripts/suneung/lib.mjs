@@ -381,9 +381,14 @@ function sheetOf(c) {
   const secs = [];
   let sec = null, label = "", m;
   while ((m = re.exec(c.body))) {
-    if (m[1] != null) { sec = { title: m[1].replace(/^\d+\.\s*/, ""), blocks: [] }; secs.push(sec); label = ""; }
-    else if (m[2] != null) label = m[2];
-    else if (sec) { sec.blocks.push((label ? `<h4>${label}</h4>` : "") + (m[3] || m[4])); label = ""; }
+    if (m[1] != null) { sec = { title: m[1].replace(/^\d+\.\s*/, ""), blocks: [], h3: 0 }; secs.push(sec); label = ""; }
+    else if (m[2] != null) { label = m[2]; if (sec) sec.h3++; }
+    else if (sec) { sec.blocks.push({ label, at: sec.h3, html: m[3] || m[4] }); label = ""; }
+  }
+  /* 소제목이 여럿인 절에서 마지막 소제목 뒤에만 표가 있으면 절 전체를 정리한 표다(마지막 소제목의 표가 아니다) — 소제목을 붙이지 않는다 */
+  for (const x of secs) {
+    const wrap = x.h3 >= 2 && x.blocks.length && x.blocks.every((k) => k.at === x.h3);
+    x.blocks = x.blocks.map((k) => (k.label && !wrap ? `<h4>${k.label}</h4>` : "") + k.html);
   }
   return secs.filter((x) => x.blocks.length);
 }

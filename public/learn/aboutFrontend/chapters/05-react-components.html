@@ -803,7 +803,7 @@ export default function LikeButton({ id, initial }) {
       reactCamera.position.set(0, 12, 20);
 
       try { reactRenderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { return; }
-      reactRenderer.setSize(canvas.clientWidth, canvas.clientHeight);
+      reactRenderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
       reactRenderer.setPixelRatio(window.devicePixelRatio);
 
       // Lighting
@@ -987,7 +987,7 @@ export default function LikeButton({ id, initial }) {
         reactCamera.updateProjectionMatrix();
       }
       if (reactRenderer) {
-        reactRenderer.setSize(width, height);
+        reactRenderer.setSize(width, height, false);
       }
     });
 

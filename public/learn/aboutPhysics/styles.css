@@ -403,3 +403,12 @@ table.summary-table {
   .summary-table td { padding: 10px 12px; }
   .summary-table-hint { display: block; }
 }
+
+/* 좁은 화면: 조작 줄이 잘리지 않게 줄바꿈 */
+.scene-controls { flex-wrap: wrap; }
+.scene-controls input[type="range"] { min-width: 90px; }
+@media (max-width: 600px) {
+  .scene-controls { gap: 6px 10px; padding: 8px 10px; bottom: 8px; left: 8px; right: 8px; }
+  .scene-controls input[type="range"] { flex: 1 1 60px; min-width: 60px; }
+  .scene-3d { height: 340px; }
+}

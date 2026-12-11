@@ -707,3 +707,27 @@ main > *:nth-child(n+5) { animation-delay: 0.08s; }
 .comparison-item h4, .state-type-item h4 { color: #0369a1 !important; }
 .comparison-item ul, .comparison-item li, .state-type-item p, .timeline-content p, .flow-step p { color: #1a1f2e !important; }
 .highlight { color: #a21caf !important; }
+
+/* 좁은 화면에서 본문을 밀어내던 실습 상자들: 상자 안에서 줄바꿈하거나 상자 안에서만 가로로 넘긴다 */
+.waterfall-item { grid-template-columns: 70px minmax(0, 1fr) !important; }
+.waterfall-bar { box-sizing: border-box; max-width: 100%; }
+.flexbox-container, .arch-diagram { max-width: 100%; overflow-x: auto; }
+@media (max-width: 700px) {
+  .builder-controls { grid-template-columns: 1fr !important; }
+  .arch-diagram { grid-template-columns: 1fr !important; }
+}
+main, .ds-section, .ds-section > * { min-width: 0; }
+
+/* 밝은 테마 대비 보정: 어두운 상자 속 어두운 글자, 밝은 색 바탕 위 흰 글자 */
+.state-box, .component-item { background: #f5f7fa !important; border: 1px solid rgba(0,0,0,0.1) !important; }
+.state-box *, .component-item * { color: #1a1f2e !important; }
+.semantic-diagram > div, .comparison-card, .comparison-card *, .waterfall-bar, .demo-box, .timeline-dot, .scope-title { color: #0a0e1a !important; text-shadow: none !important; }
+.nav-btn.next, .nav-button.next { background: #1d4ed8 !important; color: #fff !important; }
+.tag-emerald { color: #047857 !important; }
+.tag-amber { color: #92400e !important; }
+.tag-rose { color: #be123c !important; }
+.tag-violet { color: #6d28d9 !important; }
+.metric-label, .config-description { color: #5b6472 !important; }
+.state-box button, .component-item button { color: #fff !important; }
+.chapter-nav > span { color: #5b6472 !important; }
+.responsive-demo > div, #responseiveDemo > div { color: #0a0e1a !important; }

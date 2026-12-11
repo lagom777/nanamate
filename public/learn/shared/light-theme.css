@@ -432,3 +432,8 @@ td {
   border-radius: 8px !important;
   color: #065f46 !important;
 }
+
+/* 긴 코드 줄이 화면을 밀어내지 않게: 코드 상자 안에서만 가로로 넘긴다 */
+pre { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+/* 문장 속 긴 코드 조각은 줄바꿈해서 화면 안에 둔다 */
+:not(pre) > code { white-space: pre-wrap; overflow-wrap: anywhere; }

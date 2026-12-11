@@ -29,8 +29,9 @@
       'button.nm-aside-open:hover{transform:translateY(-1px)}' +
       'html.nm-aside-off button.nm-aside-open{display:inline-flex}' +
       '.nm-aside-close:focus-visible,.nm-aside-open:focus-visible{outline:2px solid var(--accent,#0066cc);outline-offset:2px}' +
-      '@media (max-width:900px){html.nm-aside-off body{padding-top:52px!important}}' +
-      '.nm-aside a.nm-here{font-weight:700!important;color:var(--text-strong,var(--text,#0a0e1a))!important}' +
+      '@media (max-width:900px){html.nm-aside-off body{padding-top:52px!important}html.nm-aside-off .nm-aside ~ main{margin-left:0;margin-right:0;min-width:0;max-width:100%}}' +
+      '.nm-aside a.nm-here{font-weight:700!important}' +
+      '.nm-aside a.nm-here:not(.chap):not(.active){color:var(--text-strong,var(--text,#0a0e1a))!important}' +   // 자기 활성 표시(색 바탕)가 있는 목차는 글자색을 건드리지 않는다
       '.nm-auto-head h1{font-size:2.1em;line-height:1.25;margin:0 0 8px;word-break:keep-all}.nm-auto-head{margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--border,rgba(0,0,0,.1))}' +
       '.nm-pager{display:flex;gap:12px;justify-content:space-between;margin:56px 0 8px;padding-top:24px;border-top:1px solid var(--border,rgba(0,0,0,.1))}' +
       '.nm-pager a{flex:1 1 0;min-width:0;display:block;padding:12px 16px;border:1px solid var(--border,rgba(0,0,0,.12));border-radius:12px;background:var(--bg-card,#fff);color:var(--text,#1a1f2e)!important;text-decoration:none!important;font-size:14.5px;font-weight:600;line-height:1.45;word-break:keep-all}' +
@@ -124,7 +125,7 @@
     });
     /* 자기 서랍 메뉴가 있는 쪽(목차가 fixed 로 떠 있는 심리학·한의학)은 본문을 밀지 않으니 그대로 둔다 */
     var inFlow = getComputedStyle(aside).position !== 'fixed';
-    apply(read() || (narrow() && !isCover && at >= 0 && inFlow));
+    apply(read() || (narrow() && !isCover && inFlow));   // 좁은 화면: 표지가 아니면(장·풀어보기·요약 등) 본문부터 보이게 접어 둔다
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

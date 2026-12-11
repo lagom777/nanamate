@@ -611,7 +611,7 @@ function diff(oldNode, newNode) {
       domTreeCamera.position.set(0, 15, 20);
 
       try { domTreeRenderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { return; }
-      domTreeRenderer.setSize(canvas.clientWidth, canvas.clientHeight);
+      domTreeRenderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
       domTreeRenderer.setPixelRatio(window.devicePixelRatio);
 
       // Lighting
@@ -904,7 +904,7 @@ function diff(oldNode, newNode) {
         const height = canvas.clientHeight;
         domTreeCamera.aspect = width / height;
         domTreeCamera.updateProjectionMatrix();
-        domTreeRenderer.setSize(width, height);
+        domTreeRenderer.setSize(width, height, false);
       });
     });
   </script>
