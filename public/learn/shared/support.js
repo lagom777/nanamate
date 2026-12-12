@@ -31,6 +31,7 @@
       '.nm-aside-close:focus-visible,.nm-aside-open:focus-visible{outline:2px solid var(--accent,#0066cc);outline-offset:2px}' +
       '@media (max-width:900px){html.nm-aside-off body{padding-top:52px!important}html.nm-aside-off .nm-aside ~ main{margin-left:0;margin-right:0;min-width:0;max-width:100%}}' +
       '.nm-aside a.nm-here{font-weight:700!important}' +
+      '.nm-aside a.nm-here:not(.active){background:color-mix(in srgb,currentColor 13%,transparent)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 40%,transparent);border-radius:6px}' +
       '.nm-aside a.nm-here:not(.chap):not(.active){color:var(--text-strong,var(--text,#0a0e1a))!important}' +   // 자기 활성 표시(색 바탕)가 있는 목차는 글자색을 건드리지 않는다
       '.nm-auto-head h1{font-size:2.1em;line-height:1.25;margin:0 0 8px;word-break:keep-all}.nm-auto-head{margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--border,rgba(0,0,0,.1))}' +
       '.nm-pager{display:flex;gap:12px;justify-content:space-between;margin:56px 0 8px;padding-top:24px;border-top:1px solid var(--border,rgba(0,0,0,.1))}' +
@@ -87,7 +88,7 @@
       var h = a.getAttribute('href') || '';
       return h && !/^(https?:|#|mailto:|javascript:)/.test(h) && !a.classList.contains('hub-back-link') && !/[?&]|practice|motion|quiz|daily|summary|study-style|map\.html|lit-works/.test(h);
     });
-    var norm = function (p) { return p.replace(/\/$/, '/index.html'); };
+    var norm = function (p) { return p.replace(/\/$/, '/index.html').replace(/(\/[^\/.]+)$/, '$1.html'); };   // 실제 사이트는 .html 을 뗀 주소
     var here = norm(location.pathname), at = -1;
     links.forEach(function (a, i) { if (at < 0 && norm(a.pathname) === here) at = i; });
     var isCover = /\/index\.html$/.test(here);
@@ -96,6 +97,11 @@
     var main = parent.querySelector('main') || document.querySelector('main');
     /* 목차에서 지금 쪽 표시 */
     if (at >= 0) { links[at].setAttribute('aria-current', 'page'); links[at].classList.add('nm-here'); }
+    /* 목차가 길면 그 줄이 보이게 목차 안에서만 굴린다(본문은 그대로) */
+    if (at >= 0) {
+      var top = links[at].getBoundingClientRect().top - aside.getBoundingClientRect().top;
+      if (top > aside.clientHeight - 60) aside.scrollTop += top - aside.clientHeight / 2;
+    }
     /* 장 제목 머리가 없는 쪽(첫 절 제목으로 바로 시작하던 몇 과목): 문서 제목으로 머리를 단다 */
     if (main && !isCover && at >= 0 && !document.querySelector('h1') && document.title) {
       var hd = document.createElement('header'); hd.className = 'paper-header nm-auto-head';
